@@ -63,6 +63,7 @@
 {"id":44455,"name":"cadquery","version":"2.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31803,"name":"cadquery-ocp","version":"7.9.3.1.1","adapted":true,"completed_at":"2026-09-07","category":"other"}
 {"id":43564,"name":"cadquery-ocp-proxy","version":"8.0.1.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56865,"name":"cadquery-simpleviewer","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5715,"name":"cadscorelt","version":"0.9.159","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":23309,"name":"cadurso","version":"1.0.1","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":26084,"name":"cadwyn","version":"7.2.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
@@ -84,6 +85,7 @@
 {"id":54542,"name":"calcfi-mcp","version":"0.1.6","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":32918,"name":"calcipy","version":"6.1.0rc0","adapted":false,"completed_at":"-","category":"other"}
 {"id":15348,"name":"calcos","version":"3.6.2","adapted":true,"completed_at":"2026-08-16","category":"other"}
+{"id":56866,"name":"calcprop","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":40389,"name":"calcprop-qbank","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":5716,"name":"calculus-cpp","version":"0.4.0","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":41781,"name":"calcure","version":"3.3","adapted":false,"completed_at":"-","category":"other"}
@@ -152,6 +154,7 @@
 {"id":41783,"name":"canada-aida-ai-mcp","version":"1.0.15","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":34028,"name":"canary-framework","version":"0.9.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":35015,"name":"canarytools","version":"1.2.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56867,"name":"cancli","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47560,"name":"candidate-local","version":"0.0.20b29","adapted":false,"completed_at":"-","category":"other"}
 {"id":5719,"name":"candy-bar","version":"2.0.3","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":47561,"name":"candycrunch","version":"0.6.3","adapted":false,"completed_at":"-","category":"other"}
@@ -177,6 +180,7 @@
 {"id":24092,"name":"cantok","version":"0.0.43","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":26363,"name":"cantools","version":"43.0.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":34029,"name":"canvas-mcp","version":"1.10.0","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56868,"name":"canvas-sync-py","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2919,"name":"canvasapi","version":"3.6.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":24800,"name":"canvaslms","version":"6.2","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":41784,"name":"canviz","version":"0.3.1","adapted":true,"completed_at":"-","category":"other"}
@@ -190,6 +194,7 @@
 {"id":22186,"name":"CAPE-parsers","version":"0.1.68","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":25675,"name":"capella-console-client","version":"0.19.3","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":6587,"name":"capellambse","version":"0.8.1","adapted":true,"completed_at":"2026-08-15","category":"other"}
+{"id":56869,"name":"capepy","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49500,"name":"capiscio","version":"2.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54780,"name":"capiti","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":37811,"name":"caplena","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -230,8 +235,10 @@
 {"id":41787,"name":"care-membrane-mcp","version":"1.0.12","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":47569,"name":"career_emulator_bdci26","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7146,"name":"carefree-pyo3","version":"0.2.2","adapted":true,"completed_at":"2026-07-29","category":"other"}
+{"id":56870,"name":"careful","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47570,"name":"carestack","version":"0.1.22.19","adapted":false,"completed_at":"-","category":"other"}
 {"id":7147,"name":"cargo-ament-build","version":"0.1.11","adapted":true,"completed_at":"2026-07-29","category":"dev-test"}
+{"id":56871,"name":"carica_dynamodb_tools","version":"1.9","adapted":false,"completed_at":"-","category":"database"}
 {"id":55500,"name":"carl-studio","version":"0.20.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47571,"name":"carlosferreyra","version":"1.2.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":47572,"name":"carm","version":"0.1.20260819","adapted":false,"completed_at":"-","category":"other"}
@@ -282,6 +289,7 @@
 {"id":38601,"name":"cassis-cli","version":"1.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55023,"name":"cassyy","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52967,"name":"cast-bootstrap5","version":"0.0.77","adapted":false,"completed_at":"-","category":"other"}
+{"id":56872,"name":"cast-by-matt","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38602,"name":"cast-vue","version":"0.0.28","adapted":false,"completed_at":"-","category":"other"}
 {"id":19763,"name":"caste","version":"0.1.9","adapted":true,"completed_at":"2026-08-20","category":"other"}
 {"id":44456,"name":"castep-linter","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
@@ -290,6 +298,7 @@
 {"id":36162,"name":"castletool","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35018,"name":"castmail2list","version":"0.10.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":29509,"name":"castor-extractor","version":"0.26.91","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":56873,"name":"cat-cafe-client","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52228,"name":"cat-experiments","version":"0.0.12","adapted":true,"completed_at":"-","category":"other"}
 {"id":24093,"name":"cat-llm","version":"3.4.0","adapted":false,"completed_at":"2026-08-29","category":"ai-ml"}
 {"id":38604,"name":"cat-pol","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -314,6 +323,7 @@
 {"id":24094,"name":"category_encoders","version":"2.9.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":5722,"name":"catelier","version":"1.0.1","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":53220,"name":"catena-scf","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56874,"name":"cathedral-memory","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37116,"name":"catholic-mass-readings","version":"0.7.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":4252,"name":"catkin-pkg","version":"1.1.0","adapted":false,"completed_at":"2026-07-15","category":"other"}
 {"id":38605,"name":"catnip-seq","version":"0.1.11","adapted":false,"completed_at":"-","category":"other"}
@@ -334,7 +344,9 @@
 {"id":29510,"name":"caul","version":"0.10.2","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":36164,"name":"causal-gpt-rl","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37945,"name":"causal-hub","version":"0.0.5","adapted":true,"completed_at":"-","category":"other"}
+{"id":56875,"name":"causal_toolkit_qingwei","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":34033,"name":"causalchamber","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":56876,"name":"causalfe","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47589,"name":"causalif","version":"0.1.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":41131,"name":"causalml","version":"0.17.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":29511,"name":"CausalPy","version":"0.9.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -346,6 +358,7 @@
 {"id":5724,"name":"cavro","version":"1.0.0","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":55354,"name":"cavsandbox","version":"0.11.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":45555,"name":"cawlib","version":"0.1.2","adapted":true,"completed_at":"-","category":"other"}
+{"id":56877,"name":"caze-tools","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":54017,"name":"cazuela","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":23313,"name":"cb-events","version":"10.0.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":54268,"name":"cb_bsdl_parser","version":"0.12.0","adapted":false,"completed_at":"-","category":"other"}
@@ -356,6 +369,7 @@
 {"id":29512,"name":"cbgen","version":"1.0.6","adapted":true,"completed_at":"2026-09-16","category":"other"}
 {"id":5726,"name":"cbits","version":"0.2.1","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":2922,"name":"cbitstruct","version":"1.2.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
+{"id":56878,"name":"cbl","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50624,"name":"cbmshell","version":"1.18","adapted":false,"completed_at":"-","category":"other"}
 {"id":1120,"name":"cbor","version":"1.0.0","adapted":true,"completed_at":"2026-07-04","category":"other"}
 {"id":18137,"name":"cbor-diag","version":"1.1.5","adapted":true,"completed_at":"2026-08-18","category":"other"}
@@ -394,10 +408,12 @@
 {"id":47592,"name":"ccmd","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36167,"name":"ccml2021","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53893,"name":"ccnact","version":"0.0.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":56879,"name":"ccoe-service-utils","version":"2.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53116,"name":"ccp4i2","version":"3.1.0a23","adapted":false,"completed_at":"-","category":"other"}
 {"id":56422,"name":"ccpair","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38612,"name":"ccs-verifier","version":"1.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":5727,"name":"ccsds-ndm-py","version":"0.0.9","adapted":true,"completed_at":"2026-07-25","category":"other"}
+{"id":56880,"name":"ccswap","version":"0.28.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56464,"name":"ccupp","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":33370,"name":"ccxt-ir","version":"4.14.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":10753,"name":"ccy","version":"2.0.0","adapted":false,"completed_at":"2026-08-06","category":"other"}
@@ -415,6 +431,7 @@
 {"id":55157,"name":"cdflow-cli","version":"3.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":41791,"name":"cdhdashboard","version":"1.0.5","adapted":true,"completed_at":"-","category":"other"}
 {"id":37946,"name":"cdhist","version":"4.7","adapted":true,"completed_at":"-","category":"other"}
+{"id":56881,"name":"cdhit-reader","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29517,"name":"cdifflib","version":"1.2.9","adapted":true,"completed_at":"2026-09-12","category":"other"}
 {"id":32922,"name":"cdiscbuilder","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51441,"name":"cdk-common","version":"2.1.69","adapted":true,"completed_at":"-","category":"other"}
@@ -434,6 +451,7 @@
 {"id":52889,"name":"cdx_toolkit","version":"0.9.39","adapted":false,"completed_at":"-","category":"other"}
 {"id":43570,"name":"cdxcore","version":"0.1.94","adapted":false,"completed_at":"-","category":"other"}
 {"id":47595,"name":"cect","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56882,"name":"ceda-directory-tree","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41792,"name":"cedar-policy-mcp-schema-generator","version":"0.6.1","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":26087,"name":"cedarpy","version":"4.8.7","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":54567,"name":"cedbox","version":"0.1.11","adapted":false,"completed_at":"-","category":"other"}
@@ -473,6 +491,7 @@
 {"id":7150,"name":"cellworld2","version":"0.0.167","adapted":false,"completed_at":"2026-07-29","category":"other"}
 {"id":44458,"name":"cellxgene_ontology_guide","version":"1.11.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":7151,"name":"celq","version":"0.5.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":56883,"name":"celshast","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":51442,"name":"cem","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54222,"name":"cen_detect_hor","version":"0.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":38615,"name":"cenote-core","version":"0.6.3","adapted":false,"completed_at":"-","category":"other"}
@@ -489,6 +508,7 @@
 {"id":44460,"name":"centrifuge-python","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54227,"name":"centurian-sdk","version":"0.2.0b1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47598,"name":"ceph-aiops","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56884,"name":"cept","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36168,"name":"ceramic_ai","version":"2.5.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":445,"name":"cerberus","version":"1.3.8","adapted":false,"completed_at":"2026-07-02","category":"other"}
 {"id":47599,"name":"cerberus-ai","version":"1.5.4","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -695,6 +715,7 @@
 {"id":34046,"name":"chatmodeltask","version":"0.1.23","adapted":true,"completed_at":"-","category":"other"}
 {"id":53894,"name":"ChatNet","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36173,"name":"chatnificent","version":"0.0.26","adapted":false,"completed_at":"-","category":"other"}
+{"id":56885,"name":"ChatNPM","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":38639,"name":"ChatPyPI","version":"0.2.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":38640,"name":"chatrepl","version":"0.3.0a8","adapted":false,"completed_at":"-","category":"other"}
 {"id":35025,"name":"chatsee-ai","version":"0.9.3","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -746,6 +767,7 @@
 {"id":6593,"name":"chemicals","version":"1.5.2","adapted":false,"completed_at":"2026-07-28","category":"other"}
 {"id":37129,"name":"ChemInformant","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29535,"name":"chemiscope","version":"1.1.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":56886,"name":"ChemographyKit","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32386,"name":"chemparseplot","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56160,"name":"chempleter","version":"0.1.0b10","adapted":false,"completed_at":"-","category":"other"}
 {"id":38652,"name":"chemtsv3","version":"1.3.3","adapted":false,"completed_at":"-","category":"other"}
@@ -801,6 +823,7 @@
 {"id":41801,"name":"chinadata","version":"0.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":205,"name":"chinese-calendar","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":50626,"name":"chinese-error","version":"1.4.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56887,"name":"chinese-finder","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":38659,"name":"chinese-scraper-utils","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5172,"name":"chinese_chess_lib","version":"0.3.0","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":33378,"name":"chinus-tools","version":"0.0.57","adapted":false,"completed_at":"-","category":"other"}
@@ -831,15 +854,18 @@
 {"id":29542,"name":"chroma-mcp","version":"0.2.6","adapted":false,"completed_at":"2026-09-10","category":"ai-ml"}
 {"id":59,"name":"chromadb","version":"1.5.9","adapted":true,"completed_at":"2026-06-08","category":"database"}
 {"id":44469,"name":"chromadb-client","version":"1.5.9","adapted":false,"completed_at":"-","category":"database"}
+{"id":56888,"name":"chrome-scraper","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":44470,"name":"chrome_lens_py","version":"3.4.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":1588,"name":"chromedriver-autoinstaller","version":"0.6.4","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":9888,"name":"chromedriver-binary","version":"152.0.7960.0.0","adapted":false,"completed_at":"2026-08-03","category":"other"}
 {"id":9889,"name":"chromedriver-binary","version":"153.0.7985.0.0","adapted":false,"completed_at":"2026-08-03","category":"other"}
 {"id":18141,"name":"chromium","version":"0.0.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
+{"id":56889,"name":"chromium-reader","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38663,"name":"chronary","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36175,"name":"chronicle-mcp","version":"1.5.3","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":38664,"name":"chrono-correlator","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55961,"name":"chronocratic-datasets","version":"0.1.0a5","adapted":false,"completed_at":"-","category":"other"}
+{"id":56890,"name":"chronoise","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36176,"name":"chronomeleon","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":5743,"name":"chronometre","version":"0.0.2","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":51448,"name":"chronos-forecasting","version":"2.3.2","adapted":false,"completed_at":"-","category":"other"}
@@ -858,6 +884,7 @@
 {"id":38670,"name":"chunksmith-adapters","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38671,"name":"chunksmith-agent","version":"0.0.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":40394,"name":"chunksmith-core","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56891,"name":"chunksmith-pageindex","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35034,"name":"chunspell","version":"2.0.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":35035,"name":"chunspell","version":"2.0.5","adapted":true,"completed_at":"-","category":"other"}
 {"id":38672,"name":"chunspell-next","version":"2.1.0","adapted":true,"completed_at":"-","category":"other"}
@@ -898,6 +925,7 @@
 {"id":53267,"name":"cinemaclip","version":"0.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29546,"name":"cinemagoer","version":"2026.8.20","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":40401,"name":"cineon-format","version":"3.7.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56892,"name":"cini","version":"0.7.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":40402,"name":"cinna-cli","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":50407,"name":"ciocore","version":"9.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":32925,"name":"ciohoudini","version":"1.2.2rc3","adapted":false,"completed_at":"-","category":"other"}
@@ -929,6 +957,7 @@
 {"id":51451,"name":"circus","version":"0.19.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6596,"name":"ciris-persist","version":"18.3.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":29547,"name":"ciris-sdk","version":"2.9.27","adapted":false,"completed_at":"2026-09-17","category":"other"}
+{"id":57906,"name":"ciris-verify","version":"10.11.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":26089,"name":"ciris-verify","version":"13.6.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":29548,"name":"cirq","version":"1.7.0","adapted":false,"completed_at":"2026-09-11","category":"other"}
 {"id":52682,"name":"cirq-core","version":"1.7.0","adapted":false,"completed_at":"-","category":"other"}
@@ -940,6 +969,7 @@
 {"id":40408,"name":"cis-bench","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":35038,"name":"cisco-aidefense-google-adk","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20055,"name":"cisco-aidefense-sdk","version":"2.1.3","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":56893,"name":"cisco-scc-sdk","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":25679,"name":"cisco-sdwan","version":"1.28","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":36177,"name":"cisco_config_parser","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1591,"name":"ciscoisesdk","version":"2.4.5","adapted":false,"completed_at":"2026-07-05","category":"other"}
@@ -963,11 +993,13 @@
 {"id":49902,"name":"cityjson-lib","version":"0.11.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":50286,"name":"cityseer","version":"5.8.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":55798,"name":"civarium-mcp","version":"0.1.6","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56894,"name":"civex","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":49508,"name":"civic-ai-recap","version":"0.11.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":40410,"name":"civic-digital-twins","version":"0.11.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32926,"name":"civic-scraper","version":"1.3.0rc1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25680,"name":"civicpy","version":"5.4.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":37817,"name":"civics_cdf_validator","version":"1.64","adapted":false,"completed_at":"-","category":"other"}
+{"id":56895,"name":"civicstream","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33380,"name":"civilpy","version":"0.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":2927,"name":"civis","version":"2.9.1","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":34055,"name":"civix","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
@@ -978,6 +1010,7 @@
 {"id":36179,"name":"cjm-capability-primitives","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":40412,"name":"cjm-context-graph-layer","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":37132,"name":"cjm-context-graph-primitives","version":"0.0.15","adapted":false,"completed_at":"-","category":"other"}
+{"id":56896,"name":"cjm-context-graph-projection","version":"0.0.39","adapted":false,"completed_at":"-","category":"other"}
 {"id":32927,"name":"cjm-fasthtml-app-core","version":"0.0.21","adapted":false,"completed_at":"-","category":"other"}
 {"id":24803,"name":"cjm-fasthtml-card-stack","version":"0.0.53","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":33381,"name":"cjm-fasthtml-daisyui","version":"0.0.15","adapted":false,"completed_at":"-","category":"other"}
@@ -1024,6 +1057,7 @@
 {"id":32930,"name":"cjm-transcript-workflow-management","version":"0.0.34","adapted":false,"completed_at":"-","category":"other"}
 {"id":37136,"name":"cjm-transcription-adapter-interface","version":"0.0.16","adapted":false,"completed_at":"-","category":"other"}
 {"id":37137,"name":"cjm-transcription-audio-segment","version":"0.0.20","adapted":false,"completed_at":"-","category":"system-cloud"}
+{"id":56897,"name":"cjm-transcription-core","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":47006,"name":"cjm-transcription-plugin-system","version":"0.0.40","adapted":false,"completed_at":"-","category":"other"}
 {"id":32388,"name":"cjm-transcription-plugin-whisper","version":"0.0.40","adapted":false,"completed_at":"-","category":"other"}
 {"id":50135,"name":"cjm-transcription-source-select","version":"0.0.37","adapted":false,"completed_at":"-","category":"other"}
@@ -1044,6 +1078,7 @@
 {"id":52951,"name":"ckantools","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37818,"name":"ckdl","version":"1","adapted":false,"completed_at":"-","category":"other"}
 {"id":5750,"name":"ckdl","version":"1.0","adapted":true,"completed_at":"2026-07-25","category":"other"}
+{"id":56898,"name":"ckdn","version":"1.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":38675,"name":"ckg-agentforce","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34058,"name":"ckg-nvidia-nemoclaw","version":"0.19.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5751,"name":"ckwrap","version":"1.2.3","adapted":true,"completed_at":"2026-07-25","category":"other"}
@@ -1071,12 +1106,14 @@
 {"id":37951,"name":"clappia-api-tools","version":"2.0.27","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":7159,"name":"clarabel","version":"0.11.1","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":31812,"name":"clarabel","version":"0.11.1.post1","adapted":true,"completed_at":"2026-08-14","category":"other"}
+{"id":56899,"name":"clarative","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41808,"name":"clari","version":"0.1.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":26584,"name":"claripy","version":"9.3.4","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":32932,"name":"clarity-api-sdk-python","version":"0.4.4","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":50629,"name":"clash-sub-manager","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24805,"name":"CLASPLint","version":"0.7.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":43576,"name":"class_functions","version":"0.2.14","adapted":false,"completed_at":"-","category":"other"}
+{"id":56900,"name":"classconf","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34059,"name":"classcore","version":"1.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":22085,"name":"classes","version":"0.4.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":37139,"name":"classic-db-tools","version":"3.3.0","adapted":false,"completed_at":"-","category":"database"}
@@ -1106,6 +1143,7 @@
 {"id":44478,"name":"claude-code-telegrammer","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38685,"name":"claude-comms","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38686,"name":"claude-compress","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56901,"name":"claude-converter","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29556,"name":"claude-coordinator","version":"0.5.45","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":34060,"name":"claude-cortex","version":"4.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38687,"name":"claude-data-skills","version":"3.5.3","adapted":false,"completed_at":"-","category":"data-science"}
@@ -1156,6 +1194,7 @@
 {"id":11898,"name":"cleanlab-tlm","version":"1.1.39","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":44479,"name":"cleanlib-mcp-server","version":"0.5.9","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":32390,"name":"cleanplots","version":"0.5.29","adapted":false,"completed_at":"-","category":"other"}
+{"id":56902,"name":"cleanupx","version":"2.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":37142,"name":"cleany","version":"0.3.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":37819,"name":"clear-skies","version":"2.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":38699,"name":"clear-skies-akeyless-custom-producer","version":"2.0.10","adapted":false,"completed_at":"-","category":"other"}
@@ -1174,6 +1213,7 @@
 {"id":29560,"name":"cleopatra","version":"0.32.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":44480,"name":"clerk-backend-api","version":"7.0.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":53277,"name":"clevagent","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56903,"name":"clever_config","version":"3.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":24105,"name":"clevercsv","version":"0.8.5","adapted":true,"completed_at":"2026-08-29","category":"other"}
 {"id":36183,"name":"clevis","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":32391,"name":"cli-agent-runner","version":"0.2.6","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1225,10 +1265,12 @@
 {"id":41137,"name":"clickhouse-connect","version":"1.6.0","adapted":true,"completed_at":"-","category":"database"}
 {"id":80,"name":"clickhouse-driver","version":"0.2.9","adapted":true,"completed_at":"2026-06-09","category":"database"}
 {"id":24107,"name":"clickhouse-migrations","version":"0.12.0","adapted":false,"completed_at":"2026-08-29","category":"database"}
+{"id":56904,"name":"clickhouse-plantuml","version":"0.3.0","adapted":false,"completed_at":"-","category":"database"}
 {"id":1126,"name":"clickhouse-pool","version":"0.6.1","adapted":false,"completed_at":"2026-07-04","category":"database"}
 {"id":5753,"name":"clickhouse-rowbinary","version":"0.4.0","adapted":true,"completed_at":"2026-07-25","category":"database"}
 {"id":11899,"name":"clickhouse-sqlalchemy","version":"0.3.2","adapted":false,"completed_at":"2026-08-08","category":"database"}
 {"id":24108,"name":"clickmd","version":"1.1.15","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":56905,"name":"clickpesa-python-sdk","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":20057,"name":"clicksend-client","version":"5.0.91","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53279,"name":"clickup-cli","version":"1.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29563,"name":"clickzetta-connector","version":"1.0.31","adapted":false,"completed_at":"2026-09-16","category":"other"}
@@ -1251,6 +1293,7 @@
 {"id":33393,"name":"climate-ref-celery","version":"0.17.2","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":46442,"name":"climate-ref-esmvaltool","version":"0.17.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":44481,"name":"climate-ref-example","version":"0.17.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56906,"name":"climatex","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3550,"name":"clingo","version":"5.8.0","adapted":true,"completed_at":"2026-08-18","category":"other"}
 {"id":52237,"name":"clingo","version":"5.8.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":7161,"name":"clingo-dl","version":"1.5.0.post1","adapted":true,"completed_at":"2026-07-29","category":"other"}
@@ -1282,8 +1325,11 @@
 {"id":55757,"name":"clipwright-overlay","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53280,"name":"clipwright-reframe","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34070,"name":"clipwright-render","version":"0.19.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56907,"name":"clipwright-sequence","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56908,"name":"clipwright-speed","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53281,"name":"clipwright-stabilize","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38709,"name":"clipwright-transcribe","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56909,"name":"clipwright-trim","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55345,"name":"clipwright-wrap","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":54294,"name":"clipyx","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5754,"name":"cliquepicking","version":"0.3.2","adapted":true,"completed_at":"2026-07-25","category":"other"}
@@ -1299,6 +1345,7 @@
 {"id":38712,"name":"clockblocks","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56431,"name":"clodtok","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":53282,"name":"cloe-metadata","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56910,"name":"clokai","version":"1.1.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":53189,"name":"clope","version":"1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29569,"name":"Clorm","version":"1.6.3","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":5755,"name":"close-numerical-matches","version":"0.2.3","adapted":false,"completed_at":"2026-08-18","category":"other"}
@@ -1336,6 +1383,7 @@
 {"id":52956,"name":"clouddrift","version":"0.48.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":10426,"name":"cloudevents","version":"2.2.0","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":38719,"name":"cloudfit-core","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56911,"name":"cloudflare-challenge","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":36188,"name":"cloudflare-d1cli","version":"0.1.0.dev202604272038","adapted":false,"completed_at":"-","category":"other"}
 {"id":38720,"name":"cloudflare-dns-updater","version":"0.6.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38721,"name":"cloudflare-request-cert","version":"0.1.19","adapted":false,"completed_at":"-","category":"other"}
@@ -1380,6 +1428,7 @@
 {"id":35948,"name":"clp-ffi-py","version":"0.0.14","adapted":true,"completed_at":"-","category":"other"}
 {"id":556,"name":"clr-loader","version":"0.3.1","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":55844,"name":"clsforge","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56912,"name":"clsprop","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41814,"name":"clsync","version":"1.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":24111,"name":"cltoolbox","version":"4.0.3","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":44482,"name":"clu","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
@@ -1409,6 +1458,7 @@
 {"id":31813,"name":"cmake","version":"4.1.2","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":52970,"name":"cmake_common","version":"6.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":27437,"name":"cmarkgfm","version":"2025.10.22","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":56913,"name":"cmbroom","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38730,"name":"cmcp-runtime","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":18144,"name":"cmcrameri","version":"1.1","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":32393,"name":"cmd_queue","version":"0.3.2","adapted":false,"completed_at":"-","category":"system-cloud"}
@@ -1458,6 +1508,7 @@
 {"id":29573,"name":"cmem-cmempy","version":"25.5.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":38731,"name":"cmeta","version":"0.29.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":15133,"name":"CMGDB","version":"1.3.2","adapted":true,"completed_at":"2026-08-15","category":"other"}
+{"id":56914,"name":"cml-conversion-helpers","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51462,"name":"cmocean","version":"4.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":35047,"name":"cmodel","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41816,"name":"cmon2lib","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1509,6 +1560,7 @@
 {"id":32394,"name":"cocosearch","version":"0.1.49","adapted":false,"completed_at":"-","category":"other"}
 {"id":4771,"name":"cocotb","version":"2.0.1","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":45561,"name":"cocotb-bus","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56915,"name":"cocotb2-migrator","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":33399,"name":"codat-bankfeeds","version":"12.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":37152,"name":"codat-lending","version":"11.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34075,"name":"codat-platform","version":"5.0.2","adapted":false,"completed_at":"-","category":"other"}
@@ -1532,6 +1584,7 @@
 {"id":41822,"name":"codeanalyzer-python","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":52240,"name":"codeanalyzer-typescript","version":"0.4.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":37153,"name":"codeaudit","version":"1.8.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56916,"name":"codebase-map","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26368,"name":"codebuddy-agent-sdk","version":"0.3.243","adapted":true,"completed_at":"2026-09-09","category":"ai-ml"}
 {"id":32396,"name":"codebuddy-cloud-agent-sdk","version":"0.3.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":34077,"name":"codeclone","version":"2.1.0a1","adapted":false,"completed_at":"-","category":"other"}
@@ -1591,6 +1644,7 @@
 {"id":7556,"name":"codex-python","version":"1.145.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":32937,"name":"codext","version":"1.16.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":38749,"name":"codicent-cli","version":"0.8.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":56917,"name":"codigospostales","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29579,"name":"coding-academy-lecture-manager","version":"1.27.0","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":38750,"name":"coding-cli-runtime","version":"0.8.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":24115,"name":"coding-proxy","version":"0.5.2a8","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -1678,6 +1732,7 @@
 {"id":26093,"name":"colcon-ros","version":"0.5.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":4261,"name":"colcon-test-result","version":"0.3.8","adapted":false,"completed_at":"2026-07-15","category":"dev-test"}
 {"id":50415,"name":"colcon-zsh","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56918,"name":"colcon2deb","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38758,"name":"colectica-mcp-server","version":"0.3.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":54077,"name":"colibricf","version":"1.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":29588,"name":"colibricore","version":"2.5.9","adapted":true,"completed_at":"2026-09-16","category":"other"}
@@ -1693,6 +1748,7 @@
 {"id":37158,"name":"collective.contentalerts","version":"5.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34084,"name":"collective.easyform","version":"5.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32938,"name":"collective.honeypot","version":"5.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56919,"name":"collective.html2blocks","version":"1.0.0a6","adapted":false,"completed_at":"-","category":"other"}
 {"id":38759,"name":"collective.lineage","version":"4.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20069,"name":"collective.MockMailHost","version":"4.0.0","adapted":false,"completed_at":"2026-08-25","category":"dev-test"}
 {"id":29589,"name":"collective.monkeypatcher","version":"3.0.0","adapted":false,"completed_at":"2026-09-13","category":"other"}
@@ -1709,8 +1765,10 @@
 {"id":46446,"name":"Collectors","version":"1.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":20070,"name":"collektions","version":"1.2.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":50416,"name":"collibra-connector","version":"1.5.0.post1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56920,"name":"collimate-rl","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36197,"name":"colnade","version":"0.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":38761,"name":"coloco","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56921,"name":"colony-chat","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34086,"name":"colony-print","version":"0.20.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25081,"name":"colony-sdk","version":"1.34.0","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":35053,"name":"colopresso","version":"14.1.0","adapted":true,"completed_at":"-","category":"other"}
@@ -1822,6 +1880,7 @@
 {"id":29593,"name":"compas_invocations2","version":"1.3.0","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":24808,"name":"compas_model","version":"0.9.3","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":36200,"name":"compas_pb","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56922,"name":"compas_plotter","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38776,"name":"compas_robots","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32942,"name":"compas_timber","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55176,"name":"compass_lib","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
@@ -1834,12 +1893,14 @@
 {"id":2594,"name":"compiledb","version":"0.10.7","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":37826,"name":"compiler-config","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32400,"name":"compiletools","version":"13.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56923,"name":"completion-ai","version":"0.2.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":3281,"name":"complexipy","version":"6.0.1","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":22680,"name":"complexipy","version":"7.0.1","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":38778,"name":"complextorch","version":"2.1.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":38779,"name":"compliance-aiops","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43581,"name":"compliance-trestle","version":"5.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38780,"name":"compliancelint","version":"1.1.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":56924,"name":"complicator","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38781,"name":"compoconf","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":41832,"name":"compose-lazy","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46447,"name":"compose-runner","version":"0.12.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1911,6 +1972,7 @@
 {"id":4774,"name":"conductor-python","version":"1.5.1","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":35950,"name":"conecta","version":"0.0.8","adapted":true,"completed_at":"-","category":"other"}
 {"id":20080,"name":"conekta","version":"9.0.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":56925,"name":"conf-ini-g","version":"2026.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":53294,"name":"conf-loaders","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34090,"name":"conf-spl2-converter","version":"0.14.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":38782,"name":"confamnode","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2072,6 +2134,7 @@
 {"id":54787,"name":"convilyn-author","version":"2.3.0b1","adapted":false,"completed_at":"-","category":"other"}
 {"id":6610,"name":"convlog-rs","version":"0.3.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":6611,"name":"convolutionalfixedsum","version":"2.0.1","adapted":true,"completed_at":"2026-07-28","category":"other"}
+{"id":56926,"name":"convopack","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":6612,"name":"convtools","version":"1.17.1","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":37164,"name":"coocan","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38808,"name":"coodie","version":"1.7.3","adapted":false,"completed_at":"-","category":"other"}
@@ -2119,6 +2182,7 @@
 {"id":29604,"name":"copyparty","version":"1.20.21","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":38813,"name":"copypod","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2598,"name":"coqpit-config","version":"0.2.5","adapted":false,"completed_at":"2026-07-07","category":"other"}
+{"id":56927,"name":"coral-cli","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":35065,"name":"corallium","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3925,"name":"coralogix-opentelemetry","version":"0.1.3","adapted":false,"completed_at":"2026-07-13","category":"system-cloud"}
 {"id":53298,"name":"coralogix-otel-logger","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2165,7 +2229,9 @@
 {"id":5774,"name":"corpus-dispersion","version":"0.2.0","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":38832,"name":"corpus2alpino","version":"0.3.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":49910,"name":"correctionlib","version":"2.9.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":56928,"name":"correctover-ccs","version":"4.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5775,"name":"correl","version":"0.1.22","adapted":true,"completed_at":"2026-07-25","category":"other"}
+{"id":57907,"name":"Corrfunc","version":"2.5.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":29606,"name":"corrosiffpy","version":"0.1.2","adapted":true,"completed_at":"2026-09-16","category":"other"}
 {"id":46452,"name":"corsa-sdk","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53299,"name":"cortex-agent-framework","version":"1.5.0","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -2189,6 +2255,7 @@
 {"id":33410,"name":"cosmergon-agent","version":"0.17.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":56556,"name":"cosmic-crunch","version":"2.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":52148,"name":"cosmic_ray","version":"8.7.0","adapted":false,"completed_at":"-","category":"data-science"}
+{"id":56929,"name":"cosmocore","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53196,"name":"cosmoglobe","version":"0.9.86","adapted":false,"completed_at":"-","category":"other"}
 {"id":29607,"name":"cosmol-viewer","version":"0.2.26","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":38835,"name":"cosmolib","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
@@ -2255,6 +2322,7 @@
 {"id":20093,"name":"covjson-pydantic","version":"0.8.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":29612,"name":"covjsonkit","version":"0.2.22","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":53876,"name":"covmats","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56930,"name":"cowexcept","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38842,"name":"cowork-dash","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":29613,"name":"cowork-server","version":"0.26.8.20.5rc1","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":22086,"name":"cowsay","version":"5.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -2262,6 +2330,7 @@
 {"id":37960,"name":"coxstream","version":"0.2.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":4776,"name":"coze-workload-identity","version":"0.1.14","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":20094,"name":"cozeloop","version":"0.1.29rc1","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":56931,"name":"cozipy","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":29614,"name":"cozo_embedded","version":"0.3.0","adapted":true,"completed_at":"2026-09-14","category":"other"}
 {"id":35068,"name":"cozo_embedded","version":"0.7.6","adapted":true,"completed_at":"-","category":"other"}
 {"id":34103,"name":"cozy-kit","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
@@ -2293,10 +2362,12 @@
 {"id":25692,"name":"cppimport","version":"26.4.17","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":53301,"name":"cppiniter","version":"1.1.28","adapted":false,"completed_at":"-","category":"other"}
 {"id":6617,"name":"cppjieba-py-dat","version":"0.0.1","adapted":true,"completed_at":"2026-07-28","category":"other"}
+{"id":56932,"name":"cppkh-interface","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":1603,"name":"cpplint","version":"2.0.2","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":49522,"name":"cppy","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52243,"name":"cppyy-cling","version":"6.32.8","adapted":true,"completed_at":"-","category":"other"}
 {"id":50418,"name":"cpr_sdk","version":"5.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56933,"name":"cprintf","version":"0.1.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":2194,"name":"cpuset-py3","version":"1.0.2","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":29616,"name":"cpz-ai","version":"4.19.0","adapted":false,"completed_at":"2026-09-15","category":"ai-ml"}
 {"id":20095,"name":"cqc-quam-state","version":"2026.5.4","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -2308,6 +2379,7 @@
 {"id":29617,"name":"cr_mech_coli","version":"0.10.0","adapted":true,"completed_at":"2026-09-17","category":"other"}
 {"id":32406,"name":"cr_proc","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":18150,"name":"cr_trichome","version":"0.1.1","adapted":true,"completed_at":"2026-08-18","category":"other"}
+{"id":56934,"name":"cra-compliance-kit","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":32946,"name":"cra-compliance-mcp","version":"1.3.15","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":32407,"name":"crabagent","version":"0.13.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":6619,"name":"crabtree","version":"0.0.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
@@ -2375,6 +2447,7 @@
 {"id":54311,"name":"credence-guard","version":"1.2.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":38853,"name":"credential-bridge","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44503,"name":"credere-sdk","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56935,"name":"credex-claudecode","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":56181,"name":"credible","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47016,"name":"credit-check","version":"1.1.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":41850,"name":"creditriskengine","version":"0.31.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2389,23 +2462,28 @@
 {"id":38855,"name":"crewscore","version":"0.6.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":53303,"name":"creyone_layer","version":"1.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":38856,"name":"crf_query_xtract","version":"0.2.1a4","adapted":false,"completed_at":"-","category":"other"}
+{"id":56936,"name":"crforest","version":"0.3.0.post1","adapted":false,"completed_at":"-","category":"other"}
 {"id":6621,"name":"crfs","version":"0.3.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":18151,"name":"crhelper","version":"2.0.12","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":5179,"name":"crick","version":"0.0.8","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":50645,"name":"cricore","version":"0.13.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56937,"name":"cricore-contract-compiler","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38857,"name":"crier","version":"2.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":5776,"name":"crijndael","version":"1.0.2","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":29628,"name":"cripser","version":"0.0.35","adapted":true,"completed_at":"2026-09-16","category":"other"}
 {"id":37829,"name":"crisp-api","version":"1.1.23","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38858,"name":"crispat","version":"0.9.11","adapted":false,"completed_at":"-","category":"other"}
+{"id":56938,"name":"crispio","version":"0.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":51481,"name":"crisprbact","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47017,"name":"crispy-bootstrap3","version":"2024.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":14136,"name":"crispy-bootstrap4","version":"2026.2","adapted":false,"completed_at":"2026-08-11","category":"other"}
 {"id":1140,"name":"crispy-bootstrap5","version":"2026.3","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":47018,"name":"crispy-tailwind","version":"1.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29629,"name":"criteo-api-retailmedia-sdk","version":"2027.1.0.260831","adapted":false,"completed_at":"2026-09-10","category":"web-network"}
+{"id":56939,"name":"critiplot","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":49913,"name":"crlite-python","version":"0.2.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":41851,"name":"crm-ai-mcp","version":"1.0.11","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56940,"name":"crn-jax","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":567,"name":"cron-converter","version":"1.3.1","adapted":false,"completed_at":"2026-07-03","category":"system-cloud"}
 {"id":3857,"name":"cron-descriptor","version":"2.1.0","adapted":false,"completed_at":"2026-07-12","category":"system-cloud"}
 {"id":2599,"name":"cron-schedule-triggers","version":"0.0.11","adapted":false,"completed_at":"2026-07-07","category":"system-cloud"}
@@ -2434,6 +2512,7 @@
 {"id":568,"name":"crossplane","version":"0.5.8","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":37169,"name":"crossplane-function-pythonic","version":"0.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53304,"name":"crossrename","version":"1.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56941,"name":"crosszip","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":31819,"name":"crous-native","version":"1.1.2","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":23330,"name":"crowdcent-challenge","version":"0.2.1","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":4777,"name":"crowdin-api-client","version":"1.27.0","adapted":false,"completed_at":"2026-07-16","category":"web-network"}
@@ -2457,6 +2536,7 @@
 {"id":38863,"name":"cruxpy","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":29631,"name":"crw","version":"0.31.0","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":56202,"name":"crx-indicators","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56942,"name":"crx-strategies","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37963,"name":"cryio","version":"2018.5.30","adapted":true,"completed_at":"-","category":"other"}
 {"id":36212,"name":"cryojax","version":"0.6.0rc1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38864,"name":"cryojax_eo","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
@@ -2467,6 +2547,7 @@
 {"id":25693,"name":"cryptg","version":"0.6.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":7175,"name":"cryptg-anyos","version":"0.4.1","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":5782,"name":"cryptg-binary","version":"0.3.1","adapted":true,"completed_at":"2026-07-25","category":"other"}
+{"id":56943,"name":"cryptic-md","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25694,"name":"crypticorn","version":"4.4.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":5025,"name":"crypto","version":"1.4.1","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":24125,"name":"crypto-com-sdk","version":"0.0.153","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -2526,6 +2607,7 @@
 {"id":34112,"name":"cs-lex","version":"20260526","adapted":false,"completed_at":"-","category":"other"}
 {"id":35072,"name":"cs-mappings","version":"20260531","adapted":false,"completed_at":"-","category":"other"}
 {"id":51978,"name":"cs-obj","version":"20260610","adapted":true,"completed_at":"-","category":"other"}
+{"id":56944,"name":"cs-pop3","version":"20260531","adapted":false,"completed_at":"-","category":"other"}
 {"id":41853,"name":"cs-progress","version":"20260531","adapted":false,"completed_at":"-","category":"other"}
 {"id":54228,"name":"cs-py-modules","version":"20260531","adapted":true,"completed_at":"-","category":"other"}
 {"id":32788,"name":"cs-seq","version":"20260622","adapted":true,"completed_at":"-","category":"other"}
@@ -2544,6 +2626,7 @@
 {"id":22685,"name":"csaw","version":"0.10.0","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":24126,"name":"csb43","version":"1.1.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":33414,"name":"csc-essentials","version":"1.4.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":56945,"name":"csc-validator-be-cin","version":"0.1.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":50287,"name":"cscql2","version":"0.0.1.post1","adapted":true,"completed_at":"-","category":"other"}
 {"id":41854,"name":"csgoogleanalytics","version":"2.8","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":38871,"name":"csharp-ls-proxy","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2623,6 +2706,8 @@
 {"id":29639,"name":"cterasdk","version":"2.20.45","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":34117,"name":"ctfcli","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":20104,"name":"ctfr","version":"0.1.0","adapted":true,"completed_at":"2026-08-25","category":"other"}
+{"id":56946,"name":"ctidb-bin","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
+{"id":56947,"name":"ctis","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":23335,"name":"ctlsettings","version":"0.4.9","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":6627,"name":"ctoon","version":"0.4.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":1604,"name":"ctparse","version":"0.3.6","adapted":false,"completed_at":"2026-07-05","category":"other"}
@@ -2681,7 +2766,9 @@
 {"id":53898,"name":"cullis-sdk","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":1143,"name":"culsans","version":"0.11.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":50138,"name":"cumulus-fhir-support","version":"1.12.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56948,"name":"cupdate","version":"2.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":38884,"name":"cupli","version":"0.8.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56949,"name":"cupt","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35075,"name":"curated-tokenizers","version":"0.0.10","adapted":true,"completed_at":"-","category":"other"}
 {"id":36216,"name":"curated-tokenizers","version":"2.0.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":33417,"name":"curated-tokenizers","version":"2.0.1","adapted":true,"completed_at":"-","category":"other"}
@@ -2722,6 +2809,7 @@
 {"id":36217,"name":"cusrl","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38889,"name":"custodian-kernel","version":"0.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":50646,"name":"custom-otello-linter","version":"1.0.7","adapted":false,"completed_at":"-","category":"other"}
+{"id":56950,"name":"custom-stock-bar","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":41868,"name":"customer-support-ai-mcp","version":"1.0.10","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":52186,"name":"customerio","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24130,"name":"customerio-cdp-analytics","version":"1.0.2","adapted":false,"completed_at":"2026-08-29","category":"data-science"}
@@ -2733,11 +2821,13 @@
 {"id":208,"name":"cutensor-cu13","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":47021,"name":"cuthbertlib","version":"0.0.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":51492,"name":"cutlass","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56951,"name":"cutout-fits","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34123,"name":"cuvis-ai-schemas","version":"0.9.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":38890,"name":"cv-score-predict","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":29643,"name":"cvat-cli","version":"2.73.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":50647,"name":"cvdpack","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42958,"name":"cvdupdate","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56952,"name":"cvequery","version":"1.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":20107,"name":"CveXplore","version":"0.3.41","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":55716,"name":"cvforge","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55799,"name":"cvlearn","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
@@ -2787,6 +2877,7 @@
 {"id":41870,"name":"cyberdesk","version":"2.2.67","adapted":false,"completed_at":"-","category":"other"}
 {"id":49527,"name":"cyberdrop-dl-fix","version":"5.3.43","adapted":false,"completed_at":"-","category":"other"}
 {"id":54340,"name":"cyberiadaml-py","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56953,"name":"cyberian-client","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":41871,"name":"cybersecurity-ai-mcp","version":"1.0.11","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":56541,"name":"CyberTools-vessel","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":50420,"name":"cybertron-spark","version":"0.1.29","adapted":false,"completed_at":"-","category":"data-science"}
@@ -2851,11 +2942,13 @@
 {"id":46018,"name":"cytoolz","version":"0.12.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":26594,"name":"cytoolz","version":"1.0.1","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":2603,"name":"cytoolz","version":"1.1.0","adapted":true,"completed_at":"2026-07-07","category":"other"}
+{"id":56954,"name":"cytoscan","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":29651,"name":"cytriangle","version":"3.0.2","adapted":true,"completed_at":"2026-09-16","category":"other"}
 {"id":18742,"name":"cyvcf2","version":"0.34.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":38897,"name":"cyver-mcp","version":"0.7.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":40426,"name":"cyver-reporting","version":"0.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":35078,"name":"cyvest","version":"6.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56955,"name":"cz-light-conventional-gitmoji","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22696,"name":"cz-path","version":"0.0.7","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":44514,"name":"czifile","version":"2026.8.16","adapted":false,"completed_at":"-","category":"other"}
 {"id":7561,"name":"czipdec","version":"1.0.0","adapted":true,"completed_at":"2026-07-30","category":"other"}

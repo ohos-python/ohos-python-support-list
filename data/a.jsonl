@@ -1091,6 +1091,7 @@
 {"id":21330,"name":"AbsGarden","version":"0.0.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":12201,"name":"absl-py","version":"0.9.0","adapted":false,"completed_at":"2026-08-09","category":"other"}
 {"id":18390,"name":"absl_extra","version":"0.1.3","adapted":false,"completed_at":"2026-08-19","category":"other"}
+{"id":56762,"name":"abslang","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":15474,"name":"ABSmartly","version":"0.2.4","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":12202,"name":"absnjw456tbh","version":"0.1.0","adapted":false,"completed_at":"2026-08-09","category":"other"}
 {"id":45326,"name":"absolidix-client","version":"0.8.4","adapted":false,"completed_at":"-","category":"other"}
@@ -1151,6 +1152,7 @@
 {"id":27829,"name":"abstract_hugpy_dev","version":"0.1.233","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":27830,"name":"abstract_queries","version":"0.0.0.116","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":25507,"name":"abstract_rendering","version":"0.5.1","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":56763,"name":"abstract_search","version":"0.0.0.41","adapted":false,"completed_at":"-","category":"other"}
 {"id":18394,"name":"abstract_singleton","version":"1.0.1","adapted":false,"completed_at":"2026-08-19","category":"other"}
 {"id":49862,"name":"abstract_tracker","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":23852,"name":"abstract_utilities","version":"0.2.2.784","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -1810,6 +1812,7 @@
 {"id":27455,"name":"acml","version":"0.2.4","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":46174,"name":"acmsg","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":12274,"name":"acmt","version":"0.3.1","adapted":false,"completed_at":"2026-08-09","category":"other"}
+{"id":56764,"name":"acmt001-mcp","version":"0.0.6","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":43319,"name":"acn-client","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":18423,"name":"acnawebcli","version":"0.1.0","adapted":false,"completed_at":"2026-08-19","category":"other"}
 {"id":18424,"name":"acnaweblib","version":"0.1.19","adapted":false,"completed_at":"2026-08-19","category":"other"}
@@ -2944,6 +2947,7 @@
 {"id":11088,"name":"adminbounds","version":"0.6.1","adapted":false,"completed_at":"2026-08-07","category":"other"}
 {"id":12451,"name":"adminconsult-sdk","version":"1.0.7","adapted":false,"completed_at":"2026-08-09","category":"other"}
 {"id":18518,"name":"adminfinder","version":"1.0.3","adapted":false,"completed_at":"2026-08-19","category":"other"}
+{"id":56765,"name":"adminica-mcp","version":"1.0.7","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":11089,"name":"administracli","version":"0.0.0","adapted":false,"completed_at":"2026-08-07","category":"other"}
 {"id":11090,"name":"administrate","version":"0.1.1","adapted":false,"completed_at":"2026-08-07","category":"other"}
 {"id":7277,"name":"adminita","version":"0.1.12","adapted":false,"completed_at":"2026-07-30","category":"other"}
@@ -5594,6 +5598,7 @@
 {"id":49319,"name":"agentmessage","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":45378,"name":"agentmeter","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":27373,"name":"agentmeter-caleb12","version":"0.1.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":56766,"name":"agentmeter-obs","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":23153,"name":"agentmetering","version":"0.1.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":27374,"name":"agentmetrics","version":"0.2.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":46783,"name":"agentmind","version":"0.3.5","adapted":false,"completed_at":"-","category":"other"}
@@ -8540,6 +8545,7 @@
 {"id":31761,"name":"aioesphomeapi","version":"46.4.1","adapted":true,"completed_at":"2026-09-18","category":"other"}
 {"id":15989,"name":"aioetherscan","version":"0.9.4","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":51158,"name":"aioeufyclean","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56767,"name":"aioeventbus","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":13312,"name":"aioevtracker","version":"0.1.0","adapted":false,"completed_at":"2026-08-10","category":"other"}
 {"id":13313,"name":"aioeway","version":"1.0.3","adapted":false,"completed_at":"2026-08-10","category":"other"}
 {"id":19080,"name":"aioexec","version":"0.5.1","adapted":false,"completed_at":"2026-08-20","category":"other"}
@@ -9442,6 +9448,7 @@
 {"id":16073,"name":"aipotheosislabs","version":"0.0.1b3","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":13441,"name":"aipowershell","version":"0.2.0","adapted":false,"completed_at":"2026-08-10","category":"other"}
 {"id":13442,"name":"aipp","version":"0.1.3","adapted":false,"completed_at":"2026-08-10","category":"other"}
+{"id":56768,"name":"aipp-langchain","version":"0.1.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":13443,"name":"aipproto","version":"0.0.4","adapted":false,"completed_at":"2026-08-10","category":"other"}
 {"id":45980,"name":"aippt-mcp","version":"0.0.4","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":9677,"name":"aippy-cli","version":"0.1.1","adapted":false,"completed_at":"2026-08-03","category":"other"}
@@ -13674,6 +13681,7 @@
 {"id":55199,"name":"amalgam-panel","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":27034,"name":"amalgamation-ai-sdk","version":"0.0.1","adapted":true,"completed_at":"2026-09-09","category":"ai-ml"}
 {"id":19593,"name":"amalitech-subsys-june","version":"0.9.11","adapted":false,"completed_at":"2026-08-20","category":"other"}
+{"id":56769,"name":"amanai","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":16977,"name":"amancal","version":"0.1.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":19939,"name":"amanda","version":"0.2","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":19594,"name":"AMANDA047","version":"0.0.3","adapted":false,"completed_at":"2026-08-20","category":"other"}
@@ -14566,6 +14574,7 @@
 {"id":28929,"name":"ANARCI","version":"2026.2.13.2","adapted":false,"completed_at":"2026-09-11","category":"other"}
 {"id":28930,"name":"anarcii","version":"2.0.8","adapted":false,"completed_at":"2026-09-11","category":"other"}
 {"id":17180,"name":"anas1","version":"1.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
+{"id":56770,"name":"anas_ai_search","version":"1.4.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":17181,"name":"anaspro","version":"1.0.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":31768,"name":"anastruct","version":"1.7.0","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":44320,"name":"anasxon_math","version":"1.0.0","adapted":false,"completed_at":"-","category":"data-science"}
@@ -14859,6 +14868,7 @@
 {"id":17271,"name":"anilist-api","version":"0.1.0","adapted":false,"completed_at":"2026-08-18","category":"web-network"}
 {"id":11595,"name":"anilist-chart","version":"0.0.4","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":11596,"name":"anilist-tui","version":"0.1.2","adapted":false,"completed_at":"2026-08-08","category":"other"}
+{"id":56771,"name":"anilist-wrapper","version":"1.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":23235,"name":"anilistpy","version":"0.1.0","adapted":true,"completed_at":"2026-08-28","category":"other"}
 {"id":11597,"name":"anima-cli","version":"0.1.1","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":17272,"name":"anima-dao","version":"0.2.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
@@ -16055,6 +16065,7 @@
 {"id":14768,"name":"anvil-workspaces","version":"0.1.0","adapted":false,"completed_at":"2026-08-14","category":"other"}
 {"id":19754,"name":"anvil_ml","version":"0.0.2","adapted":false,"completed_at":"2026-08-20","category":"ai-ml"}
 {"id":14769,"name":"anvl-monitor","version":"0.3.10","adapted":false,"completed_at":"2026-08-14","category":"other"}
+{"id":56772,"name":"anvpy","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":14770,"name":"anvyonagentic","version":"3.0.2","adapted":false,"completed_at":"2026-08-14","category":"other"}
 {"id":14771,"name":"anxinxin-mcp-data-analzyer","version":"0.1.2","adapted":false,"completed_at":"2026-08-14","category":"data-science"}
 {"id":29111,"name":"anxwritter","version":"1.25.0","adapted":false,"completed_at":"2026-09-11","category":"other"}
@@ -16295,6 +16306,7 @@
 {"id":26346,"name":"anywidget","version":"0.11.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":17683,"name":"anywidget-aggrid","version":"0.1.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":14811,"name":"anywidget-archimate","version":"0.2.0","adapted":false,"completed_at":"2026-08-14","category":"other"}
+{"id":56773,"name":"anywidget-bundle","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":14812,"name":"anywidget-glsl","version":"1.0.0","adapted":false,"completed_at":"2026-08-14","category":"other"}
 {"id":14813,"name":"anywidget-graph","version":"0.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":14814,"name":"anywidget-vector","version":"0.3.2","adapted":false,"completed_at":"2026-08-14","category":"other"}
@@ -17031,6 +17043,7 @@
 {"id":17878,"name":"apiosintDS","version":"2.0.3","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":23275,"name":"apiout","version":"0.6.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":11682,"name":"apip-sdk-core","version":"0.2.1","adapted":false,"completed_at":"2026-08-08","category":"other"}
+{"id":56774,"name":"apipatch","version":"0.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":23276,"name":"apipclima","version":"0.0.3","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":24057,"name":"apipeline","version":"0.2.12","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":17879,"name":"apiperu","version":"0.0.3","adapted":false,"completed_at":"2026-08-18","category":"other"}
@@ -17069,7 +17082,9 @@
 {"id":17889,"name":"apisec","version":"1.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":40340,"name":"apisec-ai-surface","version":"1.0.7","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":49453,"name":"apiseek","version":"0.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56775,"name":"apishake","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":50093,"name":"apishare","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56776,"name":"apishare-tunnel","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":17890,"name":"APISimplify","version":"0.0.6","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":11689,"name":"apisix-client","version":"1.0.3","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":17891,"name":"apisix-python-client","version":"0.1.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
@@ -18014,6 +18029,8 @@
 {"id":22067,"name":"aptosindexer","version":"0.0.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":11827,"name":"aptpath-models","version":"0.1.3","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":11828,"name":"aptracker","version":"2.2.1","adapted":false,"completed_at":"2026-08-08","category":"other"}
+{"id":56777,"name":"aptrade","version":"0.0.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":56778,"name":"aptree","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25042,"name":"Aptus","version":"3.0.1","adapted":true,"completed_at":"2026-08-31","category":"other"}
 {"id":11829,"name":"aptx-activation","version":"0.0.6","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":11830,"name":"aptx-neuron","version":"0.0.9","adapted":false,"completed_at":"2026-08-08","category":"other"}
@@ -18128,9 +18145,11 @@
 {"id":40342,"name":"aracnid-core","version":"1.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":23283,"name":"arandu","version":"0.14.3","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":38340,"name":"araras","version":"2.7.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56779,"name":"araxai","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25043,"name":"arazzo_runner","version":"0.9.6","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":32341,"name":"arbi","version":"1.33.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":33952,"name":"arbiter-client","version":"0.9.3.dev1","adapted":true,"completed_at":"-","category":"other"}
+{"id":56780,"name":"arbiter-imap","version":"0.9.3.dev1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":46402,"name":"arbok_driver","version":"2.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":51366,"name":"arbor-agent","version":"0.1.4","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":19979,"name":"arc-agi","version":"0.9.9","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -18150,8 +18169,10 @@
 {"id":37052,"name":"arcade_xero_api","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38344,"name":"arcadedb-haystack","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2156,"name":"arcadepy","version":"1.10.0","adapted":false,"completed_at":"2026-07-06","category":"other"}
+{"id":56781,"name":"arcadia-auth","version":"0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38345,"name":"arcadia-pycolor","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33953,"name":"arcana-agent","version":"1.2.0","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56782,"name":"arcanada-output-guard","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":22164,"name":"arcane-core","version":"1.39.0","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":37053,"name":"arcane-facebook","version":"1.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":32342,"name":"arcane-flask","version":"4.0.0","adapted":false,"completed_at":"-","category":"web-network"}
@@ -18174,6 +18195,8 @@
 {"id":56490,"name":"archextractor","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":7122,"name":"archi","version":"3.8.7.0","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":54299,"name":"archibald","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56783,"name":"archiet-microcodegen","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56784,"name":"archiet-xray","version":"0.2.4","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":25044,"name":"archil","version":"0.11.0","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":55570,"name":"archil-openapi","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":4237,"name":"archinfo","version":"9.2.223","adapted":false,"completed_at":"2026-07-15","category":"other"}
@@ -18228,7 +18251,9 @@
 {"id":3847,"name":"argparse-addons","version":"0.12.0","adapted":false,"completed_at":"2026-07-12","category":"other"}
 {"id":38358,"name":"argparse-color-formatter","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1095,"name":"argparse-dataclass","version":"2.0.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":56785,"name":"argparse-extd","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":38359,"name":"argparse-from-file","version":"1.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":56786,"name":"argparse-help-i18n","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":50620,"name":"argparse-help-markdown","version":"1.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":3911,"name":"argparse-logging","version":"2020.11.26","adapted":false,"completed_at":"2026-07-13","category":"other"}
 {"id":32888,"name":"argsense","version":"1.1.2","adapted":false,"completed_at":"-","category":"other"}
@@ -18249,6 +18274,7 @@
 {"id":55943,"name":"ariadne-memory","version":"0.12.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37056,"name":"arianna-ppl","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":10740,"name":"aridity","version":"102","adapted":false,"completed_at":"2026-08-06","category":"other"}
+{"id":56787,"name":"aris-sdk","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":29337,"name":"aristaproto","version":"0.1.5","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":38363,"name":"aristech-stt-client","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41696,"name":"arithma","version":"2.0.2","adapted":true,"completed_at":"-","category":"other"}
@@ -18300,6 +18326,7 @@
 {"id":4745,"name":"arpy","version":"2.3.0","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":25652,"name":"arq","version":"0.28.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":33959,"name":"arr-py-client","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56788,"name":"arr-stack-mcp","version":"0.2.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":22165,"name":"arrakis-schema","version":"0.5.0","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":33960,"name":"arrakis-server","version":"0.16.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25653,"name":"array-api-compat","version":"1.15.0","adapted":false,"completed_at":"2026-09-09","category":"data-science"}
@@ -18409,6 +18436,7 @@
 {"id":18712,"name":"asgi-tools","version":"3.0.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":11871,"name":"asgiproxy","version":"0.2.0","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":4239,"name":"asgiref","version":"3.12.1","adapted":false,"completed_at":"2026-07-15","category":"other"}
+{"id":56789,"name":"asgl","version":"2.2.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":38384,"name":"ash-kms","version":"0.1.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":37060,"name":"asharehub","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":18713,"name":"asherah","version":"0.5.56","adapted":true,"completed_at":"2026-08-19","category":"other"}
@@ -18440,9 +18468,11 @@
 {"id":1100,"name":"asn1","version":"3.3.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":3538,"name":"asn1crypto","version":"1.5.1","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":40343,"name":"asn1tools","version":"0.167.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56790,"name":"asncounter","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37061,"name":"asok","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36087,"name":"asp_selftest","version":"0.1.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":7128,"name":"aspartik","version":"0.1.0a4","adapted":true,"completed_at":"2026-07-29","category":"other"}
+{"id":56791,"name":"aspect-data","version":"0.0.3.post1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":49889,"name":"asphodel","version":"2.1.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":44405,"name":"aspire-inference","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53111,"name":"aspish","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
@@ -18648,6 +18678,7 @@
 {"id":14410,"name":"asyncstdlib-fw","version":"6.2.3","adapted":false,"completed_at":"2026-08-12","category":"other"}
 {"id":33970,"name":"asynctor","version":"0.14.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33971,"name":"asyncvarlink","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56792,"name":"asyncvictoria","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38408,"name":"asyncwebostv","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":19990,"name":"asyncwhois","version":"1.1.13","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":34960,"name":"asyncyt","version":"2.1.4","adapted":false,"completed_at":"-","category":"other"}
@@ -18711,6 +18742,7 @@
 {"id":37919,"name":"atomic-bomb-engine","version":"0.42.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":31786,"name":"atomic-counter","version":"0.1.4","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":3261,"name":"atomic-dict","version":"0.5.0","adapted":true,"completed_at":"2026-07-09","category":"other"}
+{"id":56793,"name":"atomic-weights","version":"2023.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31787,"name":"atomicarray","version":"0.0.1","adapted":true,"completed_at":"2026-07-29","category":"data-science"}
 {"id":5662,"name":"atomics","version":"1.0.3","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":5663,"name":"atomicwriter","version":"0.3.0","adapted":true,"completed_at":"2026-07-25","category":"other"}
@@ -18743,6 +18775,7 @@
 {"id":34965,"name":"atoti-server-directquery-redshift","version":"6.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34966,"name":"atoti-server-directquery-synapse","version":"6.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33978,"name":"atoti-server-jdbc","version":"6.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56794,"name":"atoti-server-spring-boot-admin","version":"6.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43543,"name":"atproto","version":"0.0.72","adapted":false,"completed_at":"-","category":"other"}
 {"id":3912,"name":"atpublic","version":"7.0.0","adapted":false,"completed_at":"2026-07-13","category":"other"}
 {"id":38420,"name":"atqo","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -18794,9 +18827,11 @@
 {"id":38430,"name":"audiopod","version":"2.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56669,"name":"audiopylib","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":38431,"name":"audiosig","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56795,"name":"audiosnatch","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37920,"name":"audiotoolbox","version":"1.12","adapted":true,"completed_at":"-","category":"other"}
 {"id":19992,"name":"auditok","version":"0.5.2","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":38432,"name":"auditry","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56796,"name":"auditstratified","version":"0.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":10395,"name":"auditwheel","version":"6.7.0","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":5665,"name":"auditwheel-symbols","version":"0.1.13","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":19993,"name":"auditwheel_emscripten","version":"0.2.5","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -18843,6 +18878,7 @@
 {"id":29365,"name":"authcaptureproxy","version":"1.3.7","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":37792,"name":"authencoding","version":"6","adapted":false,"completed_at":"-","category":"other"}
 {"id":2901,"name":"authencoding","version":"6.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
+{"id":56797,"name":"authentasdk","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":36095,"name":"authentik-user-manager","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52619,"name":"authentik_client","version":"2026.8.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":32353,"name":"authentikate","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -18860,6 +18896,7 @@
 {"id":56642,"name":"auto-agent-kit","version":"0.4.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":4752,"name":"auto-click-auto","version":"0.1.5","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":38442,"name":"auto-i18n-lib","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":56798,"name":"auto-memory","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37071,"name":"auto-name-enum","version":"4.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26826,"name":"auto-py-to-exe","version":"2.50.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":54457,"name":"auto-stretch","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
@@ -18889,9 +18926,11 @@
 {"id":37793,"name":"autoconf","version":"2026.7.15.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":22077,"name":"autocorrect-py","version":"2.14.0","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":36099,"name":"AutoCython-zhang","version":"2.3.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":56799,"name":"autodealer-core","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":38445,"name":"AutoDialer","version":"0.4.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":24074,"name":"autodocsumm","version":"0.2.15","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":41707,"name":"autodraft-sd","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56800,"name":"autoemx","version":"1.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":19997,"name":"autofaker","version":"2.0.24","adapted":false,"completed_at":"2026-08-25","category":"dev-test"}
 {"id":33982,"name":"autofeedback","version":"2.23","adapted":false,"completed_at":"-","category":"other"}
 {"id":542,"name":"autoflake","version":"2.3.3","adapted":false,"completed_at":"2026-07-03","category":"other"}
@@ -18925,6 +18964,7 @@
 {"id":37073,"name":"automatheque","version":"0.23.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40350,"name":"automatheque.factrice","version":"0.23.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38451,"name":"automatheque.schema","version":"0.23.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56801,"name":"automatic_time_lapse_creator","version":"2.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":2903,"name":"automaton","version":"3.4.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":38452,"name":"automaze-proof","version":"0.20260803.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":5667,"name":"automerge","version":"0.1.2","adapted":true,"completed_at":"2026-07-25","category":"other"}
@@ -18955,6 +18995,7 @@
 {"id":54303,"name":"autorpt","version":"1.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":15112,"name":"autosar-data","version":"0.16.0","adapted":true,"completed_at":"2026-08-15","category":"data-science"}
 {"id":15113,"name":"autosar-e2e","version":"1.0.0","adapted":true,"completed_at":"2026-08-15","category":"other"}
+{"id":56802,"name":"autosell-rmq","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":4056,"name":"autosemver","version":"1.0.0","adapted":false,"completed_at":"2026-07-14","category":"other"}
 {"id":36101,"name":"autosentry","version":"0.14.0","adapted":true,"completed_at":"-","category":"system-cloud"}
 {"id":53240,"name":"autossl","version":"0.9.9","adapted":false,"completed_at":"-","category":"other"}
@@ -18972,6 +19013,7 @@
 {"id":32355,"name":"autowt","version":"0.6.0.dev1","adapted":false,"completed_at":"-","category":"other"}
 {"id":38459,"name":"auttcomp","version":"3.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53890,"name":"autumn-framework","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":56803,"name":"auvux","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54182,"name":"auxi-chemistry","version":"2.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55078,"name":"auxi-core","version":"2.2.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":38460,"name":"auxi-mpp","version":"2.9.1","adapted":false,"completed_at":"-","category":"other"}
@@ -18996,6 +19038,7 @@
 {"id":36103,"name":"avista_digital_exchange_sdk","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47408,"name":"avista_digital_exchange_sdk","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34974,"name":"avito-py","version":"2.2.0.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56804,"name":"avix-engine","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":37075,"name":"avoca","version":"0.18.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":18716,"name":"avogadro","version":"2.0.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":379,"name":"avro","version":"1.12.1","adapted":false,"completed_at":"2026-07-01","category":"other"}
@@ -19008,6 +19051,7 @@
 {"id":1107,"name":"awacs","version":"2.6.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":29373,"name":"aweb","version":"1.27.3","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":47410,"name":"awen-weave","version":"0.2.17","adapted":false,"completed_at":"-","category":"other"}
+{"id":56805,"name":"awesome-lists-generator","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":4754,"name":"awesome-slugify","version":"1.6.5","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":55190,"name":"awesome-toolkit","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1566,"name":"awesomeversion","version":"25.8.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
@@ -19026,6 +19070,7 @@
 {"id":6579,"name":"aws-cdk-aws-glue-alpha","version":"2.262.1a0","adapted":false,"completed_at":"2026-07-28","category":"system-cloud"}
 {"id":24794,"name":"aws-cfn-update","version":"0.15.3","adapted":false,"completed_at":"2026-08-30","category":"system-cloud"}
 {"id":38462,"name":"aws-cis-controls-assessment","version":"1.2.5","adapted":true,"completed_at":"-","category":"system-cloud"}
+{"id":56806,"name":"aws-cognito-auth","version":"0.0.8","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":3913,"name":"aws-cron-expression-validator","version":"1.1.15","adapted":false,"completed_at":"2026-07-13","category":"system-cloud"}
 {"id":20000,"name":"aws-croniter","version":"2.1.1","adapted":false,"completed_at":"2026-08-25","category":"system-cloud"}
 {"id":51387,"name":"aws-cryptographic-material-providers","version":"1.11.3","adapted":false,"completed_at":"-","category":"system-cloud"}
@@ -19039,6 +19084,7 @@
 {"id":24077,"name":"aws-embedded-metrics","version":"3.5.0","adapted":false,"completed_at":"2026-08-29","category":"system-cloud"}
 {"id":10400,"name":"aws-encryption-sdk","version":"4.0.6","adapted":false,"completed_at":"2026-08-05","category":"system-cloud"}
 {"id":1568,"name":"aws-error-utils","version":"2.7.0","adapted":false,"completed_at":"2026-07-05","category":"system-cloud"}
+{"id":56807,"name":"aws-exporter","version":"0.5.2","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":47412,"name":"aws-fusion","version":"1.9.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":46412,"name":"aws-glue-schema-registry","version":"1.1.3","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":42918,"name":"aws-glue-sessions","version":"1.0.9","adapted":false,"completed_at":"-","category":"system-cloud"}
@@ -19067,6 +19113,7 @@
 {"id":27769,"name":"aws_advanced_python_wrapper","version":"3.1.0","adapted":false,"completed_at":"2026-09-09","category":"system-cloud"}
 {"id":46413,"name":"aws_lambda_builders","version":"1.66.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":34975,"name":"aws_lambda_stream","version":"1.4.0","adapted":false,"completed_at":"-","category":"system-cloud"}
+{"id":56808,"name":"aws_lbd_art_builder_core","version":"0.1.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":43545,"name":"aws_sdk_bedrock_runtime","version":"0.11.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":43546,"name":"aws_secretsmanager_caching","version":"1.2.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":36106,"name":"aws_terraform_registry","version":"1.3.1","adapted":false,"completed_at":"-","category":"system-cloud"}
@@ -19147,7 +19194,9 @@
 {"id":3682,"name":"axiom-py","version":"0.12.0","adapted":false,"completed_at":"2026-07-11","category":"other"}
 {"id":54364,"name":"axiom-sc","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":47419,"name":"axiomai-cli","version":"0.1.8.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56809,"name":"axiomata","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":41718,"name":"axiomatic-mcp","version":"0.1.17","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56810,"name":"axiomeer","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53241,"name":"axiometa-cli","version":"2.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":24078,"name":"axioms-fastapi","version":"0.0.13","adapted":false,"completed_at":"2026-08-29","category":"web-network"}
 {"id":34979,"name":"axion-hdl","version":"1.7.1","adapted":false,"completed_at":"-","category":"other"}
@@ -19251,12 +19300,14 @@
 {"id":38468,"name":"azure-mgmt-attestation","version":"2.0.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":51402,"name":"azure-mgmt-automation","version":"2.0.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":38469,"name":"azure-mgmt-azurearcdata","version":"2.0.0b2","adapted":false,"completed_at":"-","category":"system-cloud"}
+{"id":56811,"name":"azure-mgmt-azurestack","version":"1.0.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":36109,"name":"azure-mgmt-azurestackhci","version":"8.1.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":54776,"name":"azure-mgmt-baremetalinfrastructure","version":"1.0.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":44421,"name":"azure-mgmt-batch","version":"19.0.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":18125,"name":"azure-mgmt-batchai","version":"7.0.0","adapted":false,"completed_at":"2026-08-18","category":"system-cloud"}
 {"id":43552,"name":"azure-mgmt-billing","version":"8.0.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":26351,"name":"azure-mgmt-cdn","version":"14.0.0","adapted":false,"completed_at":"2026-09-09","category":"system-cloud"}
+{"id":56812,"name":"azure-mgmt-changeanalysis","version":"1.0.2","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":38470,"name":"azure-mgmt-chaos","version":"3.0.0b1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":44422,"name":"azure-mgmt-cognitiveservices","version":"14.1.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":44423,"name":"azure-mgmt-commerce","version":"6.0.1","adapted":false,"completed_at":"-","category":"system-cloud"}

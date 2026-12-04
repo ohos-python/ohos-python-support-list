@@ -1,4 +1,4 @@
-# H 开头的 Python 包（895 个）
+# H 开头的 Python 包（937 个）
 
 > [返回项目首页](../README.md)
 
@@ -42,6 +42,7 @@
 | `ha-mqtt-discoverable` | 0.25.2 | 基础设施与云服务 | 否 | 2026-09-17 |
 | `ha-mqtt-discoverable-cli` | 0.25.2 | 基础设施与云服务 | 否 | - |
 | `ha-philipsjs` | 3.2.5 | 其他 | 否 | 2026-08-25 |
+| `ha-sdk-python` | 1.1.3 | 其他 | 否 | - |
 | `ha-xthings-cloud` | 1.0.5 | 基础设施与云服务 | 否 | 2026-09-13 |
 | `ha_mqtt_sdk` | 0.8.4 | 基础设施与云服务 | 否 | - |
 | `habachen` | 0.6.0 | 其他 | 是 | 2026-07-09 |
@@ -54,6 +55,7 @@
 | `hacktools` | 0.40.1 | 其他 | 是 | 2026-07-27 |
 | `hades-cli` | 0.2.0 | 其他 | 否 | - |
 | `hadolint-bin` | 2.15.1 | 其他 | 是 | - |
+| `hadolint-py` | 2.15.1.3 | 其他 | 是 | - |
 | `hadsync` | 0.2.8 | 其他 | 否 | - |
 | `hai` | - | 其他 | 否 | 2026-06-30 |
 | `hai-agents` | 1.0.7 | AI 与机器学习 | 否 | - |
@@ -76,17 +78,21 @@
 | `haluguard` | 0.5.3 | 其他 | 否 | - |
 | `hammer-build` | 0.4.3 | 开发工具与测试 | 是 | - |
 | `hammer-capsa` | 0.12.3 | 其他 | 否 | - |
+| `hammer-cli` | 0.1.5 | 其他 | 否 | - |
 | `hamming-codec` | 0.3.5 | 其他 | 是 | 2026-07-27 |
 | `hammingdist` | 1.4.0 | 其他 | 是 | 2026-07-28 |
 | `hammock` | 0.2.4 | 开发工具与测试 | 否 | 2026-07-04 |
+| `hammock-plot` | 1.2.1 | 开发工具与测试 | 否 | - |
 | `hampel` | 1.0.2 | 其他 | 否 | 2026-07-07 |
 | `hamqth-mcp` | 0.4.1 | AI 与机器学习 | 否 | - |
+| `hAMRonization` | 1.3.1 | 其他 | 否 | - |
 | `hamstest` | 0.1.1 | 其他 | 是 | - |
 | `hanaro` | 1.3.2 | 其他 | 否 | - |
 | `handelsregister` | 0.8.0 | 其他 | 否 | - |
 | `handinger` | 0.18.0 | 其他 | 否 | - |
 | `handoff-fanout` | 1.9.0 | 其他 | 否 | - |
 | `HandsON-BuildHat-API` | 1.1.0 | Web 与网络 | 是 | - |
+| `handtruck` | 0.3.2 | 其他 | 否 | - |
 | `hane-mcp-client` | 1.2.10 | AI 与机器学习 | 否 | - |
 | `hangman-solver-rs` | 0.6.9 | 其他 | 是 | 2026-09-11 |
 | `hangman-solver-rs` | 0.7.1 | 其他 | 是 | 2026-07-27 |
@@ -130,9 +136,11 @@
 | `harfile` | 0.5.0 | 其他 | 否 | 2026-07-03 |
 | `harlequin-postgres` | 1.3.1 | 数据库与存储 | 否 | - |
 | `harlogger` | 6.0.1 | 其他 | 否 | - |
+| `harmony-hub-setup` | 0.3.0 | 其他 | 否 | - |
 | `harmony-service-lib` | 3.0.0 | 其他 | 否 | - |
 | `harmonyos-dev-mcp` | 0.9.1 | AI 与机器学习 | 否 | - |
 | `harmonypy` | 2.0.0 | 其他 | 是 | 2026-08-27 |
+| `harness-convert` | 0.6.0 | 其他 | 否 | - |
 | `harness-evals` | 0.19.4 | 其他 | 否 | - |
 | `harness-featureflags` | 1.7.5 | 其他 | 否 | 2026-09-10 |
 | `harness-init` | 2.0.4 | 其他 | 否 | - |
@@ -164,6 +172,7 @@
 | `hat-sbs` | 0.7.6 | 其他 | 是 | 2026-09-09 |
 | `hatanaka` | 2.8.1 | 其他 | 是 | 2026-08-25 |
 | `hatch-angee` | 0.2.1 | 其他 | 否 | - |
+| `hatch-django-collectstatic` | 0.0.7 | Web 与网络 | 否 | - |
 | `hatch-fancy-pypi-readme` | 25.1.0 | 其他 | 否 | 2026-07-02 |
 | `hatch-jupyter-builder` | 0.10.0 | 数据科学与计算 | 否 | - |
 | `hatch-jupyter-builder` | 0.9.1 | 数据科学与计算 | 否 | 2026-08-29 |
@@ -262,6 +271,7 @@
 | `hearthstone` | 9.20.10 | 其他 | 否 | 2026-08-26 |
 | `hearthstone-data` | 249896.1 | 数据科学与计算 | 否 | 2026-09-14 |
 | `heat-translator` | 3.5.0 | 其他 | 否 | 2026-08-29 |
+| `heater-plot` | 0.1.5 | 数据科学与计算 | 否 | - |
 | `heatmap_cli` | 0.25.0 | 其他 | 否 | 2026-09-16 |
 | `heatmapcalc` | 0.1.9 | 其他 | 是 | 2026-07-27 |
 | `heatpro` | 0.3.5 | 其他 | 是 | - |
@@ -272,10 +282,13 @@
 | `heavyedge-classify` | 1.5.0 | 其他 | 否 | - |
 | `heavyedge-distance` | 1.0.0.post0 | 其他 | 是 | 2026-07-30 |
 | `heavyedge-landmarks` | 1.5.0.post0 | 其他 | 否 | - |
+| `hebb` | 1.0.1 | 其他 | 否 | - |
+| `hebbianvault-mcp` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `hebbrix-mcp` | 0.5.6 | AI 与机器学习 | 否 | - |
 | `hebrewcal` | 1.5.0 | 其他 | 否 | - |
 | `hecto` | 2.4.0 | 其他 | 否 | - |
 | `hectofinancial-mcp-server` | 0.5.2 | AI 与机器学习 | 否 | - |
+| `hedayat_media` | 2.0.0 | 基础设施与云服务 | 否 | - |
 | `hedgebuddy` | 0.10.0 | 其他 | 否 | - |
 | `HedgeTech` | 0.3.1b5 | 其他 | 否 | - |
 | `hedit` | 0.7.11.dev3 | 其他 | 否 | - |
@@ -283,6 +296,7 @@
 | `hedron-core` | 0.54.0 | 其他 | 否 | - |
 | `hedron-data` | 0.54.0 | 数据科学与计算 | 否 | - |
 | `hedron-elements` | 0.54.0 | 其他 | 否 | - |
+| `hedron-posit` | 0.54.0 | 其他 | 否 | - |
 | `hedtools` | 1.2.0 | 其他 | 否 | 2026-09-15 |
 | `hefesto-ai` | 4.13.1 | AI 与机器学习 | 否 | - |
 | `hegel-core` | 0.10.0 | 其他 | 否 | 2026-08-06 |
@@ -304,6 +318,7 @@
 | `helper-md-doc` | 0.6.1 | 其他 | 否 | - |
 | `helper-plot-hangul` | 0.6.0 | 数据科学与计算 | 否 | - |
 | `helpme-py` | 0.2.2 | 其他 | 是 | 2026-09-02 |
+| `hema_scorecard_scraper` | 0.2.2 | 其他 | 否 | - |
 | `henrri-connect` | 0.2.2 | 其他 | 否 | - |
 | `hepai` | 1.4.10 | 其他 | 否 | - |
 | `hepdata_lib` | 0.21.0 | 其他 | 否 | - |
@@ -315,6 +330,7 @@
 | `herds` | 0.9.11 | 其他 | 否 | - |
 | `here-search-demo` | 0.36.5 | 其他 | 否 | - |
 | `heretic-llm` | 1.4.0 | AI 与机器学习 | 否 | 2026-09-16 |
+| `heritage-vocab` | 2.0.6 | 其他 | 否 | - |
 | `hermes-a365` | 0.8.5 | 其他 | 否 | - |
 | `hermes-bus` | 0.7.0 | 其他 | 否 | - |
 | `hermes-bus-plugin` | 0.8.0 | 其他 | 否 | - |
@@ -326,6 +342,7 @@
 | `hermes-mine-bean` | 0.5.0 | 其他 | 否 | - |
 | `hermes-notify` | 0.8.1 | 其他 | 否 | - |
 | `hermes-okf` | 0.5.9 | 其他 | 否 | - |
+| `hermes-plugin-pushary` | 0.4.1 | 其他 | 否 | - |
 | `heroku3` | 5.2.1 | 其他 | 否 | 2026-07-09 |
 | `herokutl` | 2.1.0 | 其他 | 否 | - |
 | `heropen` | 1.9.1 | 其他 | 否 | 2026-08-31 |
@@ -381,13 +398,16 @@
 | `hf-xet` | 1.5.0 | 其他 | 是 | - |
 | `hf-xet` | 1.5.2 | 其他 | 是 | 2026-09-09 |
 | `hf-xet` | 1.6.0 | 其他 | 是 | - |
+| `hf2ollama` | 0.0.4 | 其他 | 否 | - |
 | `hfortix` | 0.5.164 | 其他 | 否 | 2026-09-17 |
 | `hfortix-core` | 0.5.165 | 其他 | 否 | - |
 | `hfortix-fortios` | 0.5.164 | 其他 | 否 | 2026-08-29 |
 | `hframe` | 0.2.2 | 其他 | 否 | - |
 | `hftbacktest` | 2.4.4 | 其他 | 是 | - |
 | `hg-mcp` | 0.10.4 | AI 与机器学习 | 否 | - |
+| `hgbest-client-python` | 2.4.4 | 其他 | 否 | - |
 | `hgeom` | 2.0.5 | 其他 | 是 | 2026-08-25 |
+| `hgp-lib` | 1.2.0 | 其他 | 否 | - |
 | `hh-applicant-tool` | 1.8.26 | 其他 | 否 | 2026-09-16 |
 | `hhc-n818op-plugins` | 0.3.1 | 其他 | 否 | - |
 | `hhcm_forest` | 1.1.26 | 其他 | 否 | - |
@@ -404,6 +424,7 @@
 | `hidapi` | 0.15.0 | 其他 | 是 | - |
 | `hidapi` | 0.9.0.post3 | 其他 | 是 | - |
 | `hiddenlayer-sdk` | 3.8.0 | 其他 | 否 | 2026-07-09 |
+| `hide-deconv` | 0.3.0 | 其他 | 否 | - |
 | `hide-from-traceback` | 1.0.1 | 其他 | 是 | 2026-07-27 |
 | `hideandseek` | 0.3.28 | 其他 | 否 | - |
 | `hidroconta` | 3.4.1 | 其他 | 否 | - |
@@ -431,6 +452,7 @@
 | `hikari-arc` | 2.3.2 | 其他 | 否 | - |
 | `hikari-lightbulb` | 3.2.6 | 其他 | 否 | 2026-08-27 |
 | `hikari-miru` | 4.3.1 | 其他 | 否 | - |
+| `hikari-persist` | 0.1.0a6 | 其他 | 否 | - |
 | `hikconnect` | 2.1.0 | 其他 | 否 | 2026-09-13 |
 | `hikerapi` | 1.8.0 | 其他 | 否 | 2026-09-13 |
 | `hikigai-agentsdk` | 0.2.6 | 其他 | 否 | - |
@@ -439,13 +461,16 @@
 | `hiku` | 0.8.0rc30 | 其他 | 否 | - |
 | `HiLAM` | 0.0.11 | 其他 | 否 | - |
 | `hilbertcurve` | 1.0.5 | 其他 | 否 | 2026-08-25 |
+| `hill.dataclassio` | 0.4.0 | 其他 | 否 | - |
 | `hillmapper` | 0.1.1 | 其他 | 是 | 2026-07-27 |
 | `hilltop-py` | 2.4.0 | 其他 | 否 | - |
+| `hilt-sdk` | 1.2.0 | 其他 | 否 | - |
 | `himl` | 0.22.0 | 其他 | 否 | 2026-08-25 |
 | `hindsight-client` | 0.9.2 | 其他 | 否 | 2026-09-10 |
 | `hindsight-cline` | 0.2.0 | 其他 | 否 | - |
 | `hindsight-langgraph` | 0.3.0 | 其他 | 否 | - |
 | `hindsight-litellm` | 0.5.4 | 其他 | 否 | - |
+| `hindsight-llamaindex` | 0.1.5 | 其他 | 否 | - |
 | `hip-cargo` | 0.3.0 | 其他 | 否 | - |
 | `hipaa-compliance-mcp` | 1.0.15 | AI 与机器学习 | 否 | - |
 | `hippoformer` | 0.0.19 | 其他 | 否 | - |
@@ -455,7 +480,9 @@
 | `hiredis` | 3.3.1 | 数据库与存储 | 是 | 2026-08-18 |
 | `hiredis` | 3.4.0 | 数据库与存储 | 是 | 2026-07-27 |
 | `hiredis` | 3.4.2 | 数据库与存储 | 是 | - |
+| `hiro-commons` | 0.2.0 | 其他 | 否 | - |
 | `hiro_graph_client` | 5.3.5 | 其他 | 否 | - |
+| `hirogate` | 0.2.0 | 其他 | 否 | - |
 | `hishel` | 1.3.1 | 其他 | 否 | 2026-09-09 |
 | `hissbytenotation` | 0.4.0 | 其他 | 是 | 2026-09-15 |
 | `hisss` | 1.3.0 | 其他 | 是 | 2026-09-15 |
@@ -469,6 +496,7 @@
 | `hive-nectar` | 1.0.7 | 其他 | 否 | - |
 | `hiveframe` | 0.1.5 | 其他 | 否 | - |
 | `hivemind-bus-client` | 1.0.15a2 | 其他 | 否 | - |
+| `hivemind-ggwave` | 0.0.3a2 | 其他 | 否 | - |
 | `hivemind-http-protocol` | 0.0.8a2 | Web 与网络 | 否 | - |
 | `hivemind-manager` | 8.0.0 | 其他 | 否 | - |
 | `hivemind-plugin-manager` | 0.9.0a7 | 其他 | 否 | 2026-08-27 |
@@ -487,6 +515,8 @@
 | `HLL` | 3.0.0 | 其他 | 是 | - |
 | `hlvox` | 0.21.0 | 其他 | 否 | - |
 | `hmc-memory` | 2.6.0 | 其他 | 否 | - |
+| `hmigbot-community` | 0.1.12 | 其他 | 是 | - |
+| `hmigbot-community` | 0.1.14 | 其他 | 是 | - |
 | `hmigbot-community` | 0.1.5 | 其他 | 是 | - |
 | `hmigbot-community` | 0.1.7 | 其他 | 是 | - |
 | `hmigbot-community` | 0.1.8 | 其他 | 是 | - |
@@ -568,6 +598,7 @@
 | `hop3-installer` | 0.7.1 | 其他 | 否 | - |
 | `hop3-testing` | 0.7.1 | 开发工具与测试 | 否 | - |
 | `hop3-tui` | 0.7.1 | 其他 | 否 | - |
+| `hopeit-agents.model-client` | 0.1.1b2 | AI 与机器学习 | 否 | - |
 | `hopeit.apps-client` | 0.30.1 | 其他 | 否 | - |
 | `hopeit.apps-visualizer` | 0.30.1 | 其他 | 否 | - |
 | `hopeit.config-manager` | 0.30.1 | 其他 | 否 | - |
@@ -578,11 +609,13 @@
 | `hoppr-cyclonedx-models` | 0.8.0 | 其他 | 否 | 2026-08-25 |
 | `hopsworks-aiomysql` | 0.2.2 | 数据库与存储 | 否 | 2026-08-29 |
 | `hopsworks-apigen` | 1.0.5 | 其他 | 否 | 2026-07-13 |
+| `hopthru_api_python_client` | 0.25.0 | Web 与网络 | 否 | - |
 | `hoptimal` | 0.2.0 | 其他 | 是 | - |
 | `horaedb-client` | 2.0.0 | 其他 | 是 | 2026-08-25 |
 | `horde_model_reference` | 7.6.1 | 其他 | 否 | 2026-08-28 |
 | `horde_sdk` | 0.29.2 | 其他 | 否 | - |
 | `horizon-hwm-store` | 1.2.0 | 其他 | 否 | - |
+| `horizondesk_sdk` | 1.4.0 | 其他 | 否 | - |
 | `horsebox` | 0.11.0 | 其他 | 否 | - |
 | `horsetalk` | 0.30.1 | 其他 | 否 | - |
 | `horusdemodlib` | 0.6.2 | 其他 | 是 | 2026-07-27 |
@@ -595,6 +628,7 @@
 | `hotdata` | 0.10.0 | 其他 | 否 | - |
 | `hotdata-dlt-destination` | 0.13.2 | 其他 | 否 | - |
 | `hotframe` | 1.3.1 | 其他 | 否 | - |
+| `hotkoffee` | 0.1.8 | 其他 | 否 | - |
 | `hotmem` | 0.2.3 | 其他 | 否 | - |
 | `hotosm-auth` | 0.2.12 | 其他 | 否 | - |
 | `hotpdf` | 0.6.2 | 通用办公 | 否 | - |
@@ -670,6 +704,7 @@
 | `htmlgenerator` | 1.2.33 | 其他 | 否 | 2026-09-13 |
 | `htmlmin2` | 0.1.13 | 其他 | 否 | 2026-07-05 |
 | `htmlminf` | 0.1.13 | 其他 | 否 | 2026-07-16 |
+| `htmlplayer` | 0.3.1 | 其他 | 否 | - |
 | `htmltools` | 0.7.0 | 其他 | 否 | 2026-07-04 |
 | `htmy` | 0.13.1 | 其他 | 否 | 2026-08-29 |
 | `hto` | 1.2.0 | 其他 | 否 | - |
@@ -716,6 +751,7 @@
 | `httpx_pkcs12` | 2.0.1 | Web 与网络 | 否 | 2026-08-26 |
 | `httpxr` | 0.30.24 | Web 与网络 | 是 | 2026-08-27 |
 | `httpxyz` | 0.31.2 | Web 与网络 | 否 | 2026-08-25 |
+| `httpz-requests` | 1.21.20 | Web 与网络 | 是 | - |
 | `httpz_scanner` | 3.1.2 | 其他 | 否 | - |
 | `httsleep` | 0.3.1 | 其他 | 否 | 2026-07-08 |
 | `htx` | 0.0.158 | 其他 | 否 | 2026-08-29 |
@@ -804,6 +840,7 @@
 | `hya` | 0.4.0 | 其他 | 否 | 2026-07-16 |
 | `hyapp` | 7.0.0 | 其他 | 否 | - |
 | `hybgensea` | 0.1.1 | 其他 | 是 | 2026-07-27 |
+| `hybrid-rsa-aes` | 1.0.0 | 其他 | 否 | - |
 | `hybro-hub` | 0.2.0 | 其他 | 否 | - |
 | `HydDown` | 0.50.0 | 其他 | 否 | - |
 | `hydev` | 6.4.0 | 其他 | 否 | - |
@@ -825,6 +862,7 @@
 | `hydroserverpy` | 1.11.2 | 其他 | 否 | - |
 | `hydrosovereign` | 6.8.2 | 其他 | 否 | - |
 | `hydrotoolbox` | 2.3.2 | 其他 | 否 | - |
+| `hydrotools.waterdata_client` | 0.9.0b0 | 其他 | 否 | - |
 | `hydrus-api` | 5.3.0 | Web 与网络 | 否 | - |
 | `hydxlib` | 1.7.8 | 其他 | 否 | - |
 | `HyFetch` | 2.1.0 | 其他 | 是 | 2026-08-27 |
@@ -852,6 +890,7 @@
 | `hyperhdr-py-sickkick` | 0.2.1 | 其他 | 否 | 2026-08-26 |
 | `hyperhyphen` | 1.0.0 | 其他 | 是 | 2026-07-27 |
 | `hyperi-ci` | 2.9.21 | 其他 | 否 | 2026-08-25 |
+| `hyperion-sdk` | 1.0.2 | 其他 | 否 | - |
 | `hyperjet` | 1.5.0 | 其他 | 是 | 2026-09-03 |
 | `hyperlight-hyperjson` | 0.1.12 | 其他 | 是 | 2026-08-27 |
 | `hyperlight-sandbox-python-guest` | 0.5.0 | 其他 | 否 | 2026-07-08 |
@@ -861,11 +900,13 @@
 | `hyperliquid-sdk` | 0.7.6 | 其他 | 否 | 2026-08-31 |
 | `hyperloglog` | 0.1.8 | 其他 | 否 | 2026-08-25 |
 | `hypermedia` | 6.0.1 | 其他 | 否 | - |
+| `hypermemory-cli` | 2.0.0 | 其他 | 否 | - |
 | `hypern` | 1.1.4 | 其他 | 是 | 2026-08-31 |
 | `hyperneuronai` | 0.2.0 | 其他 | 否 | - |
 | `hyperopt` | 0.3.0 | 其他 | 否 | - |
 | `hyperping` | 1.9.0 | 其他 | 否 | - |
 | `hyperplane-eval` | 0.1.14 | 其他 | 否 | - |
+| `hyperprobe-agent` | 1.2.25 | AI 与机器学习 | 否 | - |
 | `HyperPyYAML` | 1.2.3 | 其他 | 否 | - |
 | `hyperscan` | 0.8.2 | 其他 | 是 | 2026-08-27 |
 | `hyperscript` | 0.3.0 | 其他 | 否 | - |
@@ -896,6 +937,7 @@
 | `hypso2_calibration` | 26.5.1 | 其他 | 否 | - |
 | `hypster` | 0.9.1 | 其他 | 否 | - |
 | `hyrrokkin` | 0.1.9 | 其他 | 否 | - |
+| `hysteria2` | 2.12.1.1 | 其他 | 是 | - |
 | `hytek-parser` | 2.4.0 | 其他 | 否 | - |
 | `hytop` | 0.1.10 | 其他 | 否 | - |
 | `hyundai_kia_connect_api` | 4.28.0 | Web 与网络 | 否 | 2026-09-09 |

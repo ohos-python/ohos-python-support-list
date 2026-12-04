@@ -1,4 +1,4 @@
-# O 开头的 Python 包（1,433 个）
+# O 开头的 Python 包（1,459 个）
 
 > [返回项目首页](../README.md)
 
@@ -54,6 +54,7 @@
 | `ob-project-utils` | 0.2.39 | 其他 | 否 | 2026-08-06 |
 | `oban` | 0.6.5 | 其他 | 否 | - |
 | `obd-tui` | 0.3.6 | 其他 | 否 | - |
+| `oberzugriffsmeister` | 2026.4.25.3 | 其他 | 否 | - |
 | `objaverse` | 0.1.7 | 其他 | 否 | - |
 | `object-clerk` | 1.1.0 | 其他 | 否 | 2026-08-29 |
 | `object-storage` | 0.15.4 | 其他 | 否 | - |
@@ -80,6 +81,7 @@
 | `observ` | 1.0.0 | 其他 | 否 | - |
 | `observra` | 1.1.1 | 其他 | 是 | - |
 | `obsidian-ai-miniserver` | 0.4.3 | AI 与机器学习 | 否 | - |
+| `obsidian-to-typst` | 0.2.6 | 其他 | 否 | - |
 | `obsidian-vault-pipeline` | 0.21.0 | 其他 | 否 | - |
 | `obsidiana` | 2026.7.2 | 其他 | 否 | - |
 | `obsidianwall-verdict` | 0.5.2 | 其他 | 否 | - |
@@ -137,6 +139,7 @@
 | `octodns` | 1.22.0 | Web 与网络 | 否 | - |
 | `octodns-azure` | 1.1.1 | 基础设施与云服务 | 否 | - |
 | `octodns-cloudflare` | 1.2.0 | Web 与网络 | 否 | 2026-08-25 |
+| `octodns-ddns` | 0.4.0 | Web 与网络 | 否 | - |
 | `octodns-edgecenter` | 1.2.0 | Web 与网络 | 否 | - |
 | `octodns-netbox-dns` | 0.3.19 | Web 与网络 | 否 | - |
 | `octodns-powerdns` | 1.2.0 | Web 与网络 | 否 | 2026-08-25 |
@@ -197,6 +200,7 @@
 | `odoo-somconnexio-python-client` | 0.1.54 | 其他 | 否 | - |
 | `odoo-toolkit` | 3.3.0 | 其他 | 否 | - |
 | `odoo-venv` | 1.26.0 | 其他 | 否 | - |
+| `odoobench` | 0.1.13 | 其他 | 否 | - |
 | `OdooRPC` | 0.10.1 | 其他 | 否 | 2026-08-20 |
 | `odoorpc-toolbox` | 0.8.2 | 其他 | 否 | - |
 | `odot` | 0.5.0 | 其他 | 否 | - |
@@ -300,6 +304,7 @@
 | `olgadoc` | 0.1.3 | 其他 | 是 | - |
 | `oli_ai` | 0.14.0 | AI 与机器学习 | 否 | - |
 | `olira` | 1.16.0 | 其他 | 否 | - |
+| `ollabridge` | 0.1.6 | 其他 | 否 | - |
 | `ollama` | 0.6.2 | 其他 | 否 | 2026-09-09 |
 | `ollama-chat` | 1.4.0 | 其他 | 否 | - |
 | `ollama-haystack` | 6.8.0 | 其他 | 否 | 2026-09-15 |
@@ -309,6 +314,7 @@
 | `ollamadiffuser` | 2.0.17 | AI 与机器学习 | 否 | - |
 | `olostep` | 1.2.2 | 其他 | 否 | - |
 | `olot` | 1.2.1 | 其他 | 否 | 2026-09-13 |
+| `olw-protocol` | 1.2.0 | 其他 | 否 | - |
 | `olxcleaner` | 0.3.0 | 其他 | 否 | 2026-07-28 |
 | `olympipe` | 1.13.1 | 其他 | 否 | - |
 | `oma-helen-cli` | 1.8.0 | 其他 | 否 | - |
@@ -325,12 +331,14 @@
 | `omero-figure` | 8.0.1rc2 | 其他 | 否 | - |
 | `omfiles` | 1.2.0 | 其他 | 是 | 2026-08-25 |
 | `omga-cli` | 2.1.1 | 其他 | 否 | - |
+| `omi` | 1.2.0 | 其他 | 否 | - |
 | `omicverse-skills` | 0.3.1 | 其他 | 否 | 2026-08-31 |
 | `omnara` | 1.7.4 | 其他 | 否 | 2026-08-27 |
 | `omni-api` | 0.12.0 | Web 与网络 | 否 | 2026-08-31 |
 | `omni-data-refinement` | 0.3.7 | 数据科学与计算 | 否 | - |
 | `omni-vram` | 2.5.0 | 其他 | 否 | - |
 | `omni_json_db` | 2.14.40 | 数据库与存储 | 否 | - |
+| `omnibusx-sdk` | 2.2.0 | 其他 | 否 | - |
 | `omnicam` | 0.3.7 | 其他 | 否 | - |
 | `omnicom` | 0.3.8 | 其他 | 是 | 2026-09-10 |
 | `omnicrop` | 1.0.3 | 其他 | 是 | 2026-09-09 |
@@ -443,6 +451,7 @@
 | `ontology-loader` | 0.2.3 | 其他 | 否 | - |
 | `ontos` | 5.0.2 | 其他 | 否 | - |
 | `ontosight` | 0.1.9 | 其他 | 否 | - |
+| `ontouml-json2graph` | 2.0.0 | 其他 | 否 | - |
 | `ontoweaver` | 1.9.2 | 其他 | 否 | - |
 | `onvif-parsers` | 2.3.1 | 其他 | 否 | 2026-09-13 |
 | `onvif-tui` | 1.0.12 | 其他 | 否 | - |
@@ -483,6 +492,7 @@
 | `open-klant-client` | 0.6.0 | 其他 | 否 | 2026-09-14 |
 | `open-meteo-solar-forecast` | 0.1.32 | 其他 | 否 | 2026-09-13 |
 | `open-mythos` | 0.5.0 | 其他 | 否 | - |
+| `open-note-core` | 0.3.2 | 其他 | 否 | - |
 | `open-ortho-terminology` | 2.1.1 | 其他 | 否 | - |
 | `open-radar-data` | 0.8.0 | 数据科学与计算 | 否 | 2026-07-15 |
 | `open-refinery` | 2.12.1 | 其他 | 否 | 2026-08-28 |
@@ -572,6 +582,7 @@
 | `openbb-us-eia` | 1.3.1 | 其他 | 否 | 2026-09-09 |
 | `openbb-wsj` | 1.6.1 | 其他 | 否 | - |
 | `openbbq` | 0.0.12 | 其他 | 是 | - |
+| `openbox-sdk-python` | 1.2.0 | 其他 | 否 | - |
 | `openbox-temporal-sdk-python` | 1.4.0 | 其他 | 否 | - |
 | `opencage` | 3.4.0 | 其他 | 否 | 2026-07-06 |
 | `OpenCC` | 1.3.1+ge18fe2e | 其他 | 是 | 2026-06-15 |
@@ -598,6 +609,7 @@
 | `opencv-python` | 4.11.0.86 | 基础设施与云服务 | 是 | 2026-09-09 |
 | `opencv-python` | 4.12.0.88 | 基础设施与云服务 | 是 | 2026-06-17 |
 | `opencv-python` | 4.13.0.92 | 基础设施与云服务 | 是 | 2026-07-03 |
+| `opencv-python` | 4.14.0.94 | 基础设施与云服务 | 是 | - |
 | `opencv-python` | 5.0.0.93 | 基础设施与云服务 | 是 | 2026-07-05 |
 | `opencv-python-headless` | 5.0.0.93 | 基础设施与云服务 | 是 | 2026-07-05 |
 | `opencv-stubs` | 0.1.3 | 开发工具与测试 | 否 | 2026-07-28 |
@@ -666,6 +678,7 @@
 | `opengris-scaler` | 2.6.0 | 其他 | 是 | - |
 | `openhems` | 0.3.5 | 其他 | 否 | - |
 | `openhexa.sdk` | 2.22.5 | 其他 | 否 | 2026-09-17 |
+| `openhop_core` | 1.1.1 | 其他 | 否 | - |
 | `openimis-be-claim_batch` | 1.11.0 | 其他 | 否 | - |
 | `openimis-be-contribution` | 1.10.0 | 其他 | 否 | - |
 | `openimis-be-insuree` | 1.11.0 | 其他 | 否 | - |
@@ -722,6 +735,7 @@
 | `openlr-decoder` | 0.2.3 | 其他 | 是 | 2026-07-27 |
 | `openlrc` | 1.7.0a2 | 其他 | 否 | - |
 | `openm3u8` | 7.2.0 | 其他 | 是 | 2026-09-09 |
+| `openmairie.devtools` | 1.4.2 | 其他 | 否 | - |
 | `openmassspec` | 1.5.4 | 其他 | 否 | - |
 | `openmassspec-io` | 1.5.4 | 其他 | 是 | - |
 | `openmatrix` | 0.4.0b1 | 其他 | 否 | 2026-08-26 |
@@ -836,6 +850,7 @@
 | `opentargets-otter` | 26.6.2 | 其他 | 否 | - |
 | `opentaxi` | 0.2.4 | 其他 | 否 | - |
 | `opentdx` | 0.2.4 | 其他 | 否 | - |
+| `opentechcalendartools` | 0.5.2 | 其他 | 否 | - |
 | `opentele2` | 1.2.1 | 其他 | 否 | - |
 | `opentelemetry-api` | 1.43.0 | 基础设施与云服务 | 否 | 2026-07-15 |
 | `opentelemetry-configuration` | 0.65b0 | 基础设施与云服务 | 否 | - |
@@ -1003,6 +1018,7 @@
 | `opsrampcli` | 1.9.0 | 其他 | 否 | - |
 | `opt-einsum` | 3.4.0 | 其他 | 否 | 2026-07-12 |
 | `optax` | 0.2.8 | 其他 | 否 | - |
+| `optbuild` | 0.2.3 | 其他 | 否 | - |
 | `opteryx-catalog` | 0.4.101 | 其他 | 否 | 2026-09-17 |
 | `opticedge_types` | 1.0.51 | 开发工具与测试 | 否 | - |
 | `optics-framework` | 1.9.3 | 其他 | 否 | - |
@@ -1023,6 +1039,7 @@
 | `optio-demo` | 0.2.4 | 其他 | 否 | - |
 | `optio-host` | 0.3.0 | 其他 | 否 | - |
 | `optio-opencode` | 0.6.0 | 其他 | 否 | - |
+| `option-chain-analytics` | 5.0.0 | 数据科学与计算 | 否 | - |
 | `optional_dependencies` | 0.5.0 | 其他 | 否 | 2026-09-15 |
 | `optionaldict` | 0.1.2 | 其他 | 否 | 2026-07-08 |
 | `optionlab` | 1.8.5 | 其他 | 否 | 2026-08-28 |
@@ -1104,8 +1121,10 @@
 | `orjson_ddb` | 0.2.2 | 其他 | 是 | 2026-09-11 |
 | `ork.build` | 0.0.321 | 开发工具与测试 | 否 | - |
 | `orkestr` | 0.5.0 | 其他 | 否 | - |
+| `orkestr-cli` | 0.4.0 | 其他 | 否 | - |
 | `orlab` | 0.9.0 | 其他 | 否 | - |
 | `ormar` | 0.26.0 | 其他 | 否 | 2026-08-06 |
+| `ormir-mids` | 0.1.8 | 其他 | 否 | - |
 | `ormodel` | 0.4.2 | 其他 | 否 | - |
 | `ormsgpack` | 1.10.0 | 其他 | 是 | 2026-08-09 |
 | `ormsgpack` | 1.12.2 | 其他 | 是 | 2026-07-22 |
@@ -1195,8 +1214,10 @@
 | `ost_photometry` | 0.4.4 | 其他 | 否 | - |
 | `osteoid` | 0.6.0 | 其他 | 是 | 2026-08-18 |
 | `osu` | 1.5.4 | 其他 | 否 | - |
+| `osudroid-api-wrapper` | 0.0.7.2 | Web 与网络 | 否 | - |
 | `osvcheck` | 1.4.0 | 其他 | 否 | - |
 | `osw` | 2.0.0 | 其他 | 否 | - |
+| `ot-aiops` | 0.3.0 | 其他 | 否 | - |
 | `otampy` | 4.5.0 | 其他 | 否 | - |
 | `otari` | 0.3.0 | 其他 | 否 | 2026-09-15 |
 | `otcextensions` | 0.34.7 | 其他 | 否 | - |
@@ -1223,6 +1244,7 @@
 | `otterdog` | 1.4.0 | 其他 | 否 | - |
 | `ou-container-builder` | 3.7.2 | 其他 | 否 | - |
 | `oua-auth` | 1.9.0 | 其他 | 否 | - |
+| `oubliette-sec-utils` | 0.1.2 | 其他 | 否 | - |
 | `oubliette-shield` | 1.1.2 | 其他 | 否 | - |
 | `ouch` | 0.0.32 | 其他 | 否 | - |
 | `oura-ring` | 1.0.1 | 其他 | 否 | - |
@@ -1295,6 +1317,7 @@
 | `ovos-PHAL-plugin-mk1` | 0.1.5a2 | 其他 | 是 | - |
 | `ovos-PHAL-plugin-mk2-fan-control` | 0.0.3a2 | 其他 | 否 | - |
 | `ovos-PHAL-plugin-network-manager` | 1.3.7a2 | Web 与网络 | 否 | 2026-08-31 |
+| `ovos-PHAL-sensors` | 0.1.0a1 | 其他 | 否 | - |
 | `ovos-plugin-manager` | 2.11.1a2 | 其他 | 否 | 2026-09-13 |
 | `ovos-pydantic-models` | 0.2.2a1 | 其他 | 否 | - |
 | `ovos-skill-application-launcher` | 0.6.3a1 | 其他 | 否 | - |
@@ -1401,6 +1424,7 @@
 | `owlrl` | 7.6.2 | 其他 | 否 | 2026-09-09 |
 | `owlsensor` | 0.7.2 | 其他 | 否 | - |
 | `OWNd2` | 0.7.76 | 其他 | 否 | - |
+| `owon_psu` | 0.0.6 | 其他 | 否 | - |
 | `owrf1d` | 1.0.4 | 其他 | 是 | 2026-07-22 |
 | `owslib` | 0.36.0 | 其他 | 否 | 2026-07-26 |
 | `owui-client` | 11.0.0 | 其他 | 否 | - |
@@ -1410,6 +1434,7 @@
 | `oxapy` | 0.8.8 | 其他 | 否 | 2026-07-10 |
 | `oxbow` | 0.8.2 | 其他 | 是 | - |
 | `oxc-py` | 0.1.3 | 其他 | 是 | 2026-07-27 |
+| `oxgram` | 0.0.12 | 其他 | 否 | - |
 | `oxidasim` | 0.1.0 | 其他 | 是 | 2026-07-27 |
 | `oxidd` | 0.12.0 | 其他 | 是 | 2026-07-27 |
 | `oxidizer` | 0.0.2 | 其他 | 是 | 2026-09-10 |
@@ -1429,6 +1454,7 @@
 | `oxyde-core` | 0.7.1 | 其他 | 是 | - |
 | `oxygent` | 1.1.3 | 其他 | 否 | - |
 | `oxylabs` | 3.0.0 | 其他 | 否 | 2026-07-13 |
+| `oya-cli` | 0.4.2 | 其他 | 否 | - |
 | `oyaml` | 1 | 其他 | 否 | - |
 | `oyaml` | 1.0 | 其他 | 否 | 2026-07-03 |
 | `oyt` | 0.2.0 | 其他 | 是 | - |

@@ -1,4 +1,4 @@
-# T 开头的 Python 包（3,121 个）
+# T 开头的 Python 包（3,188 个）
 
 > [返回项目首页](../README.md)
 
@@ -56,6 +56,7 @@
 | `tag-expressions` | 2.0.1 | 其他 | 否 | 2026-07-07 |
 | `tag-publish` | 0.0.0 | 其他 | 否 | - |
 | `tag-validate` | 1.1.2 | 其他 | 否 | - |
+| `tagify` | 0.0.13 | 其他 | 否 | - |
 | `tagmania` | 2.7.2 | 其他 | 否 | - |
 | `tagmapper` | 0.9.3 | 其他 | 否 | - |
 | `tagoio-sdk` | 5.1.5 | 其他 | 否 | - |
@@ -77,6 +78,7 @@
 | `talisman-ie-datamodel` | 0.6.21 | 其他 | 否 | - |
 | `talisman-interfaces` | 0.12.1 | 其他 | 否 | - |
 | `talisman-tools` | 0.11.10 | 其他 | 否 | - |
+| `talk2stat` | 0.1.8 | 其他 | 否 | - |
 | `talkthrough-mcp` | 0.2.6 | AI 与机器学习 | 否 | - |
 | `tallyfy` | 2.0.0 | 其他 | 否 | - |
 | `talyxion` | 0.4.5 | 其他 | 否 | - |
@@ -102,6 +104,7 @@
 | `tap-betterstack` | 0.4.0 | 其他 | 否 | - |
 | `tap-clinicaltrials` | 0.3.0 | 其他 | 否 | - |
 | `tap-erpnext` | 0.2.12 | 其他 | 否 | - |
+| `tap-fedidb` | 0.6.0 | 其他 | 否 | - |
 | `tap-jotform` | 0.7.8 | 其他 | 否 | - |
 | `tap-neon` | 0.5.10 | 其他 | 否 | - |
 | `tap-pipedream` | 0.6.1 | 其他 | 否 | - |
@@ -158,6 +161,7 @@
 | `taskiq-redis` | 1.2.3 | 数据库与存储 | 否 | 2026-07-04 |
 | `taskito` | 0.22.0 | 其他 | 是 | 2026-09-15 |
 | `taskmux` | 0.9.11 | 其他 | 否 | - |
+| `taskops-cli` | 0.2.0 | 其他 | 否 | - |
 | `taskrepo` | 0.11.2 | 其他 | 否 | - |
 | `taskshed` | 0.10.0 | 其他 | 否 | - |
 | `tasmota-metrics` | 0.4.3 | 其他 | 否 | 2026-07-09 |
@@ -238,11 +242,14 @@
 | `teamcity-messages` | 1.33 | 其他 | 否 | - |
 | `teamhack-nmap` | - | 其他 | 否 | 2026-06-30 |
 | `teammate-sync` | 0.6.60 | 其他 | 否 | 2026-08-29 |
+| `TeamOverbyeWeather` | 0.4.2 | 其他 | 否 | - |
 | `teamplify` | 0.17.0 | 其他 | 否 | - |
 | `teams-ai` | 1.8.2 | AI 与机器学习 | 否 | 2026-09-16 |
 | `teams-alerter` | 0.2.16 | 其他 | 否 | - |
+| `teamsreaver` | 0.2.9 | 其他 | 否 | - |
 | `teamtomo-basemodel` | 0.5.2 | 其他 | 否 | - |
 | `teareduce` | 0.7.9 | 其他 | 否 | - |
+| `tears-cli` | 0.4.0 | 其他 | 否 | - |
 | `teasel` | 0.1.1 | 其他 | 否 | - |
 | `techlens-pygments-tsx` | 0.5.0 | 其他 | 否 | - |
 | `technical` | 1.7.0 | 其他 | 否 | - |
@@ -255,6 +262,7 @@
 | `tefasfon` | 1.1.0 | 其他 | 否 | - |
 | `teklia-worker-configuration` | 0.2.4 | 其他 | 否 | - |
 | `teklia-yolo` | 0.2.9 | 其他 | 否 | - |
+| `tektii` | 1.9.1 | 其他 | 否 | - |
 | `telebirr` | 0.2.1 | 其他 | 否 | - |
 | `Telecrypto` | 1.2.6 | 其他 | 是 | 2026-08-16 |
 | `teledetection` | 1.12.4 | 其他 | 否 | - |
@@ -265,6 +273,7 @@
 | `telegram-opencode-bridge-bot` | 0.1.16 | 其他 | 否 | - |
 | `telegram-slskd-local-bot` | 0.12.0 | 其他 | 否 | - |
 | `telegram-webapp-auth` | 3.2.1 | 其他 | 否 | - |
+| `telegram_menu` | 3.0.0 | 其他 | 否 | - |
 | `TelegramGifts` | 1.0.5 | 其他 | 否 | - |
 | `telegramify-markdown` | 1.2.0 | 其他 | 否 | 2026-07-17 |
 | `TeleGramSight` | 0.6.0 | 其他 | 否 | - |
@@ -310,6 +319,7 @@
 | `temporalio` | 1.30.0 | 其他 | 否 | 2026-07-22 |
 | `temporalio` | 1.31.0 | 其他 | 是 | - |
 | `tempren` | 1.4.0 | 其他 | 否 | - |
+| `tempyenv` | 1.0.8 | 其他 | 否 | - |
 | `tenacity` | 9.1.4 | 其他 | 否 | 2026-07-10 |
 | `tenant-schemas-celery` | 5.0.0 | 基础设施与云服务 | 否 | 2026-08-08 |
 | `tencentcloud-sdk-python` | 3.1.126 | 基础设施与云服务 | 否 | 2026-07-05 |
@@ -328,6 +338,7 @@
 | `tenhou-wall-reproducer` | 1.2.0 | 其他 | 是 | 2026-08-02 |
 | `tenneteu-py` | 0.2.0 | 其他 | 否 | - |
 | `tenseal` | 0.3.17 | 其他 | 是 | 2026-08-20 |
+| `tensnap` | 0.3.0 | 其他 | 否 | - |
 | `tensogram` | 0.24.0 | 其他 | 是 | - |
 | `tensor-grep` | 1.113.0 | 其他 | 是 | 2026-09-09 |
 | `tensor-theorem-prover` | 0.14.0 | 其他 | 是 | 2026-08-27 |
@@ -369,6 +380,7 @@
 | `termux-language-server` | 0.1.9 | 其他 | 否 | 2026-09-09 |
 | `termux-pip` | 0.1b16 | 其他 | 否 | - |
 | `terndata.ecoplots` | 1.1.2.dev12 | 其他 | 否 | - |
+| `terok-shield` | 0.7.2 | 其他 | 否 | - |
 | `terra-scientific-pipelines-service-api-client` | 7.0.22 | 数据科学与计算 | 否 | - |
 | `terradev-cli` | 6.0.11 | 其他 | 否 | - |
 | `terraform-compliance` | 1.15.1 | 基础设施与云服务 | 否 | 2026-08-10~08-11 |
@@ -402,6 +414,7 @@
 | `testgres` | 1.15.2 | 其他 | 否 | - |
 | `testgres.postgres_configuration` | 0.4.0 | 数据库与存储 | 否 | - |
 | `testgres_pg_probackup2` | 0.9.1 | 其他 | 否 | - |
+| `testhide-pytest-plugin` | 0.3.7 | 开发工具与测试 | 否 | - |
 | `testinfra-bdd` | 3.1.3 | 其他 | 否 | - |
 | `testing.postgresql` | 1.3.0 | 开发工具与测试 | 否 | 2026-08-29 |
 | `testingbotclient` | 0.2.0 | 其他 | 否 | - |
@@ -459,6 +472,7 @@
 | `textalloc` | 1.2.4 | 其他 | 否 | 2026-08-28 |
 | `TextArena` | 0.7.4 | 其他 | 是 | - |
 | `textblob` | 0.20.1 | 其他 | 否 | - |
+| `textdirectory` | 0.4.1 | 其他 | 否 | - |
 | `textdistance` | 4.6.3 | 其他 | 否 | 2026-07-03 |
 | `textdraw` | 0.2.2 | 其他 | 是 | 2026-08-02 |
 | `texterrors` | 1.1.8 | 其他 | 是 | 2026-07-29 |
@@ -543,6 +557,7 @@
 | `tgscheduler` | 1.7.0 | 基础设施与云服务 | 否 | 2026-07-13 |
 | `tgtg` | 0.19.0 | 其他 | 否 | 2026-08-30 |
 | `TGTG-CLI` | 0.1.4 | 其他 | 否 | - |
+| `tgup` | 0.2.4 | 其他 | 否 | - |
 | `tgwrap` | 1.0.9 | 其他 | 否 | - |
 | `th-helpers` | 0.1.22 | 其他 | 否 | - |
 | `thapbi_pict` | 1.0.24 | 其他 | 否 | - |
@@ -601,6 +616,7 @@
 | `thonny` | 5.0.0 | 其他 | 否 | 2026-09-15 |
 | `thorlabs_xa` | 1.3.0.27658 | 其他 | 是 | - |
 | `thormotion` | 0.4.2 | 其他 | 是 | 2026-08-01 |
+| `thorpy` | 2.1.15 | 其他 | 否 | - |
 | `thothctl` | 0.27.13 | 其他 | 否 | 2026-09-15 |
 | `thothlibrary` | 1.2.0 | 其他 | 否 | 2026-08-27 |
 | `thoughtflow` | 0.2.5 | 其他 | 否 | - |
@@ -608,6 +624,7 @@
 | `thousandeyes-sdk-agents` | 4.3.0 | AI 与机器学习 | 否 | - |
 | `thousandeyes-sdk-alerts` | 4.3.0 | 其他 | 否 | - |
 | `thousandeyes-sdk-bgp-monitors` | 4.3.0 | 其他 | 否 | - |
+| `thousandeyes-sdk-connectors` | 4.3.0 | 其他 | 否 | - |
 | `thousandeyes-sdk-core` | 4.3.0 | 其他 | 否 | - |
 | `thousandeyes-sdk-credentials` | 4.3.0 | 其他 | 否 | - |
 | `thousandeyes-sdk-dashboards` | 4.3.0 | 其他 | 否 | - |
@@ -644,6 +661,7 @@
 | `thrift_connector` | 0.24 | 其他 | 否 | 2026-08-20 |
 | `thriftpy2` | 0.6.0 | Web 与网络 | 是 | 2026-08-02 |
 | `thriftpy2` | 0.7.0 | Web 与网络 | 是 | - |
+| `thriftynet` | 1.0.12 | 其他 | 否 | - |
 | `thrixel-mcp` | 1.2.1 | AI 与机器学习 | 否 | - |
 | `throttlebuster` | 0.1.13 | 其他 | 否 | - |
 | `throttled-py` | 3.5.0 | 其他 | 否 | 2026-09-10 |
@@ -657,6 +675,7 @@
 | `thumbor` | 7.8.0 | 其他 | 是 | - |
 | `thunor` | 1.0.2 | 其他 | 否 | - |
 | `thuongcli` | 1.1.4 | 其他 | 否 | - |
+| `thuonglib` | 1.0.8 | 其他 | 否 | - |
 | `thztools` | 0.6.1 | 其他 | 否 | - |
 | `ti-project-assistant` | 1.0.4 | 其他 | 否 | - |
 | `tibanna` | 6.1.0 | 其他 | 否 | 2026-08-28 |
@@ -784,6 +803,7 @@
 | `tilt-mcp` | 0.1.3 | AI 与机器学习 | 否 | 2026-07-24 |
 | `tilt-sectioner` | 0.1.2 | 其他 | 是 | 2026-08-02 |
 | `timbal` | 2.6.1 | 其他 | 否 | - |
+| `timber_design` | 0.3.1 | 其他 | 否 | - |
 | `time-machine` | 2.19.0 | 其他 | 是 | 2026-08-18 |
 | `time-machine` | 3.2.0 | 其他 | 是 | 2026-07-22 |
 | `time-machine` | 3.4.0 | 其他 | 是 | - |
@@ -823,6 +843,7 @@
 | `timescaledb` | 0.2.1 | 其他 | 否 | - |
 | `timescope` | 0.1.1 | 其他 | 是 | 2026-08-02 |
 | `timesfm` | 2.0.2 | 其他 | 否 | 2026-09-13 |
+| `timeteller` | 1.0.0 | 其他 | 否 | - |
 | `timetree-exporter` | 0.8.0 | 其他 | 否 | 2026-08-25 |
 | `timevec` | 0.3.2 | 其他 | 否 | - |
 | `timezone-converter` | 0.16.1 | 其他 | 否 | - |
@@ -853,6 +874,7 @@
 | `tinydiffeq` | 2.6.1 | 其他 | 否 | - |
 | `tinydng` | 0.1.0 | 其他 | 是 | 2026-08-19 |
 | `TinyExp` | 0.1.2 | 其他 | 否 | - |
+| `tinyfan` | 0.4.0 | 其他 | 否 | - |
 | `tinyhtml5` | 2.1.0 | 其他 | 否 | 2026-07-12 |
 | `tinyleaf` | 0.5.1 | 其他 | 否 | - |
 | `tinymentor-model-part1` | 0.2.0 | 其他 | 否 | - |
@@ -866,6 +888,7 @@
 | `tinymentor-model-part3` | 0.2.0 | 其他 | 否 | - |
 | `tinymentor-model-part4` | 0.2.0 | 其他 | 否 | - |
 | `tinymentor-model-part6` | 0.2.0 | 其他 | 否 | - |
+| `tinymentor-model-part9` | 0.2.0 | 其他 | 否 | - |
 | `tinymetabobjloader` | 0.1.1 | 其他 | 是 | 2026-08-02 |
 | `tinymongo` | 1.3.0 | 其他 | 否 | - |
 | `tinymoon` | 0.11.0 | 其他 | 否 | - |
@@ -962,10 +985,12 @@
 | `todotree` | 4.5.0 | 其他 | 否 | - |
 | `tofunc` | 1.1.3 | 其他 | 否 | - |
 | `tofusoup` | 0.5.0 | 其他 | 否 | - |
+| `toga` | 0.5.7 | 其他 | 是 | - |
 | `toga-android` | 0.5.6 | 其他 | 否 | 2026-09-17 |
 | `toga-cocoa` | 0.5.6 | 其他 | 否 | - |
 | `toga-core` | 0.5.6 | 其他 | 否 | 2026-09-15 |
 | `toga-dummy` | 0.5.6 | 其他 | 否 | 2026-08-31 |
+| `toga-ohos` | 0.5.7 | 其他 | 是 | - |
 | `toga-textual` | 0.5.6 | 其他 | 否 | - |
 | `togetherai-haystack` | 3.1.0 | 其他 | 否 | - |
 | `togo` | 0.7.2 | 其他 | 是 | 2026-08-02 |
@@ -995,6 +1020,7 @@
 | `tokenmoulds` | 3.9.1 | 其他 | 否 | - |
 | `tokenspeed-smg-grpc-proto` | 0.4.14.post20260820 | Web 与网络 | 否 | 2026-09-15 |
 | `tokenspeed-smg-grpc-servicer` | 0.8.0.post20260820 | Web 与网络 | 否 | 2026-08-26 |
+| `tokentally` | 0.4.0 | 其他 | 否 | - |
 | `tokentoll` | 0.8.3 | 其他 | 否 | - |
 | `tokenview` | 0.1.6 | 其他 | 否 | - |
 | `tokie` | 0.1.4 | 其他 | 是 | - |
@@ -1004,6 +1030,7 @@
 | `toktkn` | 0.1.2 | 其他 | 是 | 2026-08-01 |
 | `tol-sdk` | 2.3.7 | 其他 | 否 | 2026-08-30 |
 | `tolerant-isinstance` | 0.10 | 其他 | 否 | 2026-08-25 |
+| `tolov` | 2.2.0 | 其他 | 否 | - |
 | `toluene` | 0.0.0.20231126 | 其他 | 是 | 2026-09-09 |
 | `tom-alertstreams` | 1.3.0 | 其他 | 否 | - |
 | `tom-antares` | 3.0.1 | 其他 | 否 | - |
@@ -1059,6 +1086,7 @@
 | `toolkitbio` | 1.0.9 | 其他 | 否 | - |
 | `toolkits` | 0.2.13 | 其他 | 否 | - |
 | `toollib` | 2.2.6 | 其他 | 否 | - |
+| `toolnexus` | 0.16.0 | 其他 | 否 | - |
 | `toolr` | 0.31.0 | 其他 | 是 | - |
 | `toolregistry` | 0.15.0 | 其他 | 否 | 2026-09-16 |
 | `toolregistry-hub` | 0.9.3 | 其他 | 否 | - |
@@ -1068,6 +1096,7 @@
 | `tools21cm` | 2.4.3 | 其他 | 是 | - |
 | `tools2fast-fastapi` | 0.3.11 | Web 与网络 | 否 | - |
 | `tools_oc` | 1.2.9 | 其他 | 否 | - |
+| `toolsaf` | 0.8.0 | 其他 | 否 | - |
 | `toolsan` | 1.1.0 | 其他 | 否 | - |
 | `toolsandogh` | 0.5.4 | 其他 | 否 | - |
 | `toolsconnector` | 0.3.25 | 其他 | 否 | - |
@@ -1090,6 +1119,7 @@
 | `topmark` | 1.0.1 | 其他 | 否 | - |
 | `topojson` | 2.1 | 其他 | 否 | - |
 | `topojson_rs` | 0.2 | 其他 | 是 | 2026-08-16 |
+| `topolift-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
 | `toposort` | 1.1 | 其他 | 否 | - |
 | `toposort` | 1.10 | 其他 | 否 | 2026-07-02 |
 | `topovec` | 0.1.17 | 其他 | 否 | - |
@@ -1103,6 +1133,7 @@
 | `torch-affine-utils` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-audiomentations` | 0.12.0 | AI 与机器学习 | 否 | - |
 | `torch-complex` | 0.4.4 | AI 与机器学习 | 否 | - |
+| `torch-cryoeraser` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-ctf` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-cubic-spline-grids` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-dct` | 0.1.6 | AI 与机器学习 | 否 | 2026-08-25 |
@@ -1130,6 +1161,7 @@
 | `torch-projectors` | 0.13.0 | AI 与机器学习 | 是 | - |
 | `torch-rechub` | 0.8.0 | AI 与机器学习 | 否 | - |
 | `torch-sla` | 0.3.2 | AI 与机器学习 | 否 | - |
+| `torch-so3` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-stoi` | 0.2.3 | AI 与机器学习 | 否 | - |
 | `torch-subpixel-crop` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `torch-tiltxcorr` | 0.5.2 | AI 与机器学习 | 否 | - |
@@ -1157,6 +1189,7 @@
 | `torchrecurrent` | 0.2.3 | AI 与机器学习 | 否 | - |
 | `torchrtm` | 1.5.8 | AI 与机器学习 | 否 | - |
 | `torchruntime` | 2.17.0 | AI 与机器学习 | 否 | 2026-09-13 |
+| `torchskradon` | 0.1.4 | AI 与机器学习 | 否 | - |
 | `torchsurv` | 0.2.0 | AI 与机器学习 | 否 | - |
 | `torchsystem` | 1.4.9 | AI 与机器学习 | 否 | - |
 | `torchtitan` | 0.3.0 | AI 与机器学习 | 否 | - |
@@ -1191,6 +1224,7 @@
 | `total_connect_client` | 2026.7 | 其他 | 否 | 2026-08-25 |
 | `totalrecallagent` | 0.6.0 | 其他 | 否 | - |
 | `totolo` | 2.3.0 | 其他 | 否 | - |
+| `totp-clip` | 0.10.3 | 其他 | 否 | - |
 | `totp-rs` | 1.0.0 | 其他 | 是 | 2026-08-04 |
 | `totvs-dta-utils` | 1.6.2 | 其他 | 是 | - |
 | `touchstone-mcp` | 0.1.11 | AI 与机器学习 | 否 | - |
@@ -1230,6 +1264,7 @@
 | `tqecd` | 0.2.1 | 其他 | 否 | 2026-08-28 |
 | `tqsdk` | 3.10.2 | 其他 | 否 | 2026-09-13 |
 | `tqsdk-ctpse` | 1.1.0 | 其他 | 是 | 2026-09-13 |
+| `tqsdk-zq-server` | 1.1.0 | 其他 | 否 | - |
 | `tqsdk_zq_otg` | 3.10.1 | 其他 | 是 | - |
 | `traceable-agent` | 2.0.1 | AI 与机器学习 | 否 | 2026-08-02 |
 | `traceAI-langchain` | 0.2.0 | AI 与机器学习 | 否 | - |
@@ -1251,11 +1286,13 @@
 | `traci` | 1.27.1 | 其他 | 否 | 2026-09-17 |
 | `tracing-py` | 0.1.0 | 其他 | 是 | 2026-09-15 |
 | `tracium` | 1.5.10 | 其他 | 否 | - |
+| `trackbear-api` | 0.0.13 | Web 与网络 | 否 | - |
 | `trackc` | 0.0.28 | 其他 | 否 | - |
 | `trackers` | 2.6.0 | 其他 | 否 | 2026-09-09 |
 | `trackplot` | 0.6.6 | 其他 | 否 | - |
 | `trackremux` | 0.13.1 | 其他 | 否 | - |
 | `trade_database_manager` | 0.2.3 | 数据库与存储 | 否 | - |
+| `tradeapi` | 0.1.20 | 其他 | 否 | - |
 | `TradeChart` | 2.4.0 | 其他 | 否 | - |
 | `tradedangerous` | 13.1.0 | 其他 | 否 | 2026-08-28 |
 | `tradedesk` | 1.6.3 | 其他 | 否 | - |
@@ -1274,6 +1311,7 @@
 | `tradingview-ta` | 3.3.0 | 其他 | 否 | 2026-07-08 |
 | `traefik-bin` | 3.7.13 | 其他 | 是 | - |
 | `trafaret` | 2.1.1 | 其他 | 否 | 2026-07-04 |
+| `traffic-congestion-pipeline` | 0.5.0 | 其他 | 否 | - |
 | `traffic-thrust` | 0.2.2 | 其他 | 是 | 2026-08-31 |
 | `traffic_anomaly` | 2.5.4 | 其他 | 否 | - |
 | `traffik` | 1.2.2 | 其他 | 是 | - |
@@ -1281,6 +1319,7 @@
 | `trail-lang` | 0.18.0 | 其他 | 否 | - |
 | `trailblazer` | 21.12.1 | 其他 | 否 | 2026-08-29 |
 | `trailrunner` | 1.4.0 | 其他 | 否 | 2026-07-03 |
+| `trainedml` | 0.3.0 | 其他 | 否 | - |
 | `trainer-tools` | 0.5.0 | 其他 | 否 | - |
 | `trainml` | 1.1.0 | 其他 | 否 | - |
 | `trainproof` | 0.18.0 | 其他 | 否 | - |
@@ -1305,6 +1344,7 @@
 | `trame-vuetify` | 3.2.5 | 其他 | 否 | 2026-08-05 |
 | `trampoline` | 0.1.2 | 其他 | 否 | 2026-07-03 |
 | `trano` | 0.30.0 | 其他 | 否 | - |
+| `tranq` | 0.3.0 | 其他 | 否 | - |
 | `trans` | 2.1.0 | 其他 | 否 | 2026-08-20 |
 | `transaction` | 5.1 | 其他 | 否 | 2026-07-04 |
 | `Transcrypt` | 3.9.5 | 其他 | 是 | - |
@@ -1361,9 +1401,11 @@
 | `trdr` | 0.0.9 | 其他 | 否 | - |
 | `treat2p` | 0.1.12 | 其他 | 否 | - |
 | `trebek` | 1.1.8 | 其他 | 否 | 2026-09-09 |
+| `treble_tsdk` | 0.0.1 | 其他 | 否 | - |
 | `trec-car-tools` | 2.6 | 其他 | 否 | 2026-07-04 |
 | `tree` | - | 其他 | 否 | 2026-06-30 |
 | `tree-clipper` | 0.1.11 | 其他 | 否 | - |
+| `tree-sitter` | 0.20.2 | 开发工具与测试 | 是 | - |
 | `tree-sitter` | 0.21.3 | 开发工具与测试 | 是 | 2026-08-02 |
 | `tree-sitter` | 0.23.1 | 开发工具与测试 | 是 | - |
 | `tree-sitter` | 0.23.2 | 开发工具与测试 | 是 | 2026-08-06 |
@@ -1558,6 +1600,7 @@
 | `tree-sitter-wikitext` | 0.1.3 | 开发工具与测试 | 是 | 2026-08-02 |
 | `tree-sitter-xfst` | 1.0.0 | 开发工具与测试 | 是 | 2026-08-16 |
 | `tree-sitter-xml` | 0.7.0 | 开发工具与测试 | 是 | 2026-07-09 |
+| `tree-sitter-xonsh` | 0.2.3 | 开发工具与测试 | 是 | - |
 | `tree-sitter-yaml` | 0.7.0 | 开发工具与测试 | 是 | 2026-09-10 |
 | `tree-sitter-yaml` | 0.7.1 | 开发工具与测试 | 是 | 2026-08-19 |
 | `tree-sitter-yaml` | 0.7.2 | 开发工具与测试 | 是 | 2026-07-09 |
@@ -1573,6 +1616,7 @@
 | `tree_sitter_languages` | 1.10.2 | 开发工具与测试 | 是 | 2026-08-18 |
 | `tree_sitter_languages_arm64` | 1.6.0 | 开发工具与测试 | 是 | 2026-08-25 |
 | `treefmt` | 2.3.1 | 其他 | 是 | - |
+| `treehfd` | 1.4.1 | 其他 | 否 | - |
 | `treelang` | 1.3.0 | 其他 | 否 | - |
 | `treelib` | 1.8.0 | 其他 | 否 | 2026-07-03 |
 | `treelite` | 4.7.0 | 其他 | 是 | - |
@@ -1596,7 +1640,9 @@
 | `triangle` | 20250106 | 其他 | 是 | 2026-07-29 |
 | `trianglengin` | 2.0.7 | 其他 | 是 | 2026-08-02 |
 | `trianglesolver` | 1.2 | 其他 | 否 | 2026-07-08 |
+| `triangular` | 0.3.0 | 其他 | 是 | - |
 | `triangulumancer` | 0.3.0 | 其他 | 是 | 2026-08-31 |
+| `tribulnation-bit2me` | 0.4.0 | 其他 | 否 | - |
 | `tribulnation-catalogue` | 0.1.25 | 其他 | 否 | - |
 | `tribulnation-engine` | 0.1.18 | 其他 | 否 | - |
 | `tribulnation-ethereum` | 0.5.1 | 其他 | 否 | - |
@@ -1625,6 +1671,7 @@
 | `tritonclient` | 2.70.0 | 其他 | 否 | 2026-07-25 |
 | `tritonparse` | 0.5.2.dev20260820072509 | 其他 | 否 | 2026-09-15 |
 | `trivialai` | 0.7.11 | 其他 | 否 | - |
+| `trivialmessage` | 0.0.10 | 其他 | 否 | - |
 | `triz-ai` | 0.20.1 | AI 与机器学习 | 否 | - |
 | `trnblas` | 0.5.2 | 其他 | 否 | - |
 | `tro-utils` | 0.4.6 | 其他 | 否 | - |
@@ -1645,12 +1692,14 @@
 | `trove-sdk` | 0.10.0 | 其他 | 否 | - |
 | `trspecfit` | 0.13.0 | 其他 | 否 | - |
 | `trtcheck` | 1.1.0 | 其他 | 否 | - |
+| `tru8-mcp` | 1.0.5 | AI 与机器学习 | 否 | - |
 | `true_or_false` | 0.3.0 | 其他 | 否 | - |
 | `truefoundry` | 0.17.2 | 其他 | 否 | 2026-09-13 |
 | `truefoundry-sdk` | 0.4.0 | 其他 | 否 | 2026-07-05 |
 | `truelayer-signing` | 0.4.0 | 其他 | 否 | 2026-07-21 |
 | `truemarkets` | 0.3.0 | 其他 | 否 | - |
 | `truenas-aiops` | 0.10.0 | 其他 | 否 | - |
+| `truescore` | 0.7.4 | 其他 | 否 | - |
 | `truesight-sdk` | 0.3.0 | 其他 | 否 | - |
 | `trueskill` | 0.4.5 | 其他 | 否 | 2026-07-16 |
 | `trufflehog3` | 3.0.10 | 开发工具与测试 | 否 | - |
@@ -1674,6 +1723,7 @@
 | `trust-chain-mcp` | 1.0.11 | AI 与机器学习 | 是 | - |
 | `trustfall` | 0.3.2 | 其他 | 是 | 2026-08-02 |
 | `trustifi` | 38 | 其他 | 否 | - |
+| `trustlens` | 0.5.0 | 其他 | 否 | - |
 | `trustlint` | 2.0.6 | 其他 | 否 | - |
 | `trustme` | 1.2.1 | 其他 | 否 | - |
 | `trustmodel` | 3.5.0 | 其他 | 否 | - |
@@ -1688,8 +1738,10 @@
 | `trx-python` | 0.5.0 | 其他 | 否 | 2026-09-10 |
 | `trycourier` | 7.19.2 | 其他 | 否 | 2026-08-28 |
 | `trytoncommunity_account_es_facturae` | 7.0.2 | 其他 | 否 | - |
+| `trytoncommunity_account_es_sii` | 8.0.2 | 其他 | 否 | - |
 | `trytoncommunity_account_es_verifactu` | 8.0.0 | 其他 | 否 | - |
 | `trytoncommunity_edocument_es_facturae` | 7.0.12 | 其他 | 否 | - |
+| `trytoncommunity_web_shop_woocommerce` | 7.0.6 | Web 与网络 | 否 | - |
 | `trytond-account-invoice-correction` | 8.0.0 | 其他 | 否 | - |
 | `trytond-currency-ro` | 7.0.2 | 其他 | 否 | - |
 | `trytond-edocument-ubl` | 7.8.9 | 其他 | 否 | - |
@@ -1722,6 +1774,7 @@
 | `trytond_account_invoice_line_standalone` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_invoice_secondary_unit` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_invoice_stock` | 8.0.0 | 其他 | 否 | 2026-08-29 |
+| `trytond_account_invoice_watermark` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_move_line_grouping` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_payment_braintree` | 7.0.1 | 其他 | 否 | - |
 | `trytond_account_payment_clearing` | 8.0.0 | 其他 | 否 | - |
@@ -1736,12 +1789,14 @@
 | `trytond_account_stock_anglo_saxon` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_stock_continental` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_stock_eu` | 7.0.7 | 其他 | 否 | - |
+| `trytond_account_stock_landed_cost` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_stock_landed_cost_weight` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_stock_shipment_cost` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_stock_shipment_cost_weight` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_tax_cash` | 8.0.0 | 其他 | 否 | - |
 | `trytond_account_tax_rule_country` | 8.0.0 | 其他 | 否 | - |
 | `trytond_analytic_account` | 7.8.1 | 其他 | 否 | - |
+| `trytond_analytic_budget` | 8.0.0 | 其他 | 否 | - |
 | `trytond_analytic_invoice` | 8.0.0 | 其他 | 否 | - |
 | `trytond_analytic_purchase` | 8.0.0 | 其他 | 否 | - |
 | `trytond_analytic_sale` | 8.0.0 | 其他 | 否 | - |
@@ -1763,6 +1818,8 @@
 | `trytond_dashboard` | 8.0.0 | 其他 | 否 | - |
 | `trytond_document_incoming` | 8.0.0 | 其他 | 否 | - |
 | `trytond_document_incoming_invoice` | 8.0.0 | 其他 | 否 | - |
+| `trytond_document_incoming_ocr_typless` | 8.0.0 | 其他 | 否 | - |
+| `trytond_edocument_peppol` | 8.0.1 | 其他 | 否 | - |
 | `trytond_edocument_uncefact` | 7.8.2 | 其他 | 否 | - |
 | `trytond_edocument_unece` | 8.0.0 | 其他 | 否 | - |
 | `trytond_gis` | 8.0.0 | 其他 | 否 | - |
@@ -1849,6 +1906,7 @@
 | `trytond_stock_package_shipping_sendcloud` | 8.0.0 | 其他 | 否 | - |
 | `trytond_stock_package_shipping_ups` | 8.0.1 | 其他 | 否 | - |
 | `trytond_stock_product_location` | 8.0.0 | 其他 | 否 | - |
+| `trytond_stock_product_location_place` | 8.0.0 | 其他 | 否 | - |
 | `trytond_stock_quantity_early_planning` | 8.0.0 | 其他 | 否 | - |
 | `trytond_stock_quantity_issue` | 8.0.0 | 其他 | 否 | - |
 | `trytond_stock_secondary_unit` | 8.0.0 | 其他 | 否 | - |
@@ -1892,6 +1950,7 @@
 | `tskit` | 1.0.3 | 其他 | 否 | 2026-07-10 |
 | `tsmoothie` | 1.0.5 | 其他 | 否 | 2026-07-21 |
 | `TSN_Abstracter` | 6.1.4 | 其他 | 否 | - |
+| `tsndep` | 1.0.5 | 其他 | 否 | - |
 | `tsp-spanning` | 0.2 | 其他 | 是 | 2026-08-01 |
 | `tsrkit-asm` | 0.1.0 | 其他 | 是 | 2026-09-10 |
 | `tsrkit-pvm` | 0.2.1 | 其他 | 是 | - |
@@ -1908,6 +1967,7 @@
 | `tt-topology` | 1.2.20 | 其他 | 否 | - |
 | `tt3de` | 1.0.0 | 其他 | 是 | 2026-08-31 |
 | `ttfautohint-py` | 0.6.1 | 其他 | 是 | - |
+| `tth-api-client` | 1.5.2 | Web 与网络 | 否 | - |
 | `ttkbootstrap-icons` | 5.0.0 | 其他 | 否 | - |
 | `ttkDesigner` | 0.48.3a0 | 其他 | 否 | - |
 | `ttl-barcoder` | 0.5.0 | 其他 | 否 | - |
@@ -1921,6 +1981,7 @@
 | `ttsfm` | 3.5.0 | 其他 | 否 | - |
 | `ttsforge` | 0.3.7 | 其他 | 否 | - |
 | `ttutils` | 0.11rc6 | 其他 | 否 | - |
+| `tubecensus` | 1.0.2 | 其他 | 否 | - |
 | `tuberd` | 0.18.5 | 其他 | 是 | 2026-08-29 |
 | `tuca` | 0.8.0 | 其他 | 否 | - |
 | `tucana` | 0.0.82 | 其他 | 否 | - |
@@ -1933,6 +1994,7 @@
 | `tuiwright` | 0.2.1 | 其他 | 否 | - |
 | `tulflow` | 1.2.4 | 其他 | 否 | - |
 | `tulit` | 0.5.0 | 其他 | 否 | - |
+| `tulving` | 0.2.1 | 其他 | 否 | - |
 | `tumeryk_guardrails` | 0.3.2 | 其他 | 否 | - |
 | `tuna` | 0.5.15 | 其他 | 否 | 2026-08-06 |
 | `tunas` | 0.6.1 | 其他 | 否 | - |
@@ -1984,6 +2046,7 @@
 | `twaddle` | 1.10.0 | 其他 | 否 | - |
 | `twat` | 2.7.18 | 其他 | 否 | - |
 | `twat-fs` | 2.7.17 | 其他 | 否 | - |
+| `twat-genai` | 2.7.8 | 其他 | 否 | - |
 | `twat-labs` | 2.7.9 | 其他 | 否 | - |
 | `twat-search` | 2.7.14 | 其他 | 否 | - |
 | `twat-speech` | 2.7.9 | 其他 | 否 | - |
@@ -2014,8 +2077,10 @@
 | `twitter_openapi_python` | 0.0.44 | 其他 | 否 | - |
 | `twitter_openapi_python_generated` | 0.0.34 | 其他 | 否 | - |
 | `twmap` | 0.6.6 | 其他 | 是 | 2026-08-02 |
+| `twmops` | 0.1.2 | 其他 | 否 | - |
 | `twobitreader` | 4.0.2 | 其他 | 否 | 2026-08-30 |
 | `twofish` | 0.3.0 | 其他 | 是 | 2026-07-23 |
+| `tws-drex-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
 | `twscrape` | 0.20.1 | 其他 | 否 | 2026-09-10 |
 | `twsrt` | 1.1.0 | 其他 | 否 | - |
 | `twstock` | 1.5.1 | 其他 | 否 | 2026-09-15 |
@@ -2036,6 +2101,7 @@
 | `ty` | 0.0.85 | 其他 | 是 | - |
 | `ty-types` | 0.0.49 | 开发工具与测试 | 是 | 2026-08-01 |
 | `tyba-client` | 0.5.8 | 其他 | 否 | 2026-08-25 |
+| `tycho.nexus` | 0.0.16 | 其他 | 否 | - |
 | `tyko` | 0.1.50 | 其他 | 否 | - |
 | `tyme4py` | 1.5.0 | 其他 | 否 | - |
 | `typani` | 0.0.4 | 其他 | 否 | - |
@@ -3104,6 +3170,7 @@
 | `typing-extensions` | 4.16.0 | 其他 | 否 | 2026-07-14 |
 | `typing-inspect` | 0.9.0 | 其他 | 否 | 2026-07-10 |
 | `typing-inspection` | 0.4.2 | 其他 | 否 | 2026-07-07 |
+| `typing-utilities` | 0.1.2 | 其他 | 否 | - |
 | `typing-utils` | 0.1.0 | 其他 | 否 | 2026-07-04 |
 | `typing-validation` | 1.2.12 | 其他 | 否 | 2026-07-08 |
 | `typing_extensions` | 4.15.0 | 其他 | 否 | 2026-08-19 |

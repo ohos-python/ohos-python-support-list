@@ -1,4 +1,4 @@
-# C 开头的 Python 包（2,864 个）
+# C 开头的 Python 包（2,957 个）
 
 > [返回项目首页](../README.md)
 
@@ -69,6 +69,7 @@
 | `cadquery` | 2.8.0 | 其他 | 否 | - |
 | `cadquery-ocp` | 7.9.3.1.1 | 其他 | 是 | 2026-09-07 |
 | `cadquery-ocp-proxy` | 8.0.1.0.0 | 其他 | 否 | - |
+| `cadquery-simpleviewer` | 0.4.0 | 其他 | 否 | - |
 | `cadscorelt` | 0.9.159 | 其他 | 是 | 2026-07-25 |
 | `cadurso` | 1.0.1 | 其他 | 否 | 2026-08-28 |
 | `cadwyn` | 7.2.0 | 其他 | 否 | 2026-09-09 |
@@ -90,6 +91,7 @@
 | `calcfi-mcp` | 0.1.6 | AI 与机器学习 | 否 | - |
 | `calcipy` | 6.1.0rc0 | 其他 | 否 | - |
 | `calcos` | 3.6.2 | 其他 | 是 | 2026-08-16 |
+| `calcprop` | 0.1.4 | 其他 | 否 | - |
 | `calcprop-qbank` | 0.3.2 | 其他 | 否 | - |
 | `calculus-cpp` | 0.4.0 | 其他 | 是 | 2026-07-25 |
 | `calcure` | 3.3 | 其他 | 否 | - |
@@ -158,6 +160,7 @@
 | `canada-aida-ai-mcp` | 1.0.15 | AI 与机器学习 | 否 | - |
 | `canary-framework` | 0.9.2 | 其他 | 否 | - |
 | `canarytools` | 1.2.3 | 其他 | 否 | - |
+| `cancli` | 1.4.1 | 其他 | 否 | - |
 | `candidate-local` | 0.0.20b29 | 其他 | 否 | - |
 | `candy-bar` | 2.0.3 | 其他 | 是 | 2026-07-25 |
 | `candycrunch` | 0.6.3 | 其他 | 否 | - |
@@ -183,6 +186,7 @@
 | `cantok` | 0.0.43 | 其他 | 否 | 2026-08-29 |
 | `cantools` | 43.0.2 | 其他 | 否 | 2026-09-09 |
 | `canvas-mcp` | 1.10.0 | AI 与机器学习 | 否 | - |
+| `canvas-sync-py` | 0.5.0 | 其他 | 否 | - |
 | `canvasapi` | 3.6.0 | 其他 | 否 | 2026-07-08 |
 | `canvaslms` | 6.2 | 其他 | 否 | 2026-08-30 |
 | `canviz` | 0.3.1 | 其他 | 是 | - |
@@ -196,6 +200,7 @@
 | `CAPE-parsers` | 0.1.68 | 其他 | 否 | 2026-08-26 |
 | `capella-console-client` | 0.19.3 | 其他 | 否 | 2026-09-09 |
 | `capellambse` | 0.8.1 | 其他 | 是 | 2026-08-15 |
+| `capepy` | 3.0.0 | 其他 | 否 | - |
 | `capiscio` | 2.7.0 | 其他 | 否 | - |
 | `capiti` | 0.1.2 | 其他 | 否 | - |
 | `caplena` | 3.0.0 | 其他 | 否 | - |
@@ -236,8 +241,10 @@
 | `care-membrane-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
 | `career_emulator_bdci26` | 1.0.0 | 其他 | 否 | - |
 | `carefree-pyo3` | 0.2.2 | 其他 | 是 | 2026-07-29 |
+| `careful` | 0.5.0 | 其他 | 否 | - |
 | `carestack` | 0.1.22.19 | 其他 | 否 | - |
 | `cargo-ament-build` | 0.1.11 | 开发工具与测试 | 是 | 2026-07-29 |
+| `carica_dynamodb_tools` | 1.9 | 数据库与存储 | 否 | - |
 | `carl-studio` | 0.20.1 | 其他 | 否 | - |
 | `carlosferreyra` | 1.2.15 | 其他 | 否 | - |
 | `carm` | 0.1.20260819 | 其他 | 否 | - |
@@ -288,6 +295,7 @@
 | `cassis-cli` | 1.5.1 | 其他 | 否 | - |
 | `cassyy` | 1.0.1 | 其他 | 否 | - |
 | `cast-bootstrap5` | 0.0.77 | 其他 | 否 | - |
+| `cast-by-matt` | 0.2.1 | 其他 | 否 | - |
 | `cast-vue` | 0.0.28 | 其他 | 否 | - |
 | `caste` | 0.1.9 | 其他 | 是 | 2026-08-20 |
 | `castep-linter` | 0.8.0 | 其他 | 否 | - |
@@ -296,6 +304,7 @@
 | `castletool` | 0.4.0 | 其他 | 否 | - |
 | `castmail2list` | 0.10.2 | 其他 | 否 | - |
 | `castor-extractor` | 0.26.91 | 其他 | 否 | 2026-09-15 |
+| `cat-cafe-client` | 0.10.0 | 其他 | 否 | - |
 | `cat-experiments` | 0.0.12 | 其他 | 是 | - |
 | `cat-llm` | 3.4.0 | AI 与机器学习 | 否 | 2026-08-29 |
 | `cat-pol` | 1.4.0 | 其他 | 否 | - |
@@ -320,6 +329,7 @@
 | `category_encoders` | 2.9.0 | 其他 | 否 | 2026-08-29 |
 | `catelier` | 1.0.1 | 其他 | 是 | 2026-07-25 |
 | `catena-scf` | 0.6.0 | 其他 | 否 | - |
+| `cathedral-memory` | 0.4.0 | 其他 | 否 | - |
 | `catholic-mass-readings` | 0.7.4 | 其他 | 否 | - |
 | `catkin-pkg` | 1.1.0 | 其他 | 否 | 2026-07-15 |
 | `catnip-seq` | 0.1.11 | 其他 | 否 | - |
@@ -340,7 +350,9 @@
 | `caul` | 0.10.2 | 其他 | 否 | 2026-09-17 |
 | `causal-gpt-rl` | 0.17.0 | 其他 | 否 | - |
 | `causal-hub` | 0.0.5 | 其他 | 是 | - |
+| `causal_toolkit_qingwei` | 0.1.5 | 其他 | 否 | - |
 | `causalchamber` | 0.2.8 | 其他 | 否 | - |
+| `causalfe` | 0.3.2 | 其他 | 否 | - |
 | `causalif` | 0.1.10 | 其他 | 否 | - |
 | `causalml` | 0.17.0 | 其他 | 是 | - |
 | `CausalPy` | 0.9.0 | 其他 | 否 | 2026-09-15 |
@@ -352,6 +364,7 @@
 | `cavro` | 1.0.0 | 其他 | 是 | 2026-07-25 |
 | `cavsandbox` | 0.11.2 | 其他 | 否 | - |
 | `cawlib` | 0.1.2 | 其他 | 是 | - |
+| `caze-tools` | 0.3.2 | 其他 | 否 | - |
 | `cazuela` | 0.1.0 | 其他 | 否 | - |
 | `cb-events` | 10.0.0 | 其他 | 否 | 2026-08-28 |
 | `cb_bsdl_parser` | 0.12.0 | 其他 | 否 | - |
@@ -362,6 +375,7 @@
 | `cbgen` | 1.0.6 | 其他 | 是 | 2026-09-16 |
 | `cbits` | 0.2.1 | 其他 | 是 | 2026-07-25 |
 | `cbitstruct` | 1.2.0 | 其他 | 否 | 2026-07-08 |
+| `cbl` | 2.1.0 | 其他 | 否 | - |
 | `cbmshell` | 1.18 | 其他 | 否 | - |
 | `cbor` | 1.0.0 | 其他 | 是 | 2026-07-04 |
 | `cbor-diag` | 1.1.5 | 其他 | 是 | 2026-08-18 |
@@ -400,10 +414,12 @@
 | `ccmd` | 2.1.0 | 其他 | 否 | - |
 | `ccml2021` | 0.5.0 | 其他 | 否 | - |
 | `ccnact` | 0.0.9 | 其他 | 否 | - |
+| `ccoe-service-utils` | 2.1.2 | 其他 | 否 | - |
 | `ccp4i2` | 3.1.0a23 | 其他 | 否 | - |
 | `ccpair` | 0.5.1 | 其他 | 否 | - |
 | `ccs-verifier` | 1.1.7 | 其他 | 否 | - |
 | `ccsds-ndm-py` | 0.0.9 | 其他 | 是 | 2026-07-25 |
+| `ccswap` | 0.28.0 | 其他 | 否 | - |
 | `ccupp` | 0.2.4 | 其他 | 否 | - |
 | `ccxt-ir` | 4.14.4 | 其他 | 否 | - |
 | `ccy` | 2.0.0 | 其他 | 否 | 2026-08-06 |
@@ -421,6 +437,7 @@
 | `cdflow-cli` | 3.0.1 | 其他 | 否 | - |
 | `cdhdashboard` | 1.0.5 | 其他 | 是 | - |
 | `cdhist` | 4.7 | 其他 | 是 | - |
+| `cdhit-reader` | 0.5.0 | 其他 | 否 | - |
 | `cdifflib` | 1.2.9 | 其他 | 是 | 2026-09-12 |
 | `cdiscbuilder` | 2.2.0 | 其他 | 否 | - |
 | `cdk-common` | 2.1.69 | 其他 | 是 | - |
@@ -440,6 +457,7 @@
 | `cdx_toolkit` | 0.9.39 | 其他 | 否 | - |
 | `cdxcore` | 0.1.94 | 其他 | 否 | - |
 | `cect` | 0.3.3 | 其他 | 否 | - |
+| `ceda-directory-tree` | 1.3.0 | 其他 | 否 | - |
 | `cedar-policy-mcp-schema-generator` | 0.6.1 | AI 与机器学习 | 是 | - |
 | `cedarpy` | 4.8.7 | 其他 | 是 | 2026-09-09 |
 | `cedbox` | 0.1.11 | 其他 | 否 | - |
@@ -479,6 +497,7 @@
 | `cellworld2` | 0.0.167 | 其他 | 否 | 2026-07-29 |
 | `cellxgene_ontology_guide` | 1.11.1 | 其他 | 否 | - |
 | `celq` | 0.5.0 | 其他 | 是 | 2026-09-09 |
+| `celshast` | 0.0.1 | 其他 | 否 | - |
 | `cem` | 1.1.0 | 其他 | 否 | - |
 | `cen_detect_hor` | 0.0.6 | 其他 | 否 | - |
 | `cenote-core` | 0.6.3 | 其他 | 否 | - |
@@ -495,6 +514,7 @@
 | `centrifuge-python` | 0.6.0 | 其他 | 否 | - |
 | `centurian-sdk` | 0.2.0b1 | 其他 | 否 | - |
 | `ceph-aiops` | 0.10.0 | 其他 | 否 | - |
+| `cept` | 0.4.1 | 其他 | 否 | - |
 | `ceramic_ai` | 2.5.0 | AI 与机器学习 | 否 | - |
 | `cerberus` | 1.3.8 | 其他 | 否 | 2026-07-02 |
 | `cerberus-ai` | 1.5.4 | AI 与机器学习 | 否 | - |
@@ -701,6 +721,7 @@
 | `chatmodeltask` | 0.1.23 | 其他 | 是 | - |
 | `ChatNet` | 0.2.2 | 其他 | 否 | - |
 | `chatnificent` | 0.0.26 | 其他 | 否 | - |
+| `ChatNPM` | 0.1.3 | 其他 | 否 | - |
 | `ChatPyPI` | 0.2.10 | 其他 | 否 | - |
 | `chatrepl` | 0.3.0a8 | 其他 | 否 | - |
 | `chatsee-ai` | 0.9.3 | AI 与机器学习 | 否 | - |
@@ -752,6 +773,7 @@
 | `chemicals` | 1.5.2 | 其他 | 否 | 2026-07-28 |
 | `ChemInformant` | 2.5.0 | 其他 | 否 | - |
 | `chemiscope` | 1.1.0 | 其他 | 否 | 2026-09-15 |
+| `ChemographyKit` | 0.2.1 | 其他 | 否 | - |
 | `chemparseplot` | 1.11.0 | 其他 | 否 | - |
 | `chempleter` | 0.1.0b10 | 其他 | 否 | - |
 | `chemtsv3` | 1.3.3 | 其他 | 否 | - |
@@ -807,6 +829,7 @@
 | `chinadata` | 0.4.4 | 其他 | 否 | - |
 | `chinese-calendar` | - | 其他 | 否 | 2026-06-30 |
 | `chinese-error` | 1.4.2 | 其他 | 否 | - |
+| `chinese-finder` | 0.1.4 | 其他 | 否 | - |
 | `chinese-scraper-utils` | 0.3.0 | 其他 | 否 | - |
 | `chinese_chess_lib` | 0.3.0 | 其他 | 是 | 2026-07-22 |
 | `chinus-tools` | 0.0.57 | 其他 | 否 | - |
@@ -837,15 +860,18 @@
 | `chroma-mcp` | 0.2.6 | AI 与机器学习 | 否 | 2026-09-10 |
 | `chromadb` | 1.5.9 | 数据库与存储 | 是 | 2026-06-08 |
 | `chromadb-client` | 1.5.9 | 数据库与存储 | 否 | - |
+| `chrome-scraper` | 0.1.4 | 其他 | 否 | - |
 | `chrome_lens_py` | 3.4.5 | 其他 | 否 | - |
 | `chromedriver-autoinstaller` | 0.6.4 | 其他 | 否 | 2026-07-05 |
 | `chromedriver-binary` | 152.0.7960.0.0 | 其他 | 否 | 2026-08-03 |
 | `chromedriver-binary` | 153.0.7985.0.0 | 其他 | 否 | 2026-08-03 |
 | `chromium` | 0.0.0 | 其他 | 否 | 2026-08-18 |
+| `chromium-reader` | 0.1.1 | 其他 | 否 | - |
 | `chronary` | 0.7.1 | 其他 | 否 | - |
 | `chronicle-mcp` | 1.5.3 | AI 与机器学习 | 否 | - |
 | `chrono-correlator` | 1.3.0 | 其他 | 否 | - |
 | `chronocratic-datasets` | 0.1.0a5 | 其他 | 否 | - |
+| `chronoise` | 0.3.0 | 其他 | 否 | - |
 | `chronomeleon` | 0.1.5 | 其他 | 否 | - |
 | `chronometre` | 0.0.2 | 其他 | 是 | 2026-07-25 |
 | `chronos-forecasting` | 2.3.2 | 其他 | 否 | - |
@@ -864,6 +890,7 @@
 | `chunksmith-adapters` | 0.0.1 | 其他 | 否 | - |
 | `chunksmith-agent` | 0.0.1 | AI 与机器学习 | 否 | - |
 | `chunksmith-core` | 0.0.1 | 其他 | 否 | - |
+| `chunksmith-pageindex` | 0.0.1 | 其他 | 否 | - |
 | `chunspell` | 2.0.4 | 其他 | 是 | - |
 | `chunspell` | 2.0.5 | 其他 | 是 | - |
 | `chunspell-next` | 2.1.0 | 其他 | 是 | - |
@@ -904,6 +931,7 @@
 | `cinemaclip` | 0.0.3 | 其他 | 否 | - |
 | `cinemagoer` | 2026.8.20 | 其他 | 否 | 2026-09-10 |
 | `cineon-format` | 3.7.0 | 其他 | 否 | - |
+| `cini` | 0.7.5 | 其他 | 否 | - |
 | `cinna-cli` | 0.2.6 | 其他 | 否 | - |
 | `ciocore` | 9.2.0 | 其他 | 否 | - |
 | `ciohoudini` | 1.2.2rc3 | 其他 | 否 | - |
@@ -935,6 +963,7 @@
 | `circus` | 0.19.0 | 其他 | 否 | - |
 | `ciris-persist` | 18.3.0 | 其他 | 是 | 2026-07-28 |
 | `ciris-sdk` | 2.9.27 | 其他 | 否 | 2026-09-17 |
+| `ciris-verify` | 10.11.0 | 其他 | 是 | - |
 | `ciris-verify` | 13.6.1 | 其他 | 否 | 2026-09-09 |
 | `cirq` | 1.7.0 | 其他 | 否 | 2026-09-11 |
 | `cirq-core` | 1.7.0 | 其他 | 否 | - |
@@ -946,6 +975,7 @@
 | `cis-bench` | 0.5.2 | 其他 | 否 | - |
 | `cisco-aidefense-google-adk` | 1.0.0 | 其他 | 否 | - |
 | `cisco-aidefense-sdk` | 2.1.3 | 其他 | 否 | 2026-08-25 |
+| `cisco-scc-sdk` | 1.0.6 | 其他 | 否 | - |
 | `cisco-sdwan` | 1.28 | 其他 | 否 | 2026-09-09 |
 | `cisco_config_parser` | 3.0.0 | 其他 | 否 | - |
 | `ciscoisesdk` | 2.4.5 | 其他 | 否 | 2026-07-05 |
@@ -969,11 +999,13 @@
 | `cityjson-lib` | 0.11.0 | 其他 | 是 | - |
 | `cityseer` | 5.8.0 | 其他 | 是 | - |
 | `civarium-mcp` | 0.1.6 | AI 与机器学习 | 否 | - |
+| `civex` | 1.0.6 | 其他 | 否 | - |
 | `civic-ai-recap` | 0.11.0 | AI 与机器学习 | 否 | - |
 | `civic-digital-twins` | 0.11.1 | 其他 | 否 | - |
 | `civic-scraper` | 1.3.0rc1 | 其他 | 否 | - |
 | `civicpy` | 5.4.0 | 其他 | 否 | 2026-09-09 |
 | `civics_cdf_validator` | 1.64 | 其他 | 否 | - |
+| `civicstream` | 1.2.1 | 其他 | 否 | - |
 | `civilpy` | 0.4.3 | 其他 | 否 | - |
 | `civis` | 2.9.1 | 其他 | 否 | 2026-07-08 |
 | `civix` | 0.9.0 | 其他 | 否 | - |
@@ -984,6 +1016,7 @@
 | `cjm-capability-primitives` | 0.0.12 | 其他 | 否 | - |
 | `cjm-context-graph-layer` | 0.0.12 | 其他 | 否 | - |
 | `cjm-context-graph-primitives` | 0.0.15 | 其他 | 否 | - |
+| `cjm-context-graph-projection` | 0.0.39 | 其他 | 否 | - |
 | `cjm-fasthtml-app-core` | 0.0.21 | 其他 | 否 | - |
 | `cjm-fasthtml-card-stack` | 0.0.53 | 其他 | 否 | 2026-08-30 |
 | `cjm-fasthtml-daisyui` | 0.0.15 | 其他 | 否 | - |
@@ -1030,6 +1063,7 @@
 | `cjm-transcript-workflow-management` | 0.0.34 | 其他 | 否 | - |
 | `cjm-transcription-adapter-interface` | 0.0.16 | 其他 | 否 | - |
 | `cjm-transcription-audio-segment` | 0.0.20 | 基础设施与云服务 | 否 | - |
+| `cjm-transcription-core` | 0.0.7 | 其他 | 否 | - |
 | `cjm-transcription-plugin-system` | 0.0.40 | 其他 | 否 | - |
 | `cjm-transcription-plugin-whisper` | 0.0.40 | 其他 | 否 | - |
 | `cjm-transcription-source-select` | 0.0.37 | 其他 | 否 | - |
@@ -1050,6 +1084,7 @@
 | `ckantools` | 0.6.0 | 其他 | 否 | - |
 | `ckdl` | 1 | 其他 | 否 | - |
 | `ckdl` | 1.0 | 其他 | 是 | 2026-07-25 |
+| `ckdn` | 1.3.2 | 其他 | 否 | - |
 | `ckg-agentforce` | 0.17.0 | 其他 | 否 | - |
 | `ckg-nvidia-nemoclaw` | 0.19.0 | 其他 | 否 | - |
 | `ckwrap` | 1.2.3 | 其他 | 是 | 2026-07-25 |
@@ -1077,12 +1112,14 @@
 | `clappia-api-tools` | 2.0.27 | Web 与网络 | 是 | - |
 | `clarabel` | 0.11.1 | 其他 | 是 | 2026-07-29 |
 | `clarabel` | 0.11.1.post1 | 其他 | 是 | 2026-08-14 |
+| `clarative` | 0.2.0 | 其他 | 否 | - |
 | `clari` | 0.1.10 | 其他 | 否 | - |
 | `claripy` | 9.3.4 | 其他 | 否 | 2026-09-09 |
 | `clarity-api-sdk-python` | 0.4.4 | Web 与网络 | 否 | - |
 | `clash-sub-manager` | 0.5.0 | 其他 | 否 | - |
 | `CLASPLint` | 0.7.0 | 其他 | 否 | 2026-08-30 |
 | `class_functions` | 0.2.14 | 其他 | 否 | - |
+| `classconf` | 0.3.2 | 其他 | 否 | - |
 | `classcore` | 1.12 | 其他 | 否 | - |
 | `classes` | 0.4.1 | 其他 | 否 | 2026-08-25 |
 | `classic-db-tools` | 3.3.0 | 数据库与存储 | 否 | - |
@@ -1112,6 +1149,7 @@
 | `claude-code-telegrammer` | 0.6.0 | 其他 | 否 | - |
 | `claude-comms` | 0.6.0 | 其他 | 否 | - |
 | `claude-compress` | 0.3.0 | 其他 | 否 | - |
+| `claude-converter` | 1.9.0 | 其他 | 否 | - |
 | `claude-coordinator` | 0.5.45 | 其他 | 否 | 2026-09-15 |
 | `claude-cortex` | 4.7.0 | 其他 | 否 | - |
 | `claude-data-skills` | 3.5.3 | 数据科学与计算 | 否 | - |
@@ -1162,6 +1200,7 @@
 | `cleanlab-tlm` | 1.1.39 | 其他 | 否 | 2026-08-08 |
 | `cleanlib-mcp-server` | 0.5.9 | AI 与机器学习 | 否 | - |
 | `cleanplots` | 0.5.29 | 其他 | 否 | - |
+| `cleanupx` | 2.0.4 | 其他 | 否 | - |
 | `cleany` | 0.3.4 | 其他 | 否 | - |
 | `clear-skies` | 2.1.5 | 其他 | 否 | - |
 | `clear-skies-akeyless-custom-producer` | 2.0.10 | 其他 | 否 | - |
@@ -1180,6 +1219,7 @@
 | `cleopatra` | 0.32.0 | 其他 | 否 | 2026-09-15 |
 | `clerk-backend-api` | 7.0.0 | Web 与网络 | 否 | - |
 | `clevagent` | 0.6.0 | 其他 | 否 | - |
+| `clever_config` | 3.2.4 | 其他 | 否 | - |
 | `clevercsv` | 0.8.5 | 其他 | 是 | 2026-08-29 |
 | `clevis` | 0.7.0 | 其他 | 否 | - |
 | `cli-agent-runner` | 0.2.6 | AI 与机器学习 | 否 | - |
@@ -1231,10 +1271,12 @@
 | `clickhouse-connect` | 1.6.0 | 数据库与存储 | 是 | - |
 | `clickhouse-driver` | 0.2.9 | 数据库与存储 | 是 | 2026-06-09 |
 | `clickhouse-migrations` | 0.12.0 | 数据库与存储 | 否 | 2026-08-29 |
+| `clickhouse-plantuml` | 0.3.0 | 数据库与存储 | 否 | - |
 | `clickhouse-pool` | 0.6.1 | 数据库与存储 | 否 | 2026-07-04 |
 | `clickhouse-rowbinary` | 0.4.0 | 数据库与存储 | 是 | 2026-07-25 |
 | `clickhouse-sqlalchemy` | 0.3.2 | 数据库与存储 | 否 | 2026-08-08 |
 | `clickmd` | 1.1.15 | 其他 | 否 | 2026-08-29 |
+| `clickpesa-python-sdk` | 0.1.4 | 其他 | 否 | - |
 | `clicksend-client` | 5.0.91 | 其他 | 否 | 2026-08-25 |
 | `clickup-cli` | 1.8.0 | 其他 | 否 | - |
 | `clickzetta-connector` | 1.0.31 | 其他 | 否 | 2026-09-16 |
@@ -1257,6 +1299,7 @@
 | `climate-ref-celery` | 0.17.2 | 基础设施与云服务 | 否 | - |
 | `climate-ref-esmvaltool` | 0.17.2 | 其他 | 否 | - |
 | `climate-ref-example` | 0.17.2 | 其他 | 否 | - |
+| `climatex` | 0.2.0 | 其他 | 否 | - |
 | `clingo` | 5.8.0 | 其他 | 是 | 2026-08-18 |
 | `clingo` | 5.8.2 | 其他 | 是 | - |
 | `clingo-dl` | 1.5.0.post1 | 其他 | 是 | 2026-07-29 |
@@ -1288,8 +1331,11 @@
 | `clipwright-overlay` | 0.3.0 | 其他 | 否 | - |
 | `clipwright-reframe` | 0.4.2 | 其他 | 否 | - |
 | `clipwright-render` | 0.19.2 | 其他 | 否 | - |
+| `clipwright-sequence` | 0.3.0 | 其他 | 否 | - |
+| `clipwright-speed` | 0.3.0 | 其他 | 否 | - |
 | `clipwright-stabilize` | 0.5.1 | 其他 | 否 | - |
 | `clipwright-transcribe` | 0.6.1 | 其他 | 否 | - |
+| `clipwright-trim` | 0.3.0 | 其他 | 否 | - |
 | `clipwright-wrap` | 0.3.2 | 其他 | 否 | - |
 | `clipyx` | 1.0.0 | 其他 | 否 | - |
 | `cliquepicking` | 0.3.2 | 其他 | 是 | 2026-07-25 |
@@ -1305,6 +1351,7 @@
 | `clockblocks` | 1.2.0 | 其他 | 否 | - |
 | `clodtok` | 0.1.4 | 其他 | 否 | - |
 | `cloe-metadata` | 2.3.1 | 其他 | 否 | - |
+| `clokai` | 1.1.22 | 其他 | 否 | - |
 | `clope` | 1.0 | 其他 | 否 | - |
 | `Clorm` | 1.6.3 | 其他 | 否 | 2026-09-15 |
 | `close-numerical-matches` | 0.2.3 | 其他 | 否 | 2026-08-18 |
@@ -1342,6 +1389,7 @@
 | `clouddrift` | 0.48.1 | 其他 | 否 | - |
 | `cloudevents` | 2.2.0 | 其他 | 否 | 2026-08-05 |
 | `cloudfit-core` | 0.8.0 | 其他 | 否 | - |
+| `cloudflare-challenge` | 0.1.9 | 其他 | 否 | - |
 | `cloudflare-d1cli` | 0.1.0.dev202604272038 | 其他 | 否 | - |
 | `cloudflare-dns-updater` | 0.6.1 | Web 与网络 | 否 | - |
 | `cloudflare-request-cert` | 0.1.19 | 其他 | 否 | - |
@@ -1386,6 +1434,7 @@
 | `clp-ffi-py` | 0.0.14 | 其他 | 是 | - |
 | `clr-loader` | 0.3.1 | 其他 | 否 | 2026-07-03 |
 | `clsforge` | 0.1.2 | 其他 | 否 | - |
+| `clsprop` | 1.5.0 | 其他 | 否 | - |
 | `clsync` | 1.1.4 | 其他 | 否 | - |
 | `cltoolbox` | 4.0.3 | 其他 | 否 | 2026-08-29 |
 | `clu` | 0.0.12 | 其他 | 否 | - |
@@ -1415,6 +1464,7 @@
 | `cmake` | 4.1.2 | 其他 | 是 | 2026-08-25 |
 | `cmake_common` | 6.1.6 | 其他 | 否 | - |
 | `cmarkgfm` | 2025.10.22 | 其他 | 是 | 2026-09-09 |
+| `cmbroom` | 0.2.1 | 其他 | 否 | - |
 | `cmcp-runtime` | 0.4.0 | 其他 | 否 | - |
 | `cmcrameri` | 1.1 | 其他 | 否 | 2026-08-18 |
 | `cmd_queue` | 0.3.2 | 基础设施与云服务 | 否 | - |
@@ -1464,6 +1514,7 @@
 | `cmem-cmempy` | 25.5.0 | 其他 | 否 | 2026-09-16 |
 | `cmeta` | 0.29.1 | 其他 | 否 | - |
 | `CMGDB` | 1.3.2 | 其他 | 是 | 2026-08-15 |
+| `cml-conversion-helpers` | 0.5.0 | 其他 | 否 | - |
 | `cmocean` | 4.0.3 | 其他 | 否 | - |
 | `cmodel` | 0.7.0 | 其他 | 否 | - |
 | `cmon2lib` | 0.2.1 | 其他 | 否 | - |
@@ -1515,6 +1566,7 @@
 | `cocosearch` | 0.1.49 | 其他 | 否 | - |
 | `cocotb` | 2.0.1 | 其他 | 否 | 2026-07-16 |
 | `cocotb-bus` | 0.3.0 | 其他 | 否 | - |
+| `cocotb2-migrator` | 0.2.3 | 其他 | 否 | - |
 | `codat-bankfeeds` | 12.0.3 | 其他 | 否 | - |
 | `codat-lending` | 11.0.2 | 其他 | 否 | - |
 | `codat-platform` | 5.0.2 | 其他 | 否 | - |
@@ -1538,6 +1590,7 @@
 | `codeanalyzer-python` | 0.3.2 | 其他 | 否 | - |
 | `codeanalyzer-typescript` | 0.4.3 | 其他 | 是 | - |
 | `codeaudit` | 1.8.1 | 其他 | 否 | - |
+| `codebase-map` | 2.4.0 | 其他 | 否 | - |
 | `codebuddy-agent-sdk` | 0.3.243 | AI 与机器学习 | 是 | 2026-09-09 |
 | `codebuddy-cloud-agent-sdk` | 0.3.4 | 基础设施与云服务 | 否 | - |
 | `codeclone` | 2.1.0a1 | 其他 | 否 | - |
@@ -1597,6 +1650,7 @@
 | `codex-python` | 1.145.0 | 其他 | 是 | 2026-07-30 |
 | `codext` | 1.16.5 | 其他 | 否 | - |
 | `codicent-cli` | 0.8.6 | 其他 | 否 | - |
+| `codigospostales` | 1.0.0 | 其他 | 否 | - |
 | `coding-academy-lecture-manager` | 1.27.0 | 其他 | 否 | 2026-09-17 |
 | `coding-cli-runtime` | 0.8.3 | 其他 | 否 | - |
 | `coding-proxy` | 0.5.2a8 | 其他 | 否 | 2026-08-29 |
@@ -1684,6 +1738,7 @@
 | `colcon-ros` | 0.5.0 | 其他 | 否 | 2026-09-09 |
 | `colcon-test-result` | 0.3.8 | 开发工具与测试 | 否 | 2026-07-15 |
 | `colcon-zsh` | 0.5.0 | 其他 | 否 | - |
+| `colcon2deb` | 0.4.1 | 其他 | 否 | - |
 | `colectica-mcp-server` | 0.3.2 | AI 与机器学习 | 否 | - |
 | `colibricf` | 1.1.9 | 其他 | 否 | - |
 | `colibricore` | 2.5.9 | 其他 | 是 | 2026-09-16 |
@@ -1699,6 +1754,7 @@
 | `collective.contentalerts` | 5.0.0 | 其他 | 否 | - |
 | `collective.easyform` | 5.0.1 | 其他 | 否 | - |
 | `collective.honeypot` | 5.0.0 | 其他 | 否 | - |
+| `collective.html2blocks` | 1.0.0a6 | 其他 | 否 | - |
 | `collective.lineage` | 4.0.0 | 其他 | 否 | - |
 | `collective.MockMailHost` | 4.0.0 | 开发工具与测试 | 否 | 2026-08-25 |
 | `collective.monkeypatcher` | 3.0.0 | 其他 | 否 | 2026-09-13 |
@@ -1715,8 +1771,10 @@
 | `Collectors` | 1.0 | 其他 | 是 | - |
 | `collektions` | 1.2.1 | 其他 | 否 | 2026-08-25 |
 | `collibra-connector` | 1.5.0.post1 | 其他 | 否 | - |
+| `collimate-rl` | 0.8.0 | 其他 | 否 | - |
 | `colnade` | 0.8.2 | 其他 | 否 | - |
 | `coloco` | 0.5.2 | 其他 | 否 | - |
+| `colony-chat` | 0.2.0 | 其他 | 否 | - |
 | `colony-print` | 0.20.0 | 其他 | 否 | - |
 | `colony-sdk` | 1.34.0 | 其他 | 否 | 2026-08-31 |
 | `colopresso` | 14.1.0 | 其他 | 是 | - |
@@ -1828,6 +1886,7 @@
 | `compas_invocations2` | 1.3.0 | 其他 | 否 | 2026-09-17 |
 | `compas_model` | 0.9.3 | 其他 | 否 | 2026-08-30 |
 | `compas_pb` | 1.2.0 | 其他 | 否 | - |
+| `compas_plotter` | 1.0.1 | 其他 | 否 | - |
 | `compas_robots` | 1.0.1 | 其他 | 否 | - |
 | `compas_timber` | 2.2.0 | 其他 | 否 | - |
 | `compass_lib` | 0.0.7 | 其他 | 否 | - |
@@ -1840,12 +1899,14 @@
 | `compiledb` | 0.10.7 | 其他 | 否 | 2026-07-07 |
 | `compiler-config` | 0.3.1 | 其他 | 否 | - |
 | `compiletools` | 13.1.2 | 其他 | 否 | - |
+| `completion-ai` | 0.2.2 | AI 与机器学习 | 否 | - |
 | `complexipy` | 6.0.1 | 其他 | 否 | 2026-07-09 |
 | `complexipy` | 7.0.1 | 其他 | 是 | 2026-08-27 |
 | `complextorch` | 2.1.1 | AI 与机器学习 | 否 | - |
 | `compliance-aiops` | 0.10.0 | 其他 | 否 | - |
 | `compliance-trestle` | 5.1.0 | 其他 | 否 | - |
 | `compliancelint` | 1.1.6 | 其他 | 否 | - |
+| `complicator` | 0.4.0 | 其他 | 否 | - |
 | `compoconf` | 0.2.2 | 其他 | 否 | - |
 | `compose-lazy` | 1.0.0 | 其他 | 否 | - |
 | `compose-runner` | 0.12.1 | 其他 | 否 | - |
@@ -1917,6 +1978,7 @@
 | `conductor-python` | 1.5.1 | 其他 | 否 | 2026-07-16 |
 | `conecta` | 0.0.8 | 其他 | 是 | - |
 | `conekta` | 9.0.0 | 其他 | 否 | 2026-08-25 |
+| `conf-ini-g` | 2026.4 | 其他 | 否 | - |
 | `conf-loaders` | 0.6.1 | 其他 | 否 | - |
 | `conf-spl2-converter` | 0.14.10 | 其他 | 否 | - |
 | `confamnode` | 0.3.0 | 其他 | 否 | - |
@@ -2078,6 +2140,7 @@
 | `convilyn-author` | 2.3.0b1 | 其他 | 否 | - |
 | `convlog-rs` | 0.3.0 | 其他 | 是 | 2026-07-28 |
 | `convolutionalfixedsum` | 2.0.1 | 其他 | 是 | 2026-07-28 |
+| `convopack` | 0.3.2 | 其他 | 否 | - |
 | `convtools` | 1.17.1 | 其他 | 是 | 2026-07-28 |
 | `coocan` | 1.0.0 | 其他 | 否 | - |
 | `coodie` | 1.7.3 | 其他 | 否 | - |
@@ -2125,6 +2188,7 @@
 | `copyparty` | 1.20.21 | 其他 | 否 | 2026-09-14 |
 | `copypod` | 0.7.0 | 其他 | 否 | - |
 | `coqpit-config` | 0.2.5 | 其他 | 否 | 2026-07-07 |
+| `coral-cli` | 0.1.3 | 其他 | 否 | - |
 | `corallium` | 2.4.0 | 其他 | 否 | - |
 | `coralogix-opentelemetry` | 0.1.3 | 基础设施与云服务 | 否 | 2026-07-13 |
 | `coralogix-otel-logger` | 2.0.0 | 其他 | 否 | - |
@@ -2171,7 +2235,9 @@
 | `corpus-dispersion` | 0.2.0 | 其他 | 是 | 2026-07-25 |
 | `corpus2alpino` | 0.3.14 | 其他 | 否 | - |
 | `correctionlib` | 2.9.0 | 其他 | 是 | - |
+| `correctover-ccs` | 4.1.0 | 其他 | 否 | - |
 | `correl` | 0.1.22 | 其他 | 是 | 2026-07-25 |
+| `Corrfunc` | 2.5.3 | 其他 | 是 | - |
 | `corrosiffpy` | 0.1.2 | 其他 | 是 | 2026-09-16 |
 | `corsa-sdk` | 1.11.0 | 其他 | 否 | - |
 | `cortex-agent-framework` | 1.5.0 | AI 与机器学习 | 否 | - |
@@ -2195,6 +2261,7 @@
 | `cosmergon-agent` | 0.17.2 | AI 与机器学习 | 否 | - |
 | `cosmic-crunch` | 2.1.2 | 其他 | 否 | - |
 | `cosmic_ray` | 8.7.0 | 数据科学与计算 | 否 | - |
+| `cosmocore` | 1.1.0 | 其他 | 否 | - |
 | `cosmoglobe` | 0.9.86 | 其他 | 否 | - |
 | `cosmol-viewer` | 0.2.26 | 其他 | 是 | 2026-09-15 |
 | `cosmolib` | 0.5.3 | 其他 | 否 | - |
@@ -2261,6 +2328,7 @@
 | `covjson-pydantic` | 0.8.0 | 其他 | 否 | 2026-08-25 |
 | `covjsonkit` | 0.2.22 | 其他 | 否 | 2026-09-14 |
 | `covmats` | 0.3.2 | 其他 | 否 | - |
+| `cowexcept` | 1.4.0 | 其他 | 否 | - |
 | `cowork-dash` | 0.6.1 | 其他 | 否 | - |
 | `cowork-server` | 0.26.8.20.5rc1 | 其他 | 否 | 2026-09-16 |
 | `cowsay` | 5.0 | 其他 | 否 | 2026-08-25 |
@@ -2268,6 +2336,7 @@
 | `coxstream` | 0.2.0 | 其他 | 是 | - |
 | `coze-workload-identity` | 0.1.14 | 其他 | 否 | 2026-07-16 |
 | `cozeloop` | 0.1.29rc1 | 其他 | 否 | 2026-08-25 |
+| `cozipy` | 0.1.4 | 其他 | 否 | - |
 | `cozo_embedded` | 0.3.0 | 其他 | 是 | 2026-09-14 |
 | `cozo_embedded` | 0.7.6 | 其他 | 是 | - |
 | `cozy-kit` | 1.0.6 | 其他 | 否 | - |
@@ -2299,10 +2368,12 @@
 | `cppimport` | 26.4.17 | 其他 | 是 | 2026-09-09 |
 | `cppiniter` | 1.1.28 | 其他 | 否 | - |
 | `cppjieba-py-dat` | 0.0.1 | 其他 | 是 | 2026-07-28 |
+| `cppkh-interface` | 0.2.1 | 其他 | 否 | - |
 | `cpplint` | 2.0.2 | 其他 | 否 | 2026-07-05 |
 | `cppy` | 1.3.1 | 其他 | 否 | - |
 | `cppyy-cling` | 6.32.8 | 其他 | 是 | - |
 | `cpr_sdk` | 5.1.0 | 其他 | 否 | - |
+| `cprintf` | 0.1.12 | 其他 | 否 | - |
 | `cpuset-py3` | 1.0.2 | 其他 | 否 | 2026-07-06 |
 | `cpz-ai` | 4.19.0 | AI 与机器学习 | 否 | 2026-09-15 |
 | `cqc-quam-state` | 2026.5.4 | 其他 | 否 | 2026-08-25 |
@@ -2314,6 +2385,7 @@
 | `cr_mech_coli` | 0.10.0 | 其他 | 是 | 2026-09-17 |
 | `cr_proc` | 0.3.0 | 其他 | 否 | - |
 | `cr_trichome` | 0.1.1 | 其他 | 是 | 2026-08-18 |
+| `cra-compliance-kit` | 1.0.5 | 其他 | 否 | - |
 | `cra-compliance-mcp` | 1.3.15 | AI 与机器学习 | 否 | - |
 | `crabagent` | 0.13.7 | 其他 | 否 | - |
 | `crabtree` | 0.0.0 | 其他 | 是 | 2026-07-28 |
@@ -2381,6 +2453,7 @@
 | `credence-guard` | 1.2.5 | 其他 | 否 | - |
 | `credential-bridge` | 0.4.0 | 其他 | 否 | - |
 | `credere-sdk` | 0.3.0 | 其他 | 否 | - |
+| `credex-claudecode` | 0.1.4 | 其他 | 否 | - |
 | `credible` | 1.1.1 | 其他 | 否 | - |
 | `credit-check` | 1.1.11 | 其他 | 否 | - |
 | `creditriskengine` | 0.31.0 | 其他 | 否 | - |
@@ -2395,23 +2468,28 @@
 | `crewscore` | 0.6.11 | 其他 | 否 | - |
 | `creyone_layer` | 1.0.7 | 其他 | 否 | - |
 | `crf_query_xtract` | 0.2.1a4 | 其他 | 否 | - |
+| `crforest` | 0.3.0.post1 | 其他 | 否 | - |
 | `crfs` | 0.3.0 | 其他 | 是 | 2026-07-28 |
 | `crhelper` | 2.0.12 | 其他 | 否 | 2026-08-18 |
 | `crick` | 0.0.8 | 其他 | 是 | 2026-07-22 |
 | `cricore` | 0.13.0 | 其他 | 否 | - |
+| `cricore-contract-compiler` | 0.3.0 | 其他 | 否 | - |
 | `crier` | 2.0.2 | 其他 | 否 | - |
 | `crijndael` | 1.0.2 | 其他 | 是 | 2026-07-25 |
 | `cripser` | 0.0.35 | 其他 | 是 | 2026-09-16 |
 | `crisp-api` | 1.1.23 | Web 与网络 | 否 | - |
 | `crispat` | 0.9.11 | 其他 | 否 | - |
+| `crispio` | 0.0.6 | 其他 | 否 | - |
 | `crisprbact` | 1.4.1 | 其他 | 否 | - |
 | `crispy-bootstrap3` | 2024.1 | 其他 | 否 | - |
 | `crispy-bootstrap4` | 2026.2 | 其他 | 否 | 2026-08-11 |
 | `crispy-bootstrap5` | 2026.3 | 其他 | 否 | 2026-07-04 |
 | `crispy-tailwind` | 1.0.3 | 其他 | 否 | - |
 | `criteo-api-retailmedia-sdk` | 2027.1.0.260831 | Web 与网络 | 否 | 2026-09-10 |
+| `critiplot` | 2.1.1 | 其他 | 否 | - |
 | `crlite-python` | 0.2.4 | 其他 | 是 | - |
 | `crm-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
+| `crn-jax` | 0.3.1 | 其他 | 否 | - |
 | `cron-converter` | 1.3.1 | 基础设施与云服务 | 否 | 2026-07-03 |
 | `cron-descriptor` | 2.1.0 | 基础设施与云服务 | 否 | 2026-07-12 |
 | `cron-schedule-triggers` | 0.0.11 | 基础设施与云服务 | 否 | 2026-07-07 |
@@ -2440,6 +2518,7 @@
 | `crossplane` | 0.5.8 | 其他 | 否 | 2026-07-03 |
 | `crossplane-function-pythonic` | 0.6.2 | 其他 | 否 | - |
 | `crossrename` | 1.6.0 | 其他 | 否 | - |
+| `crosszip` | 1.4.1 | 其他 | 否 | - |
 | `crous-native` | 1.1.2 | 其他 | 是 | 2026-08-25 |
 | `crowdcent-challenge` | 0.2.1 | 其他 | 否 | 2026-08-28 |
 | `crowdin-api-client` | 1.27.0 | Web 与网络 | 否 | 2026-07-16 |
@@ -2463,6 +2542,7 @@
 | `cruxpy` | 0.2.4 | 其他 | 否 | - |
 | `crw` | 0.31.0 | 其他 | 否 | 2026-09-17 |
 | `crx-indicators` | 1.3.0 | 其他 | 否 | - |
+| `crx-strategies` | 1.2.1 | 其他 | 否 | - |
 | `cryio` | 2018.5.30 | 其他 | 是 | - |
 | `cryojax` | 0.6.0rc1 | 其他 | 否 | - |
 | `cryojax_eo` | 0.2.6 | 其他 | 否 | - |
@@ -2473,6 +2553,7 @@
 | `cryptg` | 0.6.0 | 其他 | 是 | 2026-09-09 |
 | `cryptg-anyos` | 0.4.1 | 其他 | 是 | 2026-07-29 |
 | `cryptg-binary` | 0.3.1 | 其他 | 是 | 2026-07-25 |
+| `cryptic-md` | 1.2.0 | 其他 | 否 | - |
 | `crypticorn` | 4.4.0 | 其他 | 否 | 2026-09-09 |
 | `crypto` | 1.4.1 | 其他 | 否 | 2026-07-17 |
 | `crypto-com-sdk` | 0.0.153 | 其他 | 否 | 2026-08-29 |
@@ -2532,6 +2613,7 @@
 | `cs-lex` | 20260526 | 其他 | 否 | - |
 | `cs-mappings` | 20260531 | 其他 | 否 | - |
 | `cs-obj` | 20260610 | 其他 | 是 | - |
+| `cs-pop3` | 20260531 | 其他 | 否 | - |
 | `cs-progress` | 20260531 | 其他 | 否 | - |
 | `cs-py-modules` | 20260531 | 其他 | 是 | - |
 | `cs-seq` | 20260622 | 其他 | 是 | - |
@@ -2550,6 +2632,7 @@
 | `csaw` | 0.10.0 | 其他 | 是 | 2026-08-27 |
 | `csb43` | 1.1.0 | 其他 | 否 | 2026-08-29 |
 | `csc-essentials` | 1.4.8 | 其他 | 否 | - |
+| `csc-validator-be-cin` | 0.1.12 | 其他 | 否 | - |
 | `cscql2` | 0.0.1.post1 | 其他 | 是 | - |
 | `csgoogleanalytics` | 2.8 | 数据科学与计算 | 否 | - |
 | `csharp-ls-proxy` | 0.10.0 | 其他 | 否 | - |
@@ -2629,6 +2712,8 @@
 | `cterasdk` | 2.20.45 | 其他 | 否 | 2026-09-15 |
 | `ctfcli` | 0.1.8 | 其他 | 否 | - |
 | `ctfr` | 0.1.0 | 其他 | 是 | 2026-08-25 |
+| `ctidb-bin` | 0.0.7 | 其他 | 否 | - |
+| `ctis` | 0.3.0 | 其他 | 否 | - |
 | `ctlsettings` | 0.4.9 | 其他 | 否 | 2026-08-28 |
 | `ctoon` | 0.4.0 | 其他 | 是 | 2026-07-28 |
 | `ctparse` | 0.3.6 | 其他 | 否 | 2026-07-05 |
@@ -2687,7 +2772,9 @@
 | `cullis-sdk` | 0.2.2 | 其他 | 否 | - |
 | `culsans` | 0.11.0 | 其他 | 否 | 2026-07-04 |
 | `cumulus-fhir-support` | 1.12.2 | 其他 | 否 | - |
+| `cupdate` | 2.0.3 | 其他 | 否 | - |
 | `cupli` | 0.8.1 | 其他 | 否 | - |
+| `cupt` | 0.8.0 | 其他 | 否 | - |
 | `curated-tokenizers` | 0.0.10 | 其他 | 是 | - |
 | `curated-tokenizers` | 2.0.0 | 其他 | 是 | - |
 | `curated-tokenizers` | 2.0.1 | 其他 | 是 | - |
@@ -2728,6 +2815,7 @@
 | `cusrl` | 1.2.0 | 其他 | 否 | - |
 | `custodian-kernel` | 0.4.4 | 其他 | 否 | - |
 | `custom-otello-linter` | 1.0.7 | 其他 | 否 | - |
+| `custom-stock-bar` | 0.1.5 | 其他 | 否 | - |
 | `customer-support-ai-mcp` | 1.0.10 | AI 与机器学习 | 否 | - |
 | `customerio` | 3.2.0 | 其他 | 否 | - |
 | `customerio-cdp-analytics` | 1.0.2 | 数据科学与计算 | 否 | 2026-08-29 |
@@ -2739,11 +2827,13 @@
 | `cutensor-cu13` | - | 其他 | 否 | 2026-06-30 |
 | `cuthbertlib` | 0.0.14 | 其他 | 否 | - |
 | `cutlass` | 0.9.0 | 其他 | 否 | - |
+| `cutout-fits` | 0.2.0 | 其他 | 否 | - |
 | `cuvis-ai-schemas` | 0.9.0 | AI 与机器学习 | 否 | - |
 | `cv-score-predict` | 0.2.8 | 其他 | 否 | - |
 | `cvat-cli` | 2.73.0 | 其他 | 否 | 2026-09-16 |
 | `cvdpack` | 0.7.0 | 其他 | 否 | - |
 | `cvdupdate` | 1.2.0 | 其他 | 否 | - |
+| `cvequery` | 1.0.7 | 其他 | 否 | - |
 | `CveXplore` | 0.3.41 | 其他 | 否 | 2026-08-25 |
 | `cvforge` | 1.2.1 | 其他 | 否 | - |
 | `cvlearn` | 0.5.3 | 其他 | 否 | - |
@@ -2793,6 +2883,7 @@
 | `cyberdesk` | 2.2.67 | 其他 | 否 | - |
 | `cyberdrop-dl-fix` | 5.3.43 | 其他 | 否 | - |
 | `cyberiadaml-py` | 1.4.1 | 其他 | 否 | - |
+| `cyberian-client` | 0.4.2 | 其他 | 否 | - |
 | `cybersecurity-ai-mcp` | 1.0.11 | 基础设施与云服务 | 否 | - |
 | `CyberTools-vessel` | 1.1.1 | 其他 | 否 | - |
 | `cybertron-spark` | 0.1.29 | 数据科学与计算 | 否 | - |
@@ -2857,11 +2948,13 @@
 | `cytoolz` | 0.12.3 | 其他 | 是 | - |
 | `cytoolz` | 1.0.1 | 其他 | 是 | 2026-09-09 |
 | `cytoolz` | 1.1.0 | 其他 | 是 | 2026-07-07 |
+| `cytoscan` | 0.2.1 | 其他 | 否 | - |
 | `cytriangle` | 3.0.2 | 其他 | 是 | 2026-09-16 |
 | `cyvcf2` | 0.34.0 | 其他 | 是 | 2026-08-19 |
 | `cyver-mcp` | 0.7.0 | AI 与机器学习 | 否 | - |
 | `cyver-reporting` | 0.0.9 | 其他 | 否 | - |
 | `cyvest` | 6.1.2 | 其他 | 否 | - |
+| `cz-light-conventional-gitmoji` | 0.5.0 | 其他 | 否 | - |
 | `cz-path` | 0.0.7 | 其他 | 否 | 2026-08-27 |
 | `czifile` | 2026.8.16 | 其他 | 否 | - |
 | `czipdec` | 1.0.0 | 其他 | 是 | 2026-07-30 |

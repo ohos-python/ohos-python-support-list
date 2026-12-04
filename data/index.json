@@ -1,218 +1,218 @@
 {
-  "total": 56760,
-  "adapted": 8154,
-  "not_adapted": 48606,
+  "total": 57929,
+  "adapted": 8188,
+  "not_adapted": 49741,
   "last_updated": "2026-09-18",
-  "revision": "9792e9104889",
+  "revision": "47c472d46489",
   "categories": [
     {
       "id": "ai-ml",
       "label": "AI 与机器学习",
-      "count": 3711
+      "count": 3761
     },
     {
       "id": "database",
       "label": "数据库与存储",
-      "count": 694
+      "count": 706
     },
     {
       "id": "data-science",
       "label": "数据科学与计算",
-      "count": 1151
+      "count": 1170
     },
     {
       "id": "web-network",
       "label": "Web 与网络",
-      "count": 2328
+      "count": 2384
     },
     {
       "id": "dev-test",
       "label": "开发工具与测试",
-      "count": 3087
+      "count": 3104
     },
     {
       "id": "system-cloud",
       "label": "基础设施与云服务",
-      "count": 3069
+      "count": 3092
     },
     {
       "id": "office",
       "label": "通用办公",
-      "count": 318
+      "count": 324
     },
     {
       "id": "other",
       "label": "其他",
-      "count": 42402
+      "count": 43388
     }
   ],
   "files": {
-    "a.jsonl": 19386,
-    "b.jsonl": 1317,
-    "c.jsonl": 2864,
-    "d.jsonl": 2546,
-    "e.jsonl": 1057,
-    "f.jsonl": 1708,
-    "g.jsonl": 1538,
-    "h.jsonl": 895,
-    "i.jsonl": 864,
-    "j.jsonl": 601,
-    "k.jsonl": 649,
-    "l.jsonl": 1459,
-    "m.jsonl": 2668,
-    "n.jsonl": 1064,
-    "o.jsonl": 1433,
-    "p.jsonl": 5519,
-    "q.jsonl": 326,
-    "r.jsonl": 1451,
-    "s.jsonl": 3333,
-    "t.jsonl": 3121,
-    "u.jsonl": 512,
-    "v.jsonl": 545,
-    "w.jsonl": 646,
-    "x.jsonl": 262,
-    "y.jsonl": 238,
-    "z.jsonl": 356,
-    "0-9.jsonl": 402
+    "a.jsonl": 19437,
+    "b.jsonl": 1369,
+    "c.jsonl": 2957,
+    "d.jsonl": 2615,
+    "e.jsonl": 1089,
+    "f.jsonl": 1764,
+    "g.jsonl": 1581,
+    "h.jsonl": 937,
+    "i.jsonl": 891,
+    "j.jsonl": 612,
+    "k.jsonl": 670,
+    "l.jsonl": 1505,
+    "m.jsonl": 2755,
+    "n.jsonl": 1099,
+    "o.jsonl": 1459,
+    "p.jsonl": 5687,
+    "q.jsonl": 342,
+    "r.jsonl": 1487,
+    "s.jsonl": 3436,
+    "t.jsonl": 3188,
+    "u.jsonl": 531,
+    "v.jsonl": 563,
+    "w.jsonl": 662,
+    "x.jsonl": 278,
+    "y.jsonl": 247,
+    "z.jsonl": 365,
+    "0-9.jsonl": 403
   },
   "browse": {
     "page_size": 50,
     "chunk_size": 250,
     "groups": {
       "a": {
-        "all": 19386,
-        "adapted": 957,
-        "direct": 18429
+        "all": 19437,
+        "adapted": 958,
+        "direct": 18479
       },
       "b": {
-        "all": 1317,
+        "all": 1369,
         "adapted": 265,
-        "direct": 1052
+        "direct": 1104
       },
       "c": {
-        "all": 2864,
-        "adapted": 586,
-        "direct": 2278
+        "all": 2957,
+        "adapted": 588,
+        "direct": 2369
       },
       "d": {
-        "all": 2546,
-        "adapted": 290,
-        "direct": 2256
+        "all": 2615,
+        "adapted": 291,
+        "direct": 2324
       },
       "e": {
-        "all": 1057,
+        "all": 1089,
         "adapted": 166,
-        "direct": 891
+        "direct": 923
       },
       "f": {
-        "all": 1708,
+        "all": 1764,
         "adapted": 297,
-        "direct": 1411
+        "direct": 1467
       },
       "g": {
-        "all": 1538,
-        "adapted": 245,
-        "direct": 1293
+        "all": 1581,
+        "adapted": 246,
+        "direct": 1335
       },
       "h": {
-        "all": 895,
-        "adapted": 172,
-        "direct": 723
+        "all": 937,
+        "adapted": 177,
+        "direct": 760
       },
       "i": {
-        "all": 864,
+        "all": 891,
         "adapted": 126,
-        "direct": 738
+        "direct": 765
       },
       "j": {
-        "all": 601,
+        "all": 612,
         "adapted": 101,
-        "direct": 500
+        "direct": 511
       },
       "k": {
-        "all": 649,
+        "all": 670,
         "adapted": 108,
-        "direct": 541
+        "direct": 562
       },
       "l": {
-        "all": 1459,
-        "adapted": 329,
-        "direct": 1130
+        "all": 1505,
+        "adapted": 330,
+        "direct": 1175
       },
       "m": {
-        "all": 2668,
-        "adapted": 416,
-        "direct": 2252
+        "all": 2755,
+        "adapted": 417,
+        "direct": 2338
       },
       "n": {
-        "all": 1064,
-        "adapted": 241,
-        "direct": 823
+        "all": 1099,
+        "adapted": 243,
+        "direct": 856
       },
       "o": {
-        "all": 1433,
-        "adapted": 205,
-        "direct": 1228
+        "all": 1459,
+        "adapted": 206,
+        "direct": 1253
       },
       "p": {
-        "all": 5519,
-        "adapted": 1485,
-        "direct": 4034
+        "all": 5687,
+        "adapted": 1491,
+        "direct": 4196
       },
       "q": {
-        "all": 326,
+        "all": 342,
         "adapted": 77,
-        "direct": 249
+        "direct": 265
       },
       "r": {
-        "all": 1451,
-        "adapted": 388,
-        "direct": 1063
+        "all": 1487,
+        "adapted": 389,
+        "direct": 1098
       },
       "s": {
-        "all": 3333,
-        "adapted": 624,
-        "direct": 2709
+        "all": 3436,
+        "adapted": 628,
+        "direct": 2808
       },
       "t": {
-        "all": 3121,
-        "adapted": 541,
-        "direct": 2580
+        "all": 3188,
+        "adapted": 546,
+        "direct": 2642
       },
       "u": {
-        "all": 512,
-        "adapted": 130,
-        "direct": 382
+        "all": 531,
+        "adapted": 131,
+        "direct": 400
       },
       "v": {
-        "all": 545,
-        "adapted": 83,
-        "direct": 462
+        "all": 563,
+        "adapted": 85,
+        "direct": 478
       },
       "w": {
-        "all": 646,
+        "all": 662,
         "adapted": 104,
-        "direct": 542
+        "direct": 558
       },
       "x": {
-        "all": 262,
+        "all": 278,
         "adapted": 65,
-        "direct": 197
+        "direct": 213
       },
       "y": {
-        "all": 238,
+        "all": 247,
         "adapted": 41,
-        "direct": 197
+        "direct": 206
       },
       "z": {
-        "all": 356,
+        "all": 365,
         "adapted": 105,
-        "direct": 251
+        "direct": 260
       },
       "0-9": {
-        "all": 402,
+        "all": 403,
         "adapted": 7,
-        "direct": 395
+        "direct": 396
       }
     }
   },
@@ -530,6 +530,7 @@
     "j-w",
     "j-x",
     "j-y",
+    "j-z",
     "k-2",
     "k-3",
     "k-5",
@@ -973,6 +974,7 @@
     "z-i",
     "z-l",
     "z-m",
+    "z-n",
     "z-o",
     "z-p",
     "z-r",
@@ -987,9 +989,9 @@
   ],
   "cnb_verification": {
     "source_url": "https://cnb.cool/OpenHarmonyPCDeveloper/pypi",
-    "checked_at": "2026-11-27T14:44:53+08:00",
-    "package_count": 6958,
-    "version_count": 8154,
+    "checked_at": "2026-12-04T15:31:20+08:00",
+    "package_count": 6983,
+    "version_count": 8188,
     "rule": "normalized-name-and-exact-version"
   }
 }

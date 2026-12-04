@@ -106,6 +106,7 @@
 {"id":40429,"name":"dalia_dif","version":"0.0.23","adapted":false,"completed_at":"-","category":"other"}
 {"id":53311,"name":"dalva","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40430,"name":"damask","version":"3.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56956,"name":"damast","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":34126,"name":"damei","version":"1.1.137","adapted":false,"completed_at":"-","category":"other"}
 {"id":40431,"name":"damenltk","version":"0.2.post1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53312,"name":"damiao-motor","version":"1.0.7b2","adapted":false,"completed_at":"-","category":"other"}
@@ -160,6 +161,7 @@
 {"id":56497,"name":"darwin-agentic-cloud","version":"3.0.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":29677,"name":"darwin-py","version":"3.6.1","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":35082,"name":"dasein-ai","version":"0.4.17","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56957,"name":"daselement-api","version":"1.1.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":43593,"name":"dash-bootstrap-components","version":"2.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":23339,"name":"dash-bootstrap-templates","version":"2.1.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":40434,"name":"dash-connectivity-viewer","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -211,6 +213,7 @@
 {"id":42960,"name":"data-languages","version":"1.1.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":20120,"name":"data-platform-helpers","version":"1.1.0","adapted":false,"completed_at":"2026-08-25","category":"data-science"}
 {"id":53976,"name":"data-plumber","version":"1.15.2","adapted":false,"completed_at":"-","category":"data-science"}
+{"id":56958,"name":"data-plumber-http","version":"1.0.2","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":41883,"name":"data-science-ai-mcp","version":"1.0.12","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":49530,"name":"data-science-toolkit","version":"0.1.75","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":209,"name":"data-to-xml","version":"1.0.14","adapted":false,"completed_at":"2026-06-30","category":"data-science"}
@@ -312,6 +315,7 @@
 {"id":32413,"name":"datagrowth-common","version":"0.14.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44537,"name":"datahenge-cairn","version":"0.4.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":23340,"name":"datahold","version":"3.0.56","adapted":false,"completed_at":"2026-08-28","category":"other"}
+{"id":56959,"name":"datahub-api-connector","version":"1.6","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":54253,"name":"datajet-compass","version":"0.1.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":46464,"name":"datajoint","version":"2.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":29682,"name":"datajunction-reflection","version":"0.0.216","adapted":false,"completed_at":"2026-09-14","category":"other"}
@@ -397,6 +401,7 @@
 {"id":37971,"name":"dataweave-py","version":"1.0.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":51509,"name":"datawiserai","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":29690,"name":"datawrapper","version":"2.1.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":56960,"name":"dataxid-profiling","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24820,"name":"datayoga","version":"1.136.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":29691,"name":"datayoga-core","version":"1.136.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":51510,"name":"datazets","version":"1.1.4","adapted":false,"completed_at":"-","category":"other"}
@@ -444,6 +449,8 @@
 {"id":37972,"name":"davey","version":"0.1.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":15145,"name":"davey","version":"0.1.6","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":44545,"name":"david8","version":"1.10.0b1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56961,"name":"davidgaca","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56962,"name":"davidkhala.databricks","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":40460,"name":"davinci-resolve-cli","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29695,"name":"Davout","version":"0.1.1.dev147","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":14412,"name":"dawg-python","version":"1.0.6a0.post250829083904","adapted":false,"completed_at":"2026-08-12","category":"other"}
@@ -491,6 +498,7 @@
 {"id":15044,"name":"dbl-sat-sdk","version":"0.1.38","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":46019,"name":"dbmate-bin","version":"2.35.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":49917,"name":"dbmate-bin","version":"2.36.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":56963,"name":"dbmerge","version":"1.0.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":29699,"name":"dbnd","version":"1.0.34.1","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":40468,"name":"dbnl","version":"0.32.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40469,"name":"dbnomics_fetcher_ops","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
@@ -529,6 +537,7 @@
 {"id":5027,"name":"dbt-score","version":"0.16.0","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":10775,"name":"dbt-sl-sdk","version":"0.13.4","adapted":false,"completed_at":"2026-08-06","category":"other"}
 {"id":149,"name":"dbt-snowflake","version":"1.11.5","adapted":true,"completed_at":"2026-06-17","category":"other"}
+{"id":56964,"name":"dbt-swap","version":"2.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52726,"name":"dbt-teradata","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5028,"name":"dbt-vertica","version":"1.8.6","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":33425,"name":"dbt2pdf","version":"0.1.3","adapted":false,"completed_at":"-","category":"office"}
@@ -553,6 +562,7 @@
 {"id":36225,"name":"dcc-backend-common","version":"0.1.21","adapted":false,"completed_at":"-","category":"other"}
 {"id":55813,"name":"dcc-bridge","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52978,"name":"dcc-mcp-3dsmax","version":"0.2.1","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56965,"name":"dcc-mcp-aftereffects","version":"0.6.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":55596,"name":"dcc-mcp-fpt","version":"0.1.8","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":52253,"name":"dcc-mcp-server","version":"0.20.51","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":34142,"name":"dccd","version":"3.8.0","adapted":false,"completed_at":"-","category":"other"}
@@ -564,6 +574,7 @@
 {"id":54963,"name":"dcm-anonymizer","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22703,"name":"dcm2niix","version":"1.0.20260724","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":6641,"name":"dcmanon","version":"0.3.1","adapted":true,"completed_at":"2026-07-28","category":"other"}
+{"id":56966,"name":"dcmReader","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":50575,"name":"dcmri","version":"0.6.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":22704,"name":"dco-check","version":"0.5.1","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":51515,"name":"dcor","version":"0.7","adapted":false,"completed_at":"-","category":"other"}
@@ -604,6 +615,7 @@
 {"id":51517,"name":"dear_ros_node_viewer","version":"1.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":40478,"name":"dearpygui","version":"2.3.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":37190,"name":"dearpygui_ext","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56967,"name":"debby","version":"1.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":41892,"name":"debiai_gui","version":"1.0.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":44550,"name":"debian_inspector","version":"31.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":56010,"name":"debiased-spatial-whittle","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -613,6 +625,7 @@
 {"id":10442,"name":"debtcollector","version":"3.1.0","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":53314,"name":"debug-agent-py","version":"0.7.1","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":40479,"name":"debug-mcp-server-launcher","version":"0.24.2","adapted":false,"completed_at":"-","category":"dev-test"}
+{"id":56968,"name":"debugflow","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":5180,"name":"debugpy","version":"1.8.21","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":29707,"name":"debx","version":"0.2.13","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":22201,"name":"decart","version":"0.1.5","adapted":false,"completed_at":"2026-08-26","category":"other"}
@@ -661,6 +674,7 @@
 {"id":6643,"name":"deep-dummy-maths","version":"0.1.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":15146,"name":"deep-fine","version":"0.1.0","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":52979,"name":"deep-learning-core","version":"0.1.5","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":56969,"name":"deep-learning-toolkit","version":"0.5.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":44558,"name":"deep-macrofin","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":578,"name":"deep-translator","version":"1.11.4","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":49535,"name":"deep_research_client","version":"0.2.10","adapted":false,"completed_at":"-","category":"other"}
@@ -743,9 +757,11 @@
 {"id":210,"name":"defcon","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":50653,"name":"DefDAP","version":"1.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":44574,"name":"defectdojo-api-generated","version":"2.57.2.post1","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56970,"name":"defectpl","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29710,"name":"deffcode","version":"0.2.7","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":55597,"name":"defi-mcp","version":"0.1.6","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":20130,"name":"definite-sdk","version":"0.1.20","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":56971,"name":"definitive_screening_design","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34151,"name":"DeFiPy","version":"2.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":20131,"name":"defirl","version":"1.3.52","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":32422,"name":"defistream","version":"2.33.0","adapted":false,"completed_at":"-","category":"other"}
@@ -769,6 +785,7 @@
 {"id":44577,"name":"delembic","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33434,"name":"delete-me-discord","version":"2.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":34153,"name":"delfhos","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56972,"name":"deliberaide-cli","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":44578,"name":"delicatessen","version":"4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":22707,"name":"delighted","version":"4.2.0","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":44579,"name":"delivery-workbench","version":"1.15.0","adapted":false,"completed_at":"-","category":"other"}
@@ -843,7 +860,9 @@
 {"id":34155,"name":"deployv-static","version":"0.0.67","adapted":false,"completed_at":"-","category":"other"}
 {"id":36230,"name":"deply","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47372,"name":"depmanager","version":"0.5.5","adapted":true,"completed_at":"-","category":"other"}
+{"id":56973,"name":"depotpy","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53319,"name":"depp_sfa","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":56974,"name":"deppth2","version":"0.1.6.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":2203,"name":"deprecat","version":"2.1.3","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":44585,"name":"Deprecated","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7570,"name":"deprecated-crypt-alternative","version":"0.1.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
@@ -864,6 +883,7 @@
 {"id":36232,"name":"desc-bpz","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44586,"name":"descope","version":"2.15.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":4272,"name":"descope","version":"2.9.1","adapted":false,"completed_at":"2026-07-15","category":"other"}
+{"id":56975,"name":"desicon-grumpy","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":52980,"name":"design-django-theme","version":"2.18.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":52981,"name":"design.plone.contenttypes","version":"6.3.17","adapted":false,"completed_at":"-","category":"other"}
 {"id":36233,"name":"designate-dashboard","version":"20.0.1","adapted":false,"completed_at":"-","category":"other"}
@@ -871,6 +891,7 @@
 {"id":44587,"name":"designesy-mcp","version":"1.11.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":54367,"name":"desisky","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35796,"name":"deskew","version":"1.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56976,"name":"desktop-ai-core","version":"0.3.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":7571,"name":"desktop-app","version":"0.5.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":29716,"name":"desloppify","version":"1.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":44588,"name":"destinepyauth","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -897,6 +918,8 @@
 {"id":32426,"name":"devcoach","version":"0.3.54","adapted":false,"completed_at":"-","category":"other"}
 {"id":24144,"name":"developer_disk_image","version":"0.2.0","adapted":false,"completed_at":"2026-08-29","category":"system-cloud"}
 {"id":34157,"name":"developers-chamber","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":56977,"name":"development-engine-vector","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56978,"name":"devflow-cli","version":"2.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35096,"name":"devhelm","version":"1.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33438,"name":"deviantart-gallery-downloader","version":"4.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":32960,"name":"device-connect-edge","version":"0.2.5","adapted":false,"completed_at":"-","category":"other"}
@@ -945,6 +968,7 @@
 {"id":24145,"name":"dez","version":"0.10.10.55","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":41910,"name":"df2tables","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":32427,"name":"df_config","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56979,"name":"dfc-customer-sync","version":"3.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44598,"name":"dfetch","version":"0.14.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":36238,"name":"dffs","version":"0.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":33439,"name":"dflango","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
@@ -960,6 +984,8 @@
 {"id":49923,"name":"dggal","version":"0.0.6","adapted":true,"completed_at":"-","category":"other"}
 {"id":151,"name":"dgl","version":"2.4.0","adapted":true,"completed_at":"2026-06-17","category":"other"}
 {"id":44602,"name":"dgmaxclient","version":"1.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56980,"name":"dgpy","version":"0.10.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":56981,"name":"dgreenwald-py-tools","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":29721,"name":"dh-cli","version":"0.12.10","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":37202,"name":"dh-facebook-client","version":"0.8.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36239,"name":"dhali-py","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -975,6 +1001,7 @@
 {"id":43608,"name":"dhondtxai","version":"0.9.5.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":5029,"name":"dhooks-lite","version":"2.0.0","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":24146,"name":"DHParser","version":"1.9.7","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":56982,"name":"dhrishti","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":35101,"name":"diadfit","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42966,"name":"diagnostic","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44604,"name":"diagnosticism","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1042,6 +1069,7 @@
 {"id":37976,"name":"diffmoments","version":"0.1.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":55261,"name":"diffnc","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":55830,"name":"diffpy.cmi","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":56983,"name":"diffpy.srmise","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55909,"name":"diffpy.stretched-nmf","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26109,"name":"diffq","version":"0.2.4","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":26108,"name":"diffq-fixed","version":"0.2.4","adapted":true,"completed_at":"2026-09-09","category":"other"}
@@ -1086,6 +1114,7 @@
 {"id":15149,"name":"directedstructure","version":"0.2.3","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":44619,"name":"director-cli","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51523,"name":"directsearch","version":"1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":56984,"name":"dirganise","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1619,"name":"dirhash","version":"0.5.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":29725,"name":"dirsearch","version":"0.5.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":44620,"name":"dirstree","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
@@ -1192,9 +1221,11 @@
 {"id":36246,"name":"dj-jwt-auth","version":"1.10.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":53325,"name":"dj-logging","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26598,"name":"dj-rest-auth","version":"7.2.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":56986,"name":"dj-rest-filters","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38910,"name":"dj-scaffold-imhotep","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22208,"name":"dj-signals-panel","version":"0.6.0","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":20143,"name":"dj-urls-panel","version":"0.5.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":56985,"name":"dj_compression_middleware","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":24824,"name":"dj_settings","version":"9.0.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":9891,"name":"djade","version":"1.9.0","adapted":true,"completed_at":"2026-08-03","category":"other"}
 {"id":35105,"name":"djadyen","version":"4.3.2","adapted":false,"completed_at":"-","category":"other"}
@@ -1214,6 +1245,7 @@
 {"id":2960,"name":"django-admin-env-notice","version":"1.0.1","adapted":false,"completed_at":"2026-07-08","category":"web-network"}
 {"id":10780,"name":"django-admin-extra-buttons","version":"2.2.1","adapted":false,"completed_at":"2026-08-06","category":"web-network"}
 {"id":23351,"name":"django-admin-generator","version":"3.0.0","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
+{"id":56987,"name":"django-admin-grpc","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38912,"name":"django-admin-helpers","version":"2.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":18748,"name":"django-admin-inline-paginator","version":"0.4.0","adapted":false,"completed_at":"2026-08-19","category":"web-network"}
 {"id":11510,"name":"django-admin-inline-paginator-plus","version":"0.1.5","adapted":false,"completed_at":"2026-08-07","category":"web-network"}
@@ -1235,6 +1267,7 @@
 {"id":53768,"name":"django-all-in-one-accessibility","version":"3.0.4","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":10781,"name":"django-allauth","version":"0.56.1","adapted":false,"completed_at":"2026-08-06","category":"web-network"}
 {"id":52151,"name":"django-allauth","version":"65.20.1","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56988,"name":"django-allauth-async","version":"65.19.1.1","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":1156,"name":"django-allow-cidr","version":"0.8.0","adapted":false,"completed_at":"2026-07-04","category":"web-network"}
 {"id":22715,"name":"django-altcha","version":"1.0.0","adapted":false,"completed_at":"2026-08-27","category":"web-network"}
 {"id":2608,"name":"django-amazon-ses","version":"4.0.1","adapted":false,"completed_at":"2026-07-07","category":"web-network"}
@@ -1271,6 +1304,7 @@
 {"id":38918,"name":"django-blocknote","version":"2026.6.8.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":35108,"name":"django-blti","version":"3.0.19","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":29732,"name":"django-bom","version":"1.304","adapted":false,"completed_at":"2026-09-16","category":"web-network"}
+{"id":56989,"name":"django-bookkeeper","version":"0.4.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":5370,"name":"django-bootstrap-datepicker-plus","version":"6.0.0","adapted":false,"completed_at":"2026-07-23","category":"web-network"}
 {"id":15049,"name":"django-bootstrap-form","version":"3.4","adapted":false,"completed_at":"2026-08-14","category":"web-network"}
 {"id":10783,"name":"django-bootstrap3","version":"26.2","adapted":false,"completed_at":"2026-08-06","category":"web-network"}
@@ -1355,6 +1389,7 @@
 {"id":29738,"name":"django-daisy","version":"2.0.11","adapted":false,"completed_at":"2026-09-14","category":"web-network"}
 {"id":38930,"name":"django-dans-notifications","version":"1.3.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":20146,"name":"django-data-browser","version":"4.2.14","adapted":false,"completed_at":"2026-08-25","category":"data-science"}
+{"id":56990,"name":"django-data-seed","version":"1.0.1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":10787,"name":"django-datadog-logger","version":"0.9.1","adapted":false,"completed_at":"2026-08-06","category":"system-cloud"}
 {"id":3299,"name":"django-datatables-view","version":"1.20.0","adapted":false,"completed_at":"2026-07-09","category":"web-network"}
 {"id":44628,"name":"django-db-anonymiser","version":"0.5.11","adapted":false,"completed_at":"-","category":"database"}
@@ -1376,6 +1411,7 @@
 {"id":1624,"name":"django-dirtyfields","version":"1.9.9","adapted":false,"completed_at":"2026-07-05","category":"web-network"}
 {"id":29739,"name":"django-distill","version":"4.0.2","adapted":false,"completed_at":"2026-09-16","category":"web-network"}
 {"id":38933,"name":"django-ditto","version":"3.9.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56991,"name":"django-docs-theme","version":"0.1.8","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":56416,"name":"django-docs-viewer","version":"0.2.1","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":55428,"name":"django-dotnetid","version":"1.2.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":22210,"name":"django-dsfr","version":"3.6.0","adapted":false,"completed_at":"2026-08-26","category":"web-network"}
@@ -1451,10 +1487,13 @@
 {"id":32434,"name":"django-glue","version":"1.0.0a2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":29742,"name":"django-gmailapi-backend","version":"0.3.4","adapted":false,"completed_at":"2026-09-13","category":"web-network"}
 {"id":41917,"name":"django-google-sso","version":"10.0.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56993,"name":"django-gotify","version":"0.4.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":46470,"name":"django-gov-notify","version":"0.7.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":10452,"name":"django-grappelli","version":"5.0.0","adapted":false,"completed_at":"2026-08-05","category":"web-network"}
 {"id":29743,"name":"django-graylog","version":"0.9.0.dev0","adapted":false,"completed_at":"2026-09-14","category":"data-science"}
+{"id":56994,"name":"django-grid-view","version":"1.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":10793,"name":"django-guid","version":"3.6.1","adapted":false,"completed_at":"2026-08-06","category":"web-network"}
+{"id":56995,"name":"django-headless","version":"1.0.0rc2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":34172,"name":"django-healthdatamodel","version":"0.10.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":29744,"name":"django-helpdesk","version":"2.3.3","adapted":false,"completed_at":"2026-09-14","category":"web-network"}
 {"id":22212,"name":"django-helusers","version":"1.2.0","adapted":false,"completed_at":"2026-08-26","category":"web-network"}
@@ -1471,6 +1510,7 @@
 {"id":36256,"name":"django-i3tasks","version":"0.1.7","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":26111,"name":"django-ical","version":"1.9.2","adapted":false,"completed_at":"2026-09-09","category":"web-network"}
 {"id":19774,"name":"django-iconify","version":"0.3","adapted":false,"completed_at":"2026-08-20","category":"web-network"}
+{"id":56996,"name":"django-idaustria","version":"0.2.5","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":22718,"name":"django-image-uploader-widget","version":"1.1.1","adapted":false,"completed_at":"2026-08-27","category":"system-cloud"}
 {"id":46472,"name":"django-imagefield","version":"0.23.0a4","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":11513,"name":"django-impersonate","version":"1.9.5","adapted":false,"completed_at":"2026-08-07","category":"web-network"}
@@ -1561,6 +1601,7 @@
 {"id":2610,"name":"django-navhelper","version":"1.0.0","adapted":false,"completed_at":"2026-07-07","category":"web-network"}
 {"id":38960,"name":"django-nested-modals","version":"0.0.25","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38961,"name":"django-nets-core","version":"0.2.29","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56997,"name":"django-nextpage","version":"2.1.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":54136,"name":"django-nginx-secure-links","version":"0.0.10","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":52152,"name":"django-nifty-attachments","version":"0.2.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38962,"name":"django-nifty-layout","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
@@ -1569,6 +1610,7 @@
 {"id":56484,"name":"django-ninja-service-objects","version":"0.1.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":22091,"name":"django-nonrelated-inlines","version":"0.2","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":38963,"name":"django-nova","version":"0.5.3","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56998,"name":"django-nplus1-hunter","version":"1.2.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":218,"name":"django-npm","version":"1.0.1","adapted":false,"completed_at":"2026-06-30","category":"web-network"}
 {"id":23359,"name":"django-npm-mjs","version":"4.2.0","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":20155,"name":"django-nyt","version":"1.6.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
@@ -1577,6 +1619,7 @@
 {"id":38964,"name":"django-omise","version":"0.3.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":24153,"name":"django-openfeature","version":"0.2.0","adapted":false,"completed_at":"2026-08-29","category":"web-network"}
 {"id":3300,"name":"django-opensearch-dsl","version":"0.8.0","adapted":false,"completed_at":"2026-07-09","category":"database"}
+{"id":56999,"name":"django-optimize-image","version":"0.3.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":11514,"name":"django-organizations","version":"2.7.0","adapted":false,"completed_at":"2026-08-07","category":"web-network"}
 {"id":35111,"name":"django-orghierarchy","version":"0.7.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":42970,"name":"django-oscar","version":"4.2","adapted":false,"completed_at":"-","category":"web-network"}
@@ -1697,10 +1740,12 @@
 {"id":15051,"name":"django-schema-viewer","version":"0.5.3","adapted":false,"completed_at":"2026-09-17","category":"web-network"}
 {"id":24827,"name":"django-schematic","version":"1.3.14","adapted":false,"completed_at":"2026-08-30","category":"web-network"}
 {"id":43621,"name":"django-scim2","version":"0.23.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57000,"name":"django-scim2-server","version":"1.1.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":20158,"name":"django-scopes","version":"2.1.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":38979,"name":"django-scotty","version":"0.5.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":20159,"name":"django-scrubber","version":"7.1.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":50659,"name":"django-search-filter-sort","version":"0.4.10","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57001,"name":"django-sec-audit","version":"0.1.0a6","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":36259,"name":"django-secretballot","version":"2.0.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":29766,"name":"django-secrets","version":"3.0.5","adapted":false,"completed_at":"2026-09-14","category":"web-network"}
 {"id":29767,"name":"django-secured-fields","version":"0.5.0","adapted":false,"completed_at":"2026-09-14","category":"web-network"}
@@ -1726,6 +1771,7 @@
 {"id":44635,"name":"django-simple-history","version":"3.13.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":25702,"name":"django-simple-nav","version":"0.16.0","adapted":false,"completed_at":"2026-09-09","category":"web-network"}
 {"id":38982,"name":"django-simple-page","version":"1.1.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57002,"name":"django-simple-starter","version":"0.2.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38983,"name":"django-simpletask5","version":"0.2.6","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":53333,"name":"django-site-blog","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":54416,"name":"django-site-configs","version":"0.5.0","adapted":false,"completed_at":"-","category":"web-network"}
@@ -1743,6 +1789,7 @@
 {"id":10463,"name":"django-solo","version":"2.5.1","adapted":false,"completed_at":"2026-08-05","category":"web-network"}
 {"id":23361,"name":"django-sortedm2m","version":"4.0.0","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":46481,"name":"django-sp","version":"1.23.22","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57003,"name":"django-spades","version":"0.1.11","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":36260,"name":"django-spectator","version":"15.7.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":52783,"name":"django-spire","version":"0.32.11","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":2211,"name":"django-split-settings","version":"1.3.2","adapted":false,"completed_at":"2026-07-06","category":"web-network"}
@@ -1763,6 +1810,7 @@
 {"id":10464,"name":"django-stubs","version":"6.0.7","adapted":false,"completed_at":"2026-08-05","category":"dev-test"}
 {"id":52153,"name":"django-stubs-ext","version":"6.1.2","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":54219,"name":"django-style","version":"0.3.2","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57004,"name":"django-supchat","version":"1.8.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":50660,"name":"django-superset-integration","version":"0.1.41","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":33453,"name":"django-swingtime","version":"3.1.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":26846,"name":"django-syzygy","version":"1.2.3","adapted":false,"completed_at":"2026-09-09","category":"web-network"}
@@ -1772,6 +1820,7 @@
 {"id":20161,"name":"django-tailwind-cli","version":"4.7.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":1166,"name":"django-tasks","version":"0.12.0","adapted":false,"completed_at":"2026-07-04","category":"web-network"}
 {"id":29769,"name":"django-tasks-db","version":"0.13.0","adapted":false,"completed_at":"2026-09-10","category":"database"}
+{"id":57005,"name":"django-tasks-db-async","version":"0.0.1","adapted":false,"completed_at":"-","category":"database"}
 {"id":25475,"name":"django-tastypie","version":"0.15.1","adapted":false,"completed_at":"2026-08-31","category":"web-network"}
 {"id":36262,"name":"django-tcb-blog","version":"0.32.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":41923,"name":"django-telegram-app","version":"1.4.0","adapted":false,"completed_at":"-","category":"web-network"}
@@ -1829,6 +1878,7 @@
 {"id":34183,"name":"django-vendor","version":"0.8.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":24155,"name":"Django-Verify-Email","version":"3.1.0","adapted":false,"completed_at":"2026-08-29","category":"web-network"}
 {"id":5375,"name":"django-versatileimagefield","version":"3.1","adapted":false,"completed_at":"2026-07-23","category":"web-network"}
+{"id":57006,"name":"django-version-viewer","version":"2.1.9","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":50540,"name":"django-virtualqueryset","version":"1.0.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":49547,"name":"django-vite","version":"3.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":24156,"name":"django-waffle","version":"5.0.0","adapted":false,"completed_at":"2026-08-29","category":"web-network"}
@@ -1839,7 +1889,9 @@
 {"id":37978,"name":"django-webhook-subscriber","version":"2.3.0","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":29775,"name":"django-webpack-loader","version":"3.2.4","adapted":false,"completed_at":"2026-09-14","category":"web-network"}
 {"id":11941,"name":"django-webtest","version":"1.9.14","adapted":false,"completed_at":"2026-08-08","category":"web-network"}
+{"id":57007,"name":"django-whatsapp","version":"0.0.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":34184,"name":"django-whatsapp-api-wrapper","version":"0.17.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57008,"name":"django-whoop","version":"0.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":1167,"name":"django-widget-tweaks","version":"1.5.1","adapted":false,"completed_at":"2026-07-04","category":"web-network"}
 {"id":4786,"name":"django-xff","version":"1.5.0","adapted":false,"completed_at":"2026-07-16","category":"web-network"}
 {"id":38996,"name":"django-ydb-backend","version":"0.0.1b7","adapted":false,"completed_at":"-","category":"web-network"}
@@ -1862,6 +1914,7 @@
 {"id":23353,"name":"django_compressor","version":"4.6.0","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":36253,"name":"django_dmf","version":"0.0.10","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":42968,"name":"django_dramatiq","version":"0.15.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":56992,"name":"django_easy_autoslug","version":"1.0.5","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38942,"name":"django_flex_blob","version":"0.0.19","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":34171,"name":"django_graphbox","version":"1.5.12","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":23357,"name":"django_mock_queries","version":"2.3.0","adapted":false,"completed_at":"2026-08-28","category":"dev-test"}
@@ -1951,6 +2004,7 @@
 {"id":35117,"name":"djtools","version":"2.9.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":51539,"name":"djura","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55101,"name":"djxi","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57009,"name":"dk-test-suite","version":"1.0.5","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":39013,"name":"dkb","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34185,"name":"dkd","version":"2.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":1629,"name":"dkimpy","version":"1.1.8","adapted":false,"completed_at":"2026-07-05","category":"other"}
@@ -1959,6 +2013,7 @@
 {"id":29783,"name":"dkist-service-configuration","version":"4.4.0","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":32438,"name":"dkist_data_simulator","version":"5.9.0rc1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":29782,"name":"dkist_fits_specifications","version":"4.29.0rc2","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":57010,"name":"dksplit","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":39014,"name":"dl1_data_handler","version":"0.14.9","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":39015,"name":"dl2-reports","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29784,"name":"dlclibrary","version":"0.0.12","adapted":false,"completed_at":"2026-09-14","category":"other"}
@@ -1984,6 +2039,7 @@
 {"id":32440,"name":"dlthub-client","version":"0.28.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":29788,"name":"dlubal.api.geo_zone_tool","version":"0.2.1","adapted":false,"completed_at":"2026-09-16","category":"web-network"}
 {"id":39021,"name":"dLux","version":"0.15.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57011,"name":"dlwheel","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39022,"name":"dm-aioaiagent","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5183,"name":"dm-tree","version":"0.1.10","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":46023,"name":"dm-tree","version":"0.1.7","adapted":true,"completed_at":"-","category":"other"}
@@ -2073,8 +2129,10 @@
 {"id":460,"name":"dockerfile-parse","version":"2.0.1","adapted":false,"completed_at":"2026-07-02","category":"system-cloud"}
 {"id":39039,"name":"dockerfiler","version":"0.6.3","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":29793,"name":"dockerflow","version":"2026.3.4","adapted":false,"completed_at":"2026-09-10","category":"system-cloud"}
+{"id":57012,"name":"dockerize2","version":"0.5.2","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":4788,"name":"dockerpty","version":"0.4.1","adapted":false,"completed_at":"2026-07-16","category":"system-cloud"}
 {"id":55717,"name":"dockerwiz","version":"0.1.4","adapted":false,"completed_at":"-","category":"system-cloud"}
+{"id":57013,"name":"dockflow","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26388,"name":"docling-core","version":"2.93.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":41932,"name":"docling-mcp","version":"3.1.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":7583,"name":"docling-metrics-table","version":"0.12.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
@@ -2220,6 +2278,7 @@
 {"id":47038,"name":"doujinshi-dl","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":41940,"name":"doujinshi-dl-nhentai","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55772,"name":"dow","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57014,"name":"downloaderx","version":"0.1.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":5037,"name":"downloadkit","version":"2.0.7","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":20170,"name":"downstream","version":"1.23.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":39056,"name":"doxa-research","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2275,6 +2334,7 @@
 {"id":5790,"name":"drawsvg","version":"2.4.1","adapted":false,"completed_at":"2026-07-25","category":"system-cloud"}
 {"id":24158,"name":"drb","version":"2.11.2","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":54794,"name":"drb-chunk","version":"0.6.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57015,"name":"drb-driver-http","version":"1.5.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":39064,"name":"drb-driver-json","version":"1.3.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":39065,"name":"drb-driver-netcdf","version":"1.4.2","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":53339,"name":"drb-driver-wxs","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2334,6 +2394,7 @@
 {"id":11951,"name":"dronecan","version":"1.0.27","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":47607,"name":"dronefly-core","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":1174,"name":"dropbox-sign","version":"1.11.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57016,"name":"drown","version":"0.2.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":50154,"name":"drug-named-entity-recognition","version":"2.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":25103,"name":"drugbank_downloader","version":"0.2.1","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":35124,"name":"drvarma","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
@@ -2348,6 +2409,8 @@
 {"id":20176,"name":"ds-caselaw-utils","version":"4.9.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":47608,"name":"ds-format","version":"5.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47609,"name":"ds-protocol-http-py-lib","version":"0.1.0rc1","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57017,"name":"ds-protocol-sftp-py-lib","version":"0.1.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57018,"name":"ds-protocol-soap-py-lib","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53340,"name":"ds-provider-azure-py-lib","version":"0.1.0b1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":53205,"name":"ds-provider-xledger-py-lib","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":29806,"name":"ds-reporting-lib","version":"6.3.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -2381,6 +2444,7 @@
 {"id":5971,"name":"dspedal","version":"0.0.3","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":37982,"name":"dspsim","version":"0.3.9","adapted":true,"completed_at":"-","category":"other"}
 {"id":26119,"name":"dspy","version":"3.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57019,"name":"dspy-guardrails","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":55475,"name":"dspyer","version":"0.3.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":47041,"name":"dsql-lint","version":"0.2.14","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":29810,"name":"dsql-lint","version":"0.2.19","adapted":true,"completed_at":"2026-09-12","category":"dev-test"}
@@ -2417,6 +2481,7 @@
 {"id":47615,"name":"dtxt","version":"0.21.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39073,"name":"dualmodel","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":26849,"name":"dub","version":"0.38.6","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57020,"name":"dubbo-ssl-python","version":"0.9.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":52933,"name":"dublib","version":"0.29.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7921,"name":"ducc0","version":"0.41.0","adapted":true,"completed_at":"2026-07-31","category":"other"}
 {"id":50663,"name":"duckbrain","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
@@ -2466,10 +2531,12 @@
 {"id":50531,"name":"dusted","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49931,"name":"dustpy","version":"1.0.9","adapted":true,"completed_at":"-","category":"other"}
 {"id":55506,"name":"duty-board","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57021,"name":"duvals-triangle-plotter","version":"1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":37983,"name":"duxxdb","version":"0.4.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":52856,"name":"dv-flow-mgr","version":"1.12.28485106980","adapted":false,"completed_at":"-","category":"other"}
 {"id":40502,"name":"dv-llmclient","version":"0.1.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":50591,"name":"dv-schema-models","version":"0.8.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57022,"name":"dv_normalizer","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":36272,"name":"dv_schema_models","version":"0.11.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":41946,"name":"dvc-azure","version":"3.1.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":23367,"name":"dvc-data","version":"3.18.3","adapted":false,"completed_at":"2026-08-28","category":"data-science"}
@@ -2506,6 +2573,7 @@
 {"id":39078,"name":"dwrappr","version":"1.0.17","adapted":false,"completed_at":"-","category":"other"}
 {"id":29814,"name":"dx","version":"2.1.7a202605082121","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":40504,"name":"dxlabs","version":"0.1.9","adapted":true,"completed_at":"-","category":"other"}
+{"id":57023,"name":"dyadpy","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5975,"name":"dybuf","version":"0.5.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":1175,"name":"dydantic","version":"0.0.8","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":34203,"name":"dyff-audit","version":"0.18.3","adapted":false,"completed_at":"-","category":"other"}
@@ -2521,6 +2589,7 @@
 {"id":1176,"name":"dynamic-yaml","version":"2.0.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":47619,"name":"dynamic_characterization","version":"1.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33461,"name":"DynamicAdaptor","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57024,"name":"dynamicforms-fastapi-viewsets","version":"0.4.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":39080,"name":"dynamicml","version":"1.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":2616,"name":"dynamicprompts","version":"-","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":35694,"name":"dynamicprompts","version":"0.31.0","adapted":false,"completed_at":"-","category":"other"}

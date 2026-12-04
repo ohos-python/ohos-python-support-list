@@ -48,6 +48,7 @@
 {"id":10894,"name":"ob-project-utils","version":"0.2.39","adapted":false,"completed_at":"2026-08-06","category":"other"}
 {"id":52869,"name":"oban","version":"0.6.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":55453,"name":"obd-tui","version":"0.3.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57417,"name":"oberzugriffsmeister","version":"2026.4.25.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":49674,"name":"objaverse","version":"0.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":24350,"name":"object-clerk","version":"1.1.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":42325,"name":"object-storage","version":"0.15.4","adapted":false,"completed_at":"-","category":"other"}
@@ -74,6 +75,7 @@
 {"id":35354,"name":"observ","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40683,"name":"observra","version":"1.1.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":39871,"name":"obsidian-ai-miniserver","version":"0.4.3","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57418,"name":"obsidian-to-typst","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":37466,"name":"obsidian-vault-pipeline","version":"0.21.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39872,"name":"obsidiana","version":"2026.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":39873,"name":"obsidianwall-verdict","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
@@ -131,6 +133,7 @@
 {"id":46592,"name":"octodns","version":"1.22.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":33688,"name":"octodns-azure","version":"1.1.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":20458,"name":"octodns-cloudflare","version":"1.2.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
+{"id":57419,"name":"octodns-ddns","version":"0.4.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":40684,"name":"octodns-edgecenter","version":"1.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":45708,"name":"octodns-netbox-dns","version":"0.3.19","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":20459,"name":"octodns-powerdns","version":"1.2.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
@@ -191,6 +194,7 @@
 {"id":51784,"name":"odoo-somconnexio-python-client","version":"0.1.54","adapted":false,"completed_at":"-","category":"other"}
 {"id":50729,"name":"odoo-toolkit","version":"3.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34572,"name":"odoo-venv","version":"1.26.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57420,"name":"odoobench","version":"0.1.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":19799,"name":"OdooRPC","version":"0.10.1","adapted":false,"completed_at":"2026-08-20","category":"other"}
 {"id":39888,"name":"odoorpc-toolbox","version":"0.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":55087,"name":"odot","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -294,6 +298,7 @@
 {"id":38114,"name":"olgadoc","version":"0.1.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":36638,"name":"oli_ai","version":"0.14.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":36639,"name":"olira","version":"1.16.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57421,"name":"ollabridge","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":26196,"name":"ollama","version":"0.6.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":33131,"name":"ollama-chat","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30639,"name":"ollama-haystack","version":"6.8.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -303,6 +308,7 @@
 {"id":46596,"name":"ollamadiffuser","version":"2.0.17","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45714,"name":"olostep","version":"1.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":30640,"name":"olot","version":"1.2.1","adapted":false,"completed_at":"2026-09-13","category":"other"}
+{"id":57422,"name":"olw-protocol","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6705,"name":"olxcleaner","version":"0.3.0","adapted":false,"completed_at":"2026-07-28","category":"other"}
 {"id":34575,"name":"olympipe","version":"1.13.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34576,"name":"oma-helen-cli","version":"1.8.0","adapted":false,"completed_at":"-","category":"other"}
@@ -319,12 +325,14 @@
 {"id":50552,"name":"omero-figure","version":"8.0.1rc2","adapted":false,"completed_at":"-","category":"other"}
 {"id":32003,"name":"omfiles","version":"1.2.0","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":54164,"name":"omga-cli","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57423,"name":"omi","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25223,"name":"omicverse-skills","version":"0.3.1","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":22882,"name":"omnara","version":"1.7.4","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":25224,"name":"omni-api","version":"0.12.0","adapted":false,"completed_at":"2026-08-31","category":"web-network"}
 {"id":54276,"name":"omni-data-refinement","version":"0.3.7","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":40688,"name":"omni-vram","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35360,"name":"omni_json_db","version":"2.14.40","adapted":false,"completed_at":"-","category":"database"}
+{"id":57424,"name":"omnibusx-sdk","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35361,"name":"omnicam","version":"0.3.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":30641,"name":"omnicom","version":"0.3.8","adapted":true,"completed_at":"2026-09-10","category":"other"}
 {"id":26197,"name":"omnicrop","version":"1.0.3","adapted":true,"completed_at":"2026-09-09","category":"other"}
@@ -437,6 +445,7 @@
 {"id":40691,"name":"ontology-loader","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":37480,"name":"ontos","version":"5.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34580,"name":"ontosight","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57425,"name":"ontouml-json2graph","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49677,"name":"ontoweaver","version":"1.9.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":30648,"name":"onvif-parsers","version":"2.3.1","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":42334,"name":"onvif-tui","version":"1.0.12","adapted":false,"completed_at":"-","category":"other"}
@@ -477,6 +486,7 @@
 {"id":30651,"name":"open-klant-client","version":"0.6.0","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":30652,"name":"open-meteo-solar-forecast","version":"0.1.32","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":33693,"name":"open-mythos","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57426,"name":"open-note-core","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":55193,"name":"open-ortho-terminology","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":4385,"name":"open-radar-data","version":"0.8.0","adapted":false,"completed_at":"2026-07-15","category":"data-science"}
 {"id":23537,"name":"open-refinery","version":"2.12.1","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -566,6 +576,7 @@
 {"id":27088,"name":"openbb-us-eia","version":"1.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":46602,"name":"openbb-wsj","version":"1.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40694,"name":"openbbq","version":"0.0.12","adapted":true,"completed_at":"-","category":"other"}
+{"id":57427,"name":"openbox-sdk-python","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46603,"name":"openbox-temporal-sdk-python","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2337,"name":"opencage","version":"3.4.0","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":138,"name":"OpenCC","version":"1.3.1+ge18fe2e","adapted":true,"completed_at":"2026-06-15","category":"other"}
@@ -592,6 +603,7 @@
 {"id":26453,"name":"opencv-python","version":"4.11.0.86","adapted":true,"completed_at":"2026-09-09","category":"system-cloud"}
 {"id":32005,"name":"opencv-python","version":"4.12.0.88","adapted":true,"completed_at":"2026-06-17","category":"system-cloud"}
 {"id":32006,"name":"opencv-python","version":"4.13.0.92","adapted":true,"completed_at":"2026-07-03","category":"system-cloud"}
+{"id":57916,"name":"opencv-python","version":"4.14.0.94","adapted":true,"completed_at":"-","category":"system-cloud"}
 {"id":1772,"name":"opencv-python","version":"5.0.0.93","adapted":true,"completed_at":"2026-07-05","category":"system-cloud"}
 {"id":1773,"name":"opencv-python-headless","version":"5.0.0.93","adapted":true,"completed_at":"2026-07-05","category":"system-cloud"}
 {"id":6706,"name":"opencv-stubs","version":"0.1.3","adapted":false,"completed_at":"2026-07-28","category":"dev-test"}
@@ -660,6 +672,7 @@
 {"id":52400,"name":"opengris-scaler","version":"2.6.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":39929,"name":"openhems","version":"0.3.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":30670,"name":"openhexa.sdk","version":"2.22.5","adapted":false,"completed_at":"2026-09-17","category":"other"}
+{"id":57428,"name":"openhop_core","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":39930,"name":"openimis-be-claim_batch","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53528,"name":"openimis-be-contribution","version":"1.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39931,"name":"openimis-be-insuree","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
@@ -716,6 +729,7 @@
 {"id":6347,"name":"openlr-decoder","version":"0.2.3","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":39935,"name":"openlrc","version":"1.7.0a2","adapted":false,"completed_at":"-","category":"other"}
 {"id":26456,"name":"openm3u8","version":"7.2.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":57429,"name":"openmairie.devtools","version":"1.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":54735,"name":"openmassspec","version":"1.5.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":38119,"name":"openmassspec-io","version":"1.5.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":22333,"name":"openmatrix","version":"0.4.0b1","adapted":false,"completed_at":"2026-08-26","category":"other"}
@@ -830,6 +844,7 @@
 {"id":47162,"name":"opentargets-otter","version":"26.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":56154,"name":"opentaxi","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":44851,"name":"opentdx","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57430,"name":"opentechcalendartools","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47163,"name":"opentele2","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":4391,"name":"opentelemetry-api","version":"1.43.0","adapted":false,"completed_at":"2026-07-15","category":"system-cloud"}
 {"id":40708,"name":"opentelemetry-configuration","version":"0.65b0","adapted":false,"completed_at":"-","category":"system-cloud"}
@@ -997,6 +1012,7 @@
 {"id":33143,"name":"opsrampcli","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3882,"name":"opt-einsum","version":"3.4.0","adapted":false,"completed_at":"2026-07-12","category":"other"}
 {"id":43720,"name":"optax","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":57431,"name":"optbuild","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":30700,"name":"opteryx-catalog","version":"0.4.101","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":33696,"name":"opticedge_types","version":"1.0.51","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":44855,"name":"optics-framework","version":"1.9.3","adapted":false,"completed_at":"-","category":"other"}
@@ -1017,6 +1033,7 @@
 {"id":40714,"name":"optio-demo","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":48419,"name":"optio-host","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44857,"name":"optio-opencode","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57432,"name":"option-chain-analytics","version":"5.0.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":30702,"name":"optional_dependencies","version":"0.5.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":3065,"name":"optionaldict","version":"0.1.2","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":23552,"name":"optionlab","version":"1.8.5","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -1098,8 +1115,10 @@
 {"id":30706,"name":"orjson_ddb","version":"0.2.2","adapted":true,"completed_at":"2026-09-11","category":"other"}
 {"id":50181,"name":"ork.build","version":"0.0.321","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":43723,"name":"orkestr","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57433,"name":"orkestr-cli","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55538,"name":"orlab","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":10899,"name":"ormar","version":"0.26.0","adapted":false,"completed_at":"2026-08-06","category":"other"}
+{"id":57434,"name":"ormir-mids","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":53774,"name":"ormodel","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":12905,"name":"ormsgpack","version":"1.10.0","adapted":true,"completed_at":"2026-08-09","category":"other"}
 {"id":5221,"name":"ormsgpack","version":"1.12.2","adapted":true,"completed_at":"2026-07-22","category":"other"}
@@ -1189,8 +1208,10 @@
 {"id":51798,"name":"ost_photometry","version":"0.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":18255,"name":"osteoid","version":"0.6.0","adapted":true,"completed_at":"2026-08-18","category":"other"}
 {"id":43725,"name":"osu","version":"1.5.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57435,"name":"osudroid-api-wrapper","version":"0.0.7.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":44869,"name":"osvcheck","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44870,"name":"osw","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57436,"name":"ot-aiops","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33697,"name":"otampy","version":"4.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30712,"name":"otari","version":"0.3.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":49688,"name":"otcextensions","version":"0.34.7","adapted":false,"completed_at":"-","category":"other"}
@@ -1217,6 +1238,7 @@
 {"id":43726,"name":"otterdog","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35377,"name":"ou-container-builder","version":"3.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36656,"name":"oua-auth","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57437,"name":"oubliette-sec-utils","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":44872,"name":"oubliette-shield","version":"1.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":42347,"name":"ouch","version":"0.0.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":36657,"name":"oura-ring","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1289,6 +1311,7 @@
 {"id":41195,"name":"ovos-PHAL-plugin-mk1","version":"0.1.5a2","adapted":true,"completed_at":"-","category":"other"}
 {"id":53127,"name":"ovos-PHAL-plugin-mk2-fan-control","version":"0.0.3a2","adapted":false,"completed_at":"-","category":"other"}
 {"id":25234,"name":"ovos-PHAL-plugin-network-manager","version":"1.3.7a2","adapted":false,"completed_at":"2026-08-31","category":"web-network"}
+{"id":57438,"name":"ovos-PHAL-sensors","version":"0.1.0a1","adapted":false,"completed_at":"-","category":"other"}
 {"id":30720,"name":"ovos-plugin-manager","version":"2.11.1a2","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":53534,"name":"ovos-pydantic-models","version":"0.2.2a1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33700,"name":"ovos-skill-application-launcher","version":"0.6.3a1","adapted":false,"completed_at":"-","category":"other"}
@@ -1395,6 +1418,7 @@
 {"id":26665,"name":"owlrl","version":"7.6.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":50735,"name":"owlsensor","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33159,"name":"OWNd2","version":"0.7.76","adapted":false,"completed_at":"-","category":"other"}
+{"id":57439,"name":"owon_psu","version":"0.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":5222,"name":"owrf1d","version":"1.0.4","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":5902,"name":"owslib","version":"0.36.0","adapted":false,"completed_at":"2026-07-26","category":"other"}
 {"id":44899,"name":"owui-client","version":"11.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1404,6 +1428,7 @@
 {"id":3611,"name":"oxapy","version":"0.8.8","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":44055,"name":"oxbow","version":"0.8.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":6361,"name":"oxc-py","version":"0.1.3","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57440,"name":"oxgram","version":"0.0.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":6362,"name":"oxidasim","version":"0.1.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":6363,"name":"oxidd","version":"0.12.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":30724,"name":"oxidizer","version":"0.0.2","adapted":true,"completed_at":"2026-09-10","category":"other"}
@@ -1423,6 +1448,7 @@
 {"id":42355,"name":"oxyde-core","version":"0.7.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":43095,"name":"oxygent","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":3980,"name":"oxylabs","version":"3.0.0","adapted":false,"completed_at":"2026-07-13","category":"other"}
+{"id":57441,"name":"oya-cli","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":48427,"name":"oyaml","version":"1","adapted":false,"completed_at":"-","category":"other"}
 {"id":948,"name":"oyaml","version":"1.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":46072,"name":"oyt","version":"0.2.0","adapted":true,"completed_at":"-","category":"other"}

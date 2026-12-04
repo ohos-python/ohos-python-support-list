@@ -50,6 +50,7 @@
 {"id":2831,"name":"tag-expressions","version":"2.0.1","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":43259,"name":"tag-publish","version":"0.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42617,"name":"tag-validate","version":"1.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57758,"name":"tagify","version":"0.0.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":54001,"name":"tagmania","version":"2.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":48886,"name":"tagmapper","version":"0.9.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":53672,"name":"tagoio-sdk","version":"5.1.5","adapted":false,"completed_at":"-","category":"other"}
@@ -71,6 +72,7 @@
 {"id":48888,"name":"talisman-ie-datamodel","version":"0.6.21","adapted":false,"completed_at":"-","category":"other"}
 {"id":36918,"name":"talisman-interfaces","version":"0.12.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48889,"name":"talisman-tools","version":"0.11.10","adapted":false,"completed_at":"-","category":"other"}
+{"id":57759,"name":"talk2stat","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":45217,"name":"talkthrough-mcp","version":"0.2.6","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":33253,"name":"tallyfy","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48890,"name":"talyxion","version":"0.4.5","adapted":false,"completed_at":"-","category":"other"}
@@ -96,6 +98,7 @@
 {"id":56143,"name":"tap-betterstack","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55478,"name":"tap-clinicaltrials","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45219,"name":"tap-erpnext","version":"0.2.12","adapted":false,"completed_at":"-","category":"other"}
+{"id":57760,"name":"tap-fedidb","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45220,"name":"tap-jotform","version":"0.7.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":42619,"name":"tap-neon","version":"0.5.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":55668,"name":"tap-pipedream","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
@@ -152,6 +155,7 @@
 {"id":1466,"name":"taskiq-redis","version":"1.2.3","adapted":false,"completed_at":"2026-07-04","category":"database"}
 {"id":31374,"name":"taskito","version":"0.22.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":35544,"name":"taskmux","version":"0.9.11","adapted":false,"completed_at":"-","category":"other"}
+{"id":57761,"name":"taskops-cli","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48897,"name":"taskrepo","version":"0.11.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":54841,"name":"taskshed","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3481,"name":"tasmota-metrics","version":"0.4.3","adapted":false,"completed_at":"2026-07-09","category":"other"}
@@ -232,11 +236,14 @@
 {"id":51954,"name":"teamcity-messages","version":"1.33","adapted":false,"completed_at":"-","category":"other"}
 {"id":320,"name":"teamhack-nmap","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":24516,"name":"teammate-sync","version":"0.6.60","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":57762,"name":"TeamOverbyeWeather","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":56224,"name":"teamplify","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31382,"name":"teams-ai","version":"1.8.2","adapted":false,"completed_at":"2026-09-16","category":"ai-ml"}
 {"id":54184,"name":"teams-alerter","version":"0.2.16","adapted":false,"completed_at":"-","category":"other"}
+{"id":57763,"name":"teamsreaver","version":"0.2.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":36922,"name":"teamtomo-basemodel","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36923,"name":"teareduce","version":"0.7.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57764,"name":"tears-cli","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48906,"name":"teasel","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":50612,"name":"techlens-pygments-tsx","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47295,"name":"technical","version":"1.7.0","adapted":false,"completed_at":"-","category":"other"}
@@ -249,6 +256,7 @@
 {"id":43863,"name":"tefasfon","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45227,"name":"teklia-worker-configuration","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":42626,"name":"teklia-yolo","version":"0.2.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57765,"name":"tektii","version":"1.9.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55680,"name":"telebirr","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":15300,"name":"Telecrypto","version":"1.2.6","adapted":true,"completed_at":"2026-08-16","category":"other"}
 {"id":36924,"name":"teledetection","version":"1.12.4","adapted":false,"completed_at":"-","category":"other"}
@@ -259,6 +267,7 @@
 {"id":48908,"name":"telegram-opencode-bridge-bot","version":"0.1.16","adapted":false,"completed_at":"-","category":"other"}
 {"id":48909,"name":"telegram-slskd-local-bot","version":"0.12.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50251,"name":"telegram-webapp-auth","version":"3.2.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57766,"name":"telegram_menu","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55940,"name":"TelegramGifts","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":5100,"name":"telegramify-markdown","version":"1.2.0","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":47297,"name":"TeleGramSight","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
@@ -304,6 +313,7 @@
 {"id":5258,"name":"temporalio","version":"1.30.0","adapted":false,"completed_at":"2026-07-22","category":"other"}
 {"id":41259,"name":"temporalio","version":"1.31.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":48913,"name":"tempren","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57767,"name":"tempyenv","version":"1.0.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":3658,"name":"tenacity","version":"9.1.4","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":12136,"name":"tenant-schemas-celery","version":"5.0.0","adapted":false,"completed_at":"2026-08-08","category":"system-cloud"}
 {"id":1954,"name":"tencentcloud-sdk-python","version":"3.1.126","adapted":false,"completed_at":"2026-07-05","category":"system-cloud"}
@@ -322,6 +332,7 @@
 {"id":9207,"name":"tenhou-wall-reproducer","version":"1.2.0","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":42629,"name":"tenneteu-py","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":19831,"name":"tenseal","version":"0.3.17","adapted":true,"completed_at":"2026-08-20","category":"other"}
+{"id":57768,"name":"tensnap","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50036,"name":"tensogram","version":"0.24.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":26717,"name":"tensor-grep","version":"1.113.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":23045,"name":"tensor-theorem-prover","version":"0.14.0","adapted":true,"completed_at":"2026-08-27","category":"other"}
@@ -363,6 +374,7 @@
 {"id":31387,"name":"termux-language-server","version":"0.1.9","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":48918,"name":"termux-pip","version":"0.1b16","adapted":false,"completed_at":"-","category":"other"}
 {"id":43866,"name":"terndata.ecoplots","version":"1.1.2.dev12","adapted":false,"completed_at":"-","category":"other"}
+{"id":57769,"name":"terok-shield","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":45893,"name":"terra-scientific-pipelines-service-api-client","version":"7.0.22","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":46715,"name":"terradev-cli","version":"6.0.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":13704,"name":"terraform-compliance","version":"1.15.1","adapted":false,"completed_at":"2026-08-10~08-11","category":"system-cloud"}
@@ -396,6 +408,7 @@
 {"id":45232,"name":"testgres","version":"1.15.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":35549,"name":"testgres.postgres_configuration","version":"0.4.0","adapted":false,"completed_at":"-","category":"database"}
 {"id":36927,"name":"testgres_pg_probackup2","version":"0.9.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57770,"name":"testhide-pytest-plugin","version":"0.3.7","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":45233,"name":"testinfra-bdd","version":"3.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":24519,"name":"testing.postgresql","version":"1.3.0","adapted":false,"completed_at":"2026-08-29","category":"dev-test"}
 {"id":45234,"name":"testingbotclient","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -453,6 +466,7 @@
 {"id":23719,"name":"textalloc","version":"1.2.4","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":45237,"name":"TextArena","version":"0.7.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":43867,"name":"textblob","version":"0.20.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57771,"name":"textdirectory","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":1040,"name":"textdistance","version":"4.6.3","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":9213,"name":"textdraw","version":"0.2.2","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":7224,"name":"texterrors","version":"1.1.8","adapted":true,"completed_at":"2026-07-29","category":"other"}
@@ -537,6 +551,7 @@
 {"id":4030,"name":"tgscheduler","version":"1.7.0","adapted":false,"completed_at":"2026-07-13","category":"system-cloud"}
 {"id":25004,"name":"tgtg","version":"0.19.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":56700,"name":"TGTG-CLI","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57772,"name":"tgup","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":34852,"name":"tgwrap","version":"1.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":54249,"name":"th-helpers","version":"0.1.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":42637,"name":"thapbi_pict","version":"1.0.24","adapted":false,"completed_at":"-","category":"other"}
@@ -595,6 +610,7 @@
 {"id":31400,"name":"thonny","version":"5.0.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":50039,"name":"thorlabs_xa","version":"1.3.0.27658","adapted":true,"completed_at":"-","category":"other"}
 {"id":8564,"name":"thormotion","version":"0.4.2","adapted":true,"completed_at":"2026-08-01","category":"other"}
+{"id":57773,"name":"thorpy","version":"2.1.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":31401,"name":"thothctl","version":"0.27.13","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":23046,"name":"thothlibrary","version":"1.2.0","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":48929,"name":"thoughtflow","version":"0.2.5","adapted":false,"completed_at":"-","category":"other"}
@@ -602,6 +618,7 @@
 {"id":48930,"name":"thousandeyes-sdk-agents","version":"4.3.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":48931,"name":"thousandeyes-sdk-alerts","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48932,"name":"thousandeyes-sdk-bgp-monitors","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57774,"name":"thousandeyes-sdk-connectors","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33261,"name":"thousandeyes-sdk-core","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48933,"name":"thousandeyes-sdk-credentials","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48934,"name":"thousandeyes-sdk-dashboards","version":"4.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -638,6 +655,7 @@
 {"id":19834,"name":"thrift_connector","version":"0.24","adapted":false,"completed_at":"2026-08-20","category":"other"}
 {"id":9227,"name":"thriftpy2","version":"0.6.0","adapted":true,"completed_at":"2026-08-02","category":"web-network"}
 {"id":52579,"name":"thriftpy2","version":"0.7.0","adapted":true,"completed_at":"-","category":"web-network"}
+{"id":57775,"name":"thriftynet","version":"1.0.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":36932,"name":"thrixel-mcp","version":"1.2.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":35556,"name":"throttlebuster","version":"0.1.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":31402,"name":"throttled-py","version":"3.5.0","adapted":false,"completed_at":"2026-09-10","category":"other"}
@@ -651,6 +669,7 @@
 {"id":52580,"name":"thumbor","version":"7.8.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":50793,"name":"thunor","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53680,"name":"thuongcli","version":"1.1.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57776,"name":"thuonglib","version":"1.0.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":36934,"name":"thztools","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48945,"name":"ti-project-assistant","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":23721,"name":"tibanna","version":"6.1.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -778,6 +797,7 @@
 {"id":5636,"name":"tilt-mcp","version":"0.1.3","adapted":false,"completed_at":"2026-07-24","category":"ai-ml"}
 {"id":9231,"name":"tilt-sectioner","version":"0.1.2","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":52727,"name":"timbal","version":"2.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57777,"name":"timber_design","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":18302,"name":"time-machine","version":"2.19.0","adapted":true,"completed_at":"2026-08-18","category":"other"}
 {"id":5262,"name":"time-machine","version":"3.2.0","adapted":true,"completed_at":"2026-07-22","category":"other"}
 {"id":44097,"name":"time-machine","version":"3.4.0","adapted":true,"completed_at":"-","category":"other"}
@@ -817,6 +837,7 @@
 {"id":49821,"name":"timescaledb","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":9232,"name":"timescope","version":"0.1.1","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":31409,"name":"timesfm","version":"2.0.2","adapted":false,"completed_at":"2026-09-13","category":"other"}
+{"id":57778,"name":"timeteller","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20870,"name":"timetree-exporter","version":"0.8.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53685,"name":"timevec","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":43883,"name":"timezone-converter","version":"0.16.1","adapted":false,"completed_at":"-","category":"other"}
@@ -847,6 +868,7 @@
 {"id":45252,"name":"tinydiffeq","version":"2.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":18926,"name":"tinydng","version":"0.1.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":49822,"name":"TinyExp","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57779,"name":"tinyfan","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3904,"name":"tinyhtml5","version":"2.1.0","adapted":false,"completed_at":"2026-07-12","category":"other"}
 {"id":56467,"name":"tinyleaf","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":54190,"name":"tinymentor-model-part1","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -860,6 +882,7 @@
 {"id":43205,"name":"tinymentor-model-part3","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54035,"name":"tinymentor-model-part4","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53200,"name":"tinymentor-model-part6","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57780,"name":"tinymentor-model-part9","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":9234,"name":"tinymetabobjloader","version":"0.1.1","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":32721,"name":"tinymongo","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40271,"name":"tinymoon","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
@@ -956,10 +979,12 @@
 {"id":40278,"name":"todotree","version":"4.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40279,"name":"tofunc","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":45255,"name":"tofusoup","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57924,"name":"toga","version":"0.5.7","adapted":true,"completed_at":"-","category":"other"}
 {"id":31414,"name":"toga-android","version":"0.5.6","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":52745,"name":"toga-cocoa","version":"0.5.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":31415,"name":"toga-core","version":"0.5.6","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":25328,"name":"toga-dummy","version":"0.5.6","adapted":false,"completed_at":"2026-08-31","category":"other"}
+{"id":57925,"name":"toga-ohos","version":"0.5.7","adapted":true,"completed_at":"-","category":"other"}
 {"id":53688,"name":"toga-textual","version":"0.5.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":47307,"name":"togetherai-haystack","version":"3.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":9237,"name":"togo","version":"0.7.2","adapted":true,"completed_at":"2026-08-02","category":"other"}
@@ -989,6 +1014,7 @@
 {"id":40280,"name":"tokenmoulds","version":"3.9.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":31417,"name":"tokenspeed-smg-grpc-proto","version":"0.4.14.post20260820","adapted":false,"completed_at":"2026-09-15","category":"web-network"}
 {"id":22423,"name":"tokenspeed-smg-grpc-servicer","version":"0.8.0.post20260820","adapted":false,"completed_at":"2026-08-26","category":"web-network"}
+{"id":57781,"name":"tokentally","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40281,"name":"tokentoll","version":"0.8.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":55960,"name":"tokenview","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":36056,"name":"tokie","version":"0.1.4","adapted":true,"completed_at":"-","category":"other"}
@@ -998,6 +1024,7 @@
 {"id":8571,"name":"toktkn","version":"0.1.2","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":25009,"name":"tol-sdk","version":"2.3.7","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":22153,"name":"tolerant-isinstance","version":"0.10","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57782,"name":"tolov","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26720,"name":"toluene","version":"0.0.0.20231126","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":40282,"name":"tom-alertstreams","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53691,"name":"tom-antares","version":"3.0.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1053,6 +1080,7 @@
 {"id":53693,"name":"toolkitbio","version":"1.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":36943,"name":"toolkits","version":"0.2.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":33871,"name":"toollib","version":"2.2.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57783,"name":"toolnexus","version":"0.16.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52583,"name":"toolr","version":"0.31.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":31421,"name":"toolregistry","version":"0.15.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":45258,"name":"toolregistry-hub","version":"0.9.3","adapted":false,"completed_at":"-","category":"other"}
@@ -1062,6 +1090,7 @@
 {"id":38270,"name":"tools21cm","version":"2.4.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":50796,"name":"tools2fast-fastapi","version":"0.3.11","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":56632,"name":"tools_oc","version":"1.2.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57784,"name":"toolsaf","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56246,"name":"toolsan","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45260,"name":"toolsandogh","version":"0.5.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":35564,"name":"toolsconnector","version":"0.3.25","adapted":false,"completed_at":"-","category":"other"}
@@ -1084,6 +1113,7 @@
 {"id":55638,"name":"topmark","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":43209,"name":"topojson","version":"2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":15305,"name":"topojson_rs","version":"0.2","adapted":true,"completed_at":"2026-08-16","category":"other"}
+{"id":57785,"name":"topolift-mcp","version":"0.2.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":48955,"name":"toposort","version":"1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":518,"name":"toposort","version":"1.10","adapted":false,"completed_at":"2026-07-02","category":"other"}
 {"id":40289,"name":"topovec","version":"0.1.17","adapted":false,"completed_at":"-","category":"other"}
@@ -1097,6 +1127,7 @@
 {"id":40291,"name":"torch-affine-utils","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45903,"name":"torch-audiomentations","version":"0.12.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":51963,"name":"torch-complex","version":"0.4.4","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57786,"name":"torch-cryoeraser","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":33269,"name":"torch-ctf","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":33270,"name":"torch-cubic-spline-grids","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":22154,"name":"torch-dct","version":"0.1.6","adapted":false,"completed_at":"2026-08-25","category":"ai-ml"}
@@ -1124,6 +1155,7 @@
 {"id":47398,"name":"torch-projectors","version":"0.13.0","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":51967,"name":"torch-rechub","version":"0.8.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45263,"name":"torch-sla","version":"0.3.2","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57787,"name":"torch-so3","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":51968,"name":"torch-stoi","version":"0.2.3","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":40293,"name":"torch-subpixel-crop","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45264,"name":"torch-tiltxcorr","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1151,6 +1183,7 @@
 {"id":53694,"name":"torchrecurrent","version":"0.2.3","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":34870,"name":"torchrtm","version":"1.5.8","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":31425,"name":"torchruntime","version":"2.17.0","adapted":false,"completed_at":"2026-09-13","category":"ai-ml"}
+{"id":57788,"name":"torchskradon","version":"0.1.4","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":52880,"name":"torchsurv","version":"0.2.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45265,"name":"torchsystem","version":"1.4.9","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":42652,"name":"torchtitan","version":"0.3.0","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1185,6 +1218,7 @@
 {"id":20879,"name":"total_connect_client","version":"2026.7","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":56006,"name":"totalrecallagent","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45268,"name":"totolo","version":"2.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57789,"name":"totp-clip","version":"0.10.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":10302,"name":"totp-rs","version":"1.0.0","adapted":true,"completed_at":"2026-08-04","category":"other"}
 {"id":33872,"name":"totvs-dta-utils","version":"1.6.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":53793,"name":"touchstone-mcp","version":"0.1.11","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1224,6 +1258,7 @@
 {"id":23730,"name":"tqecd","version":"0.2.1","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":31429,"name":"tqsdk","version":"3.10.2","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":31430,"name":"tqsdk-ctpse","version":"1.1.0","adapted":true,"completed_at":"2026-09-13","category":"other"}
+{"id":57790,"name":"tqsdk-zq-server","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34871,"name":"tqsdk_zq_otg","version":"3.10.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":9242,"name":"traceable-agent","version":"2.0.1","adapted":false,"completed_at":"2026-08-02","category":"ai-ml"}
 {"id":49826,"name":"traceAI-langchain","version":"0.2.0","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1245,11 +1280,13 @@
 {"id":31431,"name":"traci","version":"1.27.1","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":31432,"name":"tracing-py","version":"0.1.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":40302,"name":"tracium","version":"1.5.10","adapted":false,"completed_at":"-","category":"other"}
+{"id":57791,"name":"trackbear-api","version":"0.0.13","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":54002,"name":"trackc","version":"0.0.28","adapted":false,"completed_at":"-","category":"other"}
 {"id":26929,"name":"trackers","version":"2.6.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":51972,"name":"trackplot","version":"0.6.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":36952,"name":"trackremux","version":"0.13.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40303,"name":"trade_database_manager","version":"0.2.3","adapted":false,"completed_at":"-","category":"database"}
+{"id":57792,"name":"tradeapi","version":"0.1.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":40304,"name":"TradeChart","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":23731,"name":"tradedangerous","version":"13.1.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":37663,"name":"tradedesk","version":"1.6.3","adapted":false,"completed_at":"-","category":"other"}
@@ -1268,6 +1305,7 @@
 {"id":3203,"name":"tradingview-ta","version":"3.3.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":50044,"name":"traefik-bin","version":"3.7.13","adapted":true,"completed_at":"-","category":"other"}
 {"id":1482,"name":"trafaret","version":"2.1.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57793,"name":"traffic-congestion-pipeline","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25330,"name":"traffic-thrust","version":"0.2.2","adapted":true,"completed_at":"2026-08-31","category":"other"}
 {"id":55579,"name":"traffic_anomaly","version":"2.5.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":38272,"name":"traffik","version":"1.2.2","adapted":true,"completed_at":"-","category":"other"}
@@ -1275,6 +1313,7 @@
 {"id":45277,"name":"trail-lang","version":"0.18.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24532,"name":"trailblazer","version":"21.12.1","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":1042,"name":"trailrunner","version":"1.4.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
+{"id":57794,"name":"trainedml","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49827,"name":"trainer-tools","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43895,"name":"trainml","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40306,"name":"trainproof","version":"0.18.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1299,6 +1338,7 @@
 {"id":10623,"name":"trame-vuetify","version":"3.2.5","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":1043,"name":"trampoline","version":"0.1.2","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":40308,"name":"trano","version":"0.30.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57795,"name":"tranq","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":19838,"name":"trans","version":"2.1.0","adapted":false,"completed_at":"2026-08-20","category":"other"}
 {"id":1484,"name":"transaction","version":"5.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":44098,"name":"Transcrypt","version":"3.9.5","adapted":true,"completed_at":"-","category":"other"}
@@ -1355,9 +1395,11 @@
 {"id":53697,"name":"trdr","version":"0.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":54172,"name":"treat2p","version":"0.1.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":25900,"name":"trebek","version":"1.1.8","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57796,"name":"treble_tsdk","version":"0.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":1485,"name":"trec-car-tools","version":"2.6","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":324,"name":"tree","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":50605,"name":"tree-clipper","version":"0.1.11","adapted":false,"completed_at":"-","category":"other"}
+{"id":57926,"name":"tree-sitter","version":"0.20.2","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":9245,"name":"tree-sitter","version":"0.21.3","adapted":true,"completed_at":"2026-08-02","category":"dev-test"}
 {"id":40932,"name":"tree-sitter","version":"0.23.1","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":11013,"name":"tree-sitter","version":"0.23.2","adapted":true,"completed_at":"2026-08-06","category":"dev-test"}
@@ -1552,6 +1594,7 @@
 {"id":9281,"name":"tree-sitter-wikitext","version":"0.1.3","adapted":true,"completed_at":"2026-08-02","category":"dev-test"}
 {"id":15316,"name":"tree-sitter-xfst","version":"1.0.0","adapted":true,"completed_at":"2026-08-16","category":"dev-test"}
 {"id":3506,"name":"tree-sitter-xml","version":"0.7.0","adapted":true,"completed_at":"2026-07-09","category":"dev-test"}
+{"id":57927,"name":"tree-sitter-xonsh","version":"0.2.3","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":31438,"name":"tree-sitter-yaml","version":"0.7.0","adapted":true,"completed_at":"2026-09-10","category":"dev-test"}
 {"id":18957,"name":"tree-sitter-yaml","version":"0.7.1","adapted":true,"completed_at":"2026-08-19","category":"dev-test"}
 {"id":3507,"name":"tree-sitter-yaml","version":"0.7.2","adapted":true,"completed_at":"2026-07-09","category":"dev-test"}
@@ -1567,6 +1610,7 @@
 {"id":18310,"name":"tree_sitter_languages","version":"1.10.2","adapted":true,"completed_at":"2026-08-18","category":"dev-test"}
 {"id":20886,"name":"tree_sitter_languages_arm64","version":"1.6.0","adapted":true,"completed_at":"2026-08-25","category":"dev-test"}
 {"id":50046,"name":"treefmt","version":"2.3.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57797,"name":"treehfd","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40315,"name":"treelang","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1046,"name":"treelib","version":"1.8.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":38279,"name":"treelite","version":"4.7.0","adapted":true,"completed_at":"-","category":"other"}
@@ -1590,7 +1634,9 @@
 {"id":32268,"name":"triangle","version":"20250106","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":9286,"name":"trianglengin","version":"2.0.7","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":3206,"name":"trianglesolver","version":"1.2","adapted":false,"completed_at":"2026-07-08","category":"other"}
+{"id":57798,"name":"triangular","version":"0.3.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":25331,"name":"triangulumancer","version":"0.3.0","adapted":true,"completed_at":"2026-08-31","category":"other"}
+{"id":57799,"name":"tribulnation-bit2me","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37666,"name":"tribulnation-catalogue","version":"0.1.25","adapted":false,"completed_at":"-","category":"other"}
 {"id":40317,"name":"tribulnation-engine","version":"0.1.18","adapted":false,"completed_at":"-","category":"other"}
 {"id":42657,"name":"tribulnation-ethereum","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1619,6 +1665,7 @@
 {"id":5850,"name":"tritonclient","version":"2.70.0","adapted":false,"completed_at":"2026-07-25","category":"other"}
 {"id":31442,"name":"tritonparse","version":"0.5.2.dev20260820072509","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":34875,"name":"trivialai","version":"0.7.11","adapted":false,"completed_at":"-","category":"other"}
+{"id":57800,"name":"trivialmessage","version":"0.0.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":36959,"name":"triz-ai","version":"0.20.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":51973,"name":"trnblas","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":51975,"name":"tro-utils","version":"0.4.6","adapted":false,"completed_at":"-","category":"other"}
@@ -1639,12 +1686,14 @@
 {"id":48960,"name":"trove-sdk","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51976,"name":"trspecfit","version":"0.13.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55640,"name":"trtcheck","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57801,"name":"tru8-mcp","version":"1.0.5","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":54339,"name":"true_or_false","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31444,"name":"truefoundry","version":"0.17.2","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":1971,"name":"truefoundry-sdk","version":"0.4.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":5150,"name":"truelayer-signing","version":"0.4.0","adapted":false,"completed_at":"2026-07-21","category":"other"}
 {"id":55243,"name":"truemarkets","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40937,"name":"truenas-aiops","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57802,"name":"truescore","version":"0.7.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":40938,"name":"truesight-sdk","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":4959,"name":"trueskill","version":"0.4.5","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":45280,"name":"trufflehog3","version":"3.0.10","adapted":false,"completed_at":"-","category":"dev-test"}
@@ -1668,6 +1717,7 @@
 {"id":40940,"name":"trust-chain-mcp","version":"1.0.11","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":9290,"name":"trustfall","version":"0.3.2","adapted":true,"completed_at":"2026-08-02","category":"other"}
 {"id":40941,"name":"trustifi","version":"38","adapted":false,"completed_at":"-","category":"other"}
+{"id":57803,"name":"trustlens","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55969,"name":"trustlint","version":"2.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":51977,"name":"trustme","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35570,"name":"trustmodel","version":"3.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1682,8 +1732,10 @@
 {"id":31448,"name":"trx-python","version":"0.5.0","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":23733,"name":"trycourier","version":"7.19.2","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":50799,"name":"trytoncommunity_account_es_facturae","version":"7.0.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57804,"name":"trytoncommunity_account_es_sii","version":"8.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53700,"name":"trytoncommunity_account_es_verifactu","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37669,"name":"trytoncommunity_edocument_es_facturae","version":"7.0.12","adapted":false,"completed_at":"-","category":"other"}
+{"id":57805,"name":"trytoncommunity_web_shop_woocommerce","version":"7.0.6","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":45281,"name":"trytond-account-invoice-correction","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45282,"name":"trytond-currency-ro","version":"7.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":45283,"name":"trytond-edocument-ubl","version":"7.8.9","adapted":false,"completed_at":"-","category":"other"}
@@ -1716,6 +1768,7 @@
 {"id":33877,"name":"trytond_account_invoice_line_standalone","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42661,"name":"trytond_account_invoice_secondary_unit","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24534,"name":"trytond_account_invoice_stock","version":"8.0.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":57806,"name":"trytond_account_invoice_watermark","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55783,"name":"trytond_account_move_line_grouping","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42662,"name":"trytond_account_payment_braintree","version":"7.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33878,"name":"trytond_account_payment_clearing","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1730,12 +1783,14 @@
 {"id":48969,"name":"trytond_account_stock_anglo_saxon","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35571,"name":"trytond_account_stock_continental","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50800,"name":"trytond_account_stock_eu","version":"7.0.7","adapted":false,"completed_at":"-","category":"other"}
+{"id":57807,"name":"trytond_account_stock_landed_cost","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48970,"name":"trytond_account_stock_landed_cost_weight","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56176,"name":"trytond_account_stock_shipment_cost","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55383,"name":"trytond_account_stock_shipment_cost_weight","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47313,"name":"trytond_account_tax_cash","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48971,"name":"trytond_account_tax_rule_country","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34878,"name":"trytond_analytic_account","version":"7.8.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57808,"name":"trytond_analytic_budget","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36963,"name":"trytond_analytic_invoice","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48972,"name":"trytond_analytic_purchase","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48973,"name":"trytond_analytic_sale","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1757,6 +1812,8 @@
 {"id":35572,"name":"trytond_dashboard","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43902,"name":"trytond_document_incoming","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54235,"name":"trytond_document_incoming_invoice","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57809,"name":"trytond_document_incoming_ocr_typless","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57810,"name":"trytond_edocument_peppol","version":"8.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":43903,"name":"trytond_edocument_uncefact","version":"7.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53216,"name":"trytond_edocument_unece","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54927,"name":"trytond_gis","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1843,6 +1900,7 @@
 {"id":42665,"name":"trytond_stock_package_shipping_sendcloud","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48997,"name":"trytond_stock_package_shipping_ups","version":"8.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37682,"name":"trytond_stock_product_location","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57811,"name":"trytond_stock_product_location_place","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56041,"name":"trytond_stock_quantity_early_planning","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53703,"name":"trytond_stock_quantity_issue","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43909,"name":"trytond_stock_secondary_unit","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1886,6 +1944,7 @@
 {"id":3664,"name":"tskit","version":"1.0.3","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":5151,"name":"tsmoothie","version":"1.0.5","adapted":false,"completed_at":"2026-07-21","category":"other"}
 {"id":54007,"name":"TSN_Abstracter","version":"6.1.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57812,"name":"tsndep","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":8582,"name":"tsp-spanning","version":"0.2","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":31451,"name":"tsrkit-asm","version":"0.1.0","adapted":true,"completed_at":"2026-09-10","category":"other"}
 {"id":52594,"name":"tsrkit-pvm","version":"0.2.1","adapted":true,"completed_at":"-","category":"other"}
@@ -1902,6 +1961,7 @@
 {"id":55392,"name":"tt-topology","version":"1.2.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":32272,"name":"tt3de","version":"1.0.0","adapted":true,"completed_at":"2026-08-31","category":"other"}
 {"id":46144,"name":"ttfautohint-py","version":"0.6.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57813,"name":"tth-api-client","version":"1.5.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":32730,"name":"ttkbootstrap-icons","version":"5.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53705,"name":"ttkDesigner","version":"0.48.3a0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49002,"name":"ttl-barcoder","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1915,6 +1975,7 @@
 {"id":55560,"name":"ttsfm","version":"3.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55641,"name":"ttsforge","version":"0.3.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":40942,"name":"ttutils","version":"0.11rc6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57814,"name":"tubecensus","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":24535,"name":"tuberd","version":"0.18.5","adapted":true,"completed_at":"2026-08-29","category":"other"}
 {"id":56007,"name":"tuca","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42666,"name":"tucana","version":"0.0.82","adapted":false,"completed_at":"-","category":"other"}
@@ -1927,6 +1988,7 @@
 {"id":49005,"name":"tuiwright","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":49006,"name":"tulflow","version":"1.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":40943,"name":"tulit","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57815,"name":"tulving","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":54126,"name":"tumeryk_guardrails","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":11014,"name":"tuna","version":"0.5.15","adapted":false,"completed_at":"2026-08-06","category":"other"}
 {"id":53706,"name":"tunas","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1978,6 +2040,7 @@
 {"id":53952,"name":"twaddle","version":"1.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34891,"name":"twat","version":"2.7.18","adapted":false,"completed_at":"-","category":"other"}
 {"id":40946,"name":"twat-fs","version":"2.7.17","adapted":false,"completed_at":"-","category":"other"}
+{"id":57816,"name":"twat-genai","version":"2.7.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":56389,"name":"twat-labs","version":"2.7.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":37689,"name":"twat-search","version":"2.7.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":40947,"name":"twat-speech","version":"2.7.9","adapted":false,"completed_at":"-","category":"other"}
@@ -2008,8 +2071,10 @@
 {"id":37691,"name":"twitter_openapi_python","version":"0.0.44","adapted":false,"completed_at":"-","category":"other"}
 {"id":37692,"name":"twitter_openapi_python_generated","version":"0.0.34","adapted":false,"completed_at":"-","category":"other"}
 {"id":9298,"name":"twmap","version":"0.6.6","adapted":true,"completed_at":"2026-08-02","category":"other"}
+{"id":57817,"name":"twmops","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":25011,"name":"twobitreader","version":"4.0.2","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":5444,"name":"twofish","version":"0.3.0","adapted":true,"completed_at":"2026-07-23","category":"other"}
+{"id":57818,"name":"tws-drex-mcp","version":"0.2.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":31459,"name":"twscrape","version":"0.20.1","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":49012,"name":"twsrt","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31460,"name":"twstock","version":"1.5.1","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -2030,6 +2095,7 @@
 {"id":52596,"name":"ty","version":"0.0.85","adapted":true,"completed_at":"-","category":"other"}
 {"id":8583,"name":"ty-types","version":"0.0.49","adapted":true,"completed_at":"2026-08-01","category":"dev-test"}
 {"id":20896,"name":"tyba-client","version":"0.5.8","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57819,"name":"tycho.nexus","version":"0.0.16","adapted":false,"completed_at":"-","category":"other"}
 {"id":33888,"name":"tyko","version":"0.1.50","adapted":false,"completed_at":"-","category":"other"}
 {"id":49014,"name":"tyme4py","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55807,"name":"typani","version":"0.0.4","adapted":false,"completed_at":"-","category":"other"}
@@ -3098,6 +3164,7 @@
 {"id":4220,"name":"typing-extensions","version":"4.16.0","adapted":false,"completed_at":"2026-07-14","category":"other"}
 {"id":3666,"name":"typing-inspect","version":"0.9.0","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":2854,"name":"typing-inspection","version":"0.4.2","adapted":false,"completed_at":"2026-07-07","category":"other"}
+{"id":57820,"name":"typing-utilities","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":1509,"name":"typing-utils","version":"0.1.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":3219,"name":"typing-validation","version":"1.2.12","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":18963,"name":"typing_extensions","version":"4.15.0","adapted":false,"completed_at":"2026-08-19","category":"other"}

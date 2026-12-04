@@ -53,6 +53,7 @@
 {"id":40811,"name":"rail-score-sdk","version":"2.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":31096,"name":"railmux","version":"0.4.1.dev6","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":34720,"name":"railtownai","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57621,"name":"raily-ai","version":"0.5.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":24976,"name":"rainbow-rb-flat-buffers","version":"0.0.79","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":45066,"name":"rainbow-tensor","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40812,"name":"raincell","version":"0.2.10","adapted":false,"completed_at":"-","category":"other"}
@@ -117,6 +118,7 @@
 {"id":54910,"name":"ranobelib-python-sdk","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40817,"name":"ransacklib","version":"2.0.0a1","adapted":false,"completed_at":"-","category":"other"}
 {"id":6845,"name":"rao","version":"0.2.5","adapted":true,"completed_at":"2026-07-28","category":"other"}
+{"id":57622,"name":"rapid-lambda","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":31098,"name":"rapid_table","version":"3.0.2","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":40818,"name":"rapida-python","version":"0.1.29","adapted":false,"completed_at":"-","category":"other"}
 {"id":51885,"name":"rapidata","version":"3.26.1","adapted":false,"completed_at":"-","category":"other"}
@@ -146,6 +148,7 @@
 {"id":40208,"name":"raptorq-wheel","version":"2.0.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":49746,"name":"rapyer","version":"1.3.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":31101,"name":"rapyuta-io-cli","version":"10.8.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
+{"id":57623,"name":"raqa","version":"3.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":45071,"name":"rarfile","version":"4.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":40821,"name":"rarg-python-patterns","version":"0.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":20744,"name":"raritan","version":"4.3.14.52917","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -215,6 +218,7 @@
 {"id":31106,"name":"rclone","version":"2.0.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":46113,"name":"rclone-bin","version":"1.75.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":1873,"name":"rclone-python","version":"0.1.24","adapted":false,"completed_at":"2026-07-05","category":"other"}
+{"id":57624,"name":"rcol","version":"0.0.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":34726,"name":"rcpchgrowth","version":"4.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33788,"name":"rcpilot","version":"1.10.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":32648,"name":"rcplus_alloy_common","version":"8.12.0","adapted":false,"completed_at":"-","category":"other"}
@@ -226,6 +230,7 @@
 {"id":25282,"name":"rcssmin","version":"1.2.1","adapted":true,"completed_at":"2026-08-31","category":"other"}
 {"id":2411,"name":"rcssmin","version":"1.2.2","adapted":true,"completed_at":"2026-07-06","category":"other"}
 {"id":22984,"name":"rctclient","version":"0.0.6","adapted":false,"completed_at":"2026-08-27","category":"other"}
+{"id":57625,"name":"rcx-tk","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40828,"name":"rda_python_dbms","version":"2.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":40829,"name":"rda_python_dsrqst","version":"2.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":40830,"name":"rda_python_setuid","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -264,6 +269,7 @@
 {"id":37569,"name":"reach-mcp","version":"0.3.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":31108,"name":"reach_commons","version":"0.18.71","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":36796,"name":"reachcollective-utils","version":"0.1.36","adapted":false,"completed_at":"-","category":"other"}
+{"id":57626,"name":"reachflow","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":8425,"name":"reachy-mini-motor-controller","version":"1.5.6","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":6848,"name":"reachy-mini-rust-kinematics","version":"1.0.3","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":24977,"name":"reacthass","version":"0.1.4","adapted":false,"completed_at":"2026-08-30","category":"other"}
@@ -282,6 +288,7 @@
 {"id":45075,"name":"readme-generator-ai-mcp","version":"1.0.9","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45818,"name":"readme_renderer","version":"45.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55848,"name":"readonlydict","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57627,"name":"readsight","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":47238,"name":"readthedocs-sphinx-ext","version":"2.2.5","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":40835,"name":"ReadTheYAML","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42513,"name":"readyview","version":"1.16.0","adapted":false,"completed_at":"-","category":"other"}
@@ -313,6 +320,7 @@
 {"id":31111,"name":"recce","version":"1.61.0","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":32650,"name":"recce-cloud","version":"1.61.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":53592,"name":"recent-state-summarizer","version":"0.0.16","adapted":false,"completed_at":"-","category":"other"}
+{"id":57628,"name":"recent_items_list","version":"1.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36797,"name":"recentrifuge","version":"2.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36798,"name":"receptor_utils","version":"0.0.67","adapted":false,"completed_at":"-","category":"other"}
 {"id":46675,"name":"receptorctl","version":"1.6.7","adapted":false,"completed_at":"-","category":"other"}
@@ -324,6 +332,7 @@
 {"id":55549,"name":"reclaim-sdk","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":23652,"name":"reclass-rs","version":"0.11.0","adapted":true,"completed_at":"2026-08-28","category":"other"}
 {"id":56004,"name":"reclaude","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57629,"name":"recline","version":"2026.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":5620,"name":"recognizers-text","version":"1.0.2a2","adapted":false,"completed_at":"2026-07-24","category":"other"}
 {"id":5621,"name":"recognizers-text-date-time","version":"1.0.2a2","adapted":false,"completed_at":"2026-07-24","category":"other"}
 {"id":5622,"name":"recognizers-text-number","version":"1.0.2a2","adapted":false,"completed_at":"2026-07-24","category":"other"}
@@ -333,6 +342,7 @@
 {"id":2412,"name":"record","version":"4.2","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":12103,"name":"recordclass","version":"0.24","adapted":true,"completed_at":"2026-08-16","category":"other"}
 {"id":2413,"name":"recordtype","version":"1.4","adapted":false,"completed_at":"2026-07-06","category":"other"}
+{"id":57630,"name":"RecruitmentCurveFitting","version":"1.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":18891,"name":"rectangle-packer","version":"2.1.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":31112,"name":"RecTools","version":"0.19.0","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":3142,"name":"rectpack","version":"0.2.2","adapted":false,"completed_at":"2026-07-08","category":"other"}
@@ -345,6 +355,7 @@
 {"id":36800,"name":"recursivist","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36801,"name":"recusal","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":4193,"name":"red-black-tree-mod","version":"1.22","adapted":false,"completed_at":"2026-08-18","category":"dev-test"}
+{"id":57631,"name":"red-eye-browser","version":"1.0.5","adapted":false,"completed_at":"-","category":"office"}
 {"id":46676,"name":"Red-Lavalink","version":"0.11.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36802,"name":"red-molsim","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55710,"name":"redatlas","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
@@ -442,6 +453,7 @@
 {"id":45080,"name":"refrax","version":"0.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":51888,"name":"refspy","version":"0.11.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":55661,"name":"refua-clinical","version":"0.8.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57632,"name":"refua-preclinical","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":5430,"name":"refurb","version":"2.3.1","adapted":false,"completed_at":"2026-07-23","category":"other"}
 {"id":53797,"name":"reg_normalizer","version":"1.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45081,"name":"regain","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
@@ -475,6 +487,7 @@
 {"id":51889,"name":"regionmask","version":"0.13.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":32149,"name":"regions","version":"0.12","adapted":true,"completed_at":"2026-09-02","category":"other"}
 {"id":37572,"name":"regis","version":"0.1.92","adapted":false,"completed_at":"-","category":"other"}
+{"id":57633,"name":"registerMap","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34729,"name":"regix","version":"0.1.33","adapted":false,"completed_at":"-","category":"other"}
 {"id":55003,"name":"regolo","version":"1.12.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52524,"name":"regopy","version":"1.5.2","adapted":true,"completed_at":"-","category":"other"}
@@ -518,8 +531,10 @@
 {"id":56108,"name":"remarkable-mouse","version":"7.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":8432,"name":"remarkable-update-image","version":"1.4.1","adapted":false,"completed_at":"2026-08-01","category":"system-cloud"}
 {"id":13699,"name":"rembg","version":"2.0.78","adapted":false,"completed_at":"2026-08-10~08-11","category":"other"}
+{"id":57634,"name":"rembus","version":"0.8.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":32653,"name":"remedy-ai","version":"0.26.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":47242,"name":"remembra","version":"0.13.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57635,"name":"remembrane","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55689,"name":"rememhq","version":"0.1.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":31121,"name":"remfile","version":"0.1.14","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":33793,"name":"remindmail","version":"1!3.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -561,6 +576,7 @@
 {"id":48579,"name":"renus","version":"2.7.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":54152,"name":"renux","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48580,"name":"reny","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57636,"name":"renzo","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":48581,"name":"reo-census","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":4436,"name":"reorder-python-imports","version":"3.17.0","adapted":false,"completed_at":"2026-07-15","category":"other"}
 {"id":49752,"name":"reorder_python_imports","version":"3.18.0","adapted":false,"completed_at":"-","category":"other"}
@@ -571,6 +587,7 @@
 {"id":46677,"name":"repeaterbook","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":23656,"name":"repid","version":"2.1.4","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":48582,"name":"replayai-sdk","version":"0.7.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57637,"name":"replayx","version":"0.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":48583,"name":"replbase","version":"0.0.77","adapted":false,"completed_at":"-","category":"other"}
 {"id":33794,"name":"repld-tool","version":"0.3.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":48584,"name":"repleafgbm","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
@@ -579,9 +596,11 @@
 {"id":35465,"name":"replication","version":"0.10.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":32654,"name":"replimap","version":"0.5.8","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":3460,"name":"replit","version":"4.1.2","adapted":false,"completed_at":"2026-07-09","category":"other"}
+{"id":57638,"name":"replus","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51891,"name":"replyowl","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":55144,"name":"repo-on-fire","version":"0.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":53595,"name":"repo-parser","version":"0.0.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57639,"name":"repo-people","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49753,"name":"repo-rag","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48585,"name":"repo-scaffold","version":"0.25.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55662,"name":"repo-structure","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
@@ -616,6 +635,7 @@
 {"id":48587,"name":"repro-lambda","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":18893,"name":"reproject","version":"0.21.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":38208,"name":"reprostim","version":"0.7.34","adapted":true,"completed_at":"-","category":"other"}
+{"id":57640,"name":"reps","version":"0.5.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":49755,"name":"reptor","version":"0.37","adapted":false,"completed_at":"-","category":"other"}
 {"id":24463,"name":"republic","version":"0.5.8","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":53596,"name":"repull-sdk","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
@@ -671,6 +691,7 @@
 {"id":51895,"name":"Resemblyzer","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":5838,"name":"resend","version":"2.34.0","adapted":false,"completed_at":"2026-07-25","category":"other"}
 {"id":49756,"name":"reservoirpy","version":"0.4.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57641,"name":"reset-bio","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":12105,"name":"resfo","version":"5.0.1","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":46114,"name":"resfo-utilities","version":"1.1.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":48591,"name":"resgen-python","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
@@ -747,6 +768,7 @@
 {"id":48599,"name":"revenium-mcp","version":"0.4.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":31137,"name":"revenium-python-sdk","version":"0.6.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":47246,"name":"revenium_metering","version":"6.8.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57642,"name":"reverberator","version":"0.25","adapted":false,"completed_at":"-","category":"other"}
 {"id":52528,"name":"reverse-geocoder-whl","version":"1.6","adapted":true,"completed_at":"-","category":"other"}
 {"id":20759,"name":"reverse_argparse","version":"2.0.11","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":51897,"name":"reverse_geocode","version":"1.6.6","adapted":false,"completed_at":"-","category":"other"}
@@ -775,6 +797,7 @@
 {"id":56137,"name":"rfc3987-syntax2","version":"1.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":2417,"name":"rfc5424-logging-handler","version":"1.4.3","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":1423,"name":"rfc8785","version":"0.1.4","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57643,"name":"rfcman","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34734,"name":"rfcvoip","version":"2.8.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":38210,"name":"rfgboost","version":"0.2.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":54748,"name":"rfgen","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
@@ -786,6 +809,7 @@
 {"id":34738,"name":"RFL.permissions","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35467,"name":"RFL.settings","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34739,"name":"RFL.web","version":"1.9.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57644,"name":"rfproto","version":"0.0.21","adapted":false,"completed_at":"-","category":"other"}
 {"id":37578,"name":"rfscorer","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5432,"name":"rfswarm-agent","version":"1.5.3","adapted":false,"completed_at":"2026-07-23","category":"ai-ml"}
 {"id":20760,"name":"rfswarm-manager","version":"2.0.0.dev20260812085829","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -839,6 +863,7 @@
 {"id":27792,"name":"ridgeplot","version":"0.6.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":35470,"name":"riff","version":"0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34740,"name":"riffsdk","version":"0.16.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57645,"name":"riffy","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35471,"name":"rigetti-quax","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":35472,"name":"rigidformer","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5247,"name":"rignore","version":"0.7.6","adapted":true,"completed_at":"2026-07-22","category":"other"}
@@ -848,6 +873,7 @@
 {"id":32152,"name":"rigour","version":"2.4.1","adapted":true,"completed_at":"2026-09-08","category":"other"}
 {"id":31138,"name":"rigour","version":"2.5.0","adapted":true,"completed_at":"2026-09-17","category":"other"}
 {"id":52531,"name":"rigour","version":"2.6.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57646,"name":"rigour","version":"2.6.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":32153,"name":"riichienv","version":"0.4.8","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":8444,"name":"ril","version":"0.4.0","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":34741,"name":"RIN-pytorch","version":"0.8.0","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -856,6 +882,7 @@
 {"id":15281,"name":"rindle","version":"1.0.1","adapted":true,"completed_at":"2026-08-16","category":"other"}
 {"id":40865,"name":"RinexParser","version":"1.2.7rc2","adapted":false,"completed_at":"-","category":"other"}
 {"id":1424,"name":"ringcentral","version":"0.9.2","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57647,"name":"ringdownanalysis","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40866,"name":"rink","version":"0.2.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":31139,"name":"rinohtype","version":"0.5.6","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":48613,"name":"rinzler","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -951,6 +978,7 @@
 {"id":45083,"name":"robin-commons","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":32858,"name":"robin-sparkless","version":"0.11.0","adapted":true,"completed_at":"-","category":"data-science"}
 {"id":49762,"name":"robin-stocks","version":"3.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57648,"name":"robo-cortex","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":43787,"name":"robo-goggles","version":"0.3.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":54501,"name":"robo-market-search","version":"1.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43159,"name":"robocad-py","version":"1.4.6.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1091,6 +1119,7 @@
 {"id":55146,"name":"roomz","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54540,"name":"roost-ai","version":"1.2.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":56540,"name":"roost-top","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57649,"name":"rootcause-sdk","version":"1.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48628,"name":"rootdriver","version":"0.9.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":43790,"name":"rootly-mcp-server","version":"2.3.20","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":45090,"name":"rootzerovault","version":"4.1.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1122,6 +1151,7 @@
 {"id":2788,"name":"rounders","version":"0.2.0","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":1428,"name":"roundrobin","version":"0.1.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":55896,"name":"route1io_connectors","version":"0.21.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57650,"name":"route53-transfer-ng","version":"1.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":55829,"name":"routelabs-router","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1429,"name":"routes","version":"2.5.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":55631,"name":"routingfilter","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1214,6 +1244,7 @@
 {"id":42529,"name":"rsshogi","version":"1.2.5","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":42530,"name":"rst-queue","version":"0.1.9","adapted":true,"completed_at":"-","category":"system-cloud"}
 {"id":51901,"name":"rst2pdf","version":"0.105","adapted":false,"completed_at":"-","category":"office"}
+{"id":57651,"name":"rstapi","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":8459,"name":"rstar","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":8460,"name":"rstar-python","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other"}
 {"id":31161,"name":"rstar-python","version":"0.2.0","adapted":true,"completed_at":"2026-09-17","category":"other"}
@@ -1254,6 +1285,7 @@
 {"id":31165,"name":"rubin-repertoire","version":"2.1.0","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":54092,"name":"rubix-py","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":45833,"name":"rubka","version":"8.1.10","adapted":false,"completed_at":"-","category":"other"}
+{"id":57652,"name":"rubkey","version":"2.0.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":43792,"name":"rubplus","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22396,"name":"rubpy","version":"7.3.5","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":51902,"name":"rubric","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1283,6 +1315,7 @@
 {"id":47253,"name":"ruff-sync","version":"0.1.8","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":8063,"name":"ruffly-all","version":"0.6.2","adapted":true,"completed_at":"2026-07-31","category":"dev-test"}
 {"id":48643,"name":"rugosa","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57653,"name":"rule-audit","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":1895,"name":"rule-engine","version":"5.0.1","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":26787,"name":"rule-engine","version":"5.0.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":8064,"name":"rule30py","version":"0.3.0","adapted":true,"completed_at":"2026-07-31","category":"other"}
@@ -1293,8 +1326,10 @@
 {"id":7220,"name":"rumdl","version":"0.2.45","adapted":true,"completed_at":"2026-07-29","category":"other"}
 {"id":32164,"name":"rumoca","version":"0.9.20","adapted":true,"completed_at":"2026-08-24","category":"other"}
 {"id":53602,"name":"run-codeql","version":"1.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57654,"name":"run-yonder","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":46689,"name":"run_with_logger","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34753,"name":"runapi-core","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57655,"name":"runapi-nano-banana","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":56528,"name":"runapi-seedance","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":32661,"name":"runcell","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":43793,"name":"runch","version":"1.11.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1306,6 +1341,7 @@
 {"id":55690,"name":"runhic","version":"0.9.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":8466,"name":"runkmc","version":"0.1.1","adapted":false,"completed_at":"2026-08-01","category":"other"}
 {"id":24472,"name":"runlayer-hooks-sdk","version":"0.2.2","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":57656,"name":"runlog-schema","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56112,"name":"runnylib","version":"0.0.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":55632,"name":"runopsy-adapter","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":55663,"name":"runopsy-bench","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}

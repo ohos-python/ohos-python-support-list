@@ -1,4 +1,4 @@
-# E 开头的 Python 包（1,057 个）
+# E 开头的 Python 包（1,089 个）
 
 > [返回项目首页](../README.md)
 
@@ -42,6 +42,7 @@
 | `earthengine-api` | 1.7.48 | Web 与网络 | 否 | - |
 | `earthkit-hydro` | 1.4.0 | 其他 | 是 | 2026-09-15 |
 | `earthkit-utils` | 1.0.2 | 其他 | 否 | 2026-09-09 |
+| `earthlib` | 1.1.0 | 其他 | 否 | - |
 | `earthscope-cli` | 1.2.0 | 其他 | 否 | - |
 | `earthscope-sdk` | 1.7.2 | 其他 | 否 | - |
 | `easemysql` | 1.3.1 | 数据库与存储 | 否 | - |
@@ -56,9 +57,11 @@
 | `easy-thumbnails` | 2.10.1 | 其他 | 否 | - |
 | `easy2d` | 0.5.2 | 其他 | 否 | - |
 | `easy_acumatica` | 0.6.1 | 其他 | 否 | - |
+| `easy_video` | 0.0.8 | 基础设施与云服务 | 否 | - |
 | `easyapi-django` | 1.8.3 | Web 与网络 | 否 | 2026-09-17 |
 | `easyathome-ble` | 0.2.4 | 其他 | 否 | - |
 | `easyborg` | 1.1.3 | 其他 | 否 | - |
+| `easybot-qq` | 1.0.4 | 其他 | 否 | - |
 | `easydev` | 0.14.0 | 其他 | 否 | 2026-09-09 |
 | `easydict` | 1.13 | 其他 | 否 | 2026-08-18 |
 | `easydock` | 1.3.0 | 其他 | 否 | - |
@@ -81,6 +84,7 @@
 | `easyspec` | 1.0.4.1 | 其他 | 否 | - |
 | `easyvae` | 1.3.3 | 其他 | 否 | - |
 | `easywave-home-control` | 0.3.1 | 其他 | 是 | - |
+| `easyworkenv` | 0.3.7 | 其他 | 否 | - |
 | `eba-xbridge` | 2.1.0 | 其他 | 否 | 2026-08-30 |
 | `ebas-io` | 4.6.7 | 其他 | 否 | - |
 | `ebcdic` | 2.0.1 | 其他 | 否 | 2026-07-03 |
@@ -107,6 +111,7 @@
 | `echemplot` | 0.2.3 | 其他 | 否 | - |
 | `echo-mcp` | 0.1.7 | AI 与机器学习 | 是 | - |
 | `echo-opt` | 1.3.1 | 其他 | 否 | - |
+| `echopose-sdk` | 0.2.2 | 其他 | 否 | - |
 | `echr-extractor` | 1.3.1 | 其他 | 否 | - |
 | `eciespy` | 0.4.6 | 其他 | 否 | 2026-08-29 |
 | `eckit` | 2.3.0 | 其他 | 是 | - |
@@ -160,6 +165,7 @@
 | `edge-mdt-cl` | 1.1.1 | 其他 | 否 | - |
 | `edge-mender` | 0.3.0 | 其他 | 是 | 2026-08-19 |
 | `edge-tts` | 7.2.8 | 其他 | 否 | 2026-08-11 |
+| `edgee` | 1.0.5 | 其他 | 否 | - |
 | `edgegrid-python` | 2.0.7 | 其他 | 否 | 2026-08-05 |
 | `edgellm-bench` | 0.2.8 | 其他 | 否 | - |
 | `edges` | 1.3.2 | 其他 | 是 | 2026-06-17 |
@@ -167,6 +173,7 @@
 | `edgevdb` | 0.2.0 | 其他 | 是 | - |
 | `edginghockeyscraper` | 0.1.17 | 其他 | 否 | - |
 | `edgraph_platform_client` | 0.0.52 | 其他 | 否 | - |
+| `edgymeow` | 0.0.20 | 其他 | 否 | - |
 | `edi_energy_scraper` | 2.4.0 | 其他 | 否 | 2026-08-29 |
 | `edictum` | 0.19.0 | 其他 | 否 | - |
 | `edify` | 1.1.1 | 其他 | 否 | - |
@@ -179,6 +186,7 @@
 | `editorconfig` | 0.17.1 | 其他 | 否 | 2026-07-05 |
 | `edlib` | 1.3.9 | 其他 | 是 | - |
 | `edlib` | 1.3.9.post1 | 其他 | 是 | 2026-07-09 |
+| `edmgr` | 1.3.2 | 其他 | 否 | - |
 | `edms` | 0.7.1.post0 | 其他 | 否 | - |
 | `edn-format` | 0.7.5 | 其他 | 否 | 2026-07-04 |
 | `edos` | 1.15.2 | 其他 | 否 | - |
@@ -288,6 +296,7 @@
 | `eis_partner` | 1.24.0 | 其他 | 否 | - |
 | `ejkernel` | 0.0.80.3 | 其他 | 否 | - |
 | `Ekl_mgenomics` | 1.2 | 其他 | 否 | - |
+| `ekmire` | 2.0.4 | 其他 | 否 | - |
 | `eko` | 0.15.5 | 其他 | 否 | - |
 | `ekosis` | 0.17.0 | 其他 | 否 | - |
 | `eks-token` | 0.3.0 | 其他 | 否 | 2026-07-06 |
@@ -341,6 +350,7 @@
 | `elke27` | 0.3.7 | 其他 | 否 | - |
 | `elkm1-lib` | 2.2.15 | 其他 | 否 | 2026-09-13 |
 | `ella-sdk` | 1.2.5 | 其他 | 否 | - |
+| `ellalgo` | 0.6 | 其他 | 否 | - |
 | `ellf-broker-sdk` | 7.0.32 | 其他 | 否 | - |
 | `ellf-cli` | 17.0.127 | 其他 | 否 | - |
 | `ellf-pam-sdk` | 23.4.14 | 其他 | 否 | 2026-09-13 |
@@ -375,6 +385,7 @@
 | `embedize` | 1.0.13 | 其他 | 否 | - |
 | `embedl-deploy` | 0.8.1 | 其他 | 否 | - |
 | `embedl-hub` | 2026.5.3 | 其他 | 否 | - |
+| `embedrag` | 0.7.2 | 其他 | 否 | - |
 | `EmbedXMP` | 0.11.0.dev1 | 其他 | 否 | - |
 | `ember-qc` | 1.4.2 | 其他 | 否 | - |
 | `emblase` | 0.1.5 | 其他 | 否 | - |
@@ -481,6 +492,7 @@
 | `english-words` | 2.0.2 | 其他 | 否 | 2026-07-09 |
 | `engram-ltm` | 0.2.9 | 其他 | 否 | - |
 | `engram-notion-mcp` | 1.1.1 | AI 与机器学习 | 否 | - |
+| `engrammatic` | 0.2.3 | 其他 | 否 | - |
 | `engression` | 0.1.15 | 其他 | 否 | - |
 | `enhanced-mcp-memory` | 2.6.1 | AI 与机器学习 | 否 | - |
 | `enhlib` | 0.0.14 | 其他 | 否 | - |
@@ -532,6 +544,7 @@
 | `env-tools` | 2.4.0 | 其他 | 否 | 2026-07-09 |
 | `env_canada` | 0.19.1 | 其他 | 否 | - |
 | `envara` | 0.7.0 | 其他 | 否 | - |
+| `envarify` | 1.5.1 | 其他 | 否 | - |
 | `envbool` | 0.4.0 | 其他 | 否 | - |
 | `envdrift` | 11.0.4 | 其他 | 否 | 2026-09-17 |
 | `envertor` | 0.1.5 | 其他 | 否 | - |
@@ -605,13 +618,16 @@
 | `epicallypowerful` | 1.0.5 | 其他 | 是 | - |
 | `epicenv` | 1.6.2 | 其他 | 否 | - |
 | `epiclibcpp` | 0.1.9 | 其他 | 是 | 2026-07-27 |
+| `epics-bridge` | 5.0.0 | 其他 | 否 | - |
 | `epicscorelibs` | 7.0.10.99.0.1 | 其他 | 是 | 2026-08-16 |
 | `epicscorelibs` | 7.0.10.99.0.2 | 其他 | 是 | - |
 | `epicsmacrolib` | 0.6.1 | 其他 | 是 | 2026-09-09 |
 | `epik8s-tools` | 0.16.4 | 其他 | 否 | 2026-08-07 |
 | `epimodels` | 1.3.0 | 其他 | 否 | - |
+| `episia` | 0.1.3 | 其他 | 否 | - |
 | `epistasis-v2` | 1.3.0 | 其他 | 是 | - |
 | `epistemic-graph` | 2.27.7 | 其他 | 是 | - |
+| `epistemic-vectors` | 0.1.2 | 其他 | 否 | - |
 | `epitran` | 1.35.2 | 其他 | 否 | - |
 | `epiweeks` | 2.4.0 | 其他 | 否 | 2026-07-07 |
 | `eplang` | 10.2.0 | 其他 | 否 | - |
@@ -639,6 +655,7 @@
 | `equipop` | 1.40.7 | 其他 | 否 | 2026-08-31 |
 | `equos` | 3.1.5 | 其他 | 否 | - |
 | `era5cli` | 2.1.0 | 其他 | 否 | 2026-09-15 |
+| `eracun_generator` | 0.2.8 | 其他 | 否 | - |
 | `eradicate` | 3.0.1 | 其他 | 否 | 2026-07-04 |
 | `erasure-coding` | 0.2.1 | 其他 | 是 | 2026-07-28 |
 | `erbsland-sphinx-ansi` | 1.2.4 | 开发工具与测试 | 否 | - |
@@ -646,6 +663,7 @@
 | `ergo-lib-python` | 0.28.0 | 其他 | 是 | 2026-07-30 |
 | `ergon-framework-python` | 0.2.4 | 其他 | 否 | 2026-08-29 |
 | `ergon-platform-sdk` | 0.2.0 | 其他 | 否 | - |
+| `eric-ide-server` | 26.6 | 其他 | 否 | - |
 | `eric-sse` | 3.0.0.0a0 | 其他 | 否 | 2026-08-30 |
 | `ErisPulse` | 2.5.0 | 其他 | 否 | - |
 | `ErisPulse-GitHubParser` | 3.0.0 | 其他 | 否 | - |
@@ -655,6 +673,7 @@
 | `ErisPulse-YunhuUserAdapter` | 4.0.0 | 其他 | 否 | - |
 | `erkc63` | 1.0.1 | 其他 | 否 | - |
 | `erlpack` | 1.0.1 | 其他 | 是 | 2026-08-25 |
+| `erm` | 0.4.0 | 其他 | 否 | - |
 | `erodius` | 0.0.1 | 其他 | 是 | 2026-07-27 |
 | `erp-xm-kt-cbase` | 1.0.2 | 其他 | 是 | - |
 | `erpbrasil.base` | 2.4.2 | 其他 | 否 | - |
@@ -669,6 +688,7 @@
 | `ersilia` | 0.1.61 | 其他 | 否 | - |
 | `es-aces` | 0.7.3 | 其他 | 否 | - |
 | `es-query-gen` | 1.15.0 | 其他 | 否 | - |
+| `es-user` | 0.1.3 | 其他 | 否 | - |
 | `es_client` | 9.0.1 | 其他 | 否 | - |
 | `esaxx-py` | 0.2.7 | 其他 | 是 | 2026-07-30 |
 | `esbmtk` | 0.14.3.1.post0 | 其他 | 否 | - |
@@ -780,6 +800,7 @@
 | `etl-entities` | 3.0.4 | 数据科学与计算 | 否 | - |
 | `etl_utilities` | 2.0.0 | 数据科学与计算 | 否 | - |
 | `etlantic-airflow` | 0.48.0 | 基础设施与云服务 | 否 | - |
+| `etlantic-fastapi` | 0.48.0 | Web 与网络 | 否 | - |
 | `etlantic-keyring` | 0.48.0 | 基础设施与云服务 | 否 | - |
 | `etlantic-pandas` | 0.48.0 | 数据科学与计算 | 否 | - |
 | `etlantic-polars` | 0.48.0 | 数据科学与计算 | 否 | - |
@@ -788,6 +809,7 @@
 | `etlup` | 4.2.14 | 其他 | 否 | - |
 | `etomofiles` | 0.1.2 | 其他 | 否 | - |
 | `etool` | 2.2.0 | 其他 | 否 | - |
+| `etoolkit` | 2.3.1 | 其他 | 否 | - |
 | `etos_client` | 9.1.0 | 其他 | 否 | - |
 | `etos_lib` | 5.5.0 | 其他 | 否 | 2026-09-15 |
 | `ETS_CookBook` | 1.2.8 | 其他 | 否 | - |
@@ -810,12 +832,14 @@
 | `euroleague_api` | 0.1.1 | Web 与网络 | 否 | 2026-08-28 |
 | `eurostat` | 1.1.1 | 其他 | 否 | 2026-07-09 |
 | `eutils` | 0.6.1 | 其他 | 否 | 2026-08-18 |
+| `ev-recharge-sdk` | 2.2.0 | 其他 | 否 | - |
 | `ev-sdk` | 0.1.5 | 其他 | 否 | 2026-09-09 |
 | `evakit` | 0.6.0 | 其他 | 否 | - |
 | `eval-banana` | 0.5.0 | 其他 | 否 | - |
 | `eval-hub-sdk` | 1.0.1 | 其他 | 否 | - |
 | `eval-hub-server` | 1.0.1 | 其他 | 是 | - |
 | `eval-type-backport` | 0.4.0 | 其他 | 否 | 2026-07-12 |
+| `evalcards` | 1.0.1 | 其他 | 否 | - |
 | `evalcheck42` | 0.6.3 | 其他 | 否 | - |
 | `evalgate-sdk` | 3.6.0 | 其他 | 否 | - |
 | `evalguardai` | 2.2.3 | 其他 | 否 | - |
@@ -887,12 +911,14 @@
 | `evobandits` | 0.0.6 | 其他 | 是 | 2026-07-28 |
 | `evodex` | 2.1.1 | 其他 | 否 | - |
 | `evofr` | 0.2.1 | 其他 | 否 | - |
+| `evoid` | 0.6.10 | 其他 | 否 | - |
 | `evolution_of_algebraic_terms` | 2.2.8 | 其他 | 否 | - |
 | `evolutionary-policy-optimization` | 0.2.22 | 其他 | 否 | - |
 | `evolutionhttp` | 0.1.0 | 其他 | 否 | 2026-09-15 |
 | `evolve-sdk` | 0.0.52.dev903 | 其他 | 否 | 2026-08-29 |
 | `evolver-tools` | 38.0.25 | 其他 | 否 | - |
 | `evomaster` | 6.1.1 | 其他 | 否 | - |
+| `evosegment` | 0.0.9 | 其他 | 否 | - |
 | `evovaq` | 1.2.1 | 其他 | 否 | - |
 | `evt3` | 0.4.0 | 其他 | 是 | - |
 | `evtx` | 0.12.1 | 其他 | 是 | 2026-08-19 |
@@ -930,8 +956,10 @@
 | `excel-grapher` | 6.3.3 | 通用办公 | 否 | 2026-08-28 |
 | `excel-importer` | 0.1.61 | 通用办公 | 否 | - |
 | `excel-mcp-server` | 0.1.8 | 通用办公 | 否 | 2026-09-09 |
+| `excel-vis` | 0.1.5 | 通用办公 | 否 | - |
 | `excel-vision-mcp` | 1.2.0 | 通用办公 | 否 | - |
 | `excel2sbol` | 2.0.1 | 其他 | 否 | - |
+| `excelstyler` | 0.3.2 | 其他 | 否 | - |
 | `exceptiongroup` | 1.3.1 | 其他 | 否 | 2026-07-02 |
 | `excergic-token` | 2.0.2 | 其他 | 否 | - |
 | `exchange-calendars-extensions` | 0.10.4 | 其他 | 否 | - |
@@ -972,6 +1000,7 @@
 | `exoverses` | 0.4.1 | 其他 | 否 | - |
 | `exovetter` | 0.0.16 | 其他 | 否 | - |
 | `expandai` | 0.37.0 | 其他 | 否 | - |
+| `expandpath` | 1.1.1 | 其他 | 否 | - |
 | `expandvars` | 1.1.2 | 其他 | 否 | 2026-07-03 |
 | `expects` | 0.9.0 | 其他 | 否 | 2026-07-08 |
 | `expecttest` | 0.3.0 | 其他 | 否 | 2026-07-03 |
@@ -1037,12 +1066,15 @@
 | `eyes-robotframework` | 6.4.53 | 开发工具与测试 | 否 | 2026-09-17 |
 | `eyes17lib` | 2.0.3 | 其他 | 否 | - |
 | `ez-a-sync` | 0.34.2 | 其他 | 是 | 2026-07-30 |
+| `ez-optimize` | 0.5.0 | 其他 | 否 | - |
 | `ezarr` | 1.3.2rc2 | 其他 | 否 | - |
 | `ezbak` | 1.5.1 | 其他 | 否 | - |
 | `ezbeq` | 2.11.10 | 其他 | 否 | 2026-08-28 |
 | `ezc3d` | 1.7.0 | 其他 | 是 | 2026-07-30 |
+| `ezclermont` | 1.0.0 | 其他 | 否 | - |
 | `ezconfy` | 0.2.0 | 其他 | 否 | - |
 | `ezdxf` | 1.4.4 | 其他 | 是 | 2026-08-19 |
+| `ezesri` | 0.3.5 | 其他 | 否 | - |
 | `ezga-lib` | 1.2.31 | 其他 | 否 | 2026-09-17 |
 | `ezgb` | 0.2.0 | 其他 | 否 | - |
 | `ezgo` | 0.1.0 | 其他 | 否 | - |

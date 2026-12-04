@@ -16,6 +16,7 @@
 {"id":33061,"name":"kaas-cli","version":"0.1.310","adapted":false,"completed_at":"-","category":"other"}
 {"id":34408,"name":"kaava","version":"2026.6.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":25152,"name":"kabinet","version":"1.0.3","adapted":false,"completed_at":"2026-08-31","category":"other"}
+{"id":57231,"name":"kabukit","version":"0.20.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30249,"name":"kadoa_sdk","version":"0.20.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":45641,"name":"kafe2","version":"2.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5053,"name":"kafka-connect-py","version":"1.0.0","adapted":false,"completed_at":"2026-07-17","category":"system-cloud"}
@@ -126,6 +127,7 @@
 {"id":30256,"name":"karrio_generic","version":"2026.1.32","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":49622,"name":"karrio_geodis","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":49965,"name":"karrio_gls","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
+{"id":57232,"name":"karrio_hay_post","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":33063,"name":"karrio_landmark","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":33064,"name":"karrio_laposte","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":36472,"name":"karrio_mydhl","version":"2026.1.32","adapted":false,"completed_at":"-","category":"other"}
@@ -169,6 +171,7 @@
 {"id":44748,"name":"kazoo","version":"2.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24272,"name":"kbasic","version":"0.3.19","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":53817,"name":"kbc-clustering","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57233,"name":"kbeacon-ble","version":"1.0.0rc5","adapted":false,"completed_at":"-","category":"other"}
 {"id":37365,"name":"kblaunch","version":"0.3.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":15181,"name":"kbnf","version":"0.4.2","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":42165,"name":"kbputils","version":"0.2.11","adapted":false,"completed_at":"-","category":"other"}
@@ -190,6 +193,7 @@
 {"id":31920,"name":"KDEpy","version":"1.1.12","adapted":true,"completed_at":"2026-09-08","category":"other"}
 {"id":7670,"name":"kdrag-scryer","version":"0.2.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":39379,"name":"kdream","version":"0.10.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57234,"name":"kdskillhub-zack","version":"1.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":254,"name":"kdtree","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":33579,"name":"kea-exporter","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25164,"name":"keap-core-v2-sdk","version":"2.0.21","adapted":false,"completed_at":"2026-08-31","category":"other"}
@@ -200,6 +204,7 @@
 {"id":24274,"name":"keboola.vcr","version":"0.5.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":24273,"name":"keboola_streamlit","version":"0.2.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":33065,"name":"kececinumbers","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57235,"name":"kececisquares","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":1255,"name":"kedro","version":"1.5.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":22285,"name":"kedro-databricks","version":"0.18.1","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":42166,"name":"kedro-sumz-utils","version":"3.0.3","adapted":false,"completed_at":"-","category":"other"}
@@ -230,8 +235,10 @@
 {"id":22807,"name":"kelvin-python-sdk","version":"0.4.6","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":39383,"name":"kelviq-sdk","version":"2.7.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":39384,"name":"kemi","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57236,"name":"kenat","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":12001,"name":"kenlm","version":"0.3.0","adapted":true,"completed_at":"2026-08-08","category":"other"}
 {"id":30265,"name":"kensho-kfinance","version":"7.1.1","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":57237,"name":"keon","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":32812,"name":"kepderiv","version":"1.0.9","adapted":true,"completed_at":"-","category":"other"}
 {"id":33580,"name":"keplars","version":"2.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39385,"name":"kepler.echo","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -250,6 +257,7 @@
 {"id":27064,"name":"kernels-data","version":"0.16.1","adapted":true,"completed_at":"2026-09-09","category":"data-science"}
 {"id":39388,"name":"kernmini","version":"0.1.16","adapted":true,"completed_at":"-","category":"other"}
 {"id":46550,"name":"kernpy","version":"1.9.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57238,"name":"kerntop","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52797,"name":"keshro","version":"0.1.42","adapted":false,"completed_at":"-","category":"other"}
 {"id":34413,"name":"keshro-mcp","version":"0.1.42","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":4829,"name":"kestra","version":"1.3.0","adapted":false,"completed_at":"2026-07-16","category":"other"}
@@ -302,6 +310,7 @@
 {"id":20338,"name":"khy-os","version":"1.1.7","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":54814,"name":"kiarina-agi-base","version":"2.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55522,"name":"kiarina-agi-file","version":"2.21.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57239,"name":"kiarina-agi-image","version":"2.21.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":39391,"name":"kiarina-currency","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36477,"name":"kiarina-i18n","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37369,"name":"kiarina-lib-anthropic","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -313,6 +322,7 @@
 {"id":35262,"name":"kiarina-lib-redisearch","version":"2.17.0","adapted":false,"completed_at":"-","category":"database"}
 {"id":40602,"name":"kiarina-lib-slack","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37370,"name":"kiarina-llm","version":"1.37.0","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57240,"name":"kiarina-utils-app","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33582,"name":"kiarina-utils-common","version":"2.18.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42170,"name":"kiarina-utils-file","version":"2.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53447,"name":"kibana-agent","version":"0.7.3","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -341,6 +351,7 @@
 {"id":39397,"name":"kingkybel-pyfundamentals","version":"0.4.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":42171,"name":"kingspan-connect-sensor","version":"4.2.1","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":3020,"name":"kink","version":"0.9.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
+{"id":57241,"name":"kinms_fitter","version":"0.5.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":39398,"name":"kinnoo","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24276,"name":"kinocut","version":"0.0.1","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":30272,"name":"kinto","version":"26.3.3","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -352,9 +363,11 @@
 {"id":33584,"name":"kipart","version":"2.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36478,"name":"kiprio-mcp","version":"0.6.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":39400,"name":"kirimel-python","version":"2.0.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57242,"name":"kirimemail-smtp-sdk","version":"1.5.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":7671,"name":"kiru","version":"0.1.11","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":35989,"name":"kisa-utils","version":"0.47.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":40603,"name":"kisiac","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57243,"name":"kiso","version":"0.1.0b0","adapted":false,"completed_at":"-","category":"other"}
 {"id":15182,"name":"kiss-icp","version":"1.2.0","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":49966,"name":"kiss_matcher","version":"1.0.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":50702,"name":"kisskh-downloader","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
@@ -409,6 +422,7 @@
 {"id":40605,"name":"klujax","version":"0.5.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":49967,"name":"klujax","version":"0.5.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":32813,"name":"klvm-tools-rs","version":"0.4.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":57244,"name":"klyk","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":25759,"name":"km3net-testdata","version":"0.4.31","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":21,"name":"kmeans","version":"1.0.2","adapted":true,"completed_at":"2026-06-06","category":"other"}
 {"id":9897,"name":"kmeans1d","version":"0.5.0","adapted":true,"completed_at":"2026-08-03","category":"other"}
@@ -470,10 +484,12 @@
 {"id":10865,"name":"kombo","version":"1.3.5","adapted":false,"completed_at":"2026-08-06","category":"other"}
 {"id":3736,"name":"kombu","version":"5.6.2","adapted":false,"completed_at":"2026-07-11","category":"other"}
 {"id":39410,"name":"kombu-pyamqp-threadsafe","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57245,"name":"komi-learn","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39411,"name":"komix","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":25167,"name":"komm","version":"0.32.1","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":36481,"name":"komodo-api","version":"2.2.0b3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":37372,"name":"komootgpx","version":"1.6.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57246,"name":"komorebi_mpl","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34421,"name":"kompos","version":"0.12.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":24277,"name":"kompress","version":"0.3.20260707","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":34422,"name":"komputer-ai-sdk","version":"0.19.0","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -499,6 +515,7 @@
 {"id":34423,"name":"kore-fileformat","version":"1.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":658,"name":"korean-lunar-calendar","version":"0.4.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":24278,"name":"korean-rnd-regs-mcp","version":"0.51.0","adapted":false,"completed_at":"2026-08-29","category":"ai-ml"}
+{"id":57247,"name":"korean_bank_tx_crawler","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":2672,"name":"koreanize-matplotlib","version":"0.1.1","adapted":false,"completed_at":"2026-07-07","category":"data-science"}
 {"id":52943,"name":"koreanstocks","version":"0.5.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":48201,"name":"koreshield","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
@@ -547,8 +564,10 @@
 {"id":55995,"name":"krionis-orchestrator","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":257,"name":"krippendorff","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":42179,"name":"kroger-api","version":"0.3.1","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57248,"name":"kroger-mcp","version":"0.3.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":51686,"name":"kronicle-sdk","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":7675,"name":"kronicler","version":"0.1.3","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57249,"name":"kroxy","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":48204,"name":"krrood","version":"26.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39423,"name":"krules-companion-client","version":"3.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39424,"name":"krutrim_client","version":"0.5.9","adapted":false,"completed_at":"-","category":"other"}
@@ -599,6 +618,7 @@
 {"id":36489,"name":"kubesdk","version":"0.3.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":30293,"name":"kubesplit","version":"0.6.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":56149,"name":"kubevim-vivnfm-client","version":"0.0.5a15","adapted":false,"completed_at":"-","category":"other"}
+{"id":57250,"name":"kubex-core","version":"0.1.0b2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47112,"name":"kubeyard","version":"1.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":50706,"name":"kubit-otel","version":"0.7.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":34424,"name":"kubsome","version":"1.13.32","adapted":false,"completed_at":"-","category":"other"}
@@ -610,6 +630,7 @@
 {"id":55806,"name":"kuest-py-order-utils","version":"0.3.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":39434,"name":"kuflow-rest","version":"3.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50707,"name":"kuflow-temporal-activity-robotframework","version":"3.4.0","adapted":false,"completed_at":"-","category":"dev-test"}
+{"id":57251,"name":"kuflow-temporal-workflow-kuflow","version":"3.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20342,"name":"kugelaudio","version":"1.9.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":48207,"name":"kuhl-haus-magpie","version":"0.5.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":30294,"name":"kuhl-haus-mdp","version":"0.4.17","adapted":false,"completed_at":"2026-09-17","category":"other"}

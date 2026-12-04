@@ -1,4 +1,4 @@
-# M 开头的 Python 包（2,668 个）
+# M 开头的 Python 包（2,755 个）
 
 > [返回项目首页](../README.md)
 
@@ -47,6 +47,7 @@
 | `maco-extractor` | 1.3.3 | 其他 | 否 | 2026-09-10 |
 | `macp-sdk-python` | 0.6.0 | 其他 | 否 | - |
 | `macprefs` | 0.4.3 | 其他 | 否 | - |
+| `macro-traffic-sim` | 0.2.1 | 其他 | 否 | - |
 | `macroforecast` | 0.9.5 | 其他 | 否 | - |
 | `macromol-voxelize` | 0.10.0 | 其他 | 是 | 2026-09-04 |
 | `macroshock` | 1.0.6 | 其他 | 是 | - |
@@ -63,6 +64,7 @@
 | `madboard` | 0.1.7 | 其他 | 否 | - |
 | `madcop` | 1.3.0rc3 | 其他 | 否 | - |
 | `madga` | 0.4.0 | 其他 | 否 | - |
+| `madilang` | 0.5.4 | 其他 | 否 | - |
 | `madng-tpsa` | 0.3.2 | 其他 | 是 | - |
 | `madoc` | 1.5.0 | 其他 | 否 | - |
 | `madoka` | 0.7.2.1 | 其他 | 是 | 2026-07-10 |
@@ -108,10 +110,12 @@
 | `magika` | 1.0.3 | 其他 | 否 | - |
 | `magnetron` | 0.1.8 | 其他 | 是 | - |
 | `magnopy` | 0.6.1 | 其他 | 否 | - |
+| `magnum-capi-helm` | 1.4.0 | 其他 | 否 | - |
 | `magnum_tempest_plugin` | 2.11.0 | 其他 | 否 | - |
 | `magnus-sdk` | 0.8.2 | 其他 | 否 | 2026-08-28 |
 | `magpie-ai` | 1.1.2 | AI 与机器学习 | 否 | - |
 | `magpylib` | 5.2.3 | 其他 | 否 | 2026-09-15 |
+| `magpylib-studio` | 0.3.1 | 其他 | 否 | - |
 | `mahotas` | 1.4.19 | 其他 | 是 | - |
 | `mai-cli` | 1.12.0 | 其他 | 否 | - |
 | `mai-tai-mcp` | 0.7.0 | AI 与机器学习 | 否 | - |
@@ -148,6 +152,7 @@
 | `mailvault` | 0.13.1 | 其他 | 否 | - |
 | `mailwise` | 0.1.0 | 其他 | 是 | 2026-06-17 |
 | `mailwizz-python-sdk` | 1.0.4 | 其他 | 否 | 2026-08-31 |
+| `maimai_cat` | 0.1.3 | 其他 | 否 | - |
 | `mainbranch` | 0.5.1 | 其他 | 否 | - |
 | `MainContentExtractor` | 0.0.4 | 其他 | 否 | - |
 | `MainShortcuts2` | 2.8.9 | 其他 | 否 | 2026-08-30 |
@@ -160,6 +165,7 @@
 | `maize` | 0.5.0 | 其他 | 否 | - |
 | `majec` | 0.1.5 | 其他 | 否 | - |
 | `majorchik-api` | 1.0.8 | Web 与网络 | 否 | - |
+| `majordom-integration-sdk` | 0.1.6 | 其他 | 否 | - |
 | `majordomo-llm` | 0.20.1 | AI 与机器学习 | 否 | - |
 | `make` | 0.1.6.post2 | 其他 | 否 | 2026-07-06 |
 | `make-gtfs` | 5.0.0 | 其他 | 否 | - |
@@ -169,6 +175,8 @@
 | `make_post_sell` | 1.6.1 | 其他 | 否 | - |
 | `makeapp` | 2.3.0 | 其他 | 否 | - |
 | `makefun` | 1.16.0 | 其他 | 否 | 2026-08-29 |
+| `makeprop` | 1.0.7 | 其他 | 否 | - |
+| `makerchecker` | 1.2.0 | 其他 | 否 | - |
 | `maketool` | 1.2.4 | 其他 | 否 | 2026-08-31 |
 | `mako` | 1.4.1 | 其他 | 否 | 2026-08-11 |
 | `makoralle` | 0.0.7 | 其他 | 否 | - |
@@ -179,9 +187,11 @@
 | `malac-models-fhir` | 1.1.6 | 其他 | 否 | - |
 | `malbolge` | 1.0.0 | 其他 | 否 | - |
 | `malduck` | 4.4.1 | 其他 | 否 | - |
+| `maleo-scribe` | 0.0.40 | 其他 | 否 | - |
 | `malette-awe` | 0.2.5 | 其他 | 否 | - |
 | `malimgraph` | 0.2.1 | 其他 | 否 | - |
 | `malloryapi` | 0.3.0 | 其他 | 否 | - |
+| `mallorymcp` | 0.4.0 | 其他 | 否 | - |
 | `malstruct` | 3.0.20260803 | 其他 | 否 | - |
 | `maltiverse` | 1.2.13 | 其他 | 否 | - |
 | `malwarebazaar` | 0.2.9 | 其他 | 否 | - |
@@ -195,6 +205,7 @@
 | `manage-xlsx` | 0.1.1 | 通用办公 | 是 | 2026-07-27 |
 | `manage_django_project` | 0.15.2 | Web 与网络 | 否 | - |
 | `manageprojects` | 0.28.1 | 其他 | 否 | - |
+| `manatus` | 1.0.16 | 其他 | 否 | - |
 | `manban` | 0.4.0 | 其他 | 否 | - |
 | `mando` | 0.8.2 | 其他 | 否 | 2026-08-18 |
 | `mandrill` | 1.0.60 | 其他 | 否 | 2026-07-13 |
@@ -216,6 +227,7 @@
 | `manifest-api` | 0.2.1 | Web 与网络 | 否 | - |
 | `manifestoo-core` | 1.15.4 | 其他 | 否 | 2026-07-15 |
 | `manifold3d` | 3.5.2 | 其他 | 是 | 2026-07-22 |
+| `manim-code-anim` | 0.1.4 | 其他 | 否 | - |
 | `manim-voiceover` | 0.4.0 | 其他 | 否 | - |
 | `manimforge` | 0.1.1 | 其他 | 是 | - |
 | `ManimPango` | 0.7.0 | 其他 | 是 | - |
@@ -226,6 +238,7 @@
 | `mantis-tsfm` | 1.1.0 | 其他 | 否 | - |
 | `mantyx-sdk` | 0.25.0 | 其他 | 否 | - |
 | `manuscript-tools` | 0.11.0 | 其他 | 否 | - |
+| `manwha` | 0.0.6 | 其他 | 否 | - |
 | `mapbox` | 0.18.1 | 其他 | 否 | 2026-07-17 |
 | `mapbox-earcut` | 2.0.0 | 其他 | 是 | 2026-07-09 |
 | `mapbox-vector-tile` | 2.2.0 | 其他 | 否 | 2026-08-09 |
@@ -260,6 +273,7 @@
 | `marathon-train` | 0.3.0 | 其他 | 否 | - |
 | `marauders-mischief` | 0.21.0 | 其他 | 否 | - |
 | `marcel` | 0.37.3 | 其他 | 否 | - |
+| `marcgrep` | 2.0.1 | 其他 | 否 | - |
 | `marchingsquares` | 0.1.1 | 其他 | 是 | 2026-08-27 |
 | `marctable` | 0.8.0 | 其他 | 否 | - |
 | `MaRDMO` | 0.6.1 | 其他 | 否 | - |
@@ -298,6 +312,7 @@
 | `markdown-pytest` | 0.6.6 | 开发工具与测试 | 否 | 2026-08-28 |
 | `markdown-strings` | 3.4.0 | 其他 | 否 | 2026-07-06 |
 | `markdown-table-fixer` | 0.1.10 | 其他 | 否 | - |
+| `markdown-this` | 0.1.7 | 其他 | 否 | - |
 | `markdown-to-json` | 2.1.2 | 其他 | 否 | 2026-07-13 |
 | `markdown-to-mrkdwn` | 0.3.3 | 其他 | 否 | 2026-08-05 |
 | `markdown-up` | 3.2.0 | 其他 | 否 | - |
@@ -401,6 +416,7 @@
 | `mate-selection` | 0.1.1 | 其他 | 是 | 2026-07-27 |
 | `mater` | 0.14.3 | 其他 | 否 | - |
 | `materforge` | 0.10.0 | 其他 | 否 | - |
+| `materia-epd` | 0.7.3 | 其他 | 否 | - |
 | `material-color-utilities` | 0.2.6 | 其他 | 是 | 2026-07-29 |
 | `material-design-icons-pack` | 7.4.47 | 其他 | 是 | 2026-07-31 |
 | `materialyoucolor` | 3.0.4 | 其他 | 是 | 2026-08-15 |
@@ -410,6 +426,7 @@
 | `math-engine` | 0.6.7 | 数据科学与计算 | 否 | - |
 | `math-solver-ai-mcp` | 1.0.9 | 数据科学与计算 | 否 | - |
 | `math-verify` | 0.9.0 | 数据科学与计算 | 否 | 2026-08-05 |
+| `mathbyart` | 0.1.8 | 其他 | 否 | - |
 | `mathepy` | 8.0.1 | 其他 | 否 | - |
 | `mathfmt` | 1.0.0 | 其他 | 否 | - |
 | `mathInterval` | 0.5.3 | 其他 | 是 | - |
@@ -467,6 +484,7 @@
 | `mavdac` | 0.1.6 | 其他 | 是 | - |
 | `mavehgvs` | 0.8.0 | 其他 | 否 | 2026-08-28 |
 | `MAVez` | 3.10.0 | 其他 | 否 | - |
+| `mavpilot` | 0.3.0 | 其他 | 否 | - |
 | `MAVProxy` | 1.8.74 | 其他 | 否 | 2026-09-09 |
 | `mawaqit` | 1.0.13 | 其他 | 否 | 2026-09-09 |
 | `mawlaia-evalforge` | 0.4.4 | 其他 | 否 | - |
@@ -477,6 +495,7 @@
 | `maxent_disaggregation` | 1.3.4 | 其他 | 否 | - |
 | `maxheapx` | 0.1.1 | 其他 | 是 | 2026-07-27 |
 | `maxim-py` | 3.14.20 | 其他 | 否 | 2026-09-13 |
+| `maximem-vity-sdk` | 0.2.3 | 其他 | 否 | - |
 | `maxio-advanced-billing-sdk` | 10.0.0 | 其他 | 否 | - |
 | `maxminddb` | 2.8.2 | 其他 | 是 | 2026-08-27 |
 | `maxminddb` | 3.0.0 | 其他 | 是 | 2026-09-09 |
@@ -499,6 +518,7 @@
 | `mbbank-lib` | 0.3.2 | 其他 | 是 | - |
 | `mbctools` | 2.0.0a6 | 其他 | 否 | - |
 | `mbdata` | 31.0.1 | 其他 | 否 | - |
+| `mbe-eval` | 0.4.0 | 其他 | 否 | - |
 | `mblack` | 26.5.0 | 开发工具与测试 | 否 | 2026-08-26 |
 | `mboek` | 0.4.2 | 其他 | 否 | - |
 | `mbridge` | 0.15.1 | 其他 | 是 | - |
@@ -506,6 +526,7 @@
 | `mbu-dev-shared-components` | 4.4.11 | 其他 | 是 | - |
 | `mbu_process_dashboard_shared_components` | 1.5.0 | 其他 | 否 | - |
 | `mbu_solteqtand_shared_components` | 3.1.0 | 其他 | 否 | - |
+| `mbuzz` | 0.8.3 | 其他 | 否 | - |
 | `mc-netease-sdk-nyrev` | 3.9.0.79920 | 其他 | 否 | - |
 | `mcap` | 1.4.0 | 其他 | 否 | 2026-08-27 |
 | `mcap-data-loader` | 0.3.5 | 数据科学与计算 | 否 | - |
@@ -520,6 +541,7 @@
 | `mcerp` | 1.1.1 | 其他 | 否 | - |
 | `mcilo` | 0.2.0 | 其他 | 否 | - |
 | `mcmicroprep` | 0.2.3 | 其他 | 否 | - |
+| `mcmst-clust` | 1.2.0 | 其他 | 否 | - |
 | `mcmststream` | 1.2.3 | 其他 | 否 | - |
 | `mcp-acedatacloud` | 2026.8.16.2 | AI 与机器学习 | 否 | - |
 | `mcp-advisor` | 2.0.0 | AI 与机器学习 | 否 | - |
@@ -550,6 +572,7 @@
 | `mcp-flux-pro` | 2026.8.18.1 | AI 与机器学习 | 否 | 2026-09-17 |
 | `mcp-fuzzer` | 0.7.0 | AI 与机器学习 | 否 | - |
 | `mcp-gee-sweet` | 0.8.2.dev341 | AI 与机器学习 | 否 | 2026-09-16 |
+| `mcp-geo` | 0.3.0 | AI 与机器学习 | 否 | - |
 | `mcp-glm` | 2026.8.18.0 | AI 与机器学习 | 否 | - |
 | `mcp-gmail-manager` | 0.3.5 | AI 与机器学习 | 否 | - |
 | `mcp-grok` | 2026.8.18.0 | AI 与机器学习 | 否 | - |
@@ -612,6 +635,7 @@
 | `mcp-server-logseq` | 0.3.1 | AI 与机器学习 | 否 | - |
 | `mcp-server-mattermost` | 0.5.1 | AI 与机器学习 | 否 | - |
 | `mcp-server-mikrotik` | 0.14.7.0 | AI 与机器学习 | 否 | 2026-08-30 |
+| `mcp-server-plaid` | 0.1.1 | AI 与机器学习 | 否 | - |
 | `mcp-server-qdrant` | 0.8.1 | 数据库与存储 | 否 | - |
 | `mcp-server-sqlseed` | 0.2.3 | AI 与机器学习 | 否 | - |
 | `mcp-server-things` | 1.7.0 | AI 与机器学习 | 否 | - |
@@ -619,6 +643,7 @@
 | `mcp-server-trello` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `mcp-server-wayback` | 0.2.7 | AI 与机器学习 | 否 | - |
 | `mcp-setup-assist` | 0.7.0 | AI 与机器学习 | 否 | - |
+| `mcp-shlink` | 0.1.6 | AI 与机器学习 | 否 | - |
 | `mcp-shorturl` | 2026.8.18.0 | AI 与机器学习 | 否 | - |
 | `mcp-simplr` | 0.13.0 | AI 与机器学习 | 否 | - |
 | `mcp-sora` | 2026.8.18.0 | AI 与机器学习 | 否 | 2026-08-29 |
@@ -651,6 +676,7 @@
 | `mcp-yahoo-finance` | 0.2.0 | AI 与机器学习 | 否 | - |
 | `mcp2cli` | 3.6.0 | 其他 | 否 | 2026-08-26 |
 | `mcp_query_table` | 0.3.14 | AI 与机器学习 | 否 | - |
+| `mcpbundles-app-ui` | 0.10.4 | 其他 | 否 | - |
 | `mcpcat` | 0.1.15 | 其他 | 否 | - |
 | `mcpcn-image-hd-zoom` | 0.1.14 | 基础设施与云服务 | 是 | - |
 | `mcpforunityserver` | 10.2.0 | 其他 | 是 | - |
@@ -664,10 +690,13 @@
 | `mcpyrate` | 4.3.0 | 其他 | 否 | - |
 | `mcqpy-core` | 0.2.7 | 其他 | 否 | - |
 | `mcs-driver-core` | 0.4.1 | 其他 | 否 | - |
+| `mcs-driver-csv` | 0.1.4 | 其他 | 否 | - |
+| `mcs-driver-filesystem` | 0.2.4 | 基础设施与云服务 | 否 | - |
 | `mcs-driver-mail` | 0.1.5 | 其他 | 否 | - |
 | `mcs-driver-mailread` | 0.2.3 | 其他 | 否 | - |
 | `mcs-driver-mailsend` | 0.2.3 | 其他 | 否 | - |
 | `mcs-orchestrator-rest` | 0.2.5 | 其他 | 否 | - |
+| `mcsci-hub` | 2026.5.11.2 | 其他 | 否 | - |
 | `McStasScript` | 0.0.91 | 其他 | 否 | 2026-08-30 |
 | `mcstatus` | 14.0.0 | 其他 | 否 | 2026-08-06 |
 | `mct-quantizers` | 1.7.0 | 其他 | 否 | 2026-07-23 |
@@ -681,6 +710,7 @@
 | `md2bbcode` | 1.1.2 | 其他 | 否 | - |
 | `md2cf` | 2.3.0 | 其他 | 否 | 2026-07-06 |
 | `md2html-tailwind4` | 1.5.3 | 其他 | 否 | - |
+| `md2linkedin` | 0.2.3 | 其他 | 否 | - |
 | `md4mathjax` | 0.2.0 | 其他 | 否 | 2026-08-27 |
 | `md_snakeoil` | 0.1.9 | 其他 | 否 | - |
 | `mda-xdrlib` | 0.2.0 | 其他 | 否 | 2026-07-06 |
@@ -746,6 +776,7 @@
 | `meal-planner-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
 | `meander-agent` | 0.8.0 | AI 与机器学习 | 否 | - |
 | `measurement` | 3.2.2 | 其他 | 否 | 2026-07-04 |
+| `meatpy` | 0.5.0 | 其他 | 否 | - |
 | `mecab` | 0.996.13 | 其他 | 是 | 2026-08-18 |
 | `mecab-ko` | 1.0.2 | 其他 | 是 | 2026-09-09 |
 | `mecab-ko-msvc` | 0.999 | 其他 | 是 | 2026-09-09 |
@@ -757,6 +788,7 @@
 | `mechanize` | 0.4.10 | 其他 | 否 | 2026-07-05 |
 | `med-paper-assistant` | 1.0.1 | 其他 | 否 | - |
 | `medallantic` | 0.48.0 | 其他 | 否 | - |
+| `meddata-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
 | `medha-one-access` | 0.4.2 | 其他 | 否 | - |
 | `media-dlp` | 1.4.1 | 基础设施与云服务 | 否 | - |
 | `media-downloader` | 3.0.1 | 基础设施与云服务 | 是 | - |
@@ -809,6 +841,7 @@
 | `melobot` | 3.5.0 | 其他 | 否 | - |
 | `melody-features` | 1.3.3 | 其他 | 否 | - |
 | `meltano-dbt-ext` | 0.5.0 | 其他 | 否 | 2026-08-26 |
+| `meltano-state-backend-snowflake` | 0.2.6 | 其他 | 否 | - |
 | `meltano-tap-circle-ci` | 0.6.6 | 其他 | 否 | - |
 | `meltanolabs-target-snowflake` | 0.20.4 | 其他 | 否 | - |
 | `meltingplot.duet_simplyprint_connector` | 1.5.0 | 其他 | 否 | - |
@@ -838,6 +871,7 @@
 | `memlife` | 0.6.12 | 其他 | 否 | - |
 | `memmachine-client` | 0.3.9 | 其他 | 否 | 2026-09-17 |
 | `memmap-replay-buffer` | 0.2.0 | 其他 | 否 | 2026-08-26 |
+| `memnotary` | 0.0.1 | 其他 | 否 | - |
 | `memobot` | 1.5.30 | 其他 | 否 | - |
 | `memograph` | 0.4.0 | 其他 | 否 | - |
 | `memoization` | 0.4.0 | 其他 | 否 | 2026-07-04 |
@@ -858,6 +892,7 @@
 | `memory_allocator` | 0.2.0 | 其他 | 是 | 2026-07-27 |
 | `memory_graph` | 0.3.86 | 其他 | 否 | 2026-08-26 |
 | `memorybot` | 0.9.1 | 其他 | 否 | - |
+| `memoryintelligence` | 0.1.2 | 其他 | 否 | - |
 | `memoryintelligence-mcp` | 0.2.13 | AI 与机器学习 | 否 | - |
 | `memorylru` | 1.1.2 | 其他 | 是 | 2026-07-22 |
 | `memos-os` | 2.3.11 | 其他 | 否 | - |
@@ -878,11 +913,13 @@
 | `meok-attestation-verify` | 1.0.4 | 其他 | 否 | - |
 | `meok-cra-annex-iv-classifier-mcp` | 1.1.8 | AI 与机器学习 | 是 | - |
 | `meok-governance-engine-mcp` | 1.0.19 | AI 与机器学习 | 否 | - |
+| `meowbox` | 1.5 | 其他 | 否 | - |
 | `meowpow` | 0.5.2 | 其他 | 是 | 2026-08-04 |
 | `meraki` | 3.3.0 | 其他 | 否 | 2026-09-09 |
 | `mercado-livre-affiliates` | 1.0.0 | 其他 | 是 | - |
 | `mercadopago` | 3.5.0 | 其他 | 否 | 2026-09-09 |
 | `mercantile` | 1.2.1 | 其他 | 否 | 2026-07-04 |
+| `mercari_dpop` | 0.0.6 | 其他 | 否 | - |
 | `mercurial` | 7.2.2 | 其他 | 是 | - |
 | `mercury` | 3.2.3 | 其他 | 否 | - |
 | `mercury-co-nz-api` | 1.1.5 | Web 与网络 | 否 | - |
@@ -922,6 +959,7 @@
 | `meshio` | 5.3.5 | 其他 | 否 | - |
 | `meshpy` | 2026.1 | 其他 | 是 | 2026-07-22 |
 | `meshvault` | 0.8.0 | 其他 | 是 | - |
+| `mesmer-emulator` | 1.0.0 | 其他 | 否 | - |
 | `mesoltm` | 1.0.0 | 其他 | 否 | - |
 | `mesomath` | 2.2.0 | 其他 | 否 | - |
 | `meson` | 1.11.1 | 其他 | 是 | 2026-06-28 |
@@ -965,6 +1003,7 @@
 | `metaflow-torchrun` | 0.2.2 | AI 与机器学习 | 是 | 2026-09-13 |
 | `metafold` | 0.14.0 | 其他 | 否 | - |
 | `metagame` | 0.9.11 | 其他 | 否 | 2026-08-30 |
+| `metagenomescope` | 1.3.0 | 其他 | 否 | - |
 | `metagit-cli` | 0.28.3 | 其他 | 否 | 2026-09-13 |
 | `metahq-cli` | 1.1.1 | 其他 | 否 | - |
 | `metahq-core` | 1.1.1 | 其他 | 否 | - |
@@ -1034,6 +1073,7 @@
 | `mformat_ext` | 0.7 | 其他 | 否 | - |
 | `mfpandas` | 0.1.7 | 数据科学与计算 | 否 | - |
 | `mft` | 0.10.1 | 其他 | 是 | - |
+| `mft2es` | 1.8.0 | 其他 | 否 | - |
 | `mgcomtools` | 0.1.106 | 其他 | 否 | - |
 | `mgit` | 2.0.0 | 其他 | 否 | - |
 | `mgpylib` | 0.1.14 | 其他 | 否 | - |
@@ -1042,6 +1082,7 @@
 | `mgz-pkmn` | 1.9.0 | 其他 | 否 | - |
 | `mgzip` | 0.2.5 | 其他 | 否 | 2026-07-09 |
 | `mh_structlog` | 0.0.57 | 其他 | 否 | 2026-08-30 |
+| `mhanndalorian-bot` | 0.11.0 | 其他 | 否 | - |
 | `mhcflurry` | 2.3.0rc19 | 其他 | 否 | 2026-09-15 |
 | `mhcgnomes` | 3.33.5 | 其他 | 否 | 2026-09-13 |
 | `mhctools` | 3.31.5 | 其他 | 否 | 2026-09-14 |
@@ -1051,6 +1092,7 @@
 | `mhi-pscad` | 3.1.2 | 其他 | 否 | 2026-09-17 |
 | `mi-amore` | 0.1.3 | 其他 | 是 | 2026-07-27 |
 | `mi-maica` | 1.3.3.post1 | 其他 | 否 | - |
+| `mi-mtts` | 1.0.6 | 其他 | 否 | - |
 | `mi-pyral` | 2.14.1 | 其他 | 否 | 2026-08-31 |
 | `MIABIS_on_FHIR` | 1.3.0 | 其他 | 否 | - |
 | `miblab` | 0.1.7 | 其他 | 否 | - |
@@ -1075,6 +1117,7 @@
 | `microlib` | 1.12.0 | 其他 | 否 | - |
 | `micromechanics` | 1.3.4 | 其他 | 否 | - |
 | `micromotion` | 1.14.0 | 其他 | 否 | - |
+| `Micron2HTML` | 1.1.1 | 基础设施与云服务 | 否 | - |
 | `Microns-DataCleaner` | 0.2.1.8 | 基础设施与云服务 | 否 | - |
 | `micropie` | 0.32 | 其他 | 否 | - |
 | `micropurc` | 0.1.2 | 其他 | 是 | - |
@@ -1135,12 +1178,14 @@
 | `midea-lan` | 2026.8.0 | 其他 | 否 | - |
 | `midea-local` | 10.1.0 | 其他 | 否 | 2026-09-09 |
 | `midgard` | 1.4.0 | 其他 | 否 | - |
+| `midi-player` | 0.5.2 | 其他 | 否 | - |
 | `midicap` | 26.4.23 | 其他 | 否 | - |
 | `midirenderer` | 0.1.3 | 其他 | 是 | - |
 | `midisimx` | 26.8.30 | 其他 | 否 | - |
 | `midisplitter` | 26.4.26 | 其他 | 否 | - |
 | `mido` | 1.3.3 | 其他 | 否 | - |
 | `miepython` | 3.3.0 | 其他 | 否 | 2026-08-30 |
+| `mif-dqf` | 1.3.0 | 其他 | 否 | - |
 | `mifiel` | 2.0.0 | 其他 | 否 | 2026-08-30 |
 | `migec` | 2.5.1 | 其他 | 是 | - |
 | `migra` | 3.0.1663481299 | 其他 | 否 | 2026-07-05 |
@@ -1180,6 +1225,7 @@
 | `mindkosh` | 1.1.4 | 其他 | 否 | - |
 | `mindroom` | 2026.9.21 | 其他 | 否 | 2026-09-09 |
 | `mindroom-nio` | 0.40.0 | 其他 | 否 | 2026-09-15 |
+| `mindspore` | 2.10.0 | 其他 | 是 | - |
 | `mindspore` | 2.9.0 | 其他 | 是 | 2026-09-09 |
 | `mindustry-campaign-stats` | 2.4.2 | 数据科学与计算 | 否 | - |
 | `mindvision` | 0.1.0 | 其他 | 是 | - |
@@ -1234,7 +1280,9 @@
 | `miniupnpc` | 2.3.3 | 其他 | 是 | 2026-08-26 |
 | `mink` | 1.1.0 | 其他 | 是 | - |
 | `minknow-api` | 6.10.3 | Web 与网络 | 否 | 2026-08-28 |
+| `minmaxrnc` | 0.3.0 | 其他 | 否 | - |
 | `minnt` | 1.1.1 | 其他 | 否 | - |
+| `minnwest-esb-client-q2` | 4.2.0 | 其他 | 否 | - |
 | `minorminer` | 0.2.22 | 其他 | 是 | - |
 | `minot-cli` | 0.5.3 | 其他 | 是 | 2026-08-20 |
 | `minot-cli` | 0.8.0 | 其他 | 是 | 2026-07-27 |
@@ -1251,6 +1299,7 @@
 | `miosa` | 1.3.8 | 其他 | 否 | - |
 | `mipiti-verify` | 0.51.1 | 其他 | 否 | 2026-09-17 |
 | `miqatools` | 2.0.0rc13 | 其他 | 否 | - |
+| `miqro` | 1.3.0 | 其他 | 否 | - |
 | `mira-omf` | 3.4.0 | 其他 | 否 | - |
 | `miracle-claw` | 0.1.21 | 其他 | 否 | - |
 | `miraie-ac` | 1.1.2 | 其他 | 否 | - |
@@ -1258,6 +1307,7 @@
 | `mirakuru` | 3.0.2 | 其他 | 否 | 2026-07-03 |
 | `mirascript` | 0.1.76 | 其他 | 是 | 2026-07-27 |
 | `mirax_profileinfo_extractor` | 0.2.4 | 其他 | 是 | 2026-08-19 |
+| `mireq_django_ajax_utils` | 0.0.10 | Web 与网络 | 否 | - |
 | `mirror-dedupe` | 1.2.6 | 其他 | 否 | - |
 | `mirth-client` | 5.0.0 | 其他 | 否 | - |
 | `mirumoji` | 3.7.2 | 其他 | 否 | - |
@@ -1305,12 +1355,14 @@
 | `mitmproxy_wireguard` | 0.1.23 | 其他 | 是 | 2026-08-19 |
 | `mitreattack-python` | 6.1.0 | 其他 | 否 | 2026-08-27 |
 | `mitsubishi-comfort` | 0.5.2 | 其他 | 否 | 2026-09-13 |
+| `mitsubishi-plc` | 1.7.0 | 其他 | 否 | - |
 | `mixam-sdk` | 0.1.52 | 其他 | 否 | - |
 | `mixedbread` | 0.54.0 | 其他 | 否 | 2026-09-15 |
 | `mixinforge` | 0.301.2 | 其他 | 否 | - |
 | `mixpanel` | 5.3.0 | 其他 | 否 | 2026-08-11 |
 | `mixpanel-py-async` | 0.3.0 | 其他 | 否 | 2026-07-24 |
 | `mixpeek` | 1.3.404 | 其他 | 否 | - |
+| `miyuki-dlp` | 0.3.8 | 其他 | 否 | - |
 | `miz-dac` | 0.7.0 | 其他 | 否 | - |
 | `mjml` | 0.12.0 | 其他 | 否 | - |
 | `mjml-python` | 1.4.1 | 其他 | 是 | 2026-07-09 |
@@ -1357,6 +1409,7 @@
 | `mkdocs-llmstxt` | 0.5.0 | 开发工具与测试 | 否 | 2026-08-27 |
 | `mkdocs-llmstxt-md` | 0.3.0 | 开发工具与测试 | 否 | - |
 | `mkdocs-macros-plugin` | 1.5.0 | 开发工具与测试 | 否 | 2026-08-08 |
+| `mkdocs-macros-utils` | 0.0.11 | 开发工具与测试 | 否 | - |
 | `mkdocs-markdownextradata-plugin` | 0.2.6 | 开发工具与测试 | 否 | - |
 | `mkdocs-material` | 9.7.7 | 开发工具与测试 | 否 | 2026-08-29 |
 | `mkdocs-material-extensions` | 1.3.1 | 开发工具与测试 | 否 | 2026-08-18 |
@@ -1411,6 +1464,7 @@
 | `mkpipe-extractor-clickhouse` | 0.10.0 | 数据库与存储 | 否 | - |
 | `mkpipe-extractor-postgres` | 0.5.1 | 数据库与存储 | 否 | - |
 | `mkpipe-loader-clickhouse` | 0.12.0 | 数据库与存储 | 是 | - |
+| `mkpipe-loader-dynamodb` | 0.4.0 | 数据库与存储 | 否 | - |
 | `mkpipe-loader-elasticsearch` | 0.7.0 | 数据库与存储 | 否 | - |
 | `mkpipe-loader-influxdb` | 0.6.0 | 数据库与存储 | 否 | - |
 | `mkpipe-loader-mariadb` | 0.7.0 | 数据库与存储 | 否 | - |
@@ -1437,6 +1491,7 @@
 | `mlarena` | 0.5.2 | 其他 | 否 | - |
 | `mlb-statsapi` | 1.9.0 | 其他 | 否 | 2026-08-08 |
 | `mlbapi` | 1.1.1 | 其他 | 否 | - |
+| `mlbi-lab` | 0.5.7 | 其他 | 否 | - |
 | `mlc-scripts` | 1.2.0a2 | 其他 | 否 | - |
 | `mlcflow` | 1.3.6 | 其他 | 否 | 2026-09-15 |
 | `mlcommons-loadgen` | 6.0.17 | 其他 | 是 | 2026-07-27 |
@@ -1454,6 +1509,7 @@
 | `mlflow-toolkit` | 0.3.0 | AI 与机器学习 | 否 | - |
 | `mlflow-tracing` | 3.14.0 | AI 与机器学习 | 否 | 2026-07-25 |
 | `mlhp` | 0.2.4 | 其他 | 是 | 2026-09-10 |
+| `mlinflect` | 0.1.1 | 其他 | 否 | - |
 | `mljar-supervised` | 1.3.2 | 其他 | 否 | - |
 | `mlkem` | 0.0.3 | 其他 | 是 | 2026-07-27 |
 | `mllint` | 0.12.2 | 其他 | 是 | 2026-08-19 |
@@ -1465,9 +1521,11 @@
 | `mloda-testing` | 0.4.5 | 开发工具与测试 | 否 | - |
 | `mloguru` | 0.0.2 | 其他 | 否 | 2026-08-25 |
 | `mlop-sl` | 0.0.18 | 其他 | 否 | - |
+| `mlops-project-generator` | 2.1.0 | 其他 | 否 | - |
 | `mlpack` | 4.8.0 | 其他 | 是 | - |
 | `mlperf-logging` | 4.1.61 | 其他 | 否 | 2026-08-29 |
 | `mlpfile` | 0.5.0 | 其他 | 是 | 2026-07-27 |
+| `mlreserving` | 0.5.0 | 其他 | 否 | - |
 | `mlrl-boomer` | 0.15.4 | 其他 | 是 | - |
 | `mlrl-common` | 0.15.4 | 其他 | 是 | - |
 | `mlrl-seco` | 0.15.4 | 其他 | 是 | - |
@@ -1504,6 +1562,7 @@
 | `mmdr` | 0.3.0 | 其他 | 是 | - |
 | `mmer` | 1.4.5 | 其他 | 否 | - |
 | `mmf-contexts` | 0.1.3 | 其他 | 否 | - |
+| `mmg` | 2.2.0 | 其他 | 否 | - |
 | `mmguero` | 2.2.3 | 其他 | 否 | - |
 | `mmh3` | 4.1.0 | 其他 | 是 | 2026-08-15 |
 | `mmh3` | 5.0.1 | 其他 | 是 | 2026-08-28 |
@@ -1512,6 +1571,7 @@
 | `mmh3` | 5.3.0 | 其他 | 是 | 2026-09-09 |
 | `mmhash3` | 3.0.1 | 其他 | 是 | 2026-07-22 |
 | `mmm-framework` | 1.5.0 | 其他 | 否 | - |
+| `mmng-ui` | 1.4.0 | 其他 | 否 | - |
 | `mmore` | 2.0.0 | 其他 | 否 | - |
 | `mmpm` | 5.0.0 | 其他 | 否 | - |
 | `mmqc-utils` | 0.3.3 | 其他 | 否 | - |
@@ -1540,6 +1600,7 @@
 | `moa-cli` | 0.5.3 | 其他 | 否 | - |
 | `MOAI-iplweb` | 2.1.0 | 其他 | 否 | - |
 | `moat-kv` | 0.71.33 | 其他 | 否 | - |
+| `moat-lib-diffiehellman` | 0.13.7 | 其他 | 否 | - |
 | `moat-link` | 0.10.0 | 其他 | 否 | 2026-09-09 |
 | `moat-modbus` | 0.9.5 | 其他 | 否 | - |
 | `moat-mqtt` | 0.42.17 | 基础设施与云服务 | 否 | - |
@@ -1565,6 +1626,7 @@
 | `mocklimit` | 0.6.0 | 开发工具与测试 | 否 | - |
 | `mockredispy` | 2.9.3 | 开发工具与测试 | 否 | 2026-08-31 |
 | `mockserver-client` | 7.6.0 | 开发工具与测试 | 否 | 2026-08-28 |
+| `mocksql` | 0.2.1 | 开发工具与测试 | 否 | - |
 | `mockstack` | 0.12.1 | 开发工具与测试 | 否 | - |
 | `mocpy` | 0.20.0 | 其他 | 是 | 2026-08-31 |
 | `modaic` | 0.45.0 | 其他 | 否 | - |
@@ -1593,6 +1655,7 @@
 | `model-ledger` | 0.7.13 | 其他 | 否 | 2026-08-31 |
 | `model-metadata-central` | 0.4.0 | 其他 | 否 | - |
 | `model-registry` | 0.3.14 | 其他 | 否 | 2026-09-13 |
+| `model-track-cr` | 1.1.1 | 其他 | 否 | - |
 | `model-witness` | 0.5.5 | 其他 | 否 | - |
 | `model2vec` | 0.8.2 | 其他 | 否 | 2026-08-05 |
 | `modelbaker` | 3.2.5 | 其他 | 否 | - |
@@ -1609,6 +1672,7 @@
 | `modelmirror` | 0.1.33 | 其他 | 否 | - |
 | `modelmri` | 0.11.0 | 其他 | 否 | - |
 | `modelon-impact-client` | 4.15.0b5 | 其他 | 否 | 2026-08-27 |
+| `modelpulse-sdk` | 0.2.0 | 其他 | 否 | - |
 | `modelq` | 1.0.17 | 其他 | 否 | - |
 | `modelrisk-mcp` | 0.4.0 | AI 与机器学习 | 否 | - |
 | `modelscope_studio` | 2.0.3 | 其他 | 否 | 2026-08-25 |
@@ -1638,6 +1702,7 @@
 | `module-qc-data-tools` | 1.7.0 | 数据科学与计算 | 否 | 2026-08-31 |
 | `module-qc-database-tools` | 2.12.0 | 数据库与存储 | 否 | - |
 | `module-retour-client-revo` | 1.5.7 | 其他 | 否 | - |
+| `module-typica` | 0.2.14 | 其他 | 否 | - |
 | `module_dependency` | 1.1.7 | 其他 | 否 | - |
 | `module_qc_tools` | 2.9.4 | 其他 | 否 | 2026-08-28 |
 | `modulegraph2` | 2.3 | 其他 | 否 | - |
@@ -1649,6 +1714,7 @@
 | `mofox-plugin-dev-toolkit` | 0.6.6 | 其他 | 否 | - |
 | `mogptk` | 0.5.3 | 其他 | 否 | - |
 | `mojentic` | 1.5.0 | 其他 | 否 | - |
+| `mojify` | 0.5.0 | 其他 | 否 | - |
 | `mojimoji` | 0.0.13 | 其他 | 是 | 2026-08-06 |
 | `mojito-processor` | 0.6.3 | 其他 | 否 | - |
 | `mojo-compiler-mojo-libs` | 1.0.0 | 其他 | 否 | - |
@@ -1672,6 +1738,7 @@
 | `mollie-api-python` | 4.0.0 | Web 与网络 | 否 | 2026-09-09 |
 | `mollify` | 0.1.6 | 其他 | 是 | - |
 | `molmass` | 2026.8.15 | 其他 | 否 | 2026-08-25 |
+| `moltensaltcalc` | 0.1.5 | 其他 | 否 | - |
 | `moltos` | 3.4.0 | 其他 | 否 | - |
 | `moltres-core` | 1.1.1 | 其他 | 否 | - |
 | `moltui` | 0.6.1 | 其他 | 否 | - |
@@ -1695,6 +1762,7 @@
 | `Monei` | 2.6.0 | 其他 | 否 | 2026-09-17 |
 | `money_warp` | 0.33.0 | 其他 | 否 | 2026-09-17 |
 | `moneyflow` | 0.11.1 | 其他 | 否 | - |
+| `moneyonchain_prices_source` | 0.7.8b1 | 其他 | 否 | - |
 | `mongo-entity-orm` | 0.3.0 | 数据库与存储 | 否 | - |
 | `mongo-quaestor` | 0.1.0 | 其他 | 否 | - |
 | `mongo-query-match` | 2.0.0 | 其他 | 否 | 2026-07-16 |
@@ -1706,6 +1774,8 @@
 | `mongoquery` | - | 其他 | 否 | 2026-07-01 |
 | `mongotic` | 0.6.0 | 其他 | 否 | - |
 | `monitor-aii` | 0.1.48 | 其他 | 否 | - |
+| `monitor-app` | 2.3.1 | 其他 | 否 | - |
+| `monitor-as-a-service` | 1.1.1 | 其他 | 否 | - |
 | `monitorch` | 0.1.0.7 | AI 与机器学习 | 否 | - |
 | `monitoring-aiops` | 0.9.0 | 其他 | 否 | - |
 | `monitors` | 1.0.1 | 其他 | 是 | 2026-06-08 |
@@ -1726,11 +1796,13 @@
 | `montecarlodata` | 0.175.0 | 其他 | 否 | 2026-09-09 |
 | `montepy` | 1.6.0b1 | 其他 | 否 | - |
 | `monthdelta` | - | 其他 | 否 | 2026-06-30 |
+| `montmark` | 0.0.6 | 其他 | 否 | - |
 | `monty` | 2026.5.18 | 其他 | 否 | 2026-08-28 |
 | `Monzo-API` | 1.3.0 | Web 与网络 | 否 | 2026-08-31 |
 | `moocore` | 0.3.2 | 其他 | 是 | 2026-08-15 |
 | `moodle-sdk` | 2.1.8 | 其他 | 否 | - |
 | `moofile` | 1.2.2 | 其他 | 否 | - |
+| `moonframe` | 1.0.3 | 其他 | 否 | - |
 | `moonraker-api` | 4.0.0 | Web 与网络 | 否 | 2026-08-10~08-11 |
 | `moordyn` | 2.7.1 | 其他 | 是 | 2026-09-15 |
 | `mopeka-iot-ble` | 1.0.0 | 基础设施与云服务 | 否 | - |
@@ -1761,8 +1833,10 @@
 | `morse-ai` | 0.5.1rc1 | AI 与机器学习 | 否 | - |
 | `mortgage-calculator-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
 | `mortm` | 4.9 | 其他 | 否 | 2026-08-30 |
+| `Mosab` | 2.0.0 | 其他 | 否 | - |
 | `mosaik-api-v3` | 3.0.15 | Web 与网络 | 否 | - |
 | `mosec` | 0.9.7 | 其他 | 是 | - |
+| `moseley` | 1.1.4 | 其他 | 否 | - |
 | `moss-agent-cli` | 0.4.0 | AI 与机器学习 | 否 | - |
 | `mostlyai` | 6.1.0 | 其他 | 否 | 2026-09-17 |
 | `mostlyai-mock` | 0.3.0 | 开发工具与测试 | 否 | - |
@@ -1781,6 +1855,7 @@
 | `mots` | 0.14.0 | 其他 | 否 | 2026-08-29 |
 | `motulator` | 0.7.5 | 其他 | 否 | - |
 | `mountainsort5` | 0.5.9 | 其他 | 否 | - |
+| `mounts-project` | 0.2.4 | 其他 | 否 | - |
 | `mousebase` | 0.2.9 | 其他 | 否 | - |
 | `move-data` | 0.2.0 | 数据科学与计算 | 否 | - |
 | `moveread-core` | 0.4.2 | 其他 | 否 | - |
@@ -1967,6 +2042,7 @@
 | `msoffcrypto-tool` | 6.0.0 | 其他 | 否 | 2026-07-02 |
 | `mspec` | 0.0.17a0 | 其他 | 否 | - |
 | `msprof-mcp` | 0.1.8 | AI 与机器学习 | 是 | - |
+| `msptools` | 0.2.1 | 其他 | 否 | - |
 | `msql-driver` | 0.10.0 | 其他 | 是 | 2026-07-27 |
 | `msrest` | 0.7.1 | 其他 | 否 | 2026-07-10 |
 | `mss` | 11.0.0.dev0 | 其他 | 是 | 2026-07-22 |
@@ -1977,6 +2053,7 @@
 | `mssql-python-odbc` | 18.6.2.1 | 数据库与存储 | 是 | - |
 | `mssql_mcp_server` | 1.0.0 | AI 与机器学习 | 否 | - |
 | `msss` | 0.0.8 | 其他 | 否 | - |
+| `MsTargetPeaker` | 0.3.8 | 其他 | 否 | - |
 | `mstarpy` | 11.0.1 | 其他 | 否 | 2026-08-26 |
 | `msteamsapi` | 0.9.5 | 其他 | 否 | 2026-07-06 |
 | `mstk` | 0.4.1 | 其他 | 否 | - |
@@ -2002,6 +2079,7 @@
 | `mtg_ssm` | 2.8.2 | 其他 | 否 | - |
 | `mthds` | 0.8.1 | 其他 | 否 | 2026-08-28 |
 | `mthreads-ml-py` | 2.4.2 | AI 与机器学习 | 否 | 2026-08-30 |
+| `mtk_logger` | 0.9.0 | 其他 | 否 | - |
 | `mtn-cloud` | 0.3.2 | 基础设施与云服务 | 否 | - |
 | `mtplx` | 2.9.0 | 其他 | 否 | 2026-09-17 |
 | `mtprotocrypt` | 1.2.6.5b0 | 其他 | 是 | - |
@@ -2029,13 +2107,16 @@
 | `mulgogi` | 0.5.0 | 其他 | 否 | - |
 | `mulpyplexer` | 0.09 | 其他 | 否 | 2026-07-16 |
 | `mulpyplexer` | 0.9 | 其他 | 否 | 2026-08-18 |
+| `multi-agent-builder` | 1.2.1 | AI 与机器学习 | 否 | - |
 | `multi-agent-rlenv` | 4.3.7 | AI 与机器学习 | 否 | 2026-08-31 |
 | `multi-bible-search` | 2.2.0 | 其他 | 是 | 2026-07-31 |
 | `multi-demangle` | 1.0.4 | 其他 | 是 | 2026-07-27 |
 | `multi-key-dict` | 2.0.3 | 其他 | 否 | 2026-07-14 |
+| `multi-ocr-py` | 0.2.3 | 其他 | 否 | - |
 | `multi-project-manager` | 0.2.17 | 其他 | 否 | - |
 | `multi-repo-automation` | 1.9.1 | 其他 | 否 | 2026-09-14 |
 | `multi-workspace` | 3.2.16 | 其他 | 否 | - |
+| `multi_user_gymnasium` | 0.1.3 | 其他 | 否 | - |
 | `multiaddr` | 0.2.0 | 其他 | 否 | 2026-09-09 |
 | `multiarchive` | 0.1.2 | 其他 | 否 | - |
 | `MultiBgolearn` | 0.1.1 | 其他 | 否 | - |
@@ -2101,6 +2182,7 @@
 | `munkres` | 3.0.0 | 其他 | 是 | - |
 | `muoblpbindings` | 0.0.16 | 其他 | 是 | 2026-07-31 |
 | `muon` | 0.1.9 | 其他 | 是 | - |
+| `muondecay` | 0.1.5 | 其他 | 否 | - |
 | `mure` | 5.2.0 | 其他 | 否 | - |
 | `murineshiftwork` | 2.16.2 | 其他 | 否 | - |
 | `murmurhash` | 1.0.10 | 其他 | 是 | - |
@@ -2119,8 +2201,11 @@
 | `musicalgestures` | 1.11.3 | 其他 | 否 | - |
 | `musicbrainzngs` | 0.7.1 | 其他 | 否 | 2026-07-07 |
 | `Musicreater` | 2.4.2.4 | 其他 | 否 | - |
+| `musicscan` | 0.2.5 | 其他 | 否 | - |
 | `musil` | 0.12.0 | 其他 | 否 | - |
+| `musketeer` | 1.10.2 | 其他 | 否 | - |
 | `musr2py` | 0.0.2 | 其他 | 是 | 2026-07-31 |
+| `must-gather-parser` | 0.5.1 | 其他 | 否 | - |
 | `mustmatch` | 0.1.0 | 其他 | 是 | - |
 | `mutable_lattice` | 0.5.1 | 其他 | 是 | 2026-08-29 |
 | `mutagen` | 1.48.1 | 其他 | 否 | 2026-07-01 |
@@ -2162,6 +2247,7 @@
 | `mx8fs` | 1.1.1.38 | 其他 | 否 | - |
 | `mxdev` | 5.4.1 | 其他 | 否 | 2026-09-15 |
 | `mxlm` | 0.2.9 | 其他 | 否 | - |
+| `my-best-python-project` | 0.2.1 | 其他 | 否 | - |
 | `my-cli-utilities` | 0.4.8.2 | 其他 | 否 | - |
 | `my-instant-toolbox` | 0.2.5 | 其他 | 否 | - |
 | `my-jupyter-shared-drive` | 0.4.0 | 数据科学与计算 | 否 | - |
@@ -2195,6 +2281,7 @@
 | `myne` | 0.3.0 | 其他 | 是 | 2026-07-27 |
 | `myogait` | 0.6.1 | 其他 | 否 | - |
 | `mypermobil` | 0.1.9 | 其他 | 否 | 2026-08-25 |
+| `myplots` | 0.1.3 | 其他 | 否 | - |
 | `mypy` | 1.18.2 | 开发工具与测试 | 是 | 2026-07-19 |
 | `mypy` | 2.3.1 | 开发工具与测试 | 是 | 2026-09-01 |
 | `mypy-abstracts` | 0.1.1 | 开发工具与测试 | 否 | - |

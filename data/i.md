@@ -1,4 +1,4 @@
-# I 开头的 Python 包（864 个）
+# I 开头的 Python 包（891 个）
 
 > [返回项目首页](../README.md)
 
@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- |
 | `i-dot-ai-utilities` | 0.6.0 | AI 与机器学习 | 否 | 2026-09-17 |
 | `i18n-check` | 1.20.2 | 其他 | 否 | - |
+| `i18n_modern` | 0.3.0 | 其他 | 否 | - |
 | `i18nice` | 0.16.0 | 其他 | 否 | - |
 | `I2MC` | 2.2.8 | 其他 | 否 | - |
 | `iab-tcf` | 0.2.2 | 其他 | 否 | 2026-08-25 |
@@ -14,6 +15,7 @@
 | `iafisher-foundation` | 0.1.10 | 其他 | 否 | - |
 | `iagent-pay` | 6.0.0 | 其他 | 否 | - |
 | `iaiops-energy` | 0.1.12 | 其他 | 否 | - |
+| `ial_build` | 1.4.10 | 开发工具与测试 | 否 | - |
 | `iam-policy-validator` | 1.23.2 | 其他 | 否 | - |
 | `iam-python-sdk` | 1.5.0 | 其他 | 否 | - |
 | `iam_rolesanywhere_session` | 3.0.0 | 其他 | 否 | - |
@@ -54,6 +56,7 @@
 | `ibo-biomech` | 0.2.8 | 其他 | 是 | - |
 | `ibonds` | 1.0.8 | 其他 | 否 | - |
 | `ibridges` | 2.1.1 | 其他 | 否 | - |
+| `ibridgesdvn` | 1.0.6 | 其他 | 否 | - |
 | `ibug` | 0.0.11 | 其他 | 是 | - |
 | `ic-basilisk-toolkit` | 0.5.3 | 其他 | 否 | - |
 | `ic-candid-parser` | 0.2.1 | 其他 | 是 | - |
@@ -89,6 +92,7 @@
 | `icloudpy` | 0.9.0 | 其他 | 否 | - |
 | `icmplib` | 3.0.4 | 其他 | 否 | 2026-07-04 |
 | `icn3dpy` | 3.51.0 | 其他 | 否 | - |
+| `icoapi` | 0.2.1 | 其他 | 否 | - |
 | `icoextract` | 0.3.0 | 其他 | 否 | - |
 | `icom-lan` | 1.1.0 | 其他 | 否 | - |
 | `icon-generator-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
@@ -130,6 +134,7 @@
 | `idelium` | 1.0.15.dev1 | 其他 | 否 | - |
 | `identibench` | 0.4.0 | 其他 | 否 | - |
 | `identify` | 2.6.19 | 其他 | 否 | 2026-09-09 |
+| `identify_fake_email` | 1.0.5 | 其他 | 否 | - |
 | `identity` | 0.11.0 | 其他 | 否 | 2026-08-08 |
 | `identity-plan-kit` | 1.0.3 | 其他 | 否 | - |
 | `identityfunction` | 1.1.4 | 其他 | 否 | - |
@@ -150,6 +155,7 @@
 | `idmtools_platform_slurm` | 3.1.2 | 其他 | 否 | - |
 | `idna` | 3.18 | 其他 | 否 | 2026-07-12 |
 | `idna-ssl` | 1.1.0 | 其他 | 否 | 2026-07-24 |
+| `idocker` | 1.6.0 | 基础设施与云服务 | 否 | - |
 | `idp-engine` | 0.12.1 | 其他 | 否 | - |
 | `ids-peak-common` | 2.0.0.5505 | 其他 | 否 | - |
 | `idun-agent-schema` | 0.6.3 | AI 与机器学习 | 否 | - |
@@ -175,6 +181,7 @@
 | `ign-pdal-tools` | 1.18.0 | 其他 | 否 | - |
 | `ignition-api-stubs` | 8.3.8 | 开发工具与测试 | 否 | 2026-09-09 |
 | `ignore-python` | 0.4.1 | 其他 | 是 | 2026-08-06 |
+| `igntui` | 0.5.0 | 其他 | 否 | - |
 | `ignyx` | 3.1.0 | 其他 | 是 | 2026-07-30 |
 | `igptai` | 1.2.0 | 其他 | 否 | - |
 | `igraph` | 0.10.8 | 其他 | 是 | - |
@@ -195,6 +202,7 @@
 | `iil-adrfw` | 0.8.0 | 其他 | 否 | - |
 | `iil-aifw` | 0.12.0 | 其他 | 否 | - |
 | `iil-authoringfw` | 0.11.6 | 其他 | 否 | - |
+| `iil-illustrationfw` | 0.6.0 | 其他 | 否 | - |
 | `iil-klickdummy` | 1.35.0 | 其他 | 否 | - |
 | `iil-learnfw` | 0.5.4 | 其他 | 否 | - |
 | `iil-outlinefw` | 0.3.2 | 其他 | 否 | - |
@@ -230,6 +238,7 @@
 | `ilum` | 6.7.3 | 其他 | 否 | - |
 | `ilum-job-api` | 6.7.3 | Web 与网络 | 否 | - |
 | `im-data-manager-job-decoder` | 2.8.0 | 数据科学与计算 | 否 | - |
+| `im-jote` | 0.14.0 | 其他 | 否 | - |
 | `im2deep` | 2.0.2 | 其他 | 否 | - |
 | `ima-predeployed` | 2.3.0a12 | 其他 | 否 | 2026-09-16 |
 | `image-cropper` | 0.1.0 | 基础设施与云服务 | 是 | 2026-07-27 |
@@ -307,6 +316,7 @@
 | `imohash-rs` | 0.2.0 | 其他 | 是 | 2026-07-30 |
 | `imops` | 0.10.0 | 其他 | 是 | 2026-09-10 |
 | `impact-stack-auth-wsgi-middleware` | 0.8.0 | 其他 | 否 | - |
+| `impact-stack-jwt` | 0.2.0 | Web 与网络 | 否 | - |
 | `impala-calib` | 0.10.0 | 其他 | 否 | - |
 | `impall` | 2.0.0 | 其他 | 否 | 2026-08-30 |
 | `impectPy` | 2.7.0 | 其他 | 否 | - |
@@ -325,6 +335,7 @@
 | `importlib-metadata` | >=4.6 | 其他 | 否 | 2026-07-05 |
 | `importnb` | 2023.11.1 | 其他 | 否 | 2026-07-06 |
 | `importspy` | 0.4.11 | 其他 | 否 | - |
+| `impresario` | 0.10.0 | 其他 | 否 | - |
 | `impresso` | 0.9.19 | 其他 | 否 | - |
 | `impuls` | 2.5.1 | 其他 | 是 | 2026-09-09 |
 | `impulso` | 0.0.13 | 其他 | 否 | - |
@@ -383,6 +394,7 @@
 | `inferencesh` | 0.7.23 | 其他 | 否 | 2026-09-16 |
 | `inferencesh` | 0.7.9 | 其他 | 否 | 2026-08-26 |
 | `infereval` | 0.17.7 | 其他 | 否 | - |
+| `infergrid` | 0.1.2 | 其他 | 否 | - |
 | `inferior-ai` | 2.0.0b11 | AI 与机器学习 | 否 | - |
 | `infermap` | 0.7.0 | 其他 | 否 | - |
 | `infermesh` | 0.3.2 | 其他 | 否 | - |
@@ -428,6 +440,7 @@
 | `ingredient_parser_nlp` | 2.7.0 | AI 与机器学习 | 否 | 2026-09-13 |
 | `ingris-athena` | 1.0.14 | 其他 | 否 | - |
 | `inherit-docstring` | 0.2.1 | 其他 | 否 | - |
+| `inhouse-cache` | 1.0.0 | 其他 | 否 | - |
 | `iniconfig` | 2.3.0 | 其他 | 否 | 2026-07-14 |
 | `iniparse` | 0.5 | 其他 | 否 | 2026-07-05 |
 | `inito` | 1.0.1 | 其他 | 否 | - |
@@ -435,6 +448,7 @@
 | `Injectinator` | 0.4.3 | 其他 | 否 | - |
 | `injector` | 0.24.0 | 其他 | 否 | 2026-07-03 |
 | `injex` | 1.9.0 | 其他 | 否 | - |
+| `inkaterm` | 2.0.2 | 其他 | 否 | - |
 | `inkbird-ble` | 1.7.0 | 其他 | 否 | - |
 | `inkwell-cli` | 0.26.0 | 其他 | 否 | - |
 | `inmanta-module-files` | 2.11.1 | 其他 | 否 | - |
@@ -445,6 +459,7 @@
 | `inngest` | 0.5.19 | 其他 | 否 | 2026-08-05 |
 | `innoday-blastoff` | 0.5.0 | 其他 | 否 | - |
 | `innomd` | 0.5.0 | 其他 | 否 | - |
+| `innuce-spikify` | 1.1.0 | 其他 | 否 | - |
 | `inorbit_edge_executor` | 4.0.4 | 其他 | 否 | - |
 | `inotify` | 0.2.12 | 其他 | 否 | - |
 | `inotify-simple` | 2.0.1 | 其他 | 否 | 2026-07-03 |
@@ -495,6 +510,7 @@
 | `instro` | 0.0.0 | 其他 | 否 | - |
 | `instro-daq-labjack` | 0.0.0 | 其他 | 否 | - |
 | `instro-daq-mcc` | 0.0.0 | 其他 | 否 | - |
+| `instro-i2c-aardvark` | 0.0.0 | 其他 | 否 | - |
 | `instro-unstable` | 0.0.0 | 其他 | 否 | - |
 | `insurance-verification-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
 | `intake` | 2.0.9 | 其他 | 否 | 2026-08-05 |
@@ -504,12 +520,14 @@
 | `integrate_module` | 0.99.3 | 其他 | 否 | - |
 | `integrationhelper` | 0.2.2 | 其他 | 否 | 2026-07-08 |
 | `integry` | 0.0.20 | 其他 | 否 | - |
+| `inteligenciartificial` | 0.0.6 | 其他 | 否 | - |
 | `intelion-cloud` | 0.5.0 | 基础设施与云服务 | 否 | - |
 | `intellifold` | 2.0.4 | 其他 | 否 | - |
 | `intelligence-suite` | 0.14.0 | 其他 | 否 | - |
 | `intelliscraper-core` | 0.2.0 | 其他 | 否 | - |
 | `intelliseq-iflow` | 0.3.19 | 其他 | 否 | - |
 | `intelliw` | 2.3.0 | 其他 | 否 | - |
+| `intent-audit-harness` | 1.3.1 | 其他 | 否 | - |
 | `inter-service-sdk` | 1.3.1 | 其他 | 是 | - |
 | `interactions.py` | 6.0.0rc1 | 其他 | 否 | - |
 | `interactive_pipe` | 0.9.1 | 其他 | 否 | - |
@@ -639,6 +657,7 @@
 | `ionoscloud_cert_manager` | 3.0.0 | 其他 | 否 | - |
 | `ionoscloud_container_registry` | 2.0.0 | 其他 | 否 | - |
 | `ionoscloud_dbaas_postgres` | 3.0.1 | 数据库与存储 | 否 | - |
+| `ionoscloud_dns` | 2.0.0 | Web 与网络 | 否 | - |
 | `iopath` | 0.1.9 | 其他 | 否 | 2026-08-28 |
 | `iota-sdk` | 1.1.4 | 其他 | 是 | - |
 | `iotaa` | 1.6.1 | 其他 | 否 | - |
@@ -662,6 +681,7 @@
 | `ipfabric` | 8.0.0b1 | 其他 | 否 | 2026-08-25 |
 | `ipilot` | 1.34.0 | 其他 | 否 | - |
 | `ipinfo` | 5.6.0 | 其他 | 否 | 2026-09-09 |
+| `ipiranga-inovai-project-lib` | 6.8 | 其他 | 否 | - |
 | `ipl3checksum` | 1.3.1 | 其他 | 是 | 2026-07-27 |
 | `iplotLogging` | 1.2.2 | 其他 | 否 | - |
 | `iplotProcessing` | 1.2.1 | 其他 | 否 | - |
@@ -669,6 +689,7 @@
 | `ipolypad` | 1.0.9 | 其他 | 否 | - |
 | `iPOPO` | 3.2.2 | 其他 | 否 | - |
 | `ippc-model` | 1.5.3 | 其他 | 否 | - |
+| `iprPy` | 0.12.0 | 其他 | 否 | - |
 | `ipss` | 1.1.12 | 其他 | 否 | - |
 | `ipsw-parser` | 1.7.5 | 其他 | 否 | - |
 | `iptools` | 0.7.0 | 其他 | 否 | 2026-07-08 |
@@ -707,6 +728,7 @@
 | `ipywidgets` | 8.1.8 | 其他 | 否 | 2026-08-08 |
 | `ipywidgets` | 8.1.9 | 其他 | 否 | - |
 | `ipywidgets_bokeh` | 1.8.0 | 数据科学与计算 | 否 | 2026-08-26 |
+| `iq-sdk` | 0.3.2 | 其他 | 否 | - |
 | `iqcc-cloud-client` | 0.19.8 | 基础设施与云服务 | 否 | - |
 | `IQL` | 1.9.3 | 其他 | 否 | 2026-09-14 |
 | `iqlabs-solana-sdk` | 0.2.2 | 其他 | 否 | - |
@@ -723,6 +745,7 @@
 | `irc` | 20.5.0 | 其他 | 否 | 2026-08-18 |
 | `irc-lens` | 0.10.0 | 其他 | 否 | - |
 | `irc3` | 1.1.12 | 其他 | 否 | 2026-08-28 |
+| `irdl` | 1.0.0b4 | 其他 | 否 | - |
 | `iregexp-check` | 0.1.4 | 其他 | 是 | 2026-08-01 |
 | `irelease` | 1.3.3 | 其他 | 否 | - |
 | `irenogram` | 2.3.90 | 其他 | 否 | - |
@@ -753,9 +776,11 @@
 | `is-bimodal` | 0.2.1 | 其他 | 是 | 2026-07-30 |
 | `is-bot` | 0.3.7 | 其他 | 否 | 2026-08-25 |
 | `is-crawler` | 1.5.25 | 其他 | 否 | 2026-09-16 |
+| `is-it-safe` | 7.0.2 | 其他 | 否 | - |
 | `isa-rpa` | 0.4.0 | 其他 | 否 | - |
 | `isa-rwval` | 0.10.11 | 其他 | 否 | 2026-08-08 |
 | `isaacus` | 0.22.0 | 其他 | 否 | 2026-09-17 |
+| `isab-pytorch` | 0.3.0 | AI 与机器学习 | 否 | - |
 | `isabelle-client` | 1.1.2 | 其他 | 否 | - |
 | `isag` | 0.4.0 | 其他 | 否 | - |
 | `isage` | 0.3.2.4 | 其他 | 否 | - |
@@ -837,6 +862,7 @@
 | `iterprod` | 1.1.11 | 其他 | 否 | - |
 | `iterproxy` | 0.3.1 | 其他 | 否 | - |
 | `iterpy` | 1.15.0 | 其他 | 否 | 2026-08-29 |
+| `itinera` | 0.14.2 | 其他 | 否 | - |
 | `itkdb` | 0.6.20 | 其他 | 否 | - |
 | `itksn` | 0.4.4 | 其他 | 否 | - |
 | `itrigamma` | 0.2.0a1 | 其他 | 是 | 2026-08-19 |
@@ -855,6 +881,7 @@
 | `ivol` | 0.1.0 | 其他 | 是 | 2026-07-27 |
 | `ivolatility` | 1.9.5 | 其他 | 否 | 2026-08-31 |
 | `ivoryos` | 1.6.10 | 其他 | 否 | 2026-08-31 |
+| `ivoryos-client` | 0.2.10 | 其他 | 否 | - |
 | `ivpm` | 2.24.0 | 其他 | 否 | 2026-08-26 |
 | `ivrit` | 0.2.6 | 其他 | 否 | - |
 | `iwashi` | 3.2.4 | 其他 | 否 | - |

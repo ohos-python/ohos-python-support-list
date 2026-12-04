@@ -1,4 +1,4 @@
-# F 开头的 Python 包（1,708 个）
+# F 开头的 Python 包（1,764 个）
 
 > [返回项目首页](../README.md)
 
@@ -11,6 +11,7 @@
 | `f3-data-models` | 1.2.1 | 数据科学与计算 | 否 | - |
 | `f3dasm` | 2.2.3 | 其他 | 否 | - |
 | `f3dx` | 0.0.19 | 其他 | 是 | - |
+| `f3dx-cache` | 0.0.4 | 其他 | 否 | - |
 | `f40-toolkit` | 1.6.0 | 其他 | 否 | - |
 | `f4enix` | 0.21.0 | 其他 | 否 | - |
 | `f5-icontrol-rest` | 1.3.13 | 其他 | 否 | 2026-07-08 |
@@ -145,6 +146,7 @@
 | `fancy-dataclass` | 0.11.1 | 其他 | 否 | - |
 | `fancy-subprocess` | - | 其他 | 否 | 2026-06-30 |
 | `fancycompleter` | 0.11.1 | 其他 | 否 | 2026-07-04 |
+| `fandanGO-aria` | 2.2.6 | 其他 | 否 | - |
 | `fandango-fuzzer` | 1.2.0 | 其他 | 是 | - |
 | `fanfic-downloader` | 0.3.6 | 其他 | 否 | - |
 | `FanFicFare` | 4.60.0 | 其他 | 否 | 2026-09-15 |
@@ -165,6 +167,7 @@
 | `fast-bencode` | 1.1.8 | 其他 | 是 | 2026-07-27 |
 | `fast-blurhash` | 0.4.0 | 其他 | 是 | 2026-07-30 |
 | `Fast-Controller` | 0.7.1 | 其他 | 否 | - |
+| `fast-cryptography` | 0.1.4 | 基础设施与云服务 | 否 | - |
 | `fast-dcp` | 0.6.2 | 其他 | 否 | - |
 | `fast-demo` | 3.8 | 其他 | 是 | 2026-07-27 |
 | `fast-depends` | 3.0.8 | 其他 | 否 | 2026-08-05 |
@@ -214,6 +217,7 @@
 | `fast_dash` | 0.6.9 | 其他 | 否 | - |
 | `fast_kepler` | 0.5.1 | 其他 | 是 | - |
 | `fast_stringcase` | 1.2.0b7 | 其他 | 是 | 2026-09-09 |
+| `fasta-checksum-utils` | 0.5.2 | 其他 | 否 | - |
 | `fasta2a` | 0.6.1 | 其他 | 否 | 2026-08-05 |
 | `fastadmin` | 0.10.0 | 其他 | 否 | - |
 | `fastaframes` | 1.4.0 | 其他 | 否 | - |
@@ -253,6 +257,7 @@
 | `fastapi-injector` | 0.9.0 | Web 与网络 | 否 | 2026-07-23 |
 | `fastapi-jwt-harmony` | 0.2.2 | Web 与网络 | 否 | - |
 | `fastapi-keycloak-middleware` | 1.6.0 | Web 与网络 | 否 | 2026-07-28 |
+| `fastapi-keycloak-sso` | 0.1.0 | Web 与网络 | 否 | - |
 | `fastapi-limiter` | 0.2.0 | Web 与网络 | 否 | 2026-07-04 |
 | `fastapi-limiter-valkey` | 0.2.0 | Web 与网络 | 否 | - |
 | `fastapi-listing` | 0.4.0 | Web 与网络 | 否 | - |
@@ -275,6 +280,7 @@
 | `fastapi-redis-utils` | 2.0.15 | 数据库与存储 | 否 | - |
 | `fastapi-refine` | 0.4.1 | Web 与网络 | 否 | - |
 | `fastapi-ronin` | 1.0.1 | Web 与网络 | 否 | - |
+| `fastapi-router-lazy` | 0.2.2 | Web 与网络 | 否 | - |
 | `fastapi-router-versioning` | 1.0.3 | Web 与网络 | 否 | - |
 | `fastapi-shield` | 0.1.9 | Web 与网络 | 否 | - |
 | `fastapi-spawn` | 0.5.4 | Web 与网络 | 否 | - |
@@ -283,6 +289,7 @@
 | `fastapi-sso` | 0.21.1 | Web 与网络 | 否 | 2026-08-28 |
 | `fastapi-standalone-di` | 0.11.1 | Web 与网络 | 否 | - |
 | `fastapi-storages` | 0.5.0 | Web 与网络 | 否 | - |
+| `fastapi-stream-ui` | 0.1.4 | Web 与网络 | 否 | - |
 | `fastapi-swagger` | 0.4.58 | Web 与网络 | 否 | 2026-08-25 |
 | `fastapi-tailwind` | 2.0.4a1 | Web 与网络 | 是 | - |
 | `fastapi-task-manager` | 1.1.1 | Web 与网络 | 否 | - |
@@ -331,6 +338,7 @@
 | `fastcov` | 1.17 | 其他 | 否 | 2026-07-09 |
 | `fastcrc` | 0.3.6 | 其他 | 是 | 2026-08-18 |
 | `fastcrud` | 0.22.3 | 其他 | 否 | - |
+| `fastcrypter` | 2.4.4 | 其他 | 否 | - |
 | `fastcs-pandablocks` | 0.2.0a6 | 其他 | 否 | - |
 | `fastdfe` | 1.4.1 | 其他 | 否 | - |
 | `fastdi-core` | 0.1.4 | 其他 | 是 | 2026-07-30 |
@@ -345,6 +353,7 @@
 | `fasteners` | 0.2 | 其他 | 否 | - |
 | `fasteners` | 0.20 | 其他 | 否 | 2026-08-08 |
 | `fastentrypoints` | - | 其他 | 否 | 2026-06-30 |
+| `faster-api-web` | 0.2.14 | Web 与网络 | 否 | - |
 | `faster-async-lru` | 2.0.5 | 其他 | 是 | - |
 | `faster-async-lru` | 2.0.5.3 | 其他 | 是 | 2026-08-25 |
 | `faster-eth-abi` | 5.2.30 | 其他 | 是 | 2026-07-29 |
@@ -366,6 +375,7 @@
 | `fastgl` | 0.1.11 | 其他 | 是 | 2026-07-27 |
 | `fastgoertzel` | 1.0.2 | 其他 | 是 | 2026-08-15 |
 | `fasthardware` | 3.0.1 | 其他 | 是 | - |
+| `fasthep-toolbench` | 2026.8.2 | 其他 | 否 | - |
 | `fasthtml-auth` | 0.3.4 | 其他 | 否 | - |
 | `fasthttp-client` | 1.3.21 | 其他 | 是 | - |
 | `fasthx` | 3.2.2 | 其他 | 否 | 2026-08-28 |
@@ -389,6 +399,7 @@
 | `fastmcp` | 3.4.4 | 其他 | 否 | 2026-07-11 |
 | `fastmcp-dishka` | 0.2.0 | 其他 | 否 | 2026-09-15 |
 | `fastmcp-extensions` | 0.33.0 | 其他 | 否 | - |
+| `fastmcp-openapi` | 0.0.7 | 其他 | 否 | - |
 | `fastmcp-pvl-core` | 4.11.3 | 其他 | 否 | 2026-08-28 |
 | `fastmcp-slim` | 3.4.4 | 其他 | 否 | 2026-07-25 |
 | `fastmind` | 0.2.6 | 其他 | 否 | - |
@@ -439,6 +450,7 @@
 | `fastspec` | 0.2.1 | 其他 | 否 | 2026-08-25 |
 | `fastspec` | 0.2.3 | 其他 | 否 | - |
 | `fastspecfit` | 3.6.1 | 其他 | 否 | - |
+| `fastsprout-core` | 1.2.1 | 其他 | 否 | - |
 | `faststrap` | 0.9.0 | 其他 | 否 | - |
 | `faststream-concurrent-aiokafka` | 0.6.5 | 基础设施与云服务 | 否 | - |
 | `faststream-outbox` | 0.13.1 | 其他 | 否 | - |
@@ -514,6 +526,7 @@
 | `fda-toolkit` | 0.3.0 | 其他 | 否 | - |
 | `fdasrsf` | 2.6.10 | 其他 | 是 | 2026-07-30 |
 | `fdce` | 0.1.0 | 其他 | 是 | 2026-07-27 |
+| `fdemmer-easy-thumbnails` | 3.2 | 其他 | 否 | - |
 | `fdk` | 0.1.117 | 其他 | 否 | 2026-08-25 |
 | `fdk` | 0.1.119 | 其他 | 否 | 2026-09-14 |
 | `fdq` | 0.1.16 | 其他 | 否 | - |
@@ -549,6 +562,7 @@
 | `feedgenerator` | 2.2.1 | 其他 | 否 | 2026-07-13 |
 | `feedparser` | 6.0.12 | 其他 | 否 | 2026-07-01 |
 | `feedsearch-crawler` | 2.1.3 | 其他 | 否 | - |
+| `feeed` | 2.0.0 | 其他 | 否 | - |
 | `feems` | 0.18.1 | 其他 | 否 | - |
 | `feffery_leaflet_components` | 0.2.6 | 其他 | 否 | - |
 | `feincms3` | 6.0.1 | 其他 | 否 | 2026-08-29 |
@@ -569,6 +583,7 @@
 | `feret` | 1.4.3 | 其他 | 否 | - |
 | `FermaCongress` | 1.4.2 | 其他 | 否 | - |
 | `fernet` | 1.0.1 | 其他 | 否 | 2026-08-18 |
+| `ferpy` | 0.2.0 | 其他 | 否 | - |
 | `ferrastra` | 1.0.2 | 其他 | 是 | - |
 | `ferret-scan` | 2.3.3 | 其他 | 否 | 2026-08-30 |
 | `ferrmion` | 0.13.1 | 其他 | 是 | 2026-09-17 |
@@ -614,6 +629,7 @@
 | `ffseval` | 1.4.1 | 其他 | 否 | 2026-09-17 |
 | `ffsubsync` | 0.5.1 | 其他 | 否 | 2026-09-15 |
 | `fftools` | 2.1.4 | 其他 | 否 | - |
+| `ffxpy` | 0.4.0 | 其他 | 否 | - |
 | `fgex` | 4.0.2 | 其他 | 否 | - |
 | `fgivenx` | 2.5.2 | 其他 | 否 | 2026-08-26 |
 | `fgmetric` | 0.4.0 | 其他 | 否 | - |
@@ -640,6 +656,7 @@
 | `fiddler-langchain` | 1.1.2 | AI 与机器学习 | 否 | - |
 | `fiddler-langgraph` | 1.5.2 | 其他 | 否 | - |
 | `fiddler-otel` | 1.3.0 | 其他 | 否 | - |
+| `fidelity-helper` | 0.1.6 | 其他 | 否 | - |
 | `fideslang` | 3.1.4 | 其他 | 否 | 2026-08-25 |
 | `fido-mds` | 2026.8 | 其他 | 否 | - |
 | `fido2` | 2.2.1 | 其他 | 否 | - |
@@ -693,13 +710,17 @@
 | `filehash-tool` | 2.4.1 | 其他 | 否 | - |
 | `filekits` | 0.2.27 | 其他 | 否 | - |
 | `filelock` | 3.29.7 | 其他 | 否 | - |
+| `filemanager-pilcs` | 0.2.7 | 其他 | 否 | - |
 | `filename-templates` | 1.4.3 | 其他 | 否 | - |
+| `filenorm` | 1.4.3 | 其他 | 否 | - |
 | `filepattern` | 2.2.4 | 其他 | 是 | 2026-07-27 |
 | `files-com` | 1.6.413 | 其他 | 否 | 2026-07-05 |
 | `files3` | 0.11.2 | 其他 | 否 | - |
 | `fileseq` | 3.3.0 | 其他 | 否 | 2026-07-15 |
 | `Fileseq` | 3.4.0 | 其他 | 否 | - |
 | `fileshiftlib` | 0.1.12 | 其他 | 是 | - |
+| `filesmith` | 0.5.0 | 其他 | 否 | - |
+| `filesnap` | 1.1.1 | 其他 | 否 | - |
 | `filesplit` | 4.1.0 | 其他 | 否 | 2026-07-05 |
 | `filestack-python` | 4.0.0 | 其他 | 否 | 2026-08-18 |
 | `filestore` | 2.0.0b1 | 其他 | 否 | - |
@@ -741,6 +762,7 @@
 | `finchge` | 1.0.1b15 | 其他 | 否 | - |
 | `find-libpython` | 0.5.1 | 其他 | 否 | 2026-07-05 |
 | `find-project-root` | 2.2.0 | 其他 | 否 | - |
+| `find_reference_genomes` | 1.2.0 | 其他 | 否 | - |
 | `findent` | 4.3.6 | 其他 | 是 | 2026-08-15 |
 | `finder-enrichment-db-client` | 0.1.15 | 数据库与存储 | 否 | - |
 | `finder-enrichment-db-contracts` | 0.1.14 | 数据库与存储 | 否 | - |
@@ -751,8 +773,10 @@
 | `findspark` | 2.0.1 | 数据科学与计算 | 否 | 2026-07-03 |
 | `finedata-mcp` | 0.3.1 | AI 与机器学习 | 否 | - |
 | `finelpy` | 0.2.2 | 其他 | 是 | 2026-07-30 |
+| `finetune-openai-whisper` | 0.2.0 | 其他 | 否 | - |
 | `finetuning-scheduler` | 2.13.0 | 基础设施与云服务 | 否 | - |
 | `finflowdata` | 0.3.3 | 其他 | 否 | - |
+| `fingerprint-fqa` | 0.1.5 | 其他 | 否 | - |
 | `fingerprint-pro-server-api-sdk` | 8.14.0 | Web 与网络 | 否 | 2026-08-06 |
 | `fingerprint_server_sdk` | 9.5.0 | 其他 | 否 | 2026-08-27 |
 | `fingerprints` | 1.3.1 | 其他 | 否 | - |
@@ -764,6 +788,7 @@
 | `finmath` | 0.1.16 | 其他 | 否 | 2026-07-26 |
 | `finmind` | 2.0.10 | 其他 | 否 | - |
 | `finmind-mcp` | 0.0.8 | AI 与机器学习 | 否 | - |
+| `finnbar` | 0.3.2 | 其他 | 否 | - |
 | `finnhub-python` | 2.4.29 | 其他 | 否 | 2026-07-05 |
 | `finops-mcp` | 0.8.213 | AI 与机器学习 | 否 | 2026-09-15 |
 | `finpy-mcp` | 0.7.5 | AI 与机器学习 | 否 | - |
@@ -772,6 +797,7 @@
 | `fintekkers-ledger-models` | 0.4.12 | 其他 | 否 | 2026-08-28 |
 | `fintoc` | 2.24.0 | 其他 | 否 | 2026-09-15 |
 | `FinToolsAP` | 3.0.4 | 其他 | 否 | - |
+| `fintoolsom` | 0.7.1 | 其他 | 否 | - |
 | `fints` | 5.0.0 | 其他 | 否 | - |
 | `finufft` | 2.5.1 | 其他 | 是 | - |
 | `finval` | 0.6.1 | 其他 | 否 | - |
@@ -826,6 +852,7 @@
 | `fitparse` | 1.2.0 | 其他 | 否 | 2026-07-13 |
 | `fitscube` | 2.5.1 | 其他 | 否 | - |
 | `fitsio` | 1.4.2 | 其他 | 是 | 2026-07-30 |
+| `fittin-mcp` | 0.1.5 | AI 与机器学习 | 否 | - |
 | `fiuai-sdk-agent` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `fiuai_sdk_python` | 0.17.0 | 其他 | 否 | - |
 | `fivcplayground` | 0.1.38 | 其他 | 否 | - |
@@ -853,6 +880,7 @@
 | `flagsmith-flag-engine` | 11.0.0 | 其他 | 否 | 2026-09-09 |
 | `flagsmith-sql-flag-engine` | 0.2.0 | 数据库与存储 | 否 | - |
 | `flair-brookslab` | 3.0.1 | 其他 | 否 | - |
+| `flake-rigid` | 0.1.3 | 其他 | 否 | - |
 | `flake8` | 7.3.0 | 开发工具与测试 | 否 | 2026-07-16 |
 | `flake8-annotations` | 3.2.0 | 开发工具与测试 | 否 | 2026-07-04 |
 | `flake8-annotations-complexity` | 0.1.0 | 开发工具与测试 | 否 | 2026-07-05 |
@@ -1063,6 +1091,7 @@
 | `flask_request_validator` | 5.0.0 | Web 与网络 | 否 | 2026-08-28 |
 | `flask_simplelogin` | 0.3.0 | Web 与网络 | 否 | 2026-08-25 |
 | `flask_tabler_icons` | 3.46.0.20260803 | Web 与网络 | 否 | - |
+| `flaskapi_guard` | 4.1.0 | Web 与网络 | 否 | - |
 | `flaskz` | 1.8.6rc1 | Web 与网络 | 否 | - |
 | `flatagents` | 4.2.1 | 其他 | 否 | - |
 | `flatbuffers` | 25.12.19 | 其他 | 否 | 2026-09-17 |
@@ -1117,6 +1146,7 @@
 | `flet-webview` | 0.86.5 | 其他 | 否 | 2026-08-26 |
 | `flet-wizards` | 0.2.3 | 其他 | 否 | - |
 | `fletable` | 0.0.9 | 其他 | 否 | - |
+| `fletchck` | 1.1.6 | 其他 | 否 | - |
 | `fletchr-core` | 0.5.0 | 其他 | 否 | - |
 | `fletchr-measurand` | 0.3.0 | 其他 | 否 | - |
 | `fletchr-uintn` | 0.2.0 | 其他 | 否 | - |
@@ -1150,6 +1180,7 @@
 | `flip-utils` | 0.5.0 | 其他 | 否 | - |
 | `flipflop` | 1.0 | 其他 | 否 | 2026-09-09 |
 | `flipjump` | 1.5.0 | 其他 | 是 | 2026-08-25 |
+| `flipnote` | 0.2.1 | 其他 | 否 | - |
 | `FlipperNested` | 2.3.5 | 其他 | 是 | 2026-08-27 |
 | `flipt` | 1.6.3 | 其他 | 否 | 2026-08-25 |
 | `flipt-client` | 1.4.4 | 其他 | 否 | - |
@@ -1215,6 +1246,7 @@
 | `flufl-bounce` | 5.0.1 | 其他 | 否 | 2026-07-26 |
 | `flufl-i18n` | 6.0.0 | 其他 | 否 | 2026-07-17 |
 | `flufl.lock` | 9.1.0 | 其他 | 否 | 2026-09-09 |
+| `fluidattacks_batch_job_sdk` | 2.0.0 | 其他 | 否 | - |
 | `fluidattacks_cloudflare_sdk` | 3.1.1 | 其他 | 否 | - |
 | `fluidattacks_etl_utils` | 5.1.2 | 数据科学与计算 | 否 | - |
 | `fluidattacks_integrates_dal` | 2.3.2 | 其他 | 否 | - |
@@ -1235,12 +1267,14 @@
 | `fluxengine` | 4.2.0 | 其他 | 否 | - |
 | `fluxgate` | 0.9.4 | 其他 | 否 | - |
 | `fluxload` | 1.2.9 | 其他 | 否 | - |
+| `fluxmeter` | 1.5.0 | 其他 | 否 | - |
 | `fluxstate-security` | 1.1.0 | 基础设施与云服务 | 否 | - |
 | `fly-common` | 0.1.5 | 其他 | 否 | - |
 | `Flyan` | 0.4.4 | 其他 | 否 | - |
 | `flybasedownloads` | 4.1.2 | 其他 | 否 | - |
 | `flyerapi` | 1.3.3 | 其他 | 否 | - |
 | `flyfun-common` | 0.6.4 | 其他 | 否 | - |
+| `flying-state-machines` | 0.3.1 | 其他 | 否 | - |
 | `flymyai` | 1.1.0 | 其他 | 否 | - |
 | `flynt` | 1.0.6 | 其他 | 否 | - |
 | `flypipe` | 6.1.0 | 其他 | 否 | 2026-08-28 |
@@ -1306,9 +1340,13 @@
 | `focal-stats` | 0.1.2 | 数据科学与计算 | 否 | 2026-07-30 |
 | `focus-timer-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
 | `focus_cpt` | 0.1.9 | 其他 | 是 | - |
+| `fofa-quake-hunter-mcp` | 0.2.0 | AI 与机器学习 | 否 | - |
+| `fog.buildtools` | 1.0.3 | 其他 | 否 | - |
 | `fogis-api-client-timmyBird` | 0.8.0 | Web 与网络 | 否 | - |
 | `foldcomp` | 1.0.0 | 其他 | 是 | 2026-07-27 |
+| `folder-manager-py` | 0.3.8 | 其他 | 否 | - |
 | `folder-structure-generator` | 0.1.0 | 其他 | 否 | - |
+| `foldkit` | 1.0.1 | 其他 | 否 | - |
 | `foledol-django` | 0.1.25 | Web 与网络 | 否 | - |
 | `foliage` | 1.9.0 | 其他 | 否 | - |
 | `foliar` | 0.4.0 | 其他 | 是 | 2026-07-27 |
@@ -1350,6 +1388,8 @@
 | `foreignthon` | 0.5.4 | 其他 | 否 | - |
 | `foreignthon-es` | 0.3.3 | 其他 | 否 | - |
 | `foreignthon-ta` | 0.2.5 | 其他 | 否 | - |
+| `forevd` | 0.3.3 | 其他 | 否 | - |
+| `forevr` | 0.1.5 | 其他 | 否 | - |
 | `forex-python` | 1.9.2 | 其他 | 否 | 2026-08-08 |
 | `forexy` | 2026.7.3 | 其他 | 否 | - |
 | `forge-manager-mcp` | 4.18.0a6 | AI 与机器学习 | 否 | 2026-09-15 |
@@ -1362,6 +1402,7 @@
 | `format-docstring` | 0.4.0 | 其他 | 否 | 2026-08-27 |
 | `formate-js` | 0.1.0 | 其他 | 是 | 2026-07-27 |
 | `formatize` | 1.0.19 | 其他 | 是 | - |
+| `formatting-library` | 1.3.0 | 其他 | 否 | - |
 | `formed` | 0.0.13 | 其他 | 否 | - |
 | `FormEncode` | 2.1.1 | 其他 | 否 | - |
 | `formepdf` | 0.10.5 | 通用办公 | 否 | - |
@@ -1390,6 +1431,7 @@
 | `foundry-dev-tools` | 2.1.25 | 其他 | 否 | - |
 | `foundry-platform-sdk` | 1.105.0 | 其他 | 否 | 2026-09-09 |
 | `Fount-Core` | 0.1.7.5 | 其他 | 否 | - |
+| `fourgy` | 0.1.1 | 其他 | 否 | - |
 | `fourinsight-api` | 0.1.22 | Web 与网络 | 否 | - |
 | `fourinsight-engineroom-utils` | 0.8.2 | 其他 | 否 | - |
 | `fournex` | 0.3.1 | 其他 | 否 | - |
@@ -1402,6 +1444,7 @@
 | `foxglove-schemas-protobuf` | 0.3.0 | 其他 | 否 | 2026-07-07 |
 | `foxglove-sdk` | 0.26.0 | 其他 | 是 | 2026-08-19 |
 | `foxinternalclient` | 6.1.0 | 其他 | 否 | - |
+| `foxmath` | 0.5.0 | 其他 | 否 | - |
 | `foxops` | 2.8.1 | 其他 | 否 | - |
 | `foxplot` | 2.3.0 | 其他 | 否 | - |
 | `fparser` | 0.2.5 | 其他 | 否 | 2026-09-09 |
@@ -1417,6 +1460,7 @@
 | `fprime-tools` | 4.3.0 | 其他 | 否 | 2026-08-25 |
 | `fprime-xtce` | 0.1.3 | 其他 | 否 | - |
 | `fps` | 0.6.7 | 其他 | 否 | 2026-09-16 |
+| `fps_akernel_task` | 0.1.8 | 其他 | 否 | - |
 | `fps_auth` | 0.10.2 | 其他 | 否 | - |
 | `fps_auth_fief` | 0.10.2 | 其他 | 否 | - |
 | `fps_contents` | 0.11.4 | 其他 | 否 | 2026-08-28 |
@@ -1460,12 +1504,15 @@
 | `fractal-specifications` | 3.5.0 | 其他 | 否 | - |
 | `fractal-task-tools` | 0.5.0 | 其他 | 否 | 2026-09-14 |
 | `fractal-tasks-utils` | 0.1.5 | 其他 | 否 | - |
+| `fractal-uzh-converters` | 0.7.1 | 其他 | 否 | - |
 | `fractional-indexing` | 0.1.3 | 其他 | 否 | 2026-07-15 |
 | `fragment-api-py` | 11.0.0 | Web 与网络 | 否 | - |
 | `fragment-stars-api` | 2.1.5 | Web 与网络 | 否 | - |
 | `fragment-ton-api` | 0.1.23 | Web 与网络 | 否 | - |
 | `fragmentcolor` | 0.12.3 | 其他 | 是 | 2026-07-30 |
 | `fragmented-keys` | 0.1.5 | 其他 | 否 | - |
+| `fragmentmnp` | 1.2.0 | 其他 | 否 | - |
+| `frame-search` | 0.4.0 | 其他 | 否 | - |
 | `franca-idl` | 0.1.11 | 其他 | 是 | - |
 | `frankfurtermcp` | 0.4.6 | 其他 | 否 | - |
 | `frankik` | 1.0.0 | 其他 | 是 | 2026-07-30 |
@@ -1486,6 +1533,7 @@
 | `fredapi` | 0.5.2 | 其他 | 否 | - |
 | `fredcode` | 0.7.5 | 其他 | 否 | - |
 | `free-email-domains` | 1.0.2 | 其他 | 否 | 2026-07-04 |
+| `free_energy_landscape` | 2.0.1 | 其他 | 否 | - |
 | `free_proxy` | 1.3.0 | 其他 | 否 | - |
 | `FreeAeon-Fractal` | 1.0.5 | 其他 | 否 | - |
 | `FreeAeon-ML` | 0.3.8 | AI 与机器学习 | 否 | - |
@@ -1509,6 +1557,7 @@
 | `freeze-core` | 0.7.6 | 其他 | 是 | - |
 | `freeze-core` | 0.8.0 | 其他 | 是 | - |
 | `freezegun` | 1.5.5 | 其他 | 否 | 2026-07-11 |
+| `freitag.releaser` | 4.1.0 | 其他 | 否 | - |
 | `french-cities` | 1.2.0 | 其他 | 否 | - |
 | `frenetix` | 0.1.0rc1 | 其他 | 是 | - |
 | `frenetix` | 0.4.0 | 其他 | 是 | 2026-09-15 |
@@ -1564,6 +1613,7 @@
 | `frozenlist` | 1.3.3 | 其他 | 是 | 2026-08-19 |
 | `frozenlist` | 1.4.0 | 其他 | 是 | 2026-08-19 |
 | `frozenlist` | 1.8.0 | 其他 | 是 | 2026-07-16 |
+| `frpclnt` | 0.6.0 | 其他 | 否 | - |
 | `frplib` | 0.2.13 | 其他 | 否 | - |
 | `frugy` | 0.5.3 | 其他 | 否 | - |
 | `fruxon` | 0.10.9 | 其他 | 否 | 2026-09-17 |
@@ -1577,6 +1627,7 @@
 | `fspath` | 20230629 | 其他 | 否 | 2026-07-08 |
 | `fsrs` | 6.3.1 | 其他 | 否 | 2026-07-06 |
 | `fsrs-rs-python` | 0.9.2 | 其他 | 是 | 2026-07-27 |
+| `fsspreadsheet` | 7.0.1 | 通用办公 | 否 | - |
 | `fstrm` | 0.6.2 | 其他 | 否 | - |
 | `ft-pandas-ta` | 0.3.16 | 数据科学与计算 | 否 | - |
 | `ft-utils` | 0.1.0 | 其他 | 是 | 2026-07-27 |
@@ -1587,8 +1638,11 @@
 | `fte` | 0.3.0 | 其他 | 否 | - |
 | `ftea` | 0.1.10 | 其他 | 是 | 2026-08-27 |
 | `ftfy` | 6.3.1 | 其他 | 否 | 2026-09-09 |
+| `ftgo` | 1.3.0 | 其他 | 否 | - |
 | `ftir-prep` | 0.3.2 | 其他 | 否 | - |
 | `FTL-Extract` | 0.11.0 | 其他 | 是 | 2026-09-09 |
+| `ftlite` | 0.2.2 | 其他 | 否 | - |
+| `ftmgram` | 3.1.0 | 其他 | 否 | - |
 | `ftputil` | 5.2.0 | Web 与网络 | 否 | - |
 | `ftree-kg` | 0.13.1 | 其他 | 否 | - |
 | `fts-tool` | 2.5.0 | 其他 | 否 | - |
@@ -1607,6 +1661,7 @@
 | `fujin-cli` | 0.27.1 | 其他 | 否 | - |
 | `fujin-secrets-1password` | 0.27.1 | 其他 | 否 | - |
 | `fujin-secrets-bitwarden` | 0.27.1 | 其他 | 否 | - |
+| `fujin-secrets-env` | 0.27.1 | 其他 | 否 | - |
 | `fulcra-api` | 0.1.40 | Web 与网络 | 否 | - |
 | `fulcrum-trust` | 0.3.0 | 其他 | 否 | - |
 | `fulfil-cli` | 0.3.0 | 其他 | 否 | - |
@@ -1648,6 +1703,7 @@
 | `furones` | 0.3.8 | 其他 | 否 | - |
 | `furu` | 0.0.67 | 其他 | 否 | - |
 | `fusaware-instruments` | 0.1.16 | 其他 | 否 | - |
+| `fuse-augmentations` | 0.10.0.dev0 | 其他 | 否 | - |
 | `fuse-generator` | 7.0.1 | 其他 | 否 | - |
 | `fusepoint` | 1.1.0 | 其他 | 否 | - |
 | `fusesoc` | 2.4.6 | 其他 | 是 | 2026-09-10 |

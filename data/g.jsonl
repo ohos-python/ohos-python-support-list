@@ -61,6 +61,7 @@
 {"id":18196,"name":"ganesh-rs","version":"0.27.1","adapted":true,"completed_at":"2026-08-18","category":"other"}
 {"id":55760,"name":"gangway","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":29964,"name":"gapic-generator","version":"1.38.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":57113,"name":"gapmm2","version":"26.5.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":42038,"name":"gaql-console","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52279,"name":"garaga","version":"1.1.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":20244,"name":"gardena-bluetooth","version":"2.10.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -81,6 +82,7 @@
 {"id":26399,"name":"gasp-py","version":"1.3.6","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":6073,"name":"gasparse","version":"0.0.6a0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":2245,"name":"gast","version":"0.7.0","adapted":false,"completed_at":"2026-07-06","category":"other"}
+{"id":57114,"name":"gaston","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20245,"name":"gate-api","version":"7.2.123","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":29966,"name":"gate-api","version":"7.2.129","adapted":false,"completed_at":"2026-09-13","category":"web-network"}
 {"id":24206,"name":"gate-io-api","version":"0.0.154","adapted":false,"completed_at":"2026-08-29","category":"web-network"}
@@ -109,6 +111,7 @@
 {"id":29967,"name":"gbdc","version":"0.4.2","adapted":true,"completed_at":"2026-09-17","category":"other"}
 {"id":47860,"name":"gbfs-toolkit","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":54211,"name":"gbkomi","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57115,"name":"gbp-ps","version":"1.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40532,"name":"gbpcli","version":"3.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31866,"name":"gbx-py","version":"0.3.1","adapted":true,"completed_at":"2026-09-16","category":"other"}
 {"id":47861,"name":"gc-google-services-api","version":"2.4.3","adapted":false,"completed_at":"-","category":"web-network"}
@@ -153,6 +156,7 @@
 {"id":47864,"name":"gdariodev_agent_dev_environment","version":"0.0.84b22","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":49579,"name":"gdbmongo","version":"0.16.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5876,"name":"gdmath","version":"1.5.4","adapted":false,"completed_at":"2026-08-18","category":"other"}
+{"id":57116,"name":"gdocz-sdk","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42044,"name":"gdpr-compliance-ai-mcp","version":"1.1.14","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":47865,"name":"gdrive-organizer","version":"0.1.0b15","adapted":false,"completed_at":"-","category":"other"}
 {"id":38018,"name":"gdspy","version":"1.6.13","adapted":true,"completed_at":"-","category":"other"}
@@ -186,6 +190,8 @@
 {"id":47869,"name":"gemini-calo","version":"0.7.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":35183,"name":"gemini-research-mcp","version":"0.15.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":47870,"name":"gemini-rotate","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57117,"name":"gemini-seminar-client","version":"2.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57118,"name":"gemma-miner","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":18771,"name":"gemmi","version":"0.7.5","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":7637,"name":"gemmi-program","version":"0.7.5","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":39216,"name":"gemmology-mineral-database","version":"2.3.0","adapted":false,"completed_at":"-","category":"database"}
@@ -204,6 +210,7 @@
 {"id":3327,"name":"genanki","version":"0.13.1","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":47068,"name":"genbadge","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":47872,"name":"genblaze","version":"0.4.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57119,"name":"genblaze-cli","version":"0.3.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":53166,"name":"genblaze-core","version":"0.3.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":55511,"name":"genblaze-decart","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":36354,"name":"genblaze-gmicloud","version":"0.3.5","adapted":false,"completed_at":"-","category":"other"}
@@ -256,8 +263,10 @@
 {"id":38019,"name":"genkit-plugin-ollama","version":"0.7.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":37297,"name":"genlist-butler","version":"1.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":49581,"name":"genmod","version":"3.12.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57120,"name":"genmount","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33515,"name":"genocide","version":"236","adapted":false,"completed_at":"-","category":"other"}
 {"id":40537,"name":"genome_entropy","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57121,"name":"GenomeViewer","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":37298,"name":"GenPackageDoc","version":"0.44.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6079,"name":"genpattern","version":"0.0.3","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":36357,"name":"genro-tytx","version":"0.12.2","adapted":false,"completed_at":"-","category":"other"}
@@ -324,8 +333,10 @@
 {"id":1671,"name":"geomet","version":"1.1.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":47881,"name":"geometry_api_v2","version":"1.15.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":36358,"name":"geometryai","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":57122,"name":"geomlib-advanced","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52685,"name":"geomloss","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":7638,"name":"geomodels","version":"1.0.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57123,"name":"geomoz","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":56578,"name":"geonames_tagger","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1211,"name":"geonamescache","version":"3.0.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":52861,"name":"geonode-oauth-toolkit","version":"2.2.3.1","adapted":false,"completed_at":"-","category":"web-network"}
@@ -338,7 +349,9 @@
 {"id":36359,"name":"GeoPatch","version":"1.2.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":35727,"name":"geopy","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56712,"name":"geopyv","version":"0.1.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":57124,"name":"geoRDDprep","version":"0.1.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":31871,"name":"george","version":"0.4.4","adapted":true,"completed_at":"2026-09-08","category":"other"}
+{"id":57125,"name":"georgian-hyphenation","version":"2.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20248,"name":"georss_client","version":"2026.6.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":20249,"name":"georss_generic_client","version":"2026.6.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":20250,"name":"georss_ign_sismologia_client","version":"2026.6.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
@@ -353,6 +366,7 @@
 {"id":7639,"name":"geoxgb","version":"0.3.4","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":55712,"name":"geoxgboost","version":"1.1.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":44714,"name":"gepa","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57126,"name":"germanlegaltexts","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47884,"name":"gerrit-clone","version":"2.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":54424,"name":"gestion_fechas","version":"6.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2638,"name":"get-annotations","version":"0.1.2","adapted":false,"completed_at":"2026-07-07","category":"other"}
@@ -363,6 +377,7 @@
 {"id":53206,"name":"get-subscribe","version":"1.0.31","adapted":false,"completed_at":"-","category":"other"}
 {"id":47886,"name":"get-weather-data","version":"6.1.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":34297,"name":"getanyapi","version":"0.28.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57127,"name":"getbible","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":15169,"name":"getch","version":"1.0","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":32804,"name":"getchlib","version":"2.0.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":7640,"name":"getdents","version":"1.0.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
@@ -394,6 +409,7 @@
 {"id":44715,"name":"gfagraphs","version":"0.3.21","adapted":false,"completed_at":"-","category":"other"}
 {"id":54064,"name":"gfftk","version":"26.5.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":6660,"name":"gffutils","version":"0.14","adapted":false,"completed_at":"2026-07-28","category":"other"}
+{"id":57128,"name":"gfit","version":"0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":29980,"name":"gflanguages","version":"0.7.10","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":55810,"name":"gflex","version":"2.0.0b2","adapted":false,"completed_at":"-","category":"other"}
 {"id":22249,"name":"gfmetadata","version":"0.2.5","adapted":false,"completed_at":"2026-08-26","category":"other"}
@@ -406,6 +422,7 @@
 {"id":49583,"name":"gggdtparser","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":54406,"name":"ggit","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36360,"name":"gglasso","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57129,"name":"ggltasks","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":42049,"name":"ggplot2-python","version":"4.0.2.9000.post7","adapted":false,"completed_at":"-","category":"other"}
 {"id":39225,"name":"ggsci","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45605,"name":"ggscout","version":"0.32.0","adapted":true,"completed_at":"-","category":"other"}
@@ -429,6 +446,7 @@
 {"id":29982,"name":"gha_timer","version":"1.1.1","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":15170,"name":"ghalton","version":"0.6.1","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":26141,"name":"ghapi","version":"2.1.3","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57130,"name":"gharc","version":"0.1.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":25128,"name":"ghcr-badge","version":"2.0.0","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":55840,"name":"gheasy","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":55074,"name":"gheim","version":"0.1.7","adapted":false,"completed_at":"-","category":"other"}
@@ -447,6 +465,7 @@
 {"id":54867,"name":"ghostcaptcha-client","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53911,"name":"ghostfetch","version":"2026.8.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":29986,"name":"ghostfolio","version":"0.10.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":57131,"name":"ghosttrace-osint","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":23420,"name":"ghostvision","version":"1.0.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":1672,"name":"ghp-import","version":"2.1.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":29987,"name":"ghpr-py","version":"0.2.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -508,6 +527,7 @@
 {"id":43013,"name":"giskard-scan","version":"1.0.0rc1","adapted":false,"completed_at":"-","category":"other"}
 {"id":40541,"name":"gismap","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":39227,"name":"gist-neko","version":"1.29","adapted":false,"completed_at":"-","category":"other"}
+{"id":57132,"name":"GistSight","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46519,"name":"gisweb-tenants","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55109,"name":"git-a-grip","version":"0.12.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55463,"name":"git-analyser","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -535,6 +555,7 @@
 {"id":11976,"name":"git-me-the-url","version":"2.2.0","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":40542,"name":"git-module-manager","version":"0.6.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":54220,"name":"git-neko","version":"1.29","adapted":false,"completed_at":"-","category":"other"}
+{"id":57133,"name":"git-open","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36363,"name":"git-p4son","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35190,"name":"git-pnp","version":"3.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39228,"name":"git-proj","version":"0.6.4","adapted":false,"completed_at":"-","category":"other"}
@@ -613,12 +634,14 @@
 {"id":42066,"name":"gitlytics","version":"0.6.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29999,"name":"gitman","version":"3.8.1","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":3953,"name":"gitmatch","version":"0.3.0","adapted":false,"completed_at":"2026-07-13","category":"other"}
+{"id":57134,"name":"gitme-ai","version":"0.1.3","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":24211,"name":"gito.bot","version":"4.4.3","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":36365,"name":"giton","version":"0.1.25","adapted":false,"completed_at":"-","category":"other"}
 {"id":30000,"name":"gitopenlib","version":"0.2.29.37","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":52898,"name":"gitops","version":"1.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":30001,"name":"gitpure","version":"1.0.6","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":24212,"name":"GitPython","version":"3.1.51","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":57135,"name":"gitrepoxmlparser","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":39233,"name":"gitsource","version":"0.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":33520,"name":"gitstats","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34304,"name":"gitsvg","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -704,6 +727,7 @@
 {"id":31875,"name":"glum","version":"3.4.1","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":43642,"name":"gluonts","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31876,"name":"glviskit","version":"0.1.1","adapted":true,"completed_at":"2026-09-10","category":"other"}
+{"id":57136,"name":"glycoforge","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":24861,"name":"glycorender","version":"0.4.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":32487,"name":"glycowork","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22251,"name":"glyphh","version":"2.6.7","adapted":false,"completed_at":"2026-08-26","category":"other"}
@@ -725,6 +749,7 @@
 {"id":47075,"name":"gmt-python-sdk","version":"0.44.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33523,"name":"gnani-vachana","version":"0.7.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":7642,"name":"gnat","version":"0.2.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57137,"name":"gnatpy","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37307,"name":"gncxml","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35193,"name":"gnetcli_adapter","version":"2.8.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":30006,"name":"gnetclisdk","version":"1.3.11","adapted":false,"completed_at":"2026-09-17","category":"other"}
@@ -735,6 +760,7 @@
 {"id":34312,"name":"gnps","version":"0.6.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":36370,"name":"gnre-automacao","version":"3.0.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":47922,"name":"gns3-mcp","version":"0.54.2","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57138,"name":"gntplib","version":"3.0.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":27062,"name":"gnubg","version":"1.1.0a16","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":7643,"name":"gnubg-nn","version":"1.1.0a9","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":6087,"name":"gnumake","version":"4.4.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
@@ -748,6 +774,7 @@
 {"id":7645,"name":"goad-py","version":"1.3.5","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":47076,"name":"goal","version":"2.1.300","adapted":false,"completed_at":"-","category":"other"}
 {"id":20262,"name":"goatools","version":"1.6.5","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57139,"name":"GOBC_PA","version":"2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47923,"name":"goblintools","version":"0.9.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34313,"name":"gocam","version":"0.12.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26861,"name":"gocardless_pro","version":"3.7.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
@@ -775,6 +802,7 @@
 {"id":30008,"name":"goldenphonetic","version":"0.2.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":36372,"name":"goldenpipe","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55746,"name":"GoldenViz","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57140,"name":"goldrush","version":"0.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36373,"name":"golf-mcp","version":"0.3.0","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":20264,"name":"gologin","version":"2026.6.24","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53397,"name":"gong-nl-db-mcp","version":"0.1.8","adapted":false,"completed_at":"-","category":"database"}
@@ -796,6 +824,7 @@
 {"id":20266,"name":"google-ads-stubs","version":"27.0.0","adapted":false,"completed_at":"2026-08-25","category":"dev-test"}
 {"id":10485,"name":"google-ai-generativelanguage","version":"0.12.0","adapted":false,"completed_at":"2026-08-05","category":"ai-ml"}
 {"id":47930,"name":"google-ai-scraper","version":"0.2.13","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57141,"name":"google-ai-search-chat","version":"0.1.8","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":24215,"name":"google-analytics-admin","version":"0.30.1","adapted":false,"completed_at":"2026-08-29","category":"data-science"}
 {"id":22771,"name":"google-analytics-data","version":"0.23.0","adapted":false,"completed_at":"2026-08-27","category":"data-science"}
 {"id":42070,"name":"google-analytics-mcp","version":"2.11.3","adapted":false,"completed_at":"-","category":"data-science"}
@@ -1048,6 +1077,7 @@
 {"id":627,"name":"googlemaps","version":"4.10.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":2643,"name":"googlenewsdecoder","version":"0.1.7","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":1217,"name":"googlesearch-python","version":"1.3.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57142,"name":"googlesearch-tool","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":19783,"name":"googletrans","version":"3.1.0a0","adapted":false,"completed_at":"2026-08-20","category":"other"}
 {"id":628,"name":"googletrans","version":"4.0.2","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":53192,"name":"goombay","version":"0.24.11","adapted":false,"completed_at":"-","category":"other"}
@@ -1113,6 +1143,7 @@
 {"id":47951,"name":"gptdriver-client","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30053,"name":"gptme","version":"0.33.1.dev20260820","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":53401,"name":"gptree-graft","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57143,"name":"gpu-server-monitor","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53402,"name":"gpuai-sdk","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55894,"name":"gpualert","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":36385,"name":"gpumesh","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1139,8 +1170,10 @@
 {"id":25130,"name":"gradabeam","version":"0.1.2","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":53403,"name":"gradescope-mean","version":"0.0.20.post1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37311,"name":"gradexp","version":"0.1.28","adapted":false,"completed_at":"-","category":"other"}
+{"id":57144,"name":"gradfield","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52787,"name":"gradient","version":"3.12.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":52822,"name":"gradient-free-optimizers","version":"1.13.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57145,"name":"gradientgrove","version":"0.1.6","adapted":true,"completed_at":"-","category":"other"}
 {"id":25744,"name":"gradio_client","version":"2.5.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":47082,"name":"gradio_imageslider","version":"0.0.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":43016,"name":"gradio_pdf","version":"0.0.24","adapted":false,"completed_at":"-","category":"office"}
@@ -1184,6 +1217,7 @@
 {"id":39255,"name":"graph-tools","version":"1.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":43648,"name":"graphbench-lib","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56715,"name":"graphbit","version":"0.6.8","adapted":true,"completed_at":"-","category":"other"}
+{"id":57146,"name":"graphconnectionmanager","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":56098,"name":"graphconstructor","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5582,"name":"grapheme","version":"0.6.0","adapted":false,"completed_at":"2026-07-24","category":"other"}
 {"id":44722,"name":"graphemeu","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1278,6 +1312,7 @@
 {"id":465,"name":"greenback","version":"1.3.0","adapted":false,"completed_at":"2026-07-02","category":"other"}
 {"id":4813,"name":"greenery","version":"4.2.2","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":35199,"name":"greenflash","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57147,"name":"greenideas","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30072,"name":"greenlet","version":"3.1.1","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":15173,"name":"greenlet","version":"3.3.2","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":31880,"name":"greenlet","version":"3.5.0","adapted":true,"completed_at":"2026-08-15","category":"other"}
@@ -1292,6 +1327,7 @@
 {"id":53912,"name":"grepbible","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36389,"name":"grepsr-cli","version":"0.10.31","adapted":false,"completed_at":"-","category":"other"}
 {"id":1675,"name":"grequests","version":"0.7.0","adapted":false,"completed_at":"2026-07-05","category":"web-network"}
+{"id":57148,"name":"gretl","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7649,"name":"grex","version":"1.0.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":20274,"name":"greynoise","version":"3.1.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53407,"name":"grgrjax","version":"0.4.8","adapted":false,"completed_at":"-","category":"other"}
@@ -1300,6 +1336,7 @@
 {"id":55944,"name":"gri-memoize","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":55030,"name":"gri-obs","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":56103,"name":"gri-pos","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57149,"name":"gri-signal","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":47965,"name":"gri-utils","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":31881,"name":"gribberish","version":"1.7.0","adapted":true,"completed_at":"2026-09-02","category":"other"}
 {"id":31882,"name":"gribberish-spire","version":"0.23.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
@@ -1312,6 +1349,7 @@
 {"id":6093,"name":"gridborg-rs","version":"0.1.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":2645,"name":"griddataformats","version":"1.2.0","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":6094,"name":"gridio","version":"1.0.5","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57150,"name":"gridpf","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":34331,"name":"gridseispy","version":"0.2.31","adapted":true,"completed_at":"-","category":"other"}
 {"id":47967,"name":"gridstate","version":"1.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":11979,"name":"gridtools-cpp","version":"2.3.9","adapted":false,"completed_at":"2026-08-08","category":"other"}
@@ -1406,6 +1444,7 @@
 {"id":18205,"name":"gruut_lang_es","version":"2.0.1","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":22100,"name":"gruut_lang_fr","version":"2.0.2","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":36390,"name":"grz-check","version":"0.4.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":57151,"name":"grz-cli","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39266,"name":"grz-common","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36391,"name":"grz-pydantic-models","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47971,"name":"grzctl","version":"4.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1481,6 +1520,7 @@
 {"id":26808,"name":"gufo_http","version":"0.7.0","adapted":true,"completed_at":"2026-09-09","category":"web-network"}
 {"id":26809,"name":"gufo_ping","version":"0.7.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":30085,"name":"gufo_snmp","version":"0.12.0","adapted":true,"completed_at":"2026-09-10","category":"other"}
+{"id":57152,"name":"GuGa","version":"1.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":37320,"name":"gui_library","version":"0.11.6","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":30086,"name":"guidance","version":"0.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":47976,"name":"guidelinely","version":"1.0.39","adapted":false,"completed_at":"-","category":"other"}
@@ -1505,6 +1545,7 @@
 {"id":33030,"name":"gurucloud-kb","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":30087,"name":"gurux_dlms","version":"1.0.202","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":39272,"name":"gushwork-rag","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
+{"id":57153,"name":"gv-cli","version":"1.10.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":7651,"name":"gvar","version":"13.1.9","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":37899,"name":"gvgen","version":"1","adapted":false,"completed_at":"-","category":"other"}
 {"id":2998,"name":"gvgen","version":"1.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
@@ -1530,8 +1571,10 @@
 {"id":18777,"name":"gym","version":"0.23.0","adapted":false,"completed_at":"2026-08-19","category":"other"}
 {"id":18778,"name":"gym","version":"0.26.2","adapted":false,"completed_at":"2026-08-19","category":"other"}
 {"id":35203,"name":"gym-cas","version":"1.1.8","adapted":false,"completed_at":"-","category":"other"}
+{"id":57154,"name":"gym-collabsort","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":4310,"name":"gym-notices","version":"0.1.0","adapted":false,"completed_at":"2026-07-15","category":"other"}
 {"id":46529,"name":"gymnasium","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57155,"name":"gymnasium_2048","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":30089,"name":"gyp-next","version":"0.22.2","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":7652,"name":"gyver-attrs-converter","version":"0.4.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":22259,"name":"gzinfo","version":"1.0.3","adapted":false,"completed_at":"2026-08-26","category":"other"}

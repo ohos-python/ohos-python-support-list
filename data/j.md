@@ -1,4 +1,4 @@
-# J 开头的 Python 包（601 个）
+# J 开头的 Python 包（612 个）
 
 > [返回项目首页](../README.md)
 
@@ -62,6 +62,8 @@
 | `jaraco.context` | 6.1.2 | 其他 | 否 | 2026-09-09 |
 | `jaraco.test` | 5.7.0 | 开发工具与测试 | 否 | 2026-09-15 |
 | `jaraco.xonsh` | 1.0.4 | 其他 | 否 | - |
+| `jarbin-toolkit-action` | 0.1.2.3 | 其他 | 否 | - |
+| `jarbin-toolkit-config` | 0.1.2.3 | 其他 | 否 | - |
 | `jarowinkler` | 2.0.1 | 其他 | 否 | 2026-09-09 |
 | `jarviscore-framework` | 1.3.0 | 其他 | 否 | - |
 | `jarvislabs` | 0.2.17 | 其他 | 否 | - |
@@ -120,6 +122,7 @@
 | `jcode` | 0.5.5 | 其他 | 否 | - |
 | `jcodemunch-mcp` | 1.108.288 | AI 与机器学习 | 否 | - |
 | `jcs` | 0.2.1 | 其他 | 否 | 2026-07-04 |
+| `jd-lowest-price-mcp` | 0.4.0 | AI 与机器学习 | 否 | - |
 | `jdata` | 0.9.5 | 其他 | 否 | - |
 | `jdatamunch-mcp` | 1.31.8 | AI 与机器学习 | 否 | 2026-08-28 |
 | `jdatetime` | 5.3.0 | 其他 | 否 | 2026-08-28 |
@@ -149,6 +152,7 @@
 | `jellyfish` | 1.2.1 | 其他 | 是 | 2026-07-25 |
 | `jellyfish` | 1.3.0 | 其他 | 是 | - |
 | `jellyfishlights-py` | 0.8.2 | 其他 | 否 | - |
+| `jellyjoin` | 0.3.0 | 其他 | 否 | - |
 | `jemail` | 0.1b1 | 其他 | 否 | - |
 | `jenkins-job-builder` | 6.5.0 | 其他 | 否 | 2026-09-09 |
 | `jenkins_jobs` | 0.2.0 | 其他 | 否 | - |
@@ -175,6 +179,7 @@
 | `jetson-stats` | 7.2.1 | 数据科学与计算 | 否 | - |
 | `jettask` | 1.0.88 | 其他 | 否 | 2026-09-14 |
 | `jewei-mcp-mssql` | 0.1.16 | AI 与机器学习 | 否 | - |
+| `jews` | 0.1.5 | 其他 | 否 | - |
 | `jf-ingest` | 0.0.306 | 其他 | 否 | 2026-08-26 |
 | `jfjoch-client` | 1.0.0rc161 | 其他 | 否 | 2026-08-28 |
 | `jfox-cli` | 1.7.1 | 其他 | 否 | - |
@@ -191,6 +196,7 @@
 | `jiff` | 0.2.0 | 其他 | 是 | 2026-07-30 |
 | `jiggle_version` | 2.2.1 | 其他 | 否 | - |
 | `jigsawstack` | 0.4.6 | 基础设施与云服务 | 否 | 2026-09-10 |
+| `jimit` | 6.9.3 | 其他 | 否 | - |
 | `jina-haystack` | 1.3.1 | 其他 | 否 | - |
 | `jinja-cli` | 1.2.2 | 其他 | 否 | 2026-07-08 |
 | `jinja-tree` | 0.9.0 | 其他 | 否 | 2026-08-29 |
@@ -368,6 +374,7 @@
 | `json_repair` | 0.63.3 | 其他 | 否 | - |
 | `json_schema_himarc` | 2.9.30 | 其他 | 否 | - |
 | `json_timeseries` | 0.1.7 | 数据科学与计算 | 否 | 2026-08-18 |
+| `json_to_many` | 0.6.0 | 其他 | 否 | - |
 | `jsonalias` | 0.1.2 | 其他 | 否 | 2026-07-04 |
 | `jsonapi-requests` | 0.8.0 | Web 与网络 | 否 | 2026-07-14 |
 | `jsonargparse` | - | 其他 | 否 | 2026-07-03 |
@@ -413,7 +420,9 @@
 | `jsonpointer` | 3.1.1 | 其他 | 否 | 2026-07-10 |
 | `JsonPreprocessor` | 0.12.0 | 其他 | 否 | - |
 | `jsonquerylang` | 2.1.0 | 其他 | 否 | 2026-07-07 |
+| `jsonquotefixer` | 0.3.0 | 其他 | 否 | - |
 | `jsonref` | 1.1.0 | 其他 | 否 | 2026-07-11 |
+| `jsonreflow` | 0.8.0 | 其他 | 否 | - |
 | `jsonresolver` | 0.5.2 | 其他 | 否 | 2026-09-13 |
 | `jsonrpcclient` | 4.0.3 | 其他 | 否 | 2026-07-09 |
 | `jsonrpclib` | 0.2.1 | 其他 | 否 | 2026-07-08 |
@@ -537,6 +546,7 @@
 | `jupyterlab_commands_toolkit` | 0.1.6 | 数据科学与计算 | 否 | 2026-09-13 |
 | `jupyterlab_diff` | 0.7.1 | 数据科学与计算 | 否 | - |
 | `jupyterlab_edit_markdown_at_content_extension` | 1.0.17 | 数据科学与计算 | 否 | - |
+| `jupyterlab_epub` | 0.1.5 | 数据科学与计算 | 否 | - |
 | `jupyterlab_export_markdown_extension` | 1.6.23 | 数据科学与计算 | 否 | - |
 | `jupyterlab_export_svg_as_png_extension` | 1.1.6 | 数据科学与计算 | 否 | - |
 | `jupyterlab_github_markdown_alerts_extension` | 1.0.21 | 数据科学与计算 | 否 | - |
@@ -605,3 +615,4 @@
 | `jyhelper` | 26.8.20.0 | 其他 | 否 | 2026-08-28 |
 | `jyotichart` | 6.0.1 | 其他 | 否 | - |
 | `jyotishganit` | 0.1.3 | 其他 | 否 | - |
+| `jzhou_utils` | 0.2.0 | 其他 | 否 | - |

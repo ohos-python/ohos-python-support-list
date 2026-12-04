@@ -1,4 +1,4 @@
-# V 开头的 Python 包（545 个）
+# V 开头的 Python 包（563 个）
 
 > [返回项目首页](../README.md)
 
@@ -6,6 +6,8 @@
 | --- | --- | --- | --- | --- |
 | `v2dl` | 0.4.9 | 其他 | 否 | - |
 | `v2hub` | 1.1.1 | 其他 | 否 | - |
+| `v2hub-admin` | 1.1.2 | 其他 | 否 | - |
+| `v2kit` | 0.5 | 其他 | 否 | - |
 | `v3d-py-helper` | 0.4.1 | 其他 | 是 | 2026-09-17 |
 | `v440` | 2.0.25 | 其他 | 否 | - |
 | `v4cat` | 0.5.0 | 其他 | 否 | - |
@@ -38,9 +40,11 @@
 | `validio-sdk` | 10.0.7 | 其他 | 否 | 2026-08-25 |
 | `validkit-py` | 1.3.3.dev1 | 其他 | 否 | - |
 | `ValidMLInference` | 1.4.0 | 其他 | 否 | - |
+| `validoc` | 0.2.0 | 其他 | 否 | - |
 | `validpay` | 1.6.0 | 其他 | 否 | - |
 | `ValidX` | 0.8.1 | 其他 | 否 | 2026-08-20 |
 | `valify` | 0.8.0 | 其他 | 否 | - |
+| `valk-filemanager` | 0.3.2 | 其他 | 否 | - |
 | `valkey` | 6.1.1 | 其他 | 否 | - |
 | `valkey-glide` | 2.6.0 | 其他 | 是 | - |
 | `valkyrie-tools` | 1.5.3 | 其他 | 否 | - |
@@ -51,6 +55,7 @@
 | `valohai-papi` | - | 其他 | 否 | 2026-06-30 |
 | `valohai-utils` | 0.7.0 | 其他 | 否 | 2026-07-08 |
 | `valohai-yaml` | 0.60.0 | 其他 | 否 | 2026-09-09 |
+| `valoricore` | 0.3.0 | 其他 | 是 | - |
 | `valthos-sdk` | 0.2.0 | 其他 | 否 | - |
 | `valyte` | 0.26.0 | 其他 | 否 | - |
 | `valyu` | 2.11.0 | 其他 | 否 | 2026-07-09 |
@@ -90,6 +95,7 @@
 | `vault88` | 0.3.11 | 其他 | 否 | - |
 | `vaultak` | 0.7.0 | 其他 | 否 | - |
 | `VaultAPI` | 0.6.2 | 其他 | 否 | - |
+| `VaultAPI-Client` | 0.3.2 | 其他 | 否 | - |
 | `vaux-cli` | 0.2.8 | 其他 | 否 | - |
 | `vayuapi` | 0.2.8 | 其他 | 否 | - |
 | `vba_edit` | 0.5.1 | 其他 | 否 | 2026-09-16 |
@@ -109,6 +115,7 @@
 | `vcon` | 0.9.6 | 其他 | 否 | - |
 | `vcrpy` | 8.3.0 | 其他 | 否 | 2026-08-05 |
 | `vcrpy-unittest` | 0.1.7 | 开发工具与测试 | 否 | 2026-07-13 |
+| `vcrypto` | 4.3.3 | 其他 | 否 | - |
 | `vcsgraph` | 0.3.2 | 其他 | 是 | 2026-08-16 |
 | `vcspull` | 1.66.0 | 其他 | 否 | 2026-08-31 |
 | `vdd` | 3.1.0 | 其他 | 否 | - |
@@ -178,6 +185,7 @@
 | `venturalitica` | 0.8.1 | 其他 | 否 | - |
 | `venusian` | 3.1.1 | 其他 | 否 | 2026-07-03 |
 | `veo-cli` | 2026.8.9.0 | 其他 | 否 | - |
+| `veolia-api-foxace` | 2.4.4 | Web 与网络 | 否 | - |
 | `veracode-api-py` | 0.9.67 | Web 与网络 | 否 | 2026-07-10 |
 | `veracode-api-signing` | 26.5.0 | Web 与网络 | 否 | 2026-09-09 |
 | `verbatim-core` | 0.2.8 | 其他 | 否 | - |
@@ -192,6 +200,7 @@
 | `veri-agents-api` | 0.2.6 | AI 与机器学习 | 否 | - |
 | `veri-agents-common` | 0.2.6 | AI 与机器学习 | 否 | - |
 | `veri-agents-knowledgebase` | 0.2.6 | AI 与机器学习 | 否 | - |
+| `verifica` | 1.0.4 | 其他 | 否 | - |
 | `verifiquemos` | 0.18.0 | 其他 | 否 | - |
 | `verify-everything` | 0.2.15 | 其他 | 否 | 2026-09-10 |
 | `verify-oidc-identity` | 0.4.42 | 其他 | 否 | - |
@@ -226,6 +235,7 @@
 | `veto-agents` | 0.0.30 | AI 与机器学习 | 否 | - |
 | `veto-cli` | 0.7.1 | 其他 | 否 | - |
 | `vex-ioc` | 1.6.0 | 其他 | 否 | - |
+| `vex-reader` | 0.9.5.2 | 其他 | 否 | - |
 | `vexy-lines-apy` | 1.0.46 | 其他 | 否 | - |
 | `vexy-lines-cli` | 1.0.35 | 其他 | 否 | - |
 | `vexy-lines-py` | 1.0.36 | 其他 | 否 | - |
@@ -265,12 +275,14 @@
 | `vid-cleaner` | 0.13.0 | 其他 | 否 | - |
 | `video-editing-ai-mcp` | 1.0.10 | 基础设施与云服务 | 否 | - |
 | `video-helper` | 2.3.2 | 基础设施与云服务 | 否 | - |
+| `video-transcoders` | 10.2.27 | 基础设施与云服务 | 是 | - |
 | `videodb` | 0.5.1 | 其他 | 否 | 2026-08-25 |
 | `videogen` | 2.1.1 | 其他 | 否 | - |
 | `videoipath-automation-tool` | 0.9.0.dev420 | 其他 | 否 | 2026-08-27 |
 | `videopython` | 0.55.0 | 其他 | 否 | - |
 | `videosdk` | 0.3.7 | 其他 | 否 | - |
 | `videosdk-cli` | 0.0.10 | 其他 | 否 | - |
+| `VideoSpeed` | 1.0.5 | 其他 | 否 | - |
 | `VideoTimestamps` | 1.2.0 | 其他 | 是 | 2026-08-25 |
 | `vidformer` | 1.4.4 | 其他 | 否 | - |
 | `vidgear` | 0.3.5 | 其他 | 否 | 2026-09-13 |
@@ -301,6 +313,7 @@
 | `vinod` | 0.5.1 | 其他 | 否 | - |
 | `vintasend` | 2.0.0 | 其他 | 否 | - |
 | `vintasend-django` | 2.0.0 | Web 与网络 | 否 | - |
+| `vinted-api-kit` | 1.0.1 | Web 与网络 | 否 | - |
 | `vinyldns-python` | 0.9.10 | Web 与网络 | 否 | 2026-08-25 |
 | `violet-poolController-api` | 0.0.38 | Web 与网络 | 否 | - |
 | `violetear` | 1.4.1 | 其他 | 否 | - |
@@ -312,6 +325,7 @@
 | `viresclient` | 0.16.0 | 其他 | 否 | - |
 | `virgo_modules` | 0.14.0 | 其他 | 否 | - |
 | `virgodc` | 1.0.5 | 其他 | 否 | - |
+| `virisim` | 0.1.6 | 其他 | 否 | - |
 | `virl2_client` | 2.10.0 | 其他 | 否 | 2026-08-25 |
 | `virt-firmware` | 26.8.1 | 其他 | 否 | 2026-09-17 |
 | `virt-s3` | 0.1.6 | 其他 | 否 | 2026-08-29 |
@@ -319,6 +333,7 @@
 | `virtual_ecosystem` | 0.2.1 | 其他 | 否 | - |
 | `virtualdojo` | 0.26.0 | 其他 | 否 | - |
 | `virtualenvwrapper` | 6.1.1 | 开发工具与测试 | 否 | 2026-07-08 |
+| `virtualitics-sdk` | 1.62.0 | 其他 | 否 | - |
 | `virtuals-binary-codec` | 0.1.2 | 其他 | 是 | - |
 | `virtuals-py` | 0.1.7 | 其他 | 否 | - |
 | `virustotal3` | 1.0.8 | 其他 | 否 | 2026-07-08 |
@@ -328,6 +343,7 @@
 | `visible-residues` | 0.3.0 | 其他 | 是 | 2026-09-04 |
 | `visiblyai-mcp-server` | 0.7.0 | AI 与机器学习 | 否 | - |
 | `visidata` | 3.4 | 其他 | 否 | 2026-09-15 |
+| `visier-connector` | 0.9.19 | 其他 | 否 | - |
 | `visier-platform-sdk` | 22222222.99201.3078 | 其他 | 否 | - |
 | `vision-calibration` | 0.8.0 | 其他 | 是 | - |
 | `vision-embedding-space-travelling` | 0.2.2 | AI 与机器学习 | 否 | - |
@@ -520,6 +536,7 @@
 | `vswhere` | 0.3.0 | 其他 | 否 | 2026-08-03 |
 | `vswhere` | 1.4.0 | 其他 | 否 | 2026-08-03 |
 | `vswmc-cli` | 2.2.3.dev462 | 其他 | 否 | - |
+| `vt-commons` | 0.0.1.dev11 | 其他 | 否 | - |
 | `vt-py` | 0.22.0 | 其他 | 否 | 2026-07-05 |
 | `vterm-rs-python-mcp` | 0.7.22 | AI 与机器学习 | 是 | - |
 | `vtexpy` | 0.0.0b47 | 其他 | 否 | - |
@@ -532,6 +549,7 @@
 | `vttlib` | 0.12.1 | 其他 | 否 | - |
 | `vtx-oletools` | 1.0.0 | 其他 | 否 | - |
 | `vtzero` | 0.0.1b5 | 其他 | 是 | 2026-07-22 |
+| `vudials_client` | 2026.8.2 | 其他 | 否 | - |
 | `vulca` | 0.23.1 | 其他 | 否 | - |
 | `vulcan-api-client` | 1.1.4 | Web 与网络 | 否 | - |
 | `vulkan-object` | 1.4.360 | 其他 | 否 | - |

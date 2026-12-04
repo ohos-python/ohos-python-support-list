@@ -1,4 +1,4 @@
-# S 开头的 Python 包（3,333 个）
+# S 开头的 Python 包（3,436 个）
 
 > [返回项目首页](../README.md)
 
@@ -37,6 +37,7 @@
 | `s5cmd` | 3.1.0 | 其他 | 否 | 2026-08-12 |
 | `s6r-hubspot` | 1.1.3 | 其他 | 是 | - |
 | `sa-openapi` | 0.1.11 | 其他 | 否 | - |
+| `saa` | 0.1.0 | 其他 | 否 | - |
 | `saas_common_lib_473815` | 4.3 | 其他 | 否 | - |
 | `sabctools` | 9.7.0 | 其他 | 是 | 2026-08-29 |
 | `sabledocs` | 0.19.1050 | 其他 | 否 | 2026-08-26 |
@@ -48,11 +49,14 @@
 | `sacremoses` | 0.0.53 | 其他 | 否 | 2026-08-18 |
 | `safe-eth-py` | 7.24.0 | 其他 | 否 | 2026-09-10 |
 | `safe-exit` | 0.1.2 | 其他 | 否 | 2026-07-28 |
+| `safe-file-example` | 0.2.1 | 其他 | 否 | - |
 | `safe-pysha3` | 1.0.5 | 其他 | 是 | 2026-08-19 |
 | `safe-ssh-mcp` | 0.1.15 | AI 与机器学习 | 否 | - |
 | `safecadence-netrisk` | 16.3.0 | 其他 | 否 | - |
 | `safecmd` | 0.1.14 | 其他 | 否 | 2026-09-17 |
+| `safedata_validator` | 3.1.1 | 其他 | 否 | - |
 | `safeexecute` | 0.0.33 | 其他 | 否 | - |
+| `safefile` | 1.1.1 | 其他 | 否 | - |
 | `safehttpx` | 0.1.7 | Web 与网络 | 否 | 2026-07-03 |
 | `safelz4` | 0.2.1 | 其他 | 是 | 2026-08-01 |
 | `safepaste-enterprise` | 3.4.7 | 其他 | 是 | - |
@@ -116,9 +120,11 @@
 | `salla_gitpuller` | 1.1.2 | 其他 | 否 | 2026-08-26 |
 | `salt-api-cli` | 1.4.5 | Web 与网络 | 否 | - |
 | `salt-lint` | 0.9.2 | 开发工具与测试 | 否 | 2026-07-05 |
+| `salvador` | 0.0.6 | 其他 | 否 | - |
 | `sam_slack_gateway_adapter` | 0.1.2 | 其他 | 否 | - |
 | `samai-zagent` | 0.28.101 | 其他 | 否 | - |
 | `sambanova` | 1.12.1 | 其他 | 否 | 2026-09-10 |
+| `samesame` | 0.3.2 | 其他 | 否 | - |
 | `samgis_core` | 4.1.14 | 其他 | 否 | - |
 | `sample-helper-aws-appconfig` | 2.3.2 | 基础设施与云服务 | 否 | 2026-07-23 |
 | `sample-rspymodule` | 0.1.0 | 其他 | 是 | 2026-08-01 |
@@ -158,8 +164,10 @@
 | `sap-datasphere-mcp` | 2.0.3 | AI 与机器学习 | 是 | - |
 | `sap-mcm-client` | 0.0.4 | 其他 | 否 | - |
 | `sap-mcp-config` | 1.1.0 | AI 与机器学习 | 否 | - |
+| `sapient-msg` | 0.2.1 | 其他 | 否 | - |
 | `sapl-base` | 4.1.0 | 其他 | 否 | - |
 | `sapl-flask` | 4.1.0 | Web 与网络 | 否 | - |
+| `sapl-tornado` | 4.1.0 | Web 与网络 | 否 | - |
 | `sapnmeterdata` | 0.3.3 | 其他 | 否 | - |
 | `sapsucker` | 1.1.2 | 其他 | 否 | 2026-08-31 |
 | `sarapy` | 6.1.0 | 其他 | 是 | - |
@@ -173,6 +181,7 @@
 | `sarkit` | 1.10.1 | 其他 | 否 | 2026-09-15 |
 | `saro-dat` | 4.6.2 | 其他 | 否 | - |
 | `sarpy` | 2.1.0rc1 | 其他 | 否 | 2026-09-15 |
+| `sarracen` | 1.4.0 | 其他 | 否 | - |
 | `sarvam-mcp` | 0.2.9 | AI 与机器学习 | 否 | - |
 | `sarvamai` | 0.1.28 | 其他 | 否 | 2026-07-27 |
 | `sarxarray` | 1.4.0b2 | 数据科学与计算 | 否 | - |
@@ -191,6 +200,7 @@
 | `satcfdi` | 26.7.4 | 其他 | 否 | 2026-09-15 |
 | `satdigitalinvoice` | 4.3.0 | 其他 | 是 | - |
 | `satel_integra` | 1.3.1 | 其他 | 否 | 2026-09-13 |
+| `satnogs-config` | 1.2 | 其他 | 否 | - |
 | `satnogs-db-api-client` | 1.75 | 数据库与存储 | 否 | - |
 | `satnogs-decoders` | 1.124.2 | 其他 | 否 | 2026-09-14 |
 | `satori-playbook-validator` | 3.7.22 | 其他 | 否 | - |
@@ -201,6 +211,7 @@
 | `satori-python-client` | 1.3.7 | 其他 | 否 | - |
 | `satori-python-core` | 1.3.9.post1 | 其他 | 否 | - |
 | `satori-python-server` | 1.3.7 | 其他 | 否 | - |
+| `saturday` | 0.5.0 | 其他 | 否 | - |
 | `satvu` | 0.9.0.20260810.1127 | 其他 | 否 | - |
 | `savepagenow` | 1.3.1 | 其他 | 否 | - |
 | `savov-compact-tree` | 3.0.0 | 其他 | 是 | 2026-08-18 |
@@ -226,6 +237,7 @@
 | `sbvirtualdisplay` | 1.4.0 | 其他 | 否 | 2026-07-04 |
 | `sbxpy` | 0.8.3 | 其他 | 否 | - |
 | `sc2reader` | 1.9.0 | 其他 | 否 | - |
+| `sc4net` | 1.2.0 | 其他 | 否 | - |
 | `sca2d` | 0.4.0 | 其他 | 否 | - |
 | `scadm` | 0.10.0 | 其他 | 否 | - |
 | `scadnano` | 0.21.1 | 其他 | 否 | - |
@@ -240,6 +252,7 @@
 | `scalekit-sdk-python` | 2.17.0 | 其他 | 否 | 2026-09-15 |
 | `scalene` | 1.5.55 | 其他 | 是 | 2026-09-04 |
 | `ScaleNx` | 2026.8.6.34 | 其他 | 否 | - |
+| `scales-python` | 1.4.0.9000.post3 | 其他 | 否 | - |
 | `scaleway` | 2.12.0 | 其他 | 否 | 2026-09-09 |
 | `scaleway-core` | 2.11.0 | 其他 | 否 | 2026-07-16 |
 | `scalexi_llm` | 0.1.49 | AI 与机器学习 | 否 | - |
@@ -258,6 +271,7 @@
 | `scanpy` | 1.12.4 | 其他 | 否 | - |
 | `scanspec` | 1.0.0 | 其他 | 否 | - |
 | `scantree` | 0.0.4 | 其他 | 否 | 2026-07-05 |
+| `scapi` | 3.2.4 | 其他 | 是 | - |
 | `scarf-sdk` | 0.2.1 | 其他 | 否 | 2026-08-08 |
 | `scarfer` | 0.5.11 | 其他 | 否 | - |
 | `scatrans` | 0.10.13 | 其他 | 否 | - |
@@ -297,6 +311,7 @@
 | `schift` | 0.7.0 | 其他 | 否 | - |
 | `scholar-flux` | 0.6.2 | 其他 | 否 | - |
 | `scholarly-publications` | 0.6 | 其他 | 否 | 2026-07-16 |
+| `scholia` | 0.3.1 | 其他 | 否 | - |
 | `schubmult` | 4.1.0 | 其他 | 否 | - |
 | `schug` | 1.14.0 | 其他 | 否 | - |
 | `schwab-py` | 1.5.1 | 其他 | 否 | 2026-08-08 |
@@ -304,6 +319,7 @@
 | `schwifty` | 2026.7.3 | 其他 | 否 | 2026-09-09 |
 | `scibite_toolkit` | 1.5.0a2 | 其他 | 否 | - |
 | `scicat_sdk_py` | 5.2.1 | 其他 | 否 | - |
+| `SciColours` | 0.1.4 | 其他 | 否 | - |
 | `scienceai-llm` | 0.4.9 | AI 与机器学习 | 否 | - |
 | `SciencePlots` | 2.2.2 | 其他 | 否 | - |
 | `scientific-pydantic` | 0.5.0 | 数据科学与计算 | 否 | - |
@@ -360,6 +376,7 @@
 | `scipy-openblas32` | 0.3.34.0.0 | 数据科学与计算 | 否 | 2026-08-04 |
 | `scipy-openblas32` | 0.3.34.237.0 | 数据科学与计算 | 是 | - |
 | `scipy-openblas64` | 0.3.34.106.0 | 数据科学与计算 | 是 | 2026-08-24 |
+| `scipy_dae` | 0.1.1 | 数据科学与计算 | 否 | - |
 | `sciris` | 3.3.0 | 其他 | 是 | - |
 | `scisdk` | 2.2.11 | 其他 | 是 | - |
 | `scistree2` | 0.5.1 | 其他 | 是 | 2026-08-19 |
@@ -442,10 +459,11 @@
 | `scrapyrt` | 0.18.1 | Web 与网络 | 否 | - |
 | `ScratchAnalyzer` | 0.1.9 | 其他 | 否 | - |
 | `scratchcache` | 0.0.2 | 其他 | 否 | - |
+| `scratchline` | 1.0.0 | 其他 | 否 | - |
 | `screamer` | 2.5.0 | 其他 | 是 | 2026-08-27 |
 | `screamrouter` | 0.3.75 | 其他 | 是 | - |
 | `screen_brightness_control` | 0.27.2 | 其他 | 是 | 2026-09-15 |
-| `screeninfo` | 0.8.1 | 其他 | 否 | 2026-07-02 |
+| `screeninfo` | 0.8.1 | 其他 | 是 | 2026-07-02 |
 | `screenplain` | 0.12.0 | 其他 | 否 | 2026-09-09 |
 | `scriba-tex` | 0.39.0 | 其他 | 否 | - |
 | `scribe-cli` | 1.2.0 | 其他 | 是 | - |
@@ -473,6 +491,7 @@
 | `scverse-misc` | 0.1.3 | 其他 | 否 | 2026-08-05 |
 | `scvi-colab` | 0.15.0 | 其他 | 否 | - |
 | `scvi-tools` | 1.5.1 | 其他 | 否 | - |
+| `scwrypts` | 5.1.0 | 其他 | 否 | - |
 | `scxfxt` | 1.0.0.10 | 其他 | 否 | - |
 | `scylla-cqlsh` | 6.0.38 | 其他 | 是 | - |
 | `scylla-driver` | 3.29.11 | 其他 | 是 | 2026-08-16 |
@@ -520,6 +539,7 @@
 | `se-lib` | 0.53 | 其他 | 否 | - |
 | `sea-g2p` | 0.9.0 | 其他 | 是 | - |
 | `sea-query` | 0.2.5 | 其他 | 是 | 2026-08-24 |
+| `sea-serpent` | 0.5.0 | 其他 | 否 | - |
 | `seaborn` | 0.13.2 | 数据科学与计算 | 否 | - |
 | `seafoam` | 2.19.2 | 其他 | 否 | - |
 | `SeaFreeze` | 1.1.3 | 其他 | 否 | - |
@@ -537,6 +557,7 @@
 | `seamm_util` | 2026.7.26 | 其他 | 否 | - |
 | `seano_cli` | 2.1.0 | 其他 | 否 | - |
 | `seano_formatter_qa_notes` | 2.0.3 | 其他 | 否 | - |
+| `search-mcp-registry` | 0.1.4 | AI 与机器学习 | 否 | - |
 | `search-parser` | 0.5.9 | 其他 | 否 | - |
 | `search-string-overvaagning` | 0.5.3 | 其他 | 否 | 2026-08-18 |
 | `searcharray` | 0.0.73 | 数据科学与计算 | 是 | 2026-09-10 |
@@ -555,6 +576,7 @@
 | `sec-engine` | 0.7.0 | 其他 | 否 | - |
 | `sec-financial-data` | 0.1.8 | 数据科学与计算 | 否 | - |
 | `secator` | 0.42.0 | 其他 | 否 | - |
+| `secchecker` | 0.4.2 | 其他 | 否 | - |
 | `secgen` | 1.0.0 | 其他 | 否 | - |
 | `secml-torch` | 1.5 | AI 与机器学习 | 否 | - |
 | `second-brain-graph` | 0.9.5 | 其他 | 否 | - |
@@ -623,6 +645,7 @@
 | `segyio` | 1.9.6 | 其他 | 是 | 2026-09-09 |
 | `seiscat` | 0.9.4 | 其他 | 否 | - |
 | `sekai-deck-recommend-cpp` | 0.2.21 | 其他 | 是 | 2026-08-02 |
+| `sekoia-event-exporter` | 0.5.5 | 其他 | 否 | - |
 | `sel4-deps` | 0.9.0 | 其他 | 否 | 2026-09-09 |
 | `selectic-py` | 0.1.0 | 其他 | 是 | 2026-09-15 |
 | `selectlib` | 1.0.4 | 其他 | 是 | 2026-07-31 |
@@ -639,6 +662,7 @@
 | `selenium-stealth` | 1.0.6 | 通用办公 | 否 | 2026-07-17 |
 | `selenium-wire-roadtx` | 5.2.4 | 通用办公 | 否 | - |
 | `seleniumboot-mcp` | 0.4.1 | 通用办公 | 否 | - |
+| `selenoprofiles4` | 4.5.8 | 其他 | 否 | - |
 | `seletools` | 1.5.0 | 其他 | 否 | 2026-07-16 |
 | `selfies` | 2.2.0 | 其他 | 否 | 2026-07-08 |
 | `selfship-ai` | 0.3.4 | AI 与机器学习 | 否 | - |
@@ -724,6 +748,7 @@
 | `sentio-prober-control` | 25.2.1 | 其他 | 否 | - |
 | `sentisense` | 0.42.0 | 其他 | 否 | - |
 | `sentisift` | 0.1.3 | 其他 | 否 | - |
+| `sentisift-mcp` | 0.1.3 | AI 与机器学习 | 否 | - |
 | `sentor-mcp` | 1.0.5 | AI 与机器学习 | 否 | - |
 | `sentry-auth-oidc` | 9.1.1 | 基础设施与云服务 | 否 | 2026-09-13 |
 | `sentry-crashpad` | 0.14.0 | 基础设施与云服务 | 是 | 2026-08-24 |
@@ -734,8 +759,10 @@
 | `sentry_cli` | 3.6.0 | 基础设施与云服务 | 是 | 2026-07-22 |
 | `senzing` | 4.1.2 | 其他 | 否 | - |
 | `senzing_grpc_protobuf` | 0.0.4 | Web 与网络 | 否 | 2026-08-27 |
+| `seo-aeo-aieo-governance-pack` | 0.1.6 | 其他 | 否 | - |
 | `seo-monster` | 0.9.2 | 其他 | 否 | - |
 | `seolpyo-mplchart` | 3.0.1.3 | 其他 | 否 | - |
+| `seoscoreapi` | 1.4.0 | 其他 | 否 | - |
 | `seoslug` | 2.3.0 | 其他 | 否 | - |
 | `sep` | 1.4.1 | 其他 | 是 | 2026-08-19 |
 | `separatix` | 0.1.1 | 其他 | 否 | - |
@@ -759,6 +786,7 @@
 | `sereto` | 0.8.3 | 其他 | 否 | - |
 | `serial` | 0.0.97 | 基础设施与云服务 | 否 | - |
 | `serial-scale-bench` | 0.2.5 | 基础设施与云服务 | 否 | - |
+| `serial-scale-hx711` | 2.1.4 | 基础设施与云服务 | 否 | - |
 | `serial-triggers` | 0.1.12 | 基础设施与云服务 | 是 | - |
 | `serialite` | 0.6.4 | 其他 | 否 | 2026-08-29 |
 | `serializable` | 1.1.0 | 其他 | 否 | 2026-09-13 |
@@ -783,6 +811,7 @@
 | `servestatic` | 4.3.3 | 其他 | 否 | 2026-09-09 |
 | `service-capacity-modeling` | 0.3.195 | 其他 | 否 | 2026-08-25 |
 | `service-identity` | 26.1.0 | 其他 | 否 | 2026-08-10~08-11 |
+| `service-lookup` | 0.3.0 | 其他 | 否 | - |
 | `service_config_foundry` | 0.6.0 | 其他 | 否 | - |
 | `servicex` | 3.3.1 | 其他 | 否 | - |
 | `servicex-local` | 1.2.1 | 其他 | 否 | - |
@@ -798,6 +827,7 @@
 | `sestudio` | 0.16.1 | 其他 | 否 | - |
 | `setech` | 1.8.1 | 其他 | 否 | - |
 | `setfield` | 0.2.4 | 其他 | 否 | - |
+| `setnex-sim` | 0.6.1 | 其他 | 否 | - |
 | `seto` | 5.0.0b13 | 其他 | 否 | - |
 | `setoptconf` | 0.3.0 | 其他 | 否 | 2026-07-06 |
 | `setoptconf-tmp` | 0.3.1 | 其他 | 否 | 2026-07-06 |
@@ -875,6 +905,7 @@
 | `shadowsocks-manager` | 0.1.25 | 其他 | 否 | - |
 | `shadowtrackr` | 5.7 | 其他 | 否 | - |
 | `shafikul_cli` | 2.1.6 | 其他 | 否 | - |
+| `shakti-framework` | 0.2.6 | 其他 | 否 | - |
 | `shamcash` | 1.2.0 | 其他 | 否 | - |
 | `shamir-mnemonic` | 0.3.0 | 其他 | 否 | 2026-07-07 |
 | `shandu` | 3.1.1 | 其他 | 否 | - |
@@ -921,6 +952,7 @@
 | `shellingham` | 1.5.4 | 其他 | 否 | 2026-07-10 |
 | `shellinspector` | 0.39.0 | 其他 | 否 | - |
 | `ShellKit` | 0.1.0 | 其他 | 是 | - |
+| `shellwire` | 0.1.4 | 其他 | 否 | - |
 | `shelved-cache` | 0.5.0 | 其他 | 否 | 2026-07-03 |
 | `shelxfile` | 26 | 其他 | 是 | - |
 | `shepherd-client` | 2026.7.1 | 其他 | 否 | - |
@@ -936,7 +968,11 @@
 | `shiboken6` | 6.7.2 | 其他 | 是 | 2026-09-09 |
 | `shibudb-client` | 1.1.0 | 其他 | 否 | - |
 | `shibuya` | 2026.7.12 | 其他 | 否 | 2026-09-09 |
+| `shieldops-cli` | 1.0.5 | 其他 | 否 | - |
 | `shieldops-sdk` | 0.1.10 | 其他 | 否 | - |
+| `shieldpi` | 0.6.2 | 其他 | 否 | - |
+| `shift-chat-server-client` | 0.3.2 | 其他 | 否 | - |
+| `shiftstat` | 0.6.6 | 其他 | 否 | - |
 | `shilp-sdk` | 0.15.0 | 其他 | 否 | - |
 | `shin` | 0.2.2 | 其他 | 是 | 2026-08-01 |
 | `shinychat` | 0.6.1 | 其他 | 否 | 2026-09-09 |
@@ -966,6 +1002,7 @@
 | `shopcloud-proxy-client` | 0.27.0 | 其他 | 否 | 2026-08-30 |
 | `shopcloud-secrethub` | 2.20.0 | 其他 | 否 | - |
 | `shopcloud_django_monitoring` | 2.9.0 | Web 与网络 | 否 | - |
+| `shopcloud_organize` | 1.10.0 | 其他 | 否 | - |
 | `shopcloud_serverless` | 4.35.0 | 其他 | 否 | - |
 | `ShopifyAPI` | 12.7.0 | 其他 | 否 | 2026-08-18 |
 | `shopware-api-client` | 2.0.4 | Web 与网络 | 否 | 2026-09-09 |
@@ -983,6 +1020,7 @@
 | `showroom-recorder` | 0.8.0 | 其他 | 否 | - |
 | `showy` | 1.1.2 | 其他 | 否 | - |
 | `shr_parser` | 0.1.9 | 其他 | 是 | 2026-08-19 |
+| `shrike-guard` | 4.0.3 | 其他 | 否 | - |
 | `shrnkwrp` | 0.3.5 | 其他 | 否 | - |
 | `shrtnr` | 1.1.2 | 其他 | 否 | - |
 | `shrub.py` | 3.11.0 | 其他 | 否 | 2026-09-09 |
@@ -1055,12 +1093,14 @@
 | `sil-thot` | 3.5.1 | 其他 | 否 | 2026-08-01 |
 | `silabeador` | 1.2.4.post1 | 其他 | 否 | 2026-08-31 |
 | `silabificador` | 2.1.1a1 | 其他 | 否 | - |
+| `silabs-ble-ota` | 0.1.0 | 其他 | 否 | - |
 | `silence_tensorflow` | 1.2.3 | AI 与机器学习 | 否 | 2026-08-25 |
 | `silentwatch-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
 | `silero` | 0.5.5 | 其他 | 否 | - |
 | `silero-vad` | 6.2.3 | 其他 | 否 | - |
 | `silhouette-scalable` | 0.1.3 | 其他 | 是 | - |
 | `silk-python` | 0.2.8 | 其他 | 是 | - |
+| `sillo-framework` | 0.2.1 | 其他 | 否 | - |
 | `sillon` | 1.3.5 | 其他 | 否 | - |
 | `silmaril-security-sdk` | 0.3.2 | 基础设施与云服务 | 否 | - |
 | `silmused` | 1.7.11 | 其他 | 否 | - |
@@ -1123,6 +1163,7 @@
 | `simple-unicode-normalization-forms` | 0.2.0 | 其他 | 是 | 2026-07-31 |
 | `simple-websocket` | 1.1.0 | Web 与网络 | 否 | 2026-07-13 |
 | `simple_acme_dns` | 4.0.1 | Web 与网络 | 否 | - |
+| `simple_crypt_xethhung12` | 0.0.4 | 其他 | 否 | - |
 | `simple_duck_ml` | 0.1.14 | AI 与机器学习 | 否 | - |
 | `simple_module_auth` | 0.0.31 | 其他 | 否 | - |
 | `simple_module_background_tasks` | 0.0.31 | 其他 | 否 | - |
@@ -1192,6 +1233,7 @@
 | `simstring-fast` | 0.6.0 | 其他 | 是 | 2026-08-01 |
 | `simtradelab` | 2.13.2 | 其他 | 否 | - |
 | `simtypes` | 0.0.14 | 其他 | 否 | 2026-09-09 |
+| `simulai-cli` | 2.2.0 | 其他 | 否 | - |
 | `simulate-circuitpython-nativesim` | 3.2.3 | 基础设施与云服务 | 否 | - |
 | `simulator` | 1.0.3 | 其他 | 是 | 2026-06-17 |
 | `simulatte` | 0.12.0 | 其他 | 否 | - |
@@ -1236,6 +1278,7 @@
 | `sirepo` | 20260814.155448 | 其他 | 否 | - |
 | `siri-parser` | 0.1.8 | 其他 | 是 | 2026-08-02 |
 | `siri-question-answer` | 0.1.5 | 其他 | 是 | 2026-08-02 |
+| `siriaisa` | 0.0.7 | 其他 | 否 | - |
 | `sirio` | 0.1.72 | 其他 | 否 | - |
 | `sirius-chat` | 1.0.1 | 其他 | 否 | 2026-08-28 |
 | `sirius-cli` | 0.5.3 | 其他 | 否 | - |
@@ -1265,6 +1308,7 @@
 | `skein-glm` | 1.0.0 | 其他 | 是 | - |
 | `skelet` | 0.0.21 | 其他 | 否 | - |
 | `skeleton-replay` | 0.11.0 | 其他 | 否 | - |
+| `skeletonkey` | 0.4.0 | 其他 | 否 | - |
 | `skelform_python` | 0.7.0 | 其他 | 否 | - |
 | `sketchbook-py` | 1.2.1 | 其他 | 是 | - |
 | `sketchingpy` | 0.4.0 | 其他 | 否 | - |
@@ -1281,6 +1325,7 @@
 | `skilleter-modules` | 0.0.17 | 其他 | 是 | - |
 | `skilleter-tfm` | 0.0.14 | 其他 | 否 | - |
 | `skillfortify` | 0.6.0 | 其他 | 否 | - |
+| `skillhub-ai` | 0.4.0 | AI 与机器学习 | 否 | - |
 | `skilllint` | 1.10.0 | 其他 | 否 | - |
 | `skillmind` | 0.6.1 | 其他 | 否 | - |
 | `skillnet-ai` | 0.1.0 | AI 与机器学习 | 否 | 2026-08-28 |
@@ -1334,6 +1379,7 @@
 | `skylos` | 4.43.2 | 其他 | 否 | - |
 | `skym` | 0.1.0 | 其他 | 是 | 2026-08-02 |
 | `skymask-py` | 0.1.0 | 其他 | 是 | 2026-08-01 |
+| `skyplatform-iam` | 3.1.5 | 其他 | 否 | - |
 | `skytemple-rust` | 1.8.5 | 其他 | 否 | 2026-08-01 |
 | `skytools` | 3.10.0 | 其他 | 是 | 2026-08-02 |
 | `skyvern` | 1.0.48 | 其他 | 否 | 2026-09-14 |
@@ -1356,6 +1402,7 @@
 | `slackweb` | 1.0.5 | 其他 | 否 | 2026-07-08 |
 | `slatedb` | 0.15.0 | 其他 | 是 | 2026-08-01 |
 | `slave-cp` | 0.2.0 | 其他 | 否 | - |
+| `sleap-roots-analyze` | 0.1.0a5 | 其他 | 否 | - |
 | `sleap-roots-contracts` | 0.1.0a8 | 其他 | 否 | - |
 | `sleep-tracker-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
 | `sleepy-nmr` | 1.1.2 | 其他 | 否 | - |
@@ -1376,6 +1423,7 @@
 | `slidesync` | 0.14.0 | 其他 | 否 | - |
 | `slidge-style-parser` | 0.2.0 | 其他 | 是 | 2026-08-24 |
 | `slim-bindings` | 1.4.1 | 其他 | 是 | 2026-09-09 |
+| `slimcuda` | 0.9.4.2 | 其他 | 否 | - |
 | `slimgui` | 0.8.2 | 其他 | 是 | - |
 | `slip10` | 1.1.0 | 其他 | 否 | 2026-07-08 |
 | `slipcover` | 1.1.0 | 其他 | 否 | 2026-09-09 |
@@ -1410,6 +1458,7 @@
 | `slurmwatch` | 1.1.1 | 其他 | 是 | - |
 | `slurp-graph` | 0.9.1 | 其他 | 否 | - |
 | `slurpit_sdk` | 0.9.146 | 其他 | 否 | 2026-08-27 |
+| `slush` | 1.2.0 | 其他 | 否 | - |
 | `sluurp` | 0.5.1 | 其他 | 否 | - |
 | `sluyspy` | 0.0.50 | 其他 | 否 | - |
 | `slvs` | 3.2 | 其他 | 是 | 2026-07-22 |
@@ -1422,12 +1471,14 @@
 | `smac` | 2.4.0 | 其他 | 否 | 2026-08-31 |
 | `small-cache` | 0.0.5 | 其他 | 是 | - |
 | `smallgraphlib` | 1.4.0 | 其他 | 否 | - |
+| `smart-artificial-intelligence-local` | 0.0.1b7 | 其他 | 否 | - |
 | `smart-locators-playwright` | 2.1 | 通用办公 | 否 | - |
 | `smart-open` | 8.0.0 | 其他 | 否 | 2026-07-11 |
 | `smart-pip-magic` | 0.1.2 | 其他 | 否 | 2026-09-09 |
 | `smart-repository-manager-core` | 1.0.0 | 其他 | 否 | - |
 | `smart-requests-dvxb` | 0.22 | Web 与网络 | 是 | - |
 | `smartbindb` | 5.17.7 | 其他 | 否 | - |
+| `smartdict` | 0.5.1 | 其他 | 否 | - |
 | `smartez-mq` | 0.0.13 | 其他 | 否 | - |
 | `smartfaker` | 3.25.7 | 开发工具与测试 | 否 | - |
 | `smartlingapisdk` | 3.1.9 | 其他 | 否 | 2026-08-08 |
@@ -1470,7 +1521,9 @@
 | `smolagents` | 1.26.0 | 其他 | 否 | 2026-09-09 |
 | `smolagents-colony` | 0.11.0 | 其他 | 否 | - |
 | `smoldot-light` | 0.1.0 | 其他 | 是 | 2026-07-10 |
+| `smollest` | 0.1.0 | 其他 | 否 | - |
 | `smolpack` | 0.1.3 | 其他 | 是 | 2026-08-18 |
+| `smolserve` | 1.1.0 | 其他 | 否 | - |
 | `smoltoken` | 0.1.4 | 其他 | 是 | 2026-08-18 |
 | `smoltrace` | 0.1.1 | 其他 | 否 | - |
 | `smolvm` | 0.0.30a0 | 其他 | 否 | - |
@@ -1538,6 +1591,7 @@
 | `sniffly-lzwind` | 0.4.14 | 其他 | 否 | - |
 | `snipara-mcp` | 2.8.34 | AI 与机器学习 | 否 | 2026-08-31 |
 | `snipara-orchestrator` | 1.3.0 | 其他 | 否 | - |
+| `snipara-sandbox` | 2.2.7 | 其他 | 否 | - |
 | `snippe` | 0.1.4 | 其他 | 否 | - |
 | `snippet-cast` | 0.1.49 | 其他 | 否 | - |
 | `snippy-nextgen` | 1.37.3 | 其他 | 否 | - |
@@ -1573,6 +1627,7 @@
 | `snowflake._legacy` | 1.0.2 | 其他 | 否 | 2026-08-28 |
 | `snowflake_ingest` | 1.0.13 | 其他 | 否 | - |
 | `snowglobe` | 1.2.0 | 其他 | 否 | 2026-08-31 |
+| `snowglobe-mirror` | 0.9.12 | 其他 | 否 | - |
 | `snowglobe-sdk` | 1.0.1a2 | 其他 | 否 | - |
 | `snowland-smx` | 1.0.0.post2 | 其他 | 否 | - |
 | `snowloader` | 0.2.8 | 其他 | 否 | - |
@@ -1626,6 +1681,7 @@
 | `soda-tests` | 4.21.1 | 其他 | 否 | - |
 | `soda-trino` | 4.21.1 | 其他 | 否 | - |
 | `soerp` | 1.0.1 | 其他 | 是 | - |
+| `soft-archmap` | 0.2.3 | 其他 | 否 | - |
 | `soft-dtw-rust` | 0.1.2 | 其他 | 是 | 2026-08-28 |
 | `soft7` | 0.5.0 | 其他 | 否 | - |
 | `soft_fido2` | 0.4.29 | 其他 | 否 | - |
@@ -1661,10 +1717,12 @@
 | `solstone-core` | 1.0.22 | 其他 | 是 | 2026-08-27 |
 | `solv` | 0.7.39.post1 | 其他 | 是 | 2026-09-14 |
 | `solvax` | 0.13.0 | 其他 | 否 | - |
+| `solvec` | 0.1.0a10 | 其他 | 否 | - |
 | `solvency2-data` | 0.4.0 | 数据科学与计算 | 否 | - |
 | `Solverz` | 0.10.2 | 其他 | 否 | - |
 | `solvis` | 1.3.4 | 其他 | 否 | - |
 | `solvor` | 0.6.2 | 其他 | 是 | 2026-07-27 |
+| `solweig` | 0.1.0b61 | 其他 | 是 | - |
 | `solwyn` | 0.5.0 | 其他 | 否 | - |
 | `solyanka` | 0.4.1 | 其他 | 否 | - |
 | `soma-arrgen` | 0.1.0 | 其他 | 是 | 2026-08-28 |
@@ -1675,8 +1733,10 @@
 | `SoMaJo` | 2.5.0 | 其他 | 否 | 2026-08-31 |
 | `SomeDL` | 1.7.1 | 其他 | 否 | 2026-09-09 |
 | `somepytools` | 1.6.2 | 其他 | 否 | - |
+| `somewhere-tech` | 0.5.0 | 其他 | 否 | - |
 | `sommify` | 0.10.15 | 其他 | 是 | - |
 | `somnium` | 9.9.7 | 其他 | 否 | - |
+| `sona_oversampling` | 0.1.4 | 其他 | 否 | - |
 | `sonar-tools` | 3.21 | 其他 | 否 | 2026-09-16 |
 | `sonatoki` | 0.13.0 | 其他 | 否 | - |
 | `sonatype_guide_api_client` | 1.202608.2 | Web 与网络 | 否 | - |
@@ -1714,9 +1774,11 @@
 | `sortedl1` | 1.11.0 | 其他 | 否 | 2026-08-05 |
 | `sosap` | 0.4.3 | 其他 | 是 | 2026-08-05 |
 | `sosfilt` | 1.4.1 | 其他 | 是 | 2026-08-05 |
+| `soso` | 1.1.0 | 其他 | 否 | - |
 | `sosw` | 3.0.0 | 其他 | 否 | - |
 | `sot` | 6.1.0 | 其他 | 否 | - |
 | `souleyez` | 4.6.0 | 其他 | 否 | 2026-09-15 |
+| `soulmv-sync-link-python-sdk` | 1.0.3 | 其他 | 否 | - |
 | `soundcharts` | 1.3.0 | 其他 | 否 | - |
 | `sounddevice` | 0.5.5 | 其他 | 否 | 2026-07-25 |
 | `soundex` | 1.1.3 | 其他 | 否 | 2026-07-06 |
@@ -1732,6 +1794,8 @@
 | `sourmash` | 4.9.4 | 其他 | 是 | 2026-09-04 |
 | `SOURSOP` | 2.0.5 | 其他 | 是 | - |
 | `southern-company-api` | 0.7.0 | Web 与网络 | 否 | - |
+| `sovabids` | 0.4.6 | 其他 | 否 | - |
+| `sovereignty-game` | 2.2.1 | 基础设施与云服务 | 否 | - |
 | `sox` | 1.4.1 | 其他 | 是 | - |
 | `soxr` | 0.3.5 | 其他 | 是 | 2026-06-10 |
 | `soxr` | 1.0.0 | 其他 | 是 | 2026-09-08 |
@@ -1744,7 +1808,9 @@
 | `spa-ds` | 2.2.0 | 其他 | 否 | - |
 | `space-rocks` | 1.10.3 | 其他 | 否 | - |
 | `spaceblocks-permissions-server` | 4.0.6 | 其他 | 否 | - |
+| `spacecadet` | 0.3.0 | 其他 | 否 | - |
 | `spacecoords` | 0.2.2 | 其他 | 否 | - |
+| `spacecurves` | 0.1.4 | 其他 | 否 | - |
 | `spaceforge` | 1.8.0 | 其他 | 否 | 2026-07-27 |
 | `spacepackets` | 0.32.0 | 其他 | 否 | 2026-09-09 |
 | `spacepy` | 0.7.0 | 其他 | 否 | 2026-09-11 |
@@ -1784,6 +1850,7 @@
 | `spakky-task` | 8.0.0 | 其他 | 否 | - |
 | `spakky-tracing` | 8.0.0 | 其他 | 否 | - |
 | `spakky-typer` | 8.0.0 | 其他 | 否 | - |
+| `spakky-vllm` | 8.0.0 | 其他 | 否 | - |
 | `spam-detector-ai` | 2.3.1 | AI 与机器学习 | 否 | - |
 | `spam-util` | 0.62 | 其他 | 否 | - |
 | `spandrel` | 0.4.2 | 其他 | 否 | 2026-08-05 |
@@ -1830,6 +1897,7 @@
 | `spawnpoint` | 0.11.0 | 其他 | 否 | - |
 | `spccc22` | 0.1.11 | 其他 | 否 | - |
 | `spdcalc-py` | 1.0.1 | 其他 | 是 | 2026-08-19 |
+| `spdk` | 26.5 | 其他 | 否 | - |
 | `spdl_core` | 0.6.0 | 其他 | 否 | 2026-08-27 |
 | `spdlog` | 2.0.6 | 其他 | 是 | - |
 | `spdx-python-model` | 0.0.6 | 其他 | 否 | 2026-08-25 |
@@ -1892,9 +1960,11 @@
 | `speedy-antlr-lua-parser` | 0.0.1 | 其他 | 是 | 2026-07-31 |
 | `speedywalk` | 0.4.0 | 其他 | 是 | 2026-08-18 |
 | `spellcraft` | 0.1.1 | 其他 | 是 | 2026-08-18 |
+| `spellcrypt` | 1.0.8 | 其他 | 否 | - |
 | `spellgen` | 0.5.1 | 其他 | 是 | - |
 | `speXtra` | 0.44.0 | 其他 | 否 | 2026-08-27 |
 | `spey` | 0.2.7 | 其他 | 是 | 2026-09-15 |
+| `spey-hs3` | 0.0.2 | 其他 | 否 | - |
 | `spey-pyhf` | 0.2.2 | 其他 | 否 | - |
 | `spf-validator` | 1.4.1 | 其他 | 否 | - |
 | `spf2ip` | 1.0.5 | 其他 | 否 | 2026-07-06 |
@@ -1938,6 +2008,7 @@
 | `sphinx-data-viewer` | 0.1.5 | 开发工具与测试 | 否 | 2026-07-07 |
 | `sphinx-design` | 0.7.0 | 开发工具与测试 | 否 | 2026-08-05 |
 | `sphinx-docsearch` | 0.3.1 | 开发工具与测试 | 否 | 2026-08-25 |
+| `sphinx-evita` | 0.3.1b0 | 开发工具与测试 | 否 | - |
 | `sphinx-exec-jupyter` | 0.4.2 | 开发工具与测试 | 否 | - |
 | `sphinx-favicon` | 1.1.0 | 开发工具与测试 | 否 | 2026-08-29 |
 | `sphinx-filter-tabs` | 1.6.0 | 开发工具与测试 | 否 | - |
@@ -2033,6 +2104,7 @@
 | `spidermon` | 1.27.0 | 其他 | 否 | 2026-09-13 |
 | `spiderweb-framework` | 2.7.0 | 其他 | 否 | - |
 | `spidev` | 3.8 | 其他 | 是 | 2026-08-16 |
+| `spiel-des-jahres` | 0.7.0 | 其他 | 否 | - |
 | `spiffe` | 0.3.0 | 其他 | 否 | 2026-08-06 |
 | `spiffe-defakto` | 1.0.5 | 其他 | 否 | - |
 | `spiffe-tls` | 0.4.0 | 其他 | 否 | 2026-07-28 |
@@ -2046,6 +2118,7 @@
 | `spindlex` | 1.0.1 | 其他 | 否 | 2026-07-28 |
 | `spindlex` | 1.0.4 | 其他 | 否 | - |
 | `spine-aws-common` | 0.2.16 | 基础设施与云服务 | 否 | - |
+| `spinepose` | 2.1.0 | 其他 | 否 | - |
 | `spinguin` | 0.2.0 | 其他 | 是 | 2026-08-01 |
 | `spinmc` | 0.3.0 | 其他 | 是 | 2026-08-01 |
 | `SpinOps` | 0.1.0 | 其他 | 是 | 2026-09-08 |
@@ -2092,6 +2165,7 @@
 | `spokenform` | 0.3.0 | 其他 | 否 | - |
 | `spond` | 1.2.1 | 其他 | 否 | 2026-08-29 |
 | `spond-classes` | 0.20.0 | 其他 | 否 | - |
+| `sponsorblock.py` | 1.0.0 | 其他 | 否 | - |
 | `spoof` | 2.4.2 | 其他 | 否 | - |
 | `spookyhash` | 2.1.1 | 其他 | 是 | 2026-09-15 |
 | `spooled` | 1.1.0 | 其他 | 否 | - |
@@ -2100,6 +2174,7 @@
 | `sports-skills` | 0.33.0 | 其他 | 否 | 2026-09-15 |
 | `sportsdataverse` | 0.0.75 | 其他 | 否 | - |
 | `spot-sdk-python` | 1.2.1 | 其他 | 否 | - |
+| `spotidry` | 0.0.12 | 其他 | 否 | - |
 | `spotify-utils` | 2.1.1 | 其他 | 否 | 2026-08-25 |
 | `spotifyscraper` | 3.9.2 | 其他 | 否 | 2026-09-14 |
 | `spotifython` | 0.2.13 | 其他 | 否 | 2026-08-25 |
@@ -2170,6 +2245,7 @@
 | `sqlalchemy-jsonfield` | 1.0.3 | 数据库与存储 | 否 | 2026-07-05 |
 | `sqlalchemy-kusto` | 3.1.2 | 数据库与存储 | 否 | 2026-08-28 |
 | `sqlalchemy-mixins` | 2.0.5 | 数据库与存储 | 否 | 2026-07-05 |
+| `sqlalchemy-postgres-point` | 0.2.1 | 数据库与存储 | 否 | - |
 | `sqlalchemy-rdsiam` | 1.0.3 | 数据库与存储 | 否 | - |
 | `sqlalchemy-repository` | 1.1.4 | 数据库与存储 | 否 | - |
 | `sqlalchemy-searchable` | 3.0.0 | 数据库与存储 | 否 | 2026-09-09 |
@@ -2219,6 +2295,7 @@
 | `sqlite-utils` | 4.2.1 | 数据库与存储 | 否 | - |
 | `sqlite-vec` | 0.1.6 | 数据库与存储 | 是 | - |
 | `sqlite-vec` | 0.1.9 | 数据库与存储 | 是 | - |
+| `sqlite-vec-client` | 2.4.1 | 数据库与存储 | 否 | - |
 | `sqlite-web` | 0.8.0 | 数据库与存储 | 否 | - |
 | `sqlite-zstd-build` | 0.3.2.41 | 开发工具与测试 | 是 | 2026-08-01 |
 | `sqlite3-api` | 2.0.4 | 数据库与存储 | 否 | 2026-08-18 |
@@ -2391,17 +2468,20 @@
 | `stackit-certificates` | 1.7.0 | 其他 | 否 | - |
 | `stackit-dns` | 0.8.0 | Web 与网络 | 否 | - |
 | `stackit-iaas` | 1.6.0 | 其他 | 否 | 2026-08-25 |
+| `stackit-intake` | 0.7.0 | 其他 | 否 | - |
 | `stackit-kms` | 0.12.0 | 其他 | 否 | - |
 | `stackit-logme` | 1.2.0 | 其他 | 否 | - |
 | `stackit-mariadb` | 1.2.0 | 数据库与存储 | 否 | - |
 | `stackit-modelserving` | 0.5.0 | 其他 | 否 | - |
 | `stackit-objectstorage` | 1.5.0 | 其他 | 否 | 2026-08-25 |
 | `stackit-observability` | 0.17.0 | 其他 | 否 | - |
+| `stackit-opensearch` | 1.2.0 | 数据库与存储 | 否 | - |
 | `stackit-postgresflex` | 1.5.0 | 数据库与存储 | 否 | - |
 | `stackit-rabbitmq` | 1.2.0 | 基础设施与云服务 | 否 | - |
 | `stackit-redis` | 1.2.0 | 数据库与存储 | 否 | - |
 | `stackit-resourcemanager` | 0.9.1 | 其他 | 否 | 2026-08-25 |
 | `stackit-ske` | 1.13.0 | 其他 | 否 | - |
+| `stackit-sqlserverflex` | 1.4.0 | 其他 | 否 | - |
 | `stacklet.client.platform` | 2026.8.10 | 其他 | 否 | - |
 | `stackone-ai` | 2.10.1 | AI 与机器学习 | 否 | - |
 | `stackone-defender` | 0.8.2 | 其他 | 否 | - |
@@ -2414,6 +2494,7 @@
 | `stadiamaps` | 8.1.0 | 其他 | 否 | - |
 | `staff-graded-xblock` | 4.0.1 | 其他 | 是 | - |
 | `stag-python` | 1.1.1 | 其他 | 是 | 2026-09-15 |
+| `stage-events-client` | 1.0.5 | 其他 | 否 | - |
 | `stagehand` | 4.0.0 | 其他 | 否 | 2026-08-11 |
 | `stagpy` | 0.23.0 | 其他 | 否 | - |
 | `staircase` | 2.8.0 | 其他 | 否 | - |
@@ -2428,6 +2509,7 @@
 | `standard-imghdr` | 3.13.0 | 其他 | 否 | 2026-07-14 |
 | `standard-knowledge` | 0.1.1 | 其他 | 是 | 2026-08-01 |
 | `standard-telnetlib` | 3.13.0 | 其他 | 否 | 2026-07-06 |
+| `standard-transform` | 2.0.0 | 其他 | 否 | - |
 | `standardbots` | 2.20260731.17 | 其他 | 否 | - |
 | `standardjson` | 0.3.1 | 其他 | 否 | 2026-07-08 |
 | `standardwebhooks` | 1.0.1 | 其他 | 否 | 2026-07-05 |
@@ -2473,6 +2555,7 @@
 | `starseer` | 0.4.7 | 其他 | 否 | - |
 | `starsessions` | 2.2.1 | 其他 | 否 | 2026-07-05 |
 | `starsim` | 3.5.2 | 其他 | 否 | - |
+| `startinpy` | 0.12.3 | 其他 | 是 | - |
 | `startrek` | 2.3.3 | 其他 | 否 | - |
 | `startype23` | 1.9.0 | 其他 | 否 | - |
 | `stash` | 0.3.1 | 其他 | 是 | 2026-08-02 |
@@ -2491,6 +2574,7 @@
 | `statewave` | 1.4.0 | 其他 | 否 | - |
 | `static3` | - | 其他 | 否 | 2026-06-30 |
 | `static_class_property` | 0.0.2 | 其他 | 否 | - |
+| `static_dicomweb_creator` | 0.2.11 | 其他 | 否 | - |
 | `static_ffmpeg` | 3.0 | 基础设施与云服务 | 否 | - |
 | `staticmap` | 0.5.7 | 其他 | 否 | 2026-07-15 |
 | `staticmodel` | 1.2.0 | 其他 | 否 | - |
@@ -2511,6 +2595,7 @@
 | `statsmodels` | 0.14.4 | 数据科学与计算 | 是 | 2026-06-09 |
 | `statsmodels` | 0.14.5 | 数据科学与计算 | 是 | - |
 | `statsmodels` | 0.14.6 | 数据科学与计算 | 是 | 2026-06-22 |
+| `statsplotly` | 0.3.2 | 数据科学与计算 | 否 | - |
 | `status` | 0.2.5 | 其他 | 否 | 2026-07-06 |
 | `statworx-theme` | 2.0.3 | 其他 | 否 | - |
 | `stav` | 0.4.1 | 其他 | 否 | - |
@@ -2528,6 +2613,7 @@
 | `stdlibs` | 2026.2.26 | 其他 | 是 | 2026-09-09 |
 | `steam-client` | 6.0.2 | 其他 | 否 | - |
 | `steam-clip-tui` | 0.1.5 | 其他 | 否 | - |
+| `steam-market-history` | 3.4.0 | 其他 | 否 | - |
 | `steamloop` | 1.2.3 | 其他 | 否 | 2026-08-25 |
 | `steampunk-spotter` | 6.1.0 | 其他 | 是 | - |
 | `steel-sdk` | 0.19.0 | 其他 | 否 | 2026-09-09 |
@@ -2551,6 +2637,7 @@
 | `steplock` | 0.3.0 | 其他 | 否 | - |
 | `stepmix` | 3.0.0 | 其他 | 否 | 2026-08-26 |
 | `steps-widget` | 0.2.9 | 其他 | 否 | - |
+| `stepup-queue` | 2.0.0rc3 | 基础设施与云服务 | 否 | - |
 | `stepup-reprep` | 4.0.0rc6 | 其他 | 否 | - |
 | `stereo2xenium` | 0.2.8 | 其他 | 是 | - |
 | `stestr` | 4.2.1 | 其他 | 否 | 2026-09-09 |
@@ -2608,6 +2695,7 @@
 | `stopwordsiso` | 0.7.1 | 其他 | 否 | 2026-08-25 |
 | `storage-actions` | 0.2.5 | 其他 | 是 | - |
 | `storage-device-managers` | 2.0.0 | 其他 | 否 | - |
+| `storage-node-env` | 0.14.0 | 其他 | 否 | - |
 | `storage3` | 2.31.0 | 其他 | 否 | - |
 | `storetle` | 0.5.3 | 其他 | 否 | - |
 | `stormlog` | 0.3.8 | 其他 | 否 | - |
@@ -2626,6 +2714,7 @@
 | `strands-compose` | 0.11.0 | 其他 | 否 | - |
 | `strands-compose-agentcore` | 0.10.0 | 其他 | 否 | - |
 | `strands-env` | 0.7.0 | 其他 | 否 | 2026-09-15 |
+| `strands-mcp-server` | 0.1.4 | AI 与机器学习 | 否 | - |
 | `strands-sglang` | 0.6.1 | 其他 | 否 | 2026-08-31 |
 | `strange-loops` | 0.11.0 | 其他 | 否 | - |
 | `stranger` | 0.10.2 | 其他 | 否 | - |
@@ -2639,6 +2728,7 @@
 | `strava-cz-api` | 2.5.3 | Web 与网络 | 是 | - |
 | `strava-offline` | 1.1.1 | 其他 | 否 | - |
 | `stravalib` | 2.5.0 | 其他 | 否 | 2026-07-08 |
+| `strawberry-django-phonenumber` | 0.2.2 | Web 与网络 | 否 | - |
 | `strawberry-graphql-django` | 0.90.0 | Web 与网络 | 否 | - |
 | `strawberry-orm` | 0.19.4 | 数据库与存储 | 否 | - |
 | `strawberry-sqlalchemy-mapper` | 0.8.0 | 数据库与存储 | 否 | 2026-07-06 |
@@ -2736,6 +2826,7 @@
 | `striprtf` | 0.0.32 | 其他 | 否 | 2026-07-02 |
 | `stripy` | 2.3.3 | 其他 | 是 | - |
 | `strive_ranker` | 2.5 | 其他 | 否 | - |
+| `strivio` | 2.1.4 | 其他 | 否 | - |
 | `strkernels` | 0.2.15 | 其他 | 是 | 2026-08-02 |
 | `strkit` | 0.25.0a5 | 其他 | 否 | - |
 | `strkit-rust-ext` | 0.29.0 | 其他 | 是 | - |
@@ -2809,6 +2900,7 @@
 | `subprocess32` | 3.5.4 | 其他 | 否 | 2026-08-18 |
 | `subprocrunner` | 2.0.1 | 其他 | 否 | - |
 | `subroutine` | 0.7.5 | 其他 | 否 | - |
+| `subschema` | 0.1.0 | 其他 | 否 | - |
 | `subscribeflow` | 1.4.0 | 其他 | 否 | - |
 | `subscription-tracker-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
 | `subset-mixture-model` | 1.0.0 | 其他 | 否 | - |
@@ -2871,6 +2963,7 @@
 | `sunpy` | 8.0.0 | 其他 | 是 | 2026-09-10 |
 | `sunshine-conversations-client` | 17.0.1 | 其他 | 否 | 2026-07-04 |
 | `sunstone-py` | 1.15.0 | 其他 | 否 | - |
+| `suntdataset` | 0.2.0 | 其他 | 否 | - |
 | `suntime` | 1.3.2 | 其他 | 否 | 2026-07-08 |
 | `suntimes` | 1.1.2 | 其他 | 否 | 2026-07-07 |
 | `supabase` | 2.31.0 | 其他 | 否 | 2026-09-11 |
@@ -2911,6 +3004,7 @@
 | `supertokens-rownd` | 0.1.12 | 其他 | 否 | - |
 | `supertonic` | 1.3.1 | 其他 | 否 | 2026-09-15 |
 | `supertree` | 1.1.0 | 其他 | 否 | - |
+| `superturtle` | 1.4.0 | 其他 | 否 | - |
 | `superu` | 2026.5.6.1 | 其他 | 否 | - |
 | `supervaizer` | 1.4.0 | 其他 | 否 | - |
 | `supervis` | 1.3.0 | 其他 | 否 | - |
@@ -2929,6 +3023,7 @@
 | `surety-db` | 0.0.2 | 数据库与存储 | 否 | - |
 | `surety-diff` | 0.0.3 | 其他 | 否 | 2026-08-29 |
 | `surety-ui` | 0.0.8 | 其他 | 否 | - |
+| `surf-archiver` | 0.1.5 | 其他 | 否 | - |
 | `surfa` | 0.6.3 | 其他 | 是 | - |
 | `Surfactant` | 0.0.0rc18 | 其他 | 否 | - |
 | `surfalize` | 0.18.3 | 其他 | 否 | - |
@@ -2960,10 +3055,13 @@
 | `suur-data` | 1.1.2 | 数据科学与计算 | 否 | - |
 | `suvra` | 26.5.0 | 其他 | 否 | - |
 | `svalint` | 1.0.2 | 其他 | 否 | - |
+| `svarog-forge` | 3.1.0 | 其他 | 否 | - |
 | `svc-infra` | 1.22.2 | 其他 | 否 | 2026-09-15 |
 | `svcs` | 26.1.0 | 其他 | 否 | 2026-08-05 |
+| `sveden-table-matrixizer` | 1.0.2 | 其他 | 否 | - |
 | `sversion` | 2.4.0 | 其他 | 否 | - |
 | `svg-helpers` | 1.0.0 | 其他 | 否 | - |
+| `svg-path-data` | 0.7.2 | 数据科学与计算 | 否 | - |
 | `svg-py` | 1.10.0 | 其他 | 否 | 2026-07-16 |
 | `svg-snip` | 1.2.0 | 其他 | 是 | - |
 | `svg-spriter-py` | 0.1.3 | 其他 | 是 | 2026-08-04 |
@@ -3194,6 +3292,7 @@
 | `swiglpk` | 5.0.13 | 其他 | 是 | 2026-07-22 |
 | `swimlane` | 10.19.6 | 其他 | 否 | 2026-09-09 |
 | `swiss-ai-hub-jambo` | 0.5.0 | AI 与机器学习 | 否 | - |
+| `swiss-knife-py` | 0.2.0 | 其他 | 否 | - |
 | `swiss_pollen` | 2.1.1 | 其他 | 否 | - |
 | `swisspair` | 0.2.1 | 其他 | 是 | 2026-08-04 |
 | `swissparlpy` | 2.1.0 | 其他 | 否 | - |
@@ -3216,6 +3315,7 @@
 | `swt3-ai` | 0.6.5 | AI 与机器学习 | 否 | - |
 | `swvo` | 1.2.6 | 其他 | 否 | - |
 | `sxscatalog` | 3.0.30 | 其他 | 否 | 2026-08-28 |
+| `sybaritic` | 0.1.2 | 其他 | 否 | - |
 | `sybil` | 10.1.0 | 其他 | 否 | - |
 | `sybil-extras` | 2026.8.16 | 其他 | 否 | 2026-09-09 |
 | `syelink` | 2.0.0 | 其他 | 否 | - |
@@ -3232,6 +3332,7 @@
 | `symba` | 2.2.1 | 其他 | 是 | 2026-08-02 |
 | `symbiont-sdk` | 1.15.0 | 其他 | 否 | - |
 | `symbol-sdk-python` | 3.3.2 | 其他 | 否 | - |
+| `symbol-tool` | 1.1.0.6 | 其他 | 否 | - |
 | `symbolic` | 13.9.0 | 其他 | 是 | 2026-08-27 |
 | `symbolic` | 8.7.2 | 其他 | 是 | 2026-08-29 |
 | `symbolic-compartmental-model` | 0.3.0 | 其他 | 否 | - |
@@ -3261,6 +3362,7 @@
 | `synapseclient` | 4.13.0 | 其他 | 否 | - |
 | `synapsekit` | 2.0.1 | 其他 | 否 | - |
 | `synapseml` | 1.1.3 | 其他 | 否 | 2026-08-05 |
+| `synapsex` | 0.1.0 | 其他 | 否 | - |
 | `sync-pre-commit-lock` | 0.9.1 | 开发工具与测试 | 否 | - |
 | `sync-with-uv` | 0.6.0 | 其他 | 否 | 2026-08-26 |
 | `sync_pre_commit_deps` | 0.0.5 | 开发工具与测试 | 否 | - |
@@ -3320,6 +3422,7 @@
 | `sysnet-pyutils` | 1.7.8 | 其他 | 否 | - |
 | `syspath` | 3.0.9 | 其他 | 否 | 2026-08-30 |
 | `sysrsync` | 1.1.1 | 其他 | 否 | 2026-07-09 |
+| `syssimx` | 0.2.0 | 其他 | 否 | - |
 | `sysstra` | 0.1.4.7.2 | 其他 | 否 | 2026-08-28 |
 | `system-calls` | 7.2 | 其他 | 否 | - |
 | `systembridgeconnector` | 5.4.4 | 其他 | 否 | 2026-08-25 |

@@ -1,4 +1,4 @@
-# L 开头的 Python 包（1,459 个）
+# L 开头的 Python 包（1,505 个）
 
 > [返回项目首页](../README.md)
 
@@ -33,6 +33,7 @@
 | `labthings-fastapi` | 0.3.0 | Web 与网络 | 否 | - |
 | `LabTools3` | 1.1.3.22 | 其他 | 否 | - |
 | `labview-fpga-hdl-tools` | 2.0.0.dev5 | 其他 | 否 | - |
+| `lacibus` | 1.1.4 | 其他 | 否 | - |
 | `lacrosse_view` | 1.1.2 | 其他 | 否 | 2026-08-25 |
 | `lacuscore` | 1.25.3 | 其他 | 否 | 2026-09-16 |
 | `lada` | 1.0.6 | 其他 | 否 | - |
@@ -41,6 +42,7 @@
 | `laddu-cpu` | 0.19.6 | 其他 | 是 | 2026-08-18 |
 | `ladim_plugins` | 2.10.1 | 其他 | 否 | - |
 | `ladok3` | 5.17 | 其他 | 否 | - |
+| `ladon-crawl` | 0.3.2 | 其他 | 否 | - |
 | `ladybug` | 0.22.1 | 其他 | 是 | - |
 | `ladybug-comfort` | 0.19.5 | 其他 | 否 | 2026-09-13 |
 | `ladybug-core` | 0.44.56 | 其他 | 否 | 2026-08-25 |
@@ -76,6 +78,7 @@
 | `lammps-mdi` | 0.1.8 | 其他 | 否 | - |
 | `lammps_ast` | 1.0.0 | 其他 | 否 | - |
 | `lammpsparser` | 0.0.8 | 其他 | 否 | - |
+| `lamoto` | 2026.8.1 | 其他 | 否 | - |
 | `lamp` | 0.2.1 | 其他 | 否 | - |
 | `LAMP-cortex` | 2026.5.18 | 其他 | 是 | - |
 | `lance-namespace` | 0.12.0 | 其他 | 否 | 2026-09-09 |
@@ -84,6 +87,7 @@
 | `lanctools` | 1.0.3 | 其他 | 是 | - |
 | `lander` | 1.2.0 | 其他 | 否 | - |
 | `landingai-ade` | 1.17.1 | 其他 | 否 | 2026-09-10 |
+| `landscape-widget` | 0.5.1 | 其他 | 否 | - |
 | `langbot-plugin` | 0.5.5 | 其他 | 否 | 2026-09-15 |
 | `langchain-ai-skills-framework` | 1.1.18 | AI 与机器学习 | 否 | 2026-09-15 |
 | `langchain-anthropic` | 1.4.8 | AI 与机器学习 | 否 | 2026-07-12 |
@@ -96,6 +100,7 @@
 | `langchain-azure-storage` | 1.2.0 | 基础设施与云服务 | 否 | - |
 | `langchain-ceramic` | 0.1.9 | AI 与机器学习 | 否 | - |
 | `langchain-chroma` | 1.1.0 | AI 与机器学习 | 否 | - |
+| `langchain-ckg` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `langchain-claude-cli` | 1.0.0 | AI 与机器学习 | 否 | - |
 | `langchain-cli` | 0.0.37 | AI 与机器学习 | 否 | - |
 | `langchain-cohere` | 0.6.0 | AI 与机器学习 | 否 | 2026-09-09 |
@@ -173,6 +178,7 @@
 | `langgraph-stream-parser` | 1.0.0 | 其他 | 否 | - |
 | `langgraph-supervisor` | 0.0.31 | 基础设施与云服务 | 否 | 2026-08-01 |
 | `langgraph-swarm` | 0.1.0 | 其他 | 否 | 2026-08-28 |
+| `langgraph_agentmesh` | 3.6.0 | 其他 | 否 | - |
 | `langgraph_dynamodb_checkpoint` | 0.3.1 | 数据库与存储 | 否 | - |
 | `langgraph_openai_serve` | 0.11.2 | 其他 | 否 | - |
 | `langid` | 1.1.6 | 其他 | 否 | 2026-08-01 |
@@ -239,6 +245,7 @@
 | `lasio` | 0.32 | 其他 | 否 | 2026-07-07 |
 | `laspy` | 2.7.0 | 其他 | 否 | 2026-07-04 |
 | `last9-genai` | 1.3.0 | 其他 | 否 | - |
+| `lastfm-mpris2-scrobbler` | 1.0.8 | 其他 | 否 | - |
 | `lastfmcollagegenerator` | 1.4.0 | 其他 | 否 | - |
 | `lastuuid` | 0.5.0 | 其他 | 是 | 2026-07-27 |
 | `laszip` | 0.3.0 | 其他 | 是 | 2026-07-22 |
@@ -260,6 +267,7 @@
 | `latin-rectangles` | 0.3.2 | 其他 | 否 | - |
 | `latincy-lexicon` | 0.11.1 | 其他 | 否 | - |
 | `latitude-sdk` | 9.10.0 | 其他 | 否 | - |
+| `latqcdtools` | 1.3.4 | 其他 | 否 | - |
 | `lattice-contract` | 0.6.3 | 其他 | 否 | - |
 | `lattices` | 0.5.1 | 其他 | 否 | 2026-08-27 |
 | `latzero` | 0.5.0 | 其他 | 否 | - |
@@ -271,9 +279,11 @@
 | `launchdarkly-server-sdk-ai` | 1.2.0 | AI 与机器学习 | 否 | 2026-08-25 |
 | `launchdarkly-server-sdk-ai-langchain` | 0.8.0 | AI 与机器学习 | 否 | - |
 | `launchdarkly-server-sdk-ai-openai` | 0.7.0 | AI 与机器学习 | 否 | - |
+| `launcherctl` | 1.0.2 | 其他 | 否 | - |
 | `launchpadlib` | 2.1.0 | 其他 | 否 | 2026-08-08 |
 | `launchpadlib` | 2.2.0 | 其他 | 否 | - |
 | `launchpy` | 0.5.0 | 其他 | 否 | - |
+| `LaunchRoblox` | 0.4.0 | 其他 | 否 | - |
 | `launchway` | 0.2.75 | 其他 | 否 | - |
 | `lauterbach-trace32-rcl` | 1.1.6 | 其他 | 否 | 2026-07-14 |
 | `lavaplay-glimpse.py` | 1.0.20.5 | 其他 | 否 | - |
@@ -283,6 +293,7 @@
 | `layered_config_tree` | 4.1.9 | 其他 | 否 | 2026-08-26 |
 | `layeredlearning` | 1.7.2 | 其他 | 否 | - |
 | `layerinfinite-sdk` | 0.4.5 | 其他 | 否 | - |
+| `layermesh` | 0.5.1 | 其他 | 否 | - |
 | `layernext-beta` | 3.25.1b4 | 其他 | 否 | - |
 | `layoutml` | 1.0.9 | 其他 | 否 | - |
 | `laytracer` | 0.4.0 | 其他 | 否 | - |
@@ -296,6 +307,7 @@
 | `lazy` | 2 | 其他 | 否 | - |
 | `lazy` | 2.0 | 其他 | 否 | 2026-07-05 |
 | `lazy-bear` | 0.0.19 | 其他 | 否 | - |
+| `lazy-github` | 0.6.6 | 其他 | 是 | - |
 | `lazy-imports` | 1.2.0 | 其他 | 否 | 2026-07-04 |
 | `lazy-loader` | 0.5 | 其他 | 否 | 2026-08-18 |
 | `lazy-loader-lib` | 0.1.7 | 其他 | 否 | - |
@@ -308,10 +320,12 @@
 | `lazyad` | 0.0.117 | 其他 | 否 | - |
 | `lazyasd` | 0.1.4 | 其他 | 否 | 2026-08-14 |
 | `lazybam` | 0.2.0 | 其他 | 是 | 2026-07-27 |
+| `lazychains` | 0.3.1 | 其他 | 否 | - |
 | `lazydocker-bin` | 0.25.2 | 基础设施与云服务 | 是 | - |
 | `lazygit-py` | 0.65.1 | 其他 | 是 | - |
 | `lazygit-py` | 0.66.0 | 其他 | 是 | - |
 | `lazyjira` | 0.2.2 | 其他 | 否 | - |
+| `lazylens` | 0.4.3 | 其他 | 否 | - |
 | `lazynet` | 0.8.1 | 其他 | 是 | 2026-07-27 |
 | `lazyq` | 0.1.0 | 其他 | 否 | - |
 | `lazyscribe` | 2.2.1 | 其他 | 否 | - |
@@ -337,6 +351,7 @@
 | `lcl-choice` | 0.1.40 | 其他 | 否 | - |
 | `lclpyo3` | 1.0.0 | 其他 | 是 | 2026-07-28 |
 | `lcm` | 1.5.2 | 其他 | 是 | 2026-07-16 |
+| `lcmodel_wrapper` | 0.2.0 | 其他 | 否 | - |
 | `lcms` | 2.19.1 | 其他 | 否 | 2026-07-23 |
 | `lcn_frontend` | 0.2.9 | 其他 | 否 | - |
 | `LCNE-patchseq-analysis` | 0.34.11 | 其他 | 否 | - |
@@ -346,6 +361,7 @@
 | `lcsajdump` | 2.0.7 | 其他 | 否 | - |
 | `LCSFinder` | 1.1.0 | 其他 | 是 | 2026-08-15 |
 | `lcsvec` | 0.0.1 | 其他 | 是 | 2026-07-28 |
+| `lcurvetools` | 1.2.0 | 其他 | 否 | - |
 | `lcwc` | 0.15.0 | 其他 | 否 | - |
 | `lczerolens` | 0.5.0 | 其他 | 否 | - |
 | `lda` | 3.0.2 | 其他 | 是 | 2026-07-30 |
@@ -366,12 +382,14 @@
 | `leaf-pymavlink` | 0.1.24 | 其他 | 是 | 2026-09-15 |
 | `leaf-server-common` | 0.1.25 | 其他 | 否 | 2026-08-27 |
 | `leafmap` | 0.63.1 | 其他 | 否 | 2026-09-10 |
+| `leafwaxtools` | 2.2.0 | 其他 | 否 | - |
 | `lean-explore` | 1.3.0 | 其他 | 否 | - |
 | `lean-interact` | 0.11.5 | 其他 | 否 | 2026-09-16 |
 | `lean-lsp-mcp` | 0.30.0 | AI 与机器学习 | 否 | 2026-09-09 |
 | `leanclient` | 0.12.0 | 其他 | 否 | 2026-07-15 |
 | `leanctx` | 0.3.1 | 其他 | 否 | - |
 | `leanup` | 0.3.1 | 其他 | 否 | - |
+| `learngrad` | 0.2.1 | 其他 | 否 | - |
 | `learning-agent` | 1.0.1 | AI 与机器学习 | 否 | - |
 | `learning-assistant` | 4.11.5 | 其他 | 否 | - |
 | `learning-credentials` | 0.5.3rc1 | 其他 | 否 | - |
@@ -492,6 +510,7 @@
 | `lghorizon` | 0.12.2 | 其他 | 否 | 2026-09-15 |
 | `lgtm-ai` | 1.6.0 | AI 与机器学习 | 否 | - |
 | `lgtm-cli` | 1.5.0 | 其他 | 否 | - |
+| `lgtm-mcp` | 1.0.1 | AI 与机器学习 | 否 | - |
 | `lhafile` | 0.3.1 | 其他 | 是 | 2026-07-27 |
 | `lhcb_ftcalib` | 2.0.1 | 其他 | 否 | - |
 | `lhotse` | 1.33.0 | 其他 | 否 | - |
@@ -610,7 +629,9 @@
 | `libparse` | 0.3.1 | 其他 | 是 | 2026-07-27 |
 | `libpass` | 1.9.3 | 其他 | 否 | 2026-08-08 |
 | `libpipe` | 0.7 | 其他 | 否 | - |
+| `libPyshell` | 0.6.0 | 其他 | 否 | - |
 | `libpyvinyl` | 1.4.0 | 其他 | 否 | - |
+| `libqcanvas` | 2026.7.14 | 其他 | 否 | - |
 | `libqcow-python` | 20260703 | 其他 | 是 | 2026-08-18 |
 | `library` | 3.2.3 | 其他 | 否 | 2026-08-27 |
 | `library-nudt-mcp` | 1.4.0 | AI 与机器学习 | 否 | - |
@@ -638,6 +659,7 @@
 | `libselinux` | 3.11 | 其他 | 否 | 2026-08-03 |
 | `libselinux` | 3.7.0 | 其他 | 否 | 2026-07-24 |
 | `libsemigroups-pybind11` | 1.4.4 | 其他 | 是 | 2026-07-27 |
+| `libseraph` | 0.3.3 | 其他 | 否 | - |
 | `libsettings` | 0.1.14 | 其他 | 是 | 2026-07-27 |
 | `libSGM` | 0.5.2 | 其他 | 是 | - |
 | `libskene` | 0.2.0 | 其他 | 是 | - |
@@ -654,6 +676,7 @@
 | `libtado` | 4.1.2 | 其他 | 否 | - |
 | `libthumbor` | 2.0.2 | 其他 | 否 | 2026-08-25 |
 | `libtiff` | 4.7.2 | 其他 | 否 | 2026-07-24 |
+| `libtimed` | 0.7.3 | 其他 | 否 | - |
 | `libtmux` | 0.61.0 | 其他 | 否 | 2026-08-29 |
 | `libtorrent` | 2.1.1 | 其他 | 是 | - |
 | `liburing` | 2.15 | 其他 | 否 | 2026-08-03 |
@@ -743,6 +766,7 @@
 | `likelihood` | 2.1.19 | 其他 | 是 | - |
 | `liknorm` | 2.0.0 | 其他 | 是 | 2026-07-27 |
 | `lilcom` | 1.8.2 | 其他 | 是 | 2026-08-05 |
+| `lilliepy-statics` | 7.1 | 其他 | 否 | - |
 | `lillux` | 0.2.1 | 其他 | 是 | - |
 | `lilya` | 0.27.0 | 其他 | 否 | 2026-09-15 |
 | `limacharlie` | 5.6.2 | 其他 | 否 | 2026-09-15 |
@@ -756,6 +780,8 @@
 | `lims-utils` | 0.4.15 | 其他 | 否 | - |
 | `lims2-sdk` | 0.13.0 | 其他 | 否 | - |
 | `linafish` | 2.2.0 | 其他 | 否 | - |
+| `lincl` | 4.0.2 | 其他 | 否 | - |
+| `lindoai` | 1.1.0 | 其他 | 否 | - |
 | `line-bot-sdk` | 3.25.0 | 其他 | 否 | 2026-07-25 |
 | `line-profiler` | 4.2.0 | 开发工具与测试 | 是 | - |
 | `line-profiler` | 5.0.0 | 开发工具与测试 | 是 | - |
@@ -780,10 +806,12 @@
 | `linglit` | 1.8.0 | 其他 | 否 | - |
 | `lingo-ai` | 2.1.0 | AI 与机器学习 | 否 | - |
 | `lingo-loop` | 0.1.5 | 其他 | 否 | - |
+| `lingtai-imap` | 0.1.0 | Web 与网络 | 否 | - |
 | `lingtai-wechat` | 0.1.2 | 其他 | 否 | - |
 | `lingua-language-detector` | 2.1.1 | 其他 | 是 | - |
 | `linguars` | 0.4.0 | 其他 | 是 | 2026-07-31 |
 | `lingxingapi` | 2.1.8 | 其他 | 否 | 2026-09-17 |
+| `link-rep` | 0.0.5 | 其他 | 否 | - |
 | `linkapy` | 1.9.0 | 其他 | 是 | 2026-09-08 |
 | `linkchecker` | 10.6.0 | 其他 | 否 | 2026-08-08 |
 | `linkd` | 0.6.2 | 其他 | 否 | 2026-08-31 |
@@ -829,11 +857,13 @@
 | `lionagi` | 0.35.0 | 其他 | 否 | 2026-09-15 |
 | `lionweb` | 0.4.3 | 其他 | 否 | - |
 | `lipi-aparsoft` | 1.0.9 | 其他 | 否 | - |
+| `lipstick` | 0.0.10 | 其他 | 否 | - |
 | `liquibook` | 2.0.1 | 其他 | 是 | - |
 | `liquid-dsp` | 1.8.0 | 其他 | 是 | 2026-07-27 |
 | `liquid-loop` | 0.1.1 | 其他 | 否 | - |
 | `liquidpy` | 0.9.0 | 其他 | 否 | 2026-07-08 |
 | `liquiphy` | 1.3.2 | 其他 | 否 | - |
+| `liquipydia` | 0.1.2 | 其他 | 否 | - |
 | `lir` | 1.7.1 | 其他 | 否 | - |
 | `lirix` | 2.0.4 | 其他 | 否 | - |
 | `lisaorbits` | 3.1.0 | 其他 | 否 | - |
@@ -911,6 +941,7 @@
 | `livvkit` | 3.4.0 | 其他 | 否 | - |
 | `livy` | 0.8.0 | 其他 | 否 | 2026-07-04 |
 | `liwancai-PyDBLinks` | 1.0.10 | 其他 | 否 | - |
+| `liwancai-PyTools` | 1.0.2 | 其他 | 否 | - |
 | `lixi` | 0.12.8 | 其他 | 否 | - |
 | `lixinger-python` | 0.3.26 | 其他 | 否 | - |
 | `lizard` | 1.23.0 | 其他 | 否 | 2026-07-04 |
@@ -982,6 +1013,7 @@
 | `llama-index-storage-docstore-postgres` | 0.6.0 | 数据库与存储 | 否 | - |
 | `llama-index-storage-kvstore-postgres` | 0.6.0 | 数据库与存储 | 否 | 2026-09-09 |
 | `llama-index-storage-kvstore-redis` | 0.5.1 | 数据库与存储 | 否 | 2026-09-13 |
+| `llama-index-tools-exa` | 0.5.2 | AI 与机器学习 | 否 | - |
 | `llama-index-tools-insumer` | 0.5.0 | AI 与机器学习 | 否 | - |
 | `llama-index-tools-mcp` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `llama-index-utils-workflow` | 0.11.0 | AI 与机器学习 | 否 | 2026-09-09 |
@@ -1017,12 +1049,14 @@
 | `llm-agents-from-scratch` | 0.0.23 | AI 与机器学习 | 否 | - |
 | `llm-api-scope` | 0.8.0 | AI 与机器学习 | 否 | - |
 | `llm-autotune` | 1.6.0 | AI 与机器学习 | 否 | - |
+| `llm-behave` | 0.2.0 | 开发工具与测试 | 否 | - |
 | `LLM-Bridge` | 2.1.10 | AI 与机器学习 | 否 | 2026-08-25 |
 | `llm-codegen-research` | 2.19 | AI 与机器学习 | 否 | - |
 | `llm-compliance-comparison-mcp` | 1.0.13 | AI 与机器学习 | 否 | - |
 | `llm-context` | 0.6.3 | AI 与机器学习 | 否 | - |
 | `llm-extractinator` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `llm-feedback-control` | 0.3.1 | AI 与机器学习 | 否 | - |
+| `llm-iaedu` | 0.5 | AI 与机器学习 | 否 | - |
 | `llm-ide-rules` | 0.13.0 | AI 与机器学习 | 否 | - |
 | `llm-interaction` | 0.1.7 | AI 与机器学习 | 否 | - |
 | `llm-katan` | 0.22.0 | AI 与机器学习 | 否 | 2026-09-09 |
@@ -1063,6 +1097,7 @@
 | `llmmaster` | 1.5.0 | 其他 | 否 | - |
 | `llmoji` | 2.1.2 | 其他 | 否 | - |
 | `llmpivot` | 0.2.0 | 其他 | 否 | - |
+| `llmprof` | 0.1.4 | 其他 | 否 | - |
 | `LLMPrompts` | 0.3.0 | 其他 | 否 | - |
 | `llmrix-skill` | 0.2.10 | 其他 | 否 | - |
 | `llmrouter-lib` | 0.4.0 | 其他 | 否 | - |
@@ -1111,7 +1146,9 @@
 | `lmnr-claude-code-proxy` | 0.2.0 | 其他 | 是 | - |
 | `lmnt` | 2.13.0 | 其他 | 否 | 2026-09-15 |
 | `lmp2gro` | 1.0.8 | 其他 | 否 | - |
+| `lmsadwl` | 1.0.2 | 其他 | 否 | - |
 | `lmstrix` | 1.0.83 | 其他 | 否 | - |
+| `lmsy_w2v_rfs` | 0.1.5 | 其他 | 否 | - |
 | `lncrawl-scraper` | 1.9.0 | 其他 | 否 | 2026-08-31 |
 | `lncrawl-translator` | 0.2.2 | 其他 | 否 | - |
 | `lnhistoryclient` | 4.0.0 | 其他 | 否 | - |
@@ -1131,6 +1168,7 @@
 | `local-geocode` | 0.0.2 | 其他 | 否 | 2026-08-29 |
 | `local-openai2anthropic` | 0.7.3 | 其他 | 否 | 2026-08-28 |
 | `local-operator` | 0.19.1 | 其他 | 否 | - |
+| `local_github` | 0.1.6 | 其他 | 否 | - |
 | `localdb-json` | 1 | 其他 | 否 | - |
 | `localdb-json` | 1.0 | 其他 | 否 | 2026-07-13 |
 | `locale-simple` | 0.109 | 其他 | 否 | - |
@@ -1148,6 +1186,7 @@
 | `localstack-utils` | 1.0.5 | 其他 | 否 | 2026-09-17 |
 | `locat` | 0.1.6 | 其他 | 否 | - |
 | `locate` | 1.1.1 | 其他 | 否 | 2026-07-03 |
+| `location-text-block-local` | 0.0.6 | 其他 | 否 | - |
 | `location-tracker` | 2.1.3 | 其他 | 否 | - |
 | `loci_api` | 0.2.43 | Web 与网络 | 否 | - |
 | `lockbot` | 2.9.5 | 其他 | 否 | - |
@@ -1210,6 +1249,7 @@
 | `logikal-docs` | 1.2.6 | 开发工具与测试 | 否 | - |
 | `logikal-utils` | 1.10.1 | 其他 | 否 | 2026-08-31 |
 | `logis-sdk` | 0.3.6 | 其他 | 否 | - |
+| `logisticpca` | 0.4.0 | 其他 | 否 | - |
 | `logistics-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - |
 | `logistro` | 2.0.1 | 其他 | 否 | 2026-07-03 |
 | `logits-sdk` | 0.1.6 | 其他 | 否 | - |
@@ -1217,6 +1257,7 @@
 | `logmap` | 0.4.0 | 其他 | 否 | - |
 | `logmuse` | 0.3.0 | 其他 | 否 | 2026-07-08 |
 | `logomaker` | 0.8.7 | 其他 | 否 | 2026-07-08 |
+| `logos-sdk` | 0.0.25.dev38 | 其他 | 否 | - |
 | `logprise` | 1.4.2 | 其他 | 否 | - |
 | `logqbit` | 0.7.1 | 其他 | 否 | - |
 | `lograder` | 0.3.9 | 其他 | 否 | - |
@@ -1231,6 +1272,7 @@
 | `logurich` | 0.9.3 | 其他 | 否 | - |
 | `loguru` | 0.7.3 | 其他 | 否 | 2026-07-15 |
 | `loguru-logging-intercept` | 0.1.7 | 其他 | 否 | 2026-08-26 |
+| `logus-lgpd` | 1.0.5 | 其他 | 否 | - |
 | `logust` | 0.4.2 | 其他 | 是 | 2026-08-25 |
 | `logutils` | 0.3.5 | 其他 | 否 | 2026-08-27 |
 | `logwell` | 1.1.4 | 其他 | 否 | - |
@@ -1245,6 +1287,7 @@
 | `loman` | 0.7.0 | 其他 | 否 | 2026-09-15 |
 | `londonaicentre-mesa-types` | 2.5.0 | 开发工具与测试 | 否 | - |
 | `londonaicentre-mesa-utils` | 1.4.0 | 其他 | 否 | - |
+| `londonaicentre-oncoschema` | 2.1.0 | 其他 | 否 | - |
 | `Longbow` | 1.5.5 | 其他 | 否 | - |
 | `longbridge` | 4.4.1 | 其他 | 是 | 2026-07-29 |
 | `longport` | 4.3.7 | 其他 | 是 | 2026-08-27 |
@@ -1401,6 +1444,7 @@
 | `lunatone-rest-api-client` | 0.10.0 | Web 与网络 | 否 | 2026-09-15 |
 | `lunchmoney-python` | 2.26.0 | 其他 | 否 | - |
 | `lunchmoney-python-async` | 2.26.0 | 其他 | 否 | - |
+| `lunchsimple` | 0.3.3 | 其他 | 否 | - |
 | `luno-python` | 0.3.0 | 其他 | 否 | - |
 | `lunr` | 0.8.0 | 其他 | 否 | 2026-07-06 |
 | `lupa` | 2.8 | 其他 | 是 | 2026-08-02 |
@@ -1413,6 +1457,7 @@
 | `lusid-sdk` | 2.3.269 | 其他 | 否 | - |
 | `lusid-workflow-sdk` | 2.3.17 | 其他 | 否 | 2026-08-29 |
 | `lute3` | 3.10.3 | 其他 | 否 | - |
+| `lutflow` | 0.2.0 | 其他 | 否 | - |
 | `luxai-robot` | 0.6.9 | 其他 | 否 | - |
 | `luxetc` | 0.2.1 | 其他 | 否 | - |
 | `luxorasap` | 1.0.9 | 其他 | 否 | - |
@@ -1441,6 +1486,7 @@
 | `lxml-html-clean` | 0.4.5 | 其他 | 否 | 2026-08-05 |
 | `lyceum-cli` | 1.1.1 | 其他 | 否 | - |
 | `lychrel` | 0.8.0 | 其他 | 是 | 2026-07-31 |
+| `lynceus` | 2.1.0 | 其他 | 否 | - |
 | `lyngdorf` | 1.9.0 | 其他 | 否 | 2026-08-25 |
 | `lynkio` | 1.2.8 | 其他 | 否 | - |
 | `lyric-py` | 0.1.7 | 其他 | 是 | 2026-07-27 |

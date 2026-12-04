@@ -1,4 +1,4 @@
-# A 开头的 Python 包（19,386 个）
+# A 开头的 Python 包（19,437 个）
 
 > [返回项目首页](../README.md)
 
@@ -1097,6 +1097,7 @@
 | `AbsGarden` | 0.0.1 | 其他 | 否 | 2026-08-25 |
 | `absl-py` | 0.9.0 | 其他 | 否 | 2026-08-09 |
 | `absl_extra` | 0.1.3 | 其他 | 否 | 2026-08-19 |
+| `abslang` | 0.2.2 | 其他 | 否 | - |
 | `ABSmartly` | 0.2.4 | 其他 | 否 | 2026-08-18 |
 | `absnjw456tbh` | 0.1.0 | 其他 | 否 | 2026-08-09 |
 | `absolidix-client` | 0.8.4 | 其他 | 否 | - |
@@ -1157,6 +1158,7 @@
 | `abstract_hugpy_dev` | 0.1.233 | 其他 | 否 | 2026-09-15 |
 | `abstract_queries` | 0.0.0.116 | 其他 | 否 | 2026-09-14 |
 | `abstract_rendering` | 0.5.1 | 其他 | 是 | 2026-09-09 |
+| `abstract_search` | 0.0.0.41 | 其他 | 否 | - |
 | `abstract_singleton` | 1.0.1 | 其他 | 否 | 2026-08-19 |
 | `abstract_tracker` | 0.1.1 | 其他 | 否 | - |
 | `abstract_utilities` | 0.2.2.784 | 其他 | 否 | 2026-08-29 |
@@ -1816,6 +1818,7 @@
 | `acml` | 0.2.4 | 其他 | 否 | 2026-09-09 |
 | `acmsg` | 0.3.1 | 其他 | 否 | - |
 | `acmt` | 0.3.1 | 其他 | 否 | 2026-08-09 |
+| `acmt001-mcp` | 0.0.6 | AI 与机器学习 | 否 | - |
 | `acn-client` | 1.0.2 | 其他 | 否 | - |
 | `acnawebcli` | 0.1.0 | 其他 | 否 | 2026-08-19 |
 | `acnaweblib` | 0.1.19 | 其他 | 否 | 2026-08-19 |
@@ -2950,6 +2953,7 @@
 | `adminbounds` | 0.6.1 | 其他 | 否 | 2026-08-07 |
 | `adminconsult-sdk` | 1.0.7 | 其他 | 否 | 2026-08-09 |
 | `adminfinder` | 1.0.3 | 其他 | 否 | 2026-08-19 |
+| `adminica-mcp` | 1.0.7 | AI 与机器学习 | 否 | - |
 | `administracli` | 0.0.0 | 其他 | 否 | 2026-08-07 |
 | `administrate` | 0.1.1 | 其他 | 否 | 2026-08-07 |
 | `adminita` | 0.1.12 | 其他 | 否 | 2026-07-30 |
@@ -5600,6 +5604,7 @@
 | `agentmessage` | 0.1.4 | 其他 | 否 | - |
 | `agentmeter` | 0.3.2 | 其他 | 否 | - |
 | `agentmeter-caleb12` | 0.1.0 | 其他 | 否 | 2026-09-09 |
+| `agentmeter-obs` | 0.1.5 | 其他 | 否 | - |
 | `agentmetering` | 0.1.0 | 其他 | 否 | 2026-08-28 |
 | `agentmetrics` | 0.2.0 | 其他 | 否 | 2026-09-09 |
 | `agentmind` | 0.3.5 | 其他 | 否 | - |
@@ -8546,6 +8551,7 @@
 | `aioesphomeapi` | 46.4.1 | 其他 | 是 | 2026-09-18 |
 | `aioetherscan` | 0.9.4 | 其他 | 否 | 2026-08-18 |
 | `aioeufyclean` | 0.5.1 | 其他 | 否 | - |
+| `aioeventbus` | 1.0.4 | 其他 | 否 | - |
 | `aioevtracker` | 0.1.0 | 其他 | 否 | 2026-08-10 |
 | `aioeway` | 1.0.3 | 其他 | 否 | 2026-08-10 |
 | `aioexec` | 0.5.1 | 其他 | 否 | 2026-08-20 |
@@ -9448,6 +9454,7 @@
 | `aipotheosislabs` | 0.0.1b3 | 其他 | 否 | 2026-08-18 |
 | `aipowershell` | 0.2.0 | 其他 | 否 | 2026-08-10 |
 | `aipp` | 0.1.3 | 其他 | 否 | 2026-08-10 |
+| `aipp-langchain` | 0.1.0 | AI 与机器学习 | 否 | - |
 | `aipproto` | 0.0.4 | 其他 | 否 | 2026-08-10 |
 | `aippt-mcp` | 0.0.4 | AI 与机器学习 | 是 | - |
 | `aippy-cli` | 0.1.1 | 其他 | 否 | 2026-08-03 |
@@ -13680,6 +13687,7 @@
 | `amalgam-panel` | 0.1.6 | 其他 | 否 | - |
 | `amalgamation-ai-sdk` | 0.0.1 | AI 与机器学习 | 是 | 2026-09-09 |
 | `amalitech-subsys-june` | 0.9.11 | 其他 | 否 | 2026-08-20 |
+| `amanai` | 0.3.1 | 其他 | 否 | - |
 | `amancal` | 0.1.0 | 其他 | 否 | 2026-08-18 |
 | `amanda` | 0.2 | 其他 | 否 | 2026-08-25 |
 | `AMANDA047` | 0.0.3 | 其他 | 否 | 2026-08-20 |
@@ -14572,6 +14580,7 @@
 | `ANARCI` | 2026.2.13.2 | 其他 | 否 | 2026-09-11 |
 | `anarcii` | 2.0.8 | 其他 | 否 | 2026-09-11 |
 | `anas1` | 1.0 | 其他 | 否 | 2026-08-18 |
+| `anas_ai_search` | 1.4.0 | AI 与机器学习 | 否 | - |
 | `anaspro` | 1.0.0 | 其他 | 否 | 2026-08-18 |
 | `anastruct` | 1.7.0 | 其他 | 是 | 2026-07-29 |
 | `anasxon_math` | 1.0.0 | 数据科学与计算 | 否 | - |
@@ -14865,6 +14874,7 @@
 | `anilist-api` | 0.1.0 | Web 与网络 | 否 | 2026-08-18 |
 | `anilist-chart` | 0.0.4 | 其他 | 否 | 2026-08-08 |
 | `anilist-tui` | 0.1.2 | 其他 | 否 | 2026-08-08 |
+| `anilist-wrapper` | 1.1.4 | 其他 | 否 | - |
 | `anilistpy` | 0.1.0 | 其他 | 是 | 2026-08-28 |
 | `anima-cli` | 0.1.1 | 其他 | 否 | 2026-08-08 |
 | `anima-dao` | 0.2.0 | 其他 | 否 | 2026-08-18 |
@@ -16061,6 +16071,7 @@
 | `anvil-workspaces` | 0.1.0 | 其他 | 否 | 2026-08-14 |
 | `anvil_ml` | 0.0.2 | AI 与机器学习 | 否 | 2026-08-20 |
 | `anvl-monitor` | 0.3.10 | 其他 | 否 | 2026-08-14 |
+| `anvpy` | 0.1.4 | 其他 | 否 | - |
 | `anvyonagentic` | 3.0.2 | 其他 | 否 | 2026-08-14 |
 | `anxinxin-mcp-data-analzyer` | 0.1.2 | 数据科学与计算 | 否 | 2026-08-14 |
 | `anxwritter` | 1.25.0 | 其他 | 否 | 2026-09-11 |
@@ -16301,6 +16312,7 @@
 | `anywidget` | 0.11.0 | 其他 | 否 | 2026-09-09 |
 | `anywidget-aggrid` | 0.1.0 | 其他 | 否 | 2026-08-18 |
 | `anywidget-archimate` | 0.2.0 | 其他 | 否 | 2026-08-14 |
+| `anywidget-bundle` | 0.0.1 | 其他 | 否 | - |
 | `anywidget-glsl` | 1.0.0 | 其他 | 否 | 2026-08-14 |
 | `anywidget-graph` | 0.3.1 | 其他 | 否 | 2026-09-09 |
 | `anywidget-vector` | 0.3.2 | 其他 | 否 | 2026-08-14 |
@@ -17037,6 +17049,7 @@
 | `apiosintDS` | 2.0.3 | 其他 | 否 | 2026-08-18 |
 | `apiout` | 0.6.0 | 其他 | 否 | 2026-08-28 |
 | `apip-sdk-core` | 0.2.1 | 其他 | 否 | 2026-08-08 |
+| `apipatch` | 0.6.2 | 其他 | 否 | - |
 | `apipclima` | 0.0.3 | 其他 | 否 | 2026-08-28 |
 | `apipeline` | 0.2.12 | 其他 | 否 | 2026-08-29 |
 | `apiperu` | 0.0.3 | 其他 | 否 | 2026-08-18 |
@@ -17075,7 +17088,9 @@
 | `apisec` | 1.0 | 其他 | 否 | 2026-08-18 |
 | `apisec-ai-surface` | 1.0.7 | AI 与机器学习 | 否 | - |
 | `apiseek` | 0.3 | 其他 | 否 | - |
+| `apishake` | 1.0.4 | 其他 | 否 | - |
 | `apishare` | 0.2.0 | 其他 | 否 | - |
+| `apishare-tunnel` | 1.0.4 | 其他 | 否 | - |
 | `APISimplify` | 0.0.6 | 其他 | 否 | 2026-08-18 |
 | `apisix-client` | 1.0.3 | 其他 | 否 | 2026-08-08 |
 | `apisix-python-client` | 0.1.0 | 其他 | 否 | 2026-08-18 |
@@ -18020,6 +18035,8 @@
 | `aptosindexer` | 0.0.1 | 其他 | 否 | 2026-08-25 |
 | `aptpath-models` | 0.1.3 | 其他 | 否 | 2026-08-08 |
 | `aptracker` | 2.2.1 | 其他 | 否 | 2026-08-08 |
+| `aptrade` | 0.0.4 | 其他 | 否 | - |
+| `aptree` | 0.3.1 | 其他 | 否 | - |
 | `Aptus` | 3.0.1 | 其他 | 是 | 2026-08-31 |
 | `aptx-activation` | 0.0.6 | 其他 | 否 | 2026-08-08 |
 | `aptx-neuron` | 0.0.9 | 其他 | 否 | 2026-08-08 |
@@ -18134,9 +18151,11 @@
 | `aracnid-core` | 1.5.1 | 其他 | 否 | - |
 | `arandu` | 0.14.3 | 其他 | 否 | 2026-08-28 |
 | `araras` | 2.7.0 | 其他 | 否 | - |
+| `araxai` | 0.3.1 | 其他 | 否 | - |
 | `arazzo_runner` | 0.9.6 | 其他 | 否 | 2026-08-31 |
 | `arbi` | 1.33.4 | 其他 | 否 | - |
 | `arbiter-client` | 0.9.3.dev1 | 其他 | 是 | - |
+| `arbiter-imap` | 0.9.3.dev1 | Web 与网络 | 否 | - |
 | `arbok_driver` | 2.6.2 | 其他 | 否 | - |
 | `arbor-agent` | 0.1.4 | AI 与机器学习 | 否 | - |
 | `arc-agi` | 0.9.9 | 其他 | 否 | 2026-08-25 |
@@ -18156,8 +18175,10 @@
 | `arcade_xero_api` | 0.2.2 | Web 与网络 | 否 | - |
 | `arcadedb-haystack` | 1.5.0 | 其他 | 否 | - |
 | `arcadepy` | 1.10.0 | 其他 | 否 | 2026-07-06 |
+| `arcadia-auth` | 0.1 | 其他 | 否 | - |
 | `arcadia-pycolor` | 0.8.0 | 其他 | 否 | - |
 | `arcana-agent` | 1.2.0 | AI 与机器学习 | 否 | - |
+| `arcanada-output-guard` | 0.1.3 | 其他 | 否 | - |
 | `arcane-core` | 1.39.0 | 其他 | 否 | 2026-08-26 |
 | `arcane-facebook` | 1.6.2 | 其他 | 否 | - |
 | `arcane-flask` | 4.0.0 | Web 与网络 | 否 | - |
@@ -18180,6 +18201,8 @@
 | `archextractor` | 0.2.2 | 其他 | 否 | - |
 | `archi` | 3.8.7.0 | 其他 | 是 | 2026-07-29 |
 | `archibald` | 1.2.0 | 其他 | 否 | - |
+| `archiet-microcodegen` | 0.2.3 | 其他 | 否 | - |
+| `archiet-xray` | 0.2.4 | 数据科学与计算 | 否 | - |
 | `archil` | 0.11.0 | 其他 | 否 | 2026-08-31 |
 | `archil-openapi` | 0.0.12 | 其他 | 否 | - |
 | `archinfo` | 9.2.223 | 其他 | 否 | 2026-07-15 |
@@ -18234,7 +18257,9 @@
 | `argparse-addons` | 0.12.0 | 其他 | 否 | 2026-07-12 |
 | `argparse-color-formatter` | 3.0.0 | 其他 | 否 | - |
 | `argparse-dataclass` | 2.0.0 | 其他 | 否 | 2026-07-04 |
+| `argparse-extd` | 0.0.7 | 其他 | 否 | - |
 | `argparse-from-file` | 1.8 | 其他 | 否 | - |
+| `argparse-help-i18n` | 0.2.2 | 其他 | 否 | - |
 | `argparse-help-markdown` | 1.1.7 | 其他 | 否 | - |
 | `argparse-logging` | 2020.11.26 | 其他 | 否 | 2026-07-13 |
 | `argsense` | 1.1.2 | 其他 | 否 | - |
@@ -18255,6 +18280,7 @@
 | `ariadne-memory` | 0.12.1 | 其他 | 否 | - |
 | `arianna-ppl` | 0.4.0 | 其他 | 否 | - |
 | `aridity` | 102 | 其他 | 否 | 2026-08-06 |
+| `aris-sdk` | 0.1.4 | 其他 | 否 | - |
 | `aristaproto` | 0.1.5 | 其他 | 否 | 2026-09-10 |
 | `aristech-stt-client` | 2.4.0 | 其他 | 否 | - |
 | `arithma` | 2.0.2 | 其他 | 是 | - |
@@ -18306,6 +18332,7 @@
 | `arpy` | 2.3.0 | 其他 | 否 | 2026-07-16 |
 | `arq` | 0.28.0 | 其他 | 否 | 2026-09-09 |
 | `arr-py-client` | 0.11.0 | 其他 | 否 | - |
+| `arr-stack-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
 | `arrakis-schema` | 0.5.0 | 其他 | 否 | 2026-08-26 |
 | `arrakis-server` | 0.16.1 | 其他 | 否 | - |
 | `array-api-compat` | 1.15.0 | 数据科学与计算 | 否 | 2026-09-09 |
@@ -18415,6 +18442,7 @@
 | `asgi-tools` | 3.0.0 | 其他 | 是 | 2026-08-19 |
 | `asgiproxy` | 0.2.0 | 其他 | 否 | 2026-08-08 |
 | `asgiref` | 3.12.1 | 其他 | 否 | 2026-07-15 |
+| `asgl` | 2.2.0 | 其他 | 是 | - |
 | `ash-kms` | 0.1.13 | 其他 | 否 | - |
 | `asharehub` | 0.8.0 | 其他 | 否 | - |
 | `asherah` | 0.5.56 | 其他 | 是 | 2026-08-19 |
@@ -18446,9 +18474,11 @@
 | `asn1` | 3.3.0 | 其他 | 否 | 2026-07-04 |
 | `asn1crypto` | 1.5.1 | 其他 | 否 | 2026-07-10 |
 | `asn1tools` | 0.167.0 | 其他 | 否 | - |
+| `asncounter` | 0.7.0 | 其他 | 否 | - |
 | `asok` | 0.6.0 | 其他 | 否 | - |
 | `asp_selftest` | 0.1.14 | 其他 | 否 | - |
 | `aspartik` | 0.1.0a4 | 其他 | 是 | 2026-07-29 |
+| `aspect-data` | 0.0.3.post1 | 数据科学与计算 | 否 | - |
 | `asphodel` | 2.1.1 | 其他 | 是 | - |
 | `aspire-inference` | 0.1.0 | 其他 | 否 | - |
 | `aspish` | 0.8.0 | 其他 | 否 | - |
@@ -18654,6 +18684,7 @@
 | `asyncstdlib-fw` | 6.2.3 | 其他 | 否 | 2026-08-12 |
 | `asynctor` | 0.14.0 | 其他 | 否 | - |
 | `asyncvarlink` | 0.3.2 | 其他 | 否 | - |
+| `asyncvictoria` | 0.8.0 | 其他 | 否 | - |
 | `asyncwebostv` | 0.4.0 | 其他 | 否 | - |
 | `asyncwhois` | 1.1.13 | 其他 | 否 | 2026-08-25 |
 | `asyncyt` | 2.1.4 | 其他 | 否 | - |
@@ -18717,6 +18748,7 @@
 | `atomic-bomb-engine` | 0.42.0 | 其他 | 是 | - |
 | `atomic-counter` | 0.1.4 | 其他 | 是 | 2026-07-29 |
 | `atomic-dict` | 0.5.0 | 其他 | 是 | 2026-07-09 |
+| `atomic-weights` | 2023.1.0 | 其他 | 否 | - |
 | `atomicarray` | 0.0.1 | 数据科学与计算 | 是 | 2026-07-29 |
 | `atomics` | 1.0.3 | 其他 | 是 | 2026-07-25 |
 | `atomicwriter` | 0.3.0 | 其他 | 是 | 2026-07-25 |
@@ -18749,6 +18781,7 @@
 | `atoti-server-directquery-redshift` | 6.2.0 | 其他 | 否 | - |
 | `atoti-server-directquery-synapse` | 6.2.0 | 其他 | 否 | - |
 | `atoti-server-jdbc` | 6.2.0 | 其他 | 否 | - |
+| `atoti-server-spring-boot-admin` | 6.2.0 | 其他 | 否 | - |
 | `atproto` | 0.0.72 | 其他 | 否 | - |
 | `atpublic` | 7.0.0 | 其他 | 否 | 2026-07-13 |
 | `atqo` | 2.0.0 | 其他 | 否 | - |
@@ -18800,9 +18833,11 @@
 | `audiopod` | 2.9.0 | 其他 | 否 | - |
 | `audiopylib` | 0.1.5 | 其他 | 否 | - |
 | `audiosig` | 0.1.2 | 其他 | 否 | - |
+| `audiosnatch` | 1.0.0 | 其他 | 否 | - |
 | `audiotoolbox` | 1.12 | 其他 | 是 | - |
 | `auditok` | 0.5.2 | 其他 | 否 | 2026-08-25 |
 | `auditry` | 0.3.1 | 其他 | 否 | - |
+| `auditstratified` | 0.1.7 | 其他 | 否 | - |
 | `auditwheel` | 6.7.0 | 其他 | 否 | 2026-08-05 |
 | `auditwheel-symbols` | 0.1.13 | 其他 | 是 | 2026-07-25 |
 | `auditwheel_emscripten` | 0.2.5 | 其他 | 否 | 2026-08-25 |
@@ -18849,6 +18884,7 @@
 | `authcaptureproxy` | 1.3.7 | 其他 | 否 | 2026-09-10 |
 | `authencoding` | 6 | 其他 | 否 | - |
 | `authencoding` | 6.0 | 其他 | 否 | 2026-07-08 |
+| `authentasdk` | 0.2.8 | 其他 | 否 | - |
 | `authentik-user-manager` | 1.4.0 | 其他 | 否 | - |
 | `authentik_client` | 2026.8.5 | 其他 | 否 | - |
 | `authentikate` | 3.2.0 | 其他 | 否 | - |
@@ -18866,6 +18902,7 @@
 | `auto-agent-kit` | 0.4.2 | AI 与机器学习 | 否 | - |
 | `auto-click-auto` | 0.1.5 | 其他 | 否 | 2026-07-16 |
 | `auto-i18n-lib` | 1.0.6 | 其他 | 否 | - |
+| `auto-memory` | 0.1.0 | 其他 | 否 | - |
 | `auto-name-enum` | 4.2.0 | 其他 | 否 | - |
 | `auto-py-to-exe` | 2.50.1 | 其他 | 否 | 2026-09-09 |
 | `auto-stretch` | 1.1.0 | 其他 | 否 | - |
@@ -18895,9 +18932,11 @@
 | `autoconf` | 2026.7.15.1 | 其他 | 否 | - |
 | `autocorrect-py` | 2.14.0 | 其他 | 是 | 2026-08-25 |
 | `AutoCython-zhang` | 2.3.9 | 其他 | 否 | - |
+| `autodealer-core` | 0.1.8 | 其他 | 否 | - |
 | `AutoDialer` | 0.4.5 | 其他 | 否 | - |
 | `autodocsumm` | 0.2.15 | 其他 | 否 | 2026-08-29 |
 | `autodraft-sd` | 1.1.1 | 其他 | 否 | - |
+| `autoemx` | 1.0.3 | 其他 | 否 | - |
 | `autofaker` | 2.0.24 | 开发工具与测试 | 否 | 2026-08-25 |
 | `autofeedback` | 2.23 | 其他 | 否 | - |
 | `autoflake` | 2.3.3 | 其他 | 否 | 2026-07-03 |
@@ -18931,6 +18970,7 @@
 | `automatheque` | 0.23.0 | 其他 | 否 | - |
 | `automatheque.factrice` | 0.23.0 | 其他 | 否 | - |
 | `automatheque.schema` | 0.23.0 | 其他 | 否 | - |
+| `automatic_time_lapse_creator` | 2.4.2 | 其他 | 否 | - |
 | `automaton` | 3.4.0 | 其他 | 否 | 2026-07-08 |
 | `automaze-proof` | 0.20260803.1 | 其他 | 否 | - |
 | `automerge` | 0.1.2 | 其他 | 是 | 2026-07-25 |
@@ -18961,6 +19001,7 @@
 | `autorpt` | 1.1.5 | 其他 | 否 | - |
 | `autosar-data` | 0.16.0 | 数据科学与计算 | 是 | 2026-08-15 |
 | `autosar-e2e` | 1.0.0 | 其他 | 是 | 2026-08-15 |
+| `autosell-rmq` | 0.1.4 | 其他 | 否 | - |
 | `autosemver` | 1.0.0 | 其他 | 否 | 2026-07-14 |
 | `autosentry` | 0.14.0 | 基础设施与云服务 | 是 | - |
 | `autossl` | 0.9.9 | 其他 | 否 | - |
@@ -18978,6 +19019,7 @@
 | `autowt` | 0.6.0.dev1 | 其他 | 否 | - |
 | `auttcomp` | 3.5.1 | 其他 | 否 | - |
 | `autumn-framework` | 0.1.8 | 其他 | 否 | - |
+| `auvux` | 0.2.0 | 其他 | 否 | - |
 | `auxi-chemistry` | 2.8.0 | 其他 | 否 | - |
 | `auxi-core` | 2.2.5 | 其他 | 否 | - |
 | `auxi-mpp` | 2.9.1 | 其他 | 否 | - |
@@ -19002,6 +19044,7 @@
 | `avista_digital_exchange_sdk` | 1.2.0 | 其他 | 否 | - |
 | `avista_digital_exchange_sdk` | 1.2.1 | 其他 | 否 | - |
 | `avito-py` | 2.2.0.3 | 其他 | 否 | - |
+| `avix-engine` | 1.0.4 | 其他 | 否 | - |
 | `avoca` | 0.18.0 | 其他 | 否 | - |
 | `avogadro` | 2.0.0 | 其他 | 是 | 2026-08-19 |
 | `avro` | 1.12.1 | 其他 | 否 | 2026-07-01 |
@@ -19014,6 +19057,7 @@
 | `awacs` | 2.6.0 | 其他 | 否 | 2026-07-04 |
 | `aweb` | 1.27.3 | 其他 | 否 | 2026-09-15 |
 | `awen-weave` | 0.2.17 | 其他 | 否 | - |
+| `awesome-lists-generator` | 0.3.2 | 其他 | 否 | - |
 | `awesome-slugify` | 1.6.5 | 其他 | 否 | 2026-07-16 |
 | `awesome-toolkit` | 0.1.0 | 其他 | 否 | - |
 | `awesomeversion` | 25.8.0 | 其他 | 否 | 2026-07-05 |
@@ -19032,6 +19076,7 @@
 | `aws-cdk-aws-glue-alpha` | 2.262.1a0 | 基础设施与云服务 | 否 | 2026-07-28 |
 | `aws-cfn-update` | 0.15.3 | 基础设施与云服务 | 否 | 2026-08-30 |
 | `aws-cis-controls-assessment` | 1.2.5 | 基础设施与云服务 | 是 | - |
+| `aws-cognito-auth` | 0.0.8 | 基础设施与云服务 | 否 | - |
 | `aws-cron-expression-validator` | 1.1.15 | 基础设施与云服务 | 否 | 2026-07-13 |
 | `aws-croniter` | 2.1.1 | 基础设施与云服务 | 否 | 2026-08-25 |
 | `aws-cryptographic-material-providers` | 1.11.3 | 基础设施与云服务 | 否 | - |
@@ -19045,6 +19090,7 @@
 | `aws-embedded-metrics` | 3.5.0 | 基础设施与云服务 | 否 | 2026-08-29 |
 | `aws-encryption-sdk` | 4.0.6 | 基础设施与云服务 | 否 | 2026-08-05 |
 | `aws-error-utils` | 2.7.0 | 基础设施与云服务 | 否 | 2026-07-05 |
+| `aws-exporter` | 0.5.2 | 基础设施与云服务 | 否 | - |
 | `aws-fusion` | 1.9.0 | 基础设施与云服务 | 否 | - |
 | `aws-glue-schema-registry` | 1.1.3 | 基础设施与云服务 | 否 | - |
 | `aws-glue-sessions` | 1.0.9 | 基础设施与云服务 | 否 | - |
@@ -19073,6 +19119,7 @@
 | `aws_advanced_python_wrapper` | 3.1.0 | 基础设施与云服务 | 否 | 2026-09-09 |
 | `aws_lambda_builders` | 1.66.0 | 基础设施与云服务 | 否 | - |
 | `aws_lambda_stream` | 1.4.0 | 基础设施与云服务 | 否 | - |
+| `aws_lbd_art_builder_core` | 0.1.4 | 基础设施与云服务 | 否 | - |
 | `aws_sdk_bedrock_runtime` | 0.11.0 | 基础设施与云服务 | 否 | - |
 | `aws_secretsmanager_caching` | 1.2.0 | 基础设施与云服务 | 否 | - |
 | `aws_terraform_registry` | 1.3.1 | 基础设施与云服务 | 否 | - |
@@ -19153,7 +19200,9 @@
 | `axiom-py` | 0.12.0 | 其他 | 否 | 2026-07-11 |
 | `axiom-sc` | 0.2.6 | 其他 | 否 | - |
 | `axiomai-cli` | 0.1.8.2 | 其他 | 否 | - |
+| `axiomata` | 0.3.2 | 其他 | 否 | - |
 | `axiomatic-mcp` | 0.1.17 | AI 与机器学习 | 否 | - |
+| `axiomeer` | 0.2.1 | 其他 | 否 | - |
 | `axiometa-cli` | 2.0.2 | 其他 | 否 | - |
 | `axioms-fastapi` | 0.0.13 | Web 与网络 | 否 | 2026-08-29 |
 | `axion-hdl` | 1.7.1 | 其他 | 否 | - |
@@ -19257,12 +19306,14 @@
 | `azure-mgmt-attestation` | 2.0.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-automation` | 2.0.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-azurearcdata` | 2.0.0b2 | 基础设施与云服务 | 否 | - |
+| `azure-mgmt-azurestack` | 1.0.1 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-azurestackhci` | 8.1.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-baremetalinfrastructure` | 1.0.1 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-batch` | 19.0.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-batchai` | 7.0.0 | 基础设施与云服务 | 否 | 2026-08-18 |
 | `azure-mgmt-billing` | 8.0.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-cdn` | 14.0.0 | 基础设施与云服务 | 否 | 2026-09-09 |
+| `azure-mgmt-changeanalysis` | 1.0.2 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-chaos` | 3.0.0b1 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-cognitiveservices` | 14.1.0 | 基础设施与云服务 | 否 | - |
 | `azure-mgmt-commerce` | 6.0.1 | 基础设施与云服务 | 否 | - |

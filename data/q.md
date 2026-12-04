@@ -1,4 +1,4 @@
-# Q 开头的 Python 包（326 个）
+# Q 开头的 Python 包（342 个）
 
 > [返回项目首页](../README.md)
 
@@ -68,6 +68,7 @@
 | `qdrant-loader-core` | 1.0.4 | 数据库与存储 | 否 | - |
 | `qdrant-loader-mcp-server` | 1.0.4 | 数据库与存储 | 否 | - |
 | `qds-sdk` | 1.17.0 | 其他 | 否 | 2026-08-08 |
+| `qec-util` | 0.5.0 | 其他 | 否 | - |
 | `qecore` | 4.18 | 其他 | 否 | 2026-08-27 |
 | `qecp` | 0.2.3 | 其他 | 是 | 2026-07-31 |
 | `qfieldcloud-sdk` | 0.16.0 | 其他 | 否 | 2026-08-26 |
@@ -127,8 +128,11 @@
 | `qmk-skim` | 0.7.4 | 其他 | 否 | - |
 | `qml-essentials` | 0.2.2 | 其他 | 否 | - |
 | `qmm-core` | 0.4.17 | 其他 | 否 | - |
+| `qmmd` | 1.2.5 | 其他 | 否 | - |
 | `qmp` | 1.1.0 | 其他 | 否 | 2026-07-13 |
 | `qmt` | 0.2.4 | 其他 | 是 | 2026-08-19 |
+| `qo` | 0.0.21 | 其他 | 否 | - |
+| `qobuz-cli` | 0.0.5 | 其他 | 否 | - |
 | `qobuz-dl-master` | 2.3.5.3 | 其他 | 否 | - |
 | `qobuz-dl-ultimate` | 2.3.4 | 其他 | 否 | - |
 | `qobuz-dl-ultra` | 2.4.5.2 | 其他 | 否 | - |
@@ -148,6 +152,7 @@
 | `qpay-client` | 2.0.4 | 其他 | 否 | - |
 | `qpd` | 0.4.4 | 其他 | 否 | 2026-08-19 |
 | `qphelper` | 0.0.6 | 其他 | 否 | - |
+| `qpher` | 1.4.0 | 其他 | 否 | - |
 | `qpiai-quantum` | 0.3.0 | 其他 | 否 | - |
 | `qplex` | 1 | 其他 | 否 | - |
 | `qplex` | 1.0 | 其他 | 是 | 2026-08-01 |
@@ -175,8 +180,10 @@
 | `qsag-core` | 0.2.2 | 其他 | 否 | - |
 | `QSignature` | 1.0.6 | 其他 | 否 | - |
 | `qsl-quantum` | 0.6.3 | 其他 | 否 | - |
+| `qsnctf` | 0.0.9.3 | 其他 | 否 | - |
 | `qspice` | 2.0.1 | 其他 | 是 | - |
 | `qstash` | 3.4.0 | 其他 | 否 | - |
+| `qstate` | 1.3.1 | 其他 | 否 | - |
 | `qstn` | 0.5.2 | 其他 | 否 | - |
 | `qt-material` | 2.17 | 基础设施与云服务 | 否 | 2026-09-09 |
 | `qt_dataviewer` | 0.5.7 | 基础设施与云服务 | 是 | - |
@@ -198,6 +205,8 @@
 | `quantecon` | 0.11.4 | 其他 | 否 | 2026-08-08 |
 | `quantecon_book_networks` | 1.6 | Web 与网络 | 否 | - |
 | `quantgist-mcp` | 0.5.4 | AI 与机器学习 | 否 | - |
+| `quanti-fret` | 1.0.1 | 其他 | 否 | - |
+| `quantik-core` | 1.1.0 | 其他 | 否 | - |
 | `quantile-forest` | 1.4.2 | 其他 | 是 | 2026-08-16 |
 | `quantile-python` | 1.1 | 其他 | 否 | 2026-08-14 |
 | `quantimpy` | 0.4.6 | 其他 | 是 | 2026-08-25 |
@@ -258,7 +267,10 @@
 | `queries` | 2.1.1 | 其他 | 否 | 2026-08-31 |
 | `query-exporter` | 5.2.0 | 其他 | 否 | - |
 | `query-string` | 2020.12.3 | 其他 | 否 | 2026-07-13 |
+| `queryguard-sql` | 0.1.5 | 数据库与存储 | 否 | - |
+| `querymind-cli` | 0.2.2 | 其他 | 否 | - |
 | `querymodelling` | 0.0.16 | 其他 | 否 | - |
+| `queso-cluster` | 0.3.0a0 | 其他 | 否 | - |
 | `quest.py` | 0.2.17 | 其他 | 否 | - |
 | `questdb` | 5.0.0 | 其他 | 是 | - |
 | `questionary` | 2.1.1 | 其他 | 否 | - |
@@ -268,6 +280,8 @@
 | `queuemgr` | 1.0.20 | 其他 | 否 | - |
 | `qufe` | 0.5.19 | 其他 | 否 | - |
 | `quick-algo` | 0.1.4 | 其他 | 是 | 2026-08-01 |
+| `quick-logger-colorful` | 1.1.0 | 其他 | 否 | - |
+| `quick-status` | 0.8.2 | 其他 | 否 | - |
 | `quick-video-clip` | 0.4.2 | 基础设施与云服务 | 否 | - |
 | `quick-xmltodict` | 0.2.1 | 其他 | 是 | - |
 | `quickbase-api` | 0.5.1 | Web 与网络 | 否 | - |
@@ -322,11 +336,13 @@
 | `quri-parts-rust` | 0.26.4 | 其他 | 是 | - |
 | `quri-parts-rust` | 0.27.0 | 其他 | 是 | - |
 | `qurrium` | 1.0.0.dev5 | 其他 | 是 | - |
+| `qut-gradescope-autosubmitter` | 2.0.2 | 其他 | 否 | - |
 | `qutip` | 5.3.1 | 其他 | 是 | - |
 | `qveris` | 0.7.0 | 其他 | 否 | - |
 | `qwc-services-core` | 1.7.0 | 其他 | 否 | - |
 | `qwed` | 7.1.0 | 其他 | 否 | - |
 | `qwed-finance` | 2.1.0 | 其他 | 否 | - |
+| `qwed-ucp` | 0.3.0 | 其他 | 否 | - |
 | `qwen-agent` | 0.0.34 | AI 与机器学习 | 否 | 2026-08-04 |
 | `qwen-tokenizer` | 0.3.0 | 其他 | 否 | 2026-08-29 |
 | `qyrusai` | 1.0.7 | 其他 | 否 | - |

@@ -1,4 +1,4 @@
-# D 开头的 Python 包（2,546 个）
+# D 开头的 Python 包（2,615 个）
 
 > [返回项目首页](../README.md)
 
@@ -112,6 +112,7 @@
 | `dalia_dif` | 0.0.23 | 其他 | 否 | - |
 | `dalva` | 0.3.0 | 其他 | 否 | - |
 | `damask` | 3.1.0 | 其他 | 否 | - |
+| `damast` | 0.3.3 | 其他 | 否 | - |
 | `damei` | 1.1.137 | 其他 | 否 | - |
 | `damenltk` | 0.2.post1 | 其他 | 否 | - |
 | `damiao-motor` | 1.0.7b2 | 其他 | 否 | - |
@@ -166,6 +167,7 @@
 | `darwin-agentic-cloud` | 3.0.4 | 基础设施与云服务 | 否 | - |
 | `darwin-py` | 3.6.1 | 其他 | 否 | 2026-09-14 |
 | `dasein-ai` | 0.4.17 | AI 与机器学习 | 否 | - |
+| `daselement-api` | 1.1.3 | Web 与网络 | 否 | - |
 | `dash-bootstrap-components` | 2.0.4 | 其他 | 否 | - |
 | `dash-bootstrap-templates` | 2.1.0 | 其他 | 否 | 2026-08-28 |
 | `dash-connectivity-viewer` | 2.3.1 | 其他 | 否 | - |
@@ -217,6 +219,7 @@
 | `data-languages` | 1.1.0 | 数据科学与计算 | 否 | - |
 | `data-platform-helpers` | 1.1.0 | 数据科学与计算 | 否 | 2026-08-25 |
 | `data-plumber` | 1.15.2 | 数据科学与计算 | 否 | - |
+| `data-plumber-http` | 1.0.2 | 数据科学与计算 | 否 | - |
 | `data-science-ai-mcp` | 1.0.12 | 数据科学与计算 | 否 | - |
 | `data-science-toolkit` | 0.1.75 | 数据科学与计算 | 否 | - |
 | `data-to-xml` | 1.0.14 | 数据科学与计算 | 否 | 2026-06-30 |
@@ -318,6 +321,7 @@
 | `datagrowth-common` | 0.14.0 | 其他 | 否 | - |
 | `datahenge-cairn` | 0.4.12 | 其他 | 否 | - |
 | `datahold` | 3.0.56 | 其他 | 否 | 2026-08-28 |
+| `datahub-api-connector` | 1.6 | Web 与网络 | 否 | - |
 | `datajet-compass` | 0.1.10 | 其他 | 否 | - |
 | `datajoint` | 2.3.2 | 其他 | 否 | - |
 | `datajunction-reflection` | 0.0.216 | 其他 | 否 | 2026-09-14 |
@@ -403,6 +407,7 @@
 | `dataweave-py` | 1.0.2 | 其他 | 是 | - |
 | `datawiserai` | 1.0.5 | 其他 | 否 | - |
 | `datawrapper` | 2.1.0 | 其他 | 否 | 2026-09-09 |
+| `dataxid-profiling` | 0.4.0 | 其他 | 否 | - |
 | `datayoga` | 1.136.0 | 其他 | 否 | 2026-08-30 |
 | `datayoga-core` | 1.136.0 | 其他 | 否 | 2026-09-15 |
 | `datazets` | 1.1.4 | 其他 | 否 | - |
@@ -450,6 +455,8 @@
 | `davey` | 0.1.0 | 其他 | 是 | - |
 | `davey` | 0.1.6 | 其他 | 是 | 2026-08-15 |
 | `david8` | 1.10.0b1 | 其他 | 否 | - |
+| `davidgaca` | 0.3.0 | 其他 | 否 | - |
+| `davidkhala.databricks` | 0.1.4 | 其他 | 否 | - |
 | `davinci-resolve-cli` | 0.3.0 | 其他 | 否 | - |
 | `Davout` | 0.1.1.dev147 | 其他 | 否 | 2026-09-16 |
 | `dawg-python` | 1.0.6a0.post250829083904 | 其他 | 否 | 2026-08-12 |
@@ -497,6 +504,7 @@
 | `dbl-sat-sdk` | 0.1.38 | 其他 | 否 | 2026-09-16 |
 | `dbmate-bin` | 2.35.1 | 其他 | 是 | - |
 | `dbmate-bin` | 2.36.0 | 其他 | 是 | - |
+| `dbmerge` | 1.0.22 | 其他 | 否 | - |
 | `dbnd` | 1.0.34.1 | 其他 | 否 | 2026-09-10 |
 | `dbnl` | 0.32.0 | 其他 | 否 | - |
 | `dbnomics_fetcher_ops` | 0.7.1 | 其他 | 否 | - |
@@ -535,6 +543,7 @@
 | `dbt-score` | 0.16.0 | 其他 | 否 | 2026-07-17 |
 | `dbt-sl-sdk` | 0.13.4 | 其他 | 否 | 2026-08-06 |
 | `dbt-snowflake` | 1.11.5 | 其他 | 是 | 2026-06-17 |
+| `dbt-swap` | 2.0.1 | 其他 | 否 | - |
 | `dbt-teradata` | 1.11.0 | 其他 | 否 | - |
 | `dbt-vertica` | 1.8.6 | 其他 | 否 | 2026-07-17 |
 | `dbt2pdf` | 0.1.3 | 通用办公 | 否 | - |
@@ -559,6 +568,7 @@
 | `dcc-backend-common` | 0.1.21 | 其他 | 否 | - |
 | `dcc-bridge` | 1.3.1 | 其他 | 否 | - |
 | `dcc-mcp-3dsmax` | 0.2.1 | AI 与机器学习 | 否 | - |
+| `dcc-mcp-aftereffects` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `dcc-mcp-fpt` | 0.1.8 | AI 与机器学习 | 否 | - |
 | `dcc-mcp-server` | 0.20.51 | AI 与机器学习 | 是 | - |
 | `dccd` | 3.8.0 | 其他 | 否 | - |
@@ -570,6 +580,7 @@
 | `dcm-anonymizer` | 0.5.0 | 其他 | 否 | - |
 | `dcm2niix` | 1.0.20260724 | 其他 | 是 | 2026-08-27 |
 | `dcmanon` | 0.3.1 | 其他 | 是 | 2026-07-28 |
+| `dcmReader` | 0.5.1 | 其他 | 否 | - |
 | `dcmri` | 0.6.20 | 其他 | 否 | - |
 | `dco-check` | 0.5.1 | 其他 | 否 | 2026-08-27 |
 | `dcor` | 0.7 | 其他 | 否 | - |
@@ -610,6 +621,7 @@
 | `dear_ros_node_viewer` | 1.1.5 | 其他 | 否 | - |
 | `dearpygui` | 2.3.1 | 其他 | 是 | - |
 | `dearpygui_ext` | 2.1.1 | 其他 | 否 | - |
+| `debby` | 1.2.3 | 其他 | 否 | - |
 | `debiai_gui` | 1.0.4 | 基础设施与云服务 | 否 | - |
 | `debian_inspector` | 31.1.1 | 其他 | 否 | - |
 | `debiased-spatial-whittle` | 2.2.0 | 其他 | 否 | - |
@@ -619,6 +631,7 @@
 | `debtcollector` | 3.1.0 | 其他 | 否 | 2026-08-05 |
 | `debug-agent-py` | 0.7.1 | 开发工具与测试 | 是 | - |
 | `debug-mcp-server-launcher` | 0.24.2 | 开发工具与测试 | 否 | - |
+| `debugflow` | 1.0.5 | 其他 | 否 | - |
 | `debugpy` | 1.8.21 | 其他 | 是 | 2026-07-22 |
 | `debx` | 0.2.13 | 其他 | 否 | 2026-09-17 |
 | `decart` | 0.1.5 | 其他 | 否 | 2026-08-26 |
@@ -667,6 +680,7 @@
 | `deep-dummy-maths` | 0.1.0 | 其他 | 是 | 2026-07-28 |
 | `deep-fine` | 0.1.0 | 其他 | 是 | 2026-08-15 |
 | `deep-learning-core` | 0.1.5 | AI 与机器学习 | 否 | - |
+| `deep-learning-toolkit` | 0.5.0 | AI 与机器学习 | 否 | - |
 | `deep-macrofin` | 0.5.3 | 其他 | 否 | - |
 | `deep-translator` | 1.11.4 | 其他 | 否 | 2026-07-03 |
 | `deep_research_client` | 0.2.10 | 其他 | 否 | - |
@@ -749,9 +763,11 @@
 | `defcon` | - | 其他 | 否 | 2026-06-30 |
 | `DefDAP` | 1.2.2 | 其他 | 否 | - |
 | `defectdojo-api-generated` | 2.57.2.post1 | Web 与网络 | 否 | - |
+| `defectpl` | 0.3.0 | 其他 | 否 | - |
 | `deffcode` | 0.2.7 | 其他 | 否 | 2026-09-15 |
 | `defi-mcp` | 0.1.6 | AI 与机器学习 | 否 | - |
 | `definite-sdk` | 0.1.20 | 其他 | 否 | 2026-08-25 |
+| `definitive_screening_design` | 0.5.1 | 其他 | 否 | - |
 | `DeFiPy` | 2.2.2 | 其他 | 否 | - |
 | `defirl` | 1.3.52 | 其他 | 否 | 2026-08-25 |
 | `defistream` | 2.33.0 | 其他 | 否 | - |
@@ -775,6 +791,7 @@
 | `delembic` | 1.2.0 | 其他 | 否 | - |
 | `delete-me-discord` | 2.2.6 | 其他 | 否 | - |
 | `delfhos` | 0.9.0 | 其他 | 否 | - |
+| `deliberaide-cli` | 0.1.4 | 其他 | 否 | - |
 | `delicatessen` | 4.3 | 其他 | 否 | - |
 | `delighted` | 4.2.0 | 其他 | 否 | 2026-08-27 |
 | `delivery-workbench` | 1.15.0 | 其他 | 否 | - |
@@ -849,7 +866,9 @@
 | `deployv-static` | 0.0.67 | 其他 | 否 | - |
 | `deply` | 1.0.0 | 其他 | 否 | - |
 | `depmanager` | 0.5.5 | 其他 | 是 | - |
+| `depotpy` | 1.0.0 | 其他 | 否 | - |
 | `depp_sfa` | 0.1.3 | 其他 | 否 | - |
+| `deppth2` | 0.1.6.6 | 其他 | 否 | - |
 | `deprecat` | 2.1.3 | 其他 | 否 | 2026-07-06 |
 | `Deprecated` | 3.0.0 | 其他 | 否 | - |
 | `deprecated-crypt-alternative` | 0.1.2 | 其他 | 是 | 2026-07-30 |
@@ -870,6 +889,7 @@
 | `desc-bpz` | 0.4.0 | 其他 | 否 | - |
 | `descope` | 2.15.0 | 其他 | 否 | - |
 | `descope` | 2.9.1 | 其他 | 否 | 2026-07-15 |
+| `desicon-grumpy` | 1.0.4 | 其他 | 否 | - |
 | `design-django-theme` | 2.18.1 | Web 与网络 | 否 | - |
 | `design.plone.contenttypes` | 6.3.17 | 其他 | 否 | - |
 | `designate-dashboard` | 20.0.1 | 其他 | 否 | - |
@@ -877,6 +897,7 @@
 | `designesy-mcp` | 1.11.0 | AI 与机器学习 | 否 | - |
 | `desisky` | 0.9.0 | 其他 | 否 | - |
 | `deskew` | 1.6.1 | 其他 | 否 | - |
+| `desktop-ai-core` | 0.3.1 | AI 与机器学习 | 否 | - |
 | `desktop-app` | 0.5.0 | 其他 | 是 | 2026-07-30 |
 | `desloppify` | 1.0 | 其他 | 否 | 2026-09-15 |
 | `destinepyauth` | 1.3.1 | 其他 | 否 | - |
@@ -903,6 +924,8 @@
 | `devcoach` | 0.3.54 | 其他 | 否 | - |
 | `developer_disk_image` | 0.2.0 | 基础设施与云服务 | 否 | 2026-08-29 |
 | `developers-chamber` | 1.0.2 | 其他 | 否 | - |
+| `development-engine-vector` | 0.5.1 | 其他 | 否 | - |
+| `devflow-cli` | 2.9.0 | 其他 | 否 | - |
 | `devhelm` | 1.8.0 | 其他 | 否 | - |
 | `deviantart-gallery-downloader` | 4.0.0 | 其他 | 否 | - |
 | `device-connect-edge` | 0.2.5 | 其他 | 否 | - |
@@ -951,6 +974,7 @@
 | `dez` | 0.10.10.55 | 其他 | 否 | 2026-08-29 |
 | `df2tables` | 0.2.4 | 其他 | 否 | - |
 | `df_config` | 1.3.1 | 其他 | 否 | - |
+| `dfc-customer-sync` | 3.7.0 | 其他 | 否 | - |
 | `dfetch` | 0.14.3 | 其他 | 否 | - |
 | `dffs` | 0.1.7 | 其他 | 否 | - |
 | `dflango` | 0.6.0 | 其他 | 否 | - |
@@ -966,6 +990,8 @@
 | `dggal` | 0.0.6 | 其他 | 是 | - |
 | `dgl` | 2.4.0 | 其他 | 是 | 2026-06-17 |
 | `dgmaxclient` | 1.6.0 | 其他 | 否 | - |
+| `dgpy` | 0.10.8 | 其他 | 否 | - |
+| `dgreenwald-py-tools` | 0.2.4 | 其他 | 否 | - |
 | `dh-cli` | 0.12.10 | 其他 | 否 | 2026-09-17 |
 | `dh-facebook-client` | 0.8.1 | 其他 | 否 | - |
 | `dhali-py` | 3.2.0 | 其他 | 否 | - |
@@ -981,6 +1007,7 @@
 | `dhondtxai` | 0.9.5.6 | 其他 | 否 | - |
 | `dhooks-lite` | 2.0.0 | 其他 | 否 | 2026-07-17 |
 | `DHParser` | 1.9.7 | 其他 | 否 | 2026-08-29 |
+| `dhrishti` | 0.1.3 | 其他 | 否 | - |
 | `diadfit` | 1.1.0 | 其他 | 否 | - |
 | `diagnostic` | 3.0.0 | 其他 | 否 | - |
 | `diagnosticism` | 0.17.0 | 其他 | 否 | - |
@@ -1048,6 +1075,7 @@
 | `diffmoments` | 0.1.0 | 其他 | 是 | - |
 | `diffnc` | 0.0.7 | 其他 | 否 | - |
 | `diffpy.cmi` | 3.2.0 | 其他 | 否 | - |
+| `diffpy.srmise` | 0.8.0 | 其他 | 否 | - |
 | `diffpy.stretched-nmf` | 0.3.0 | 其他 | 否 | - |
 | `diffq` | 0.2.4 | 其他 | 是 | 2026-09-09 |
 | `diffq-fixed` | 0.2.4 | 其他 | 是 | 2026-09-09 |
@@ -1092,6 +1120,7 @@
 | `directedstructure` | 0.2.3 | 其他 | 是 | 2026-08-15 |
 | `director-cli` | 0.11.0 | 其他 | 否 | - |
 | `directsearch` | 1.1 | 其他 | 否 | - |
+| `dirganise` | 1.1.0 | 其他 | 否 | - |
 | `dirhash` | 0.5.0 | 其他 | 否 | 2026-07-05 |
 | `dirsearch` | 0.5.0 | 其他 | 否 | 2026-09-15 |
 | `dirstree` | 0.0.12 | 其他 | 否 | - |
@@ -1198,9 +1227,11 @@
 | `dj-jwt-auth` | 1.10.2 | Web 与网络 | 否 | - |
 | `dj-logging` | 2.1.0 | 其他 | 否 | - |
 | `dj-rest-auth` | 7.2.0 | 其他 | 否 | 2026-09-09 |
+| `dj-rest-filters` | 1.1.0 | 其他 | 否 | - |
 | `dj-scaffold-imhotep` | 1.1.0 | 其他 | 否 | - |
 | `dj-signals-panel` | 0.6.0 | 其他 | 否 | 2026-08-26 |
 | `dj-urls-panel` | 0.5.0 | 其他 | 否 | 2026-08-25 |
+| `dj_compression_middleware` | 0.0.7 | 其他 | 否 | - |
 | `dj_settings` | 9.0.0 | 其他 | 否 | 2026-08-30 |
 | `djade` | 1.9.0 | 其他 | 是 | 2026-08-03 |
 | `djadyen` | 4.3.2 | 其他 | 否 | - |
@@ -1220,6 +1251,7 @@
 | `django-admin-env-notice` | 1.0.1 | Web 与网络 | 否 | 2026-07-08 |
 | `django-admin-extra-buttons` | 2.2.1 | Web 与网络 | 否 | 2026-08-06 |
 | `django-admin-generator` | 3.0.0 | Web 与网络 | 否 | 2026-08-28 |
+| `django-admin-grpc` | 0.2.2 | Web 与网络 | 否 | - |
 | `django-admin-helpers` | 2.2.0 | Web 与网络 | 否 | - |
 | `django-admin-inline-paginator` | 0.4.0 | Web 与网络 | 否 | 2026-08-19 |
 | `django-admin-inline-paginator-plus` | 0.1.5 | Web 与网络 | 否 | 2026-08-07 |
@@ -1241,6 +1273,7 @@
 | `django-all-in-one-accessibility` | 3.0.4 | Web 与网络 | 否 | - |
 | `django-allauth` | 0.56.1 | Web 与网络 | 否 | 2026-08-06 |
 | `django-allauth` | 65.20.1 | Web 与网络 | 否 | - |
+| `django-allauth-async` | 65.19.1.1 | Web 与网络 | 是 | - |
 | `django-allow-cidr` | 0.8.0 | Web 与网络 | 否 | 2026-07-04 |
 | `django-altcha` | 1.0.0 | Web 与网络 | 否 | 2026-08-27 |
 | `django-amazon-ses` | 4.0.1 | Web 与网络 | 否 | 2026-07-07 |
@@ -1277,6 +1310,7 @@
 | `django-blocknote` | 2026.6.8.1 | Web 与网络 | 否 | - |
 | `django-blti` | 3.0.19 | Web 与网络 | 否 | - |
 | `django-bom` | 1.304 | Web 与网络 | 否 | 2026-09-16 |
+| `django-bookkeeper` | 0.4.0 | Web 与网络 | 否 | - |
 | `django-bootstrap-datepicker-plus` | 6.0.0 | Web 与网络 | 否 | 2026-07-23 |
 | `django-bootstrap-form` | 3.4 | Web 与网络 | 否 | 2026-08-14 |
 | `django-bootstrap3` | 26.2 | Web 与网络 | 否 | 2026-08-06 |
@@ -1361,6 +1395,7 @@
 | `django-daisy` | 2.0.11 | Web 与网络 | 否 | 2026-09-14 |
 | `django-dans-notifications` | 1.3.1 | Web 与网络 | 否 | - |
 | `django-data-browser` | 4.2.14 | 数据科学与计算 | 否 | 2026-08-25 |
+| `django-data-seed` | 1.0.1 | 数据科学与计算 | 否 | - |
 | `django-datadog-logger` | 0.9.1 | 基础设施与云服务 | 否 | 2026-08-06 |
 | `django-datatables-view` | 1.20.0 | Web 与网络 | 否 | 2026-07-09 |
 | `django-db-anonymiser` | 0.5.11 | 数据库与存储 | 否 | - |
@@ -1382,6 +1417,7 @@
 | `django-dirtyfields` | 1.9.9 | Web 与网络 | 否 | 2026-07-05 |
 | `django-distill` | 4.0.2 | Web 与网络 | 否 | 2026-09-16 |
 | `django-ditto` | 3.9.0 | Web 与网络 | 否 | - |
+| `django-docs-theme` | 0.1.8 | 开发工具与测试 | 否 | - |
 | `django-docs-viewer` | 0.2.1 | 开发工具与测试 | 否 | - |
 | `django-dotnetid` | 1.2.1 | Web 与网络 | 否 | - |
 | `django-dsfr` | 3.6.0 | Web 与网络 | 否 | 2026-08-26 |
@@ -1457,10 +1493,13 @@
 | `django-glue` | 1.0.0a2 | Web 与网络 | 否 | - |
 | `django-gmailapi-backend` | 0.3.4 | Web 与网络 | 否 | 2026-09-13 |
 | `django-google-sso` | 10.0.0 | Web 与网络 | 否 | - |
+| `django-gotify` | 0.4.0 | Web 与网络 | 否 | - |
 | `django-gov-notify` | 0.7.0 | Web 与网络 | 否 | - |
 | `django-grappelli` | 5.0.0 | Web 与网络 | 否 | 2026-08-05 |
 | `django-graylog` | 0.9.0.dev0 | 数据科学与计算 | 否 | 2026-09-14 |
+| `django-grid-view` | 1.2.0 | Web 与网络 | 否 | - |
 | `django-guid` | 3.6.1 | Web 与网络 | 否 | 2026-08-06 |
+| `django-headless` | 1.0.0rc2 | Web 与网络 | 否 | - |
 | `django-healthdatamodel` | 0.10.1 | Web 与网络 | 否 | - |
 | `django-helpdesk` | 2.3.3 | Web 与网络 | 否 | 2026-09-14 |
 | `django-helusers` | 1.2.0 | Web 与网络 | 否 | 2026-08-26 |
@@ -1477,6 +1516,7 @@
 | `django-i3tasks` | 0.1.7 | Web 与网络 | 否 | - |
 | `django-ical` | 1.9.2 | Web 与网络 | 否 | 2026-09-09 |
 | `django-iconify` | 0.3 | Web 与网络 | 否 | 2026-08-20 |
+| `django-idaustria` | 0.2.5 | Web 与网络 | 否 | - |
 | `django-image-uploader-widget` | 1.1.1 | 基础设施与云服务 | 否 | 2026-08-27 |
 | `django-imagefield` | 0.23.0a4 | Web 与网络 | 否 | - |
 | `django-impersonate` | 1.9.5 | Web 与网络 | 否 | 2026-08-07 |
@@ -1567,6 +1607,7 @@
 | `django-navhelper` | 1.0.0 | Web 与网络 | 否 | 2026-07-07 |
 | `django-nested-modals` | 0.0.25 | Web 与网络 | 否 | - |
 | `django-nets-core` | 0.2.29 | Web 与网络 | 否 | - |
+| `django-nextpage` | 2.1.0 | Web 与网络 | 否 | - |
 | `django-nginx-secure-links` | 0.0.10 | Web 与网络 | 否 | - |
 | `django-nifty-attachments` | 0.2.1 | Web 与网络 | 否 | - |
 | `django-nifty-layout` | 0.2.2 | Web 与网络 | 否 | - |
@@ -1575,6 +1616,7 @@
 | `django-ninja-service-objects` | 0.1.3 | Web 与网络 | 否 | - |
 | `django-nonrelated-inlines` | 0.2 | Web 与网络 | 否 | 2026-08-25 |
 | `django-nova` | 0.5.3 | Web 与网络 | 否 | - |
+| `django-nplus1-hunter` | 1.2.1 | Web 与网络 | 否 | - |
 | `django-npm` | 1.0.1 | Web 与网络 | 否 | 2026-06-30 |
 | `django-npm-mjs` | 4.2.0 | Web 与网络 | 否 | 2026-08-28 |
 | `django-nyt` | 1.6.0 | Web 与网络 | 否 | 2026-08-25 |
@@ -1583,6 +1625,7 @@
 | `django-omise` | 0.3.0 | Web 与网络 | 否 | - |
 | `django-openfeature` | 0.2.0 | Web 与网络 | 否 | 2026-08-29 |
 | `django-opensearch-dsl` | 0.8.0 | 数据库与存储 | 否 | 2026-07-09 |
+| `django-optimize-image` | 0.3.1 | 基础设施与云服务 | 否 | - |
 | `django-organizations` | 2.7.0 | Web 与网络 | 否 | 2026-08-07 |
 | `django-orghierarchy` | 0.7.0 | Web 与网络 | 否 | - |
 | `django-oscar` | 4.2 | Web 与网络 | 否 | - |
@@ -1703,10 +1746,12 @@
 | `django-schema-viewer` | 0.5.3 | Web 与网络 | 否 | 2026-09-17 |
 | `django-schematic` | 1.3.14 | Web 与网络 | 否 | 2026-08-30 |
 | `django-scim2` | 0.23.0 | Web 与网络 | 否 | - |
+| `django-scim2-server` | 1.1.0 | Web 与网络 | 否 | - |
 | `django-scopes` | 2.1.0 | Web 与网络 | 否 | 2026-08-25 |
 | `django-scotty` | 0.5.3 | Web 与网络 | 否 | - |
 | `django-scrubber` | 7.1.0 | Web 与网络 | 否 | 2026-08-25 |
 | `django-search-filter-sort` | 0.4.10 | Web 与网络 | 否 | - |
+| `django-sec-audit` | 0.1.0a6 | Web 与网络 | 否 | - |
 | `django-secretballot` | 2.0.2 | Web 与网络 | 否 | - |
 | `django-secrets` | 3.0.5 | Web 与网络 | 否 | 2026-09-14 |
 | `django-secured-fields` | 0.5.0 | Web 与网络 | 否 | 2026-09-14 |
@@ -1732,6 +1777,7 @@
 | `django-simple-history` | 3.13.0 | Web 与网络 | 否 | - |
 | `django-simple-nav` | 0.16.0 | Web 与网络 | 否 | 2026-09-09 |
 | `django-simple-page` | 1.1.0 | Web 与网络 | 否 | - |
+| `django-simple-starter` | 0.2.1 | Web 与网络 | 否 | - |
 | `django-simpletask5` | 0.2.6 | Web 与网络 | 否 | - |
 | `django-site-blog` | 0.2.2 | Web 与网络 | 否 | - |
 | `django-site-configs` | 0.5.0 | Web 与网络 | 否 | - |
@@ -1749,6 +1795,7 @@
 | `django-solo` | 2.5.1 | Web 与网络 | 否 | 2026-08-05 |
 | `django-sortedm2m` | 4.0.0 | Web 与网络 | 否 | 2026-08-28 |
 | `django-sp` | 1.23.22 | Web 与网络 | 否 | - |
+| `django-spades` | 0.1.11 | Web 与网络 | 否 | - |
 | `django-spectator` | 15.7.0 | Web 与网络 | 否 | - |
 | `django-spire` | 0.32.11 | Web 与网络 | 否 | - |
 | `django-split-settings` | 1.3.2 | Web 与网络 | 否 | 2026-07-06 |
@@ -1769,6 +1816,7 @@
 | `django-stubs` | 6.0.7 | 开发工具与测试 | 否 | 2026-08-05 |
 | `django-stubs-ext` | 6.1.2 | 开发工具与测试 | 否 | - |
 | `django-style` | 0.3.2 | Web 与网络 | 否 | - |
+| `django-supchat` | 1.8.0 | Web 与网络 | 否 | - |
 | `django-superset-integration` | 0.1.41 | Web 与网络 | 否 | - |
 | `django-swingtime` | 3.1.0 | Web 与网络 | 否 | - |
 | `django-syzygy` | 1.2.3 | Web 与网络 | 否 | 2026-09-09 |
@@ -1778,6 +1826,7 @@
 | `django-tailwind-cli` | 4.7.0 | Web 与网络 | 否 | 2026-08-25 |
 | `django-tasks` | 0.12.0 | Web 与网络 | 否 | 2026-07-04 |
 | `django-tasks-db` | 0.13.0 | 数据库与存储 | 否 | 2026-09-10 |
+| `django-tasks-db-async` | 0.0.1 | 数据库与存储 | 否 | - |
 | `django-tastypie` | 0.15.1 | Web 与网络 | 否 | 2026-08-31 |
 | `django-tcb-blog` | 0.32.3 | Web 与网络 | 否 | - |
 | `django-telegram-app` | 1.4.0 | Web 与网络 | 否 | - |
@@ -1835,6 +1884,7 @@
 | `django-vendor` | 0.8.1 | Web 与网络 | 否 | - |
 | `Django-Verify-Email` | 3.1.0 | Web 与网络 | 否 | 2026-08-29 |
 | `django-versatileimagefield` | 3.1 | Web 与网络 | 否 | 2026-07-23 |
+| `django-version-viewer` | 2.1.9 | Web 与网络 | 否 | - |
 | `django-virtualqueryset` | 1.0.1 | Web 与网络 | 否 | - |
 | `django-vite` | 3.2.0 | Web 与网络 | 否 | - |
 | `django-waffle` | 5.0.0 | Web 与网络 | 否 | 2026-08-29 |
@@ -1845,7 +1895,9 @@
 | `django-webhook-subscriber` | 2.3.0 | Web 与网络 | 是 | - |
 | `django-webpack-loader` | 3.2.4 | Web 与网络 | 否 | 2026-09-14 |
 | `django-webtest` | 1.9.14 | Web 与网络 | 否 | 2026-08-08 |
+| `django-whatsapp` | 0.0.3 | Web 与网络 | 否 | - |
 | `django-whatsapp-api-wrapper` | 0.17.0 | Web 与网络 | 否 | - |
+| `django-whoop` | 0.2.0 | Web 与网络 | 否 | - |
 | `django-widget-tweaks` | 1.5.1 | Web 与网络 | 否 | 2026-07-04 |
 | `django-xff` | 1.5.0 | Web 与网络 | 否 | 2026-07-16 |
 | `django-ydb-backend` | 0.0.1b7 | Web 与网络 | 否 | - |
@@ -1868,6 +1920,7 @@
 | `django_compressor` | 4.6.0 | Web 与网络 | 否 | 2026-08-28 |
 | `django_dmf` | 0.0.10 | Web 与网络 | 否 | - |
 | `django_dramatiq` | 0.15.0 | Web 与网络 | 否 | - |
+| `django_easy_autoslug` | 1.0.5 | Web 与网络 | 否 | - |
 | `django_flex_blob` | 0.0.19 | Web 与网络 | 否 | - |
 | `django_graphbox` | 1.5.12 | Web 与网络 | 否 | - |
 | `django_mock_queries` | 2.3.0 | 开发工具与测试 | 否 | 2026-08-28 |
@@ -1957,6 +2010,7 @@
 | `djtools` | 2.9.1 | 其他 | 否 | - |
 | `djura` | 1.0.1 | 其他 | 否 | - |
 | `djxi` | 0.1.9 | 其他 | 否 | - |
+| `dk-test-suite` | 1.0.5 | 开发工具与测试 | 否 | - |
 | `dkb` | 2.2.0 | 其他 | 否 | - |
 | `dkd` | 2.4.3 | 其他 | 否 | - |
 | `dkimpy` | 1.1.8 | 其他 | 否 | 2026-07-05 |
@@ -1965,6 +2019,7 @@
 | `dkist-service-configuration` | 4.4.0 | 其他 | 否 | 2026-09-17 |
 | `dkist_data_simulator` | 5.9.0rc1 | 数据科学与计算 | 否 | - |
 | `dkist_fits_specifications` | 4.29.0rc2 | 其他 | 否 | 2026-09-15 |
+| `dksplit` | 1.0.2 | 其他 | 否 | - |
 | `dl1_data_handler` | 0.14.9 | 数据科学与计算 | 否 | - |
 | `dl2-reports` | 0.8.0 | 其他 | 否 | - |
 | `dlclibrary` | 0.0.12 | 其他 | 否 | 2026-09-14 |
@@ -1990,6 +2045,7 @@
 | `dlthub-client` | 0.28.2 | 其他 | 否 | - |
 | `dlubal.api.geo_zone_tool` | 0.2.1 | Web 与网络 | 否 | 2026-09-16 |
 | `dLux` | 0.15.1 | 其他 | 否 | - |
+| `dlwheel` | 1.1.0 | 其他 | 否 | - |
 | `dm-aioaiagent` | 0.7.0 | 其他 | 否 | - |
 | `dm-tree` | 0.1.10 | 其他 | 是 | 2026-07-22 |
 | `dm-tree` | 0.1.7 | 其他 | 是 | - |
@@ -2079,8 +2135,10 @@
 | `dockerfile-parse` | 2.0.1 | 基础设施与云服务 | 否 | 2026-07-02 |
 | `dockerfiler` | 0.6.3 | 基础设施与云服务 | 否 | - |
 | `dockerflow` | 2026.3.4 | 基础设施与云服务 | 否 | 2026-09-10 |
+| `dockerize2` | 0.5.2 | 基础设施与云服务 | 否 | - |
 | `dockerpty` | 0.4.1 | 基础设施与云服务 | 否 | 2026-07-16 |
 | `dockerwiz` | 0.1.4 | 基础设施与云服务 | 否 | - |
+| `dockflow` | 2.0.0 | 其他 | 否 | - |
 | `docling-core` | 2.93.0 | 其他 | 否 | 2026-09-09 |
 | `docling-mcp` | 3.1.0 | AI 与机器学习 | 否 | - |
 | `docling-metrics-table` | 0.12.0 | 其他 | 是 | 2026-07-30 |
@@ -2226,6 +2284,7 @@
 | `doujinshi-dl` | 2.1.0 | 其他 | 否 | - |
 | `doujinshi-dl-nhentai` | 1.2.1 | 其他 | 否 | - |
 | `dow` | 2.2.0 | 其他 | 否 | - |
+| `downloaderx` | 0.1.10 | 其他 | 否 | - |
 | `downloadkit` | 2.0.7 | 其他 | 否 | 2026-07-17 |
 | `downstream` | 1.23.0 | 其他 | 否 | 2026-08-25 |
 | `doxa-research` | 3.2.0 | 其他 | 否 | - |
@@ -2281,6 +2340,7 @@
 | `drawsvg` | 2.4.1 | 基础设施与云服务 | 否 | 2026-07-25 |
 | `drb` | 2.11.2 | 其他 | 否 | 2026-08-29 |
 | `drb-chunk` | 0.6.2 | 其他 | 否 | - |
+| `drb-driver-http` | 1.5.0 | Web 与网络 | 否 | - |
 | `drb-driver-json` | 1.3.8 | 其他 | 否 | - |
 | `drb-driver-netcdf` | 1.4.2 | 数据科学与计算 | 否 | - |
 | `drb-driver-wxs` | 1.4.0 | 其他 | 否 | - |
@@ -2340,6 +2400,7 @@
 | `dronecan` | 1.0.27 | 其他 | 否 | 2026-08-08 |
 | `dronefly-core` | 0.5.3 | 其他 | 否 | - |
 | `dropbox-sign` | 1.11.0 | 其他 | 否 | 2026-07-04 |
+| `drown` | 0.2.5 | 其他 | 否 | - |
 | `drug-named-entity-recognition` | 2.0.9 | 其他 | 否 | - |
 | `drugbank_downloader` | 0.2.1 | 其他 | 否 | 2026-08-31 |
 | `drvarma` | 0.1.6 | 其他 | 否 | - |
@@ -2354,6 +2415,8 @@
 | `ds-caselaw-utils` | 4.9.0 | 其他 | 否 | 2026-08-25 |
 | `ds-format` | 5.0.2 | 其他 | 否 | - |
 | `ds-protocol-http-py-lib` | 0.1.0rc1 | Web 与网络 | 否 | - |
+| `ds-protocol-sftp-py-lib` | 0.1.0 | Web 与网络 | 否 | - |
+| `ds-protocol-soap-py-lib` | 0.1.0 | 其他 | 否 | - |
 | `ds-provider-azure-py-lib` | 0.1.0b1 | 基础设施与云服务 | 否 | - |
 | `ds-provider-xledger-py-lib` | 0.2.2 | 其他 | 否 | - |
 | `ds-reporting-lib` | 6.3.0 | 其他 | 否 | 2026-09-15 |
@@ -2387,6 +2450,7 @@
 | `dspedal` | 0.0.3 | 其他 | 是 | 2026-07-27 |
 | `dspsim` | 0.3.9 | 其他 | 是 | - |
 | `dspy` | 3.3.1 | 其他 | 否 | 2026-09-09 |
+| `dspy-guardrails` | 0.1.6 | 其他 | 否 | - |
 | `dspyer` | 0.3.6 | 其他 | 否 | - |
 | `dsql-lint` | 0.2.14 | 开发工具与测试 | 是 | - |
 | `dsql-lint` | 0.2.19 | 开发工具与测试 | 是 | 2026-09-12 |
@@ -2423,6 +2487,7 @@
 | `dtxt` | 0.21.0 | 其他 | 否 | - |
 | `dualmodel` | 0.2.3 | 其他 | 否 | - |
 | `dub` | 0.38.6 | 其他 | 否 | 2026-09-09 |
+| `dubbo-ssl-python` | 0.9.6 | 其他 | 否 | - |
 | `dublib` | 0.29.0 | 其他 | 否 | - |
 | `ducc0` | 0.41.0 | 其他 | 是 | 2026-07-31 |
 | `duckbrain` | 0.7.0 | 其他 | 否 | - |
@@ -2472,10 +2537,12 @@
 | `dusted` | 1.11.0 | 其他 | 否 | - |
 | `dustpy` | 1.0.9 | 其他 | 是 | - |
 | `duty-board` | 0.4.0 | 其他 | 否 | - |
+| `duvals-triangle-plotter` | 1.2 | 其他 | 否 | - |
 | `duxxdb` | 0.4.0 | 其他 | 是 | - |
 | `dv-flow-mgr` | 1.12.28485106980 | 其他 | 否 | - |
 | `dv-llmclient` | 0.1.14 | 其他 | 否 | - |
 | `dv-schema-models` | 0.8.3 | 其他 | 否 | - |
+| `dv_normalizer` | 0.1.9 | 其他 | 否 | - |
 | `dv_schema_models` | 0.11.1 | 其他 | 否 | - |
 | `dvc-azure` | 3.1.1 | 基础设施与云服务 | 否 | - |
 | `dvc-data` | 3.18.3 | 数据科学与计算 | 否 | 2026-08-28 |
@@ -2512,6 +2579,7 @@
 | `dwrappr` | 1.0.17 | 其他 | 否 | - |
 | `dx` | 2.1.7a202605082121 | 其他 | 否 | 2026-09-15 |
 | `dxlabs` | 0.1.9 | 其他 | 是 | - |
+| `dyadpy` | 0.3.0 | 其他 | 否 | - |
 | `dybuf` | 0.5.0 | 其他 | 是 | 2026-07-27 |
 | `dydantic` | 0.0.8 | 其他 | 否 | 2026-07-04 |
 | `dyff-audit` | 0.18.3 | 其他 | 否 | - |
@@ -2527,6 +2595,7 @@
 | `dynamic-yaml` | 2.0.0 | 其他 | 否 | 2026-07-04 |
 | `dynamic_characterization` | 1.4.2 | 其他 | 否 | - |
 | `DynamicAdaptor` | 0.6.1 | 其他 | 否 | - |
+| `dynamicforms-fastapi-viewsets` | 0.4.0 | Web 与网络 | 否 | - |
 | `dynamicml` | 1.1.6 | 其他 | 否 | - |
 | `dynamicprompts` | - | 其他 | 否 | 2026-07-07 |
 | `dynamicprompts` | 0.31.0 | 其他 | 否 | - |

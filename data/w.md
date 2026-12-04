@@ -1,4 +1,4 @@
-# W 开头的 Python 包（646 个）
+# W 开头的 Python 包（662 个）
 
 > [返回项目首页](../README.md)
 
@@ -19,6 +19,7 @@
 | `wagtail-ab-testing` | 0.14 | 开发工具与测试 | 否 | - |
 | `wagtail-ai` | 3.1.1 | AI 与机器学习 | 否 | - |
 | `wagtail-cjkcms` | 26.5.1 | 其他 | 否 | - |
+| `wagtail-developer-reference` | 0.1.4 | 其他 | 否 | - |
 | `wagtail-donate` | 3.0.0 | 其他 | 否 | - |
 | `wagtail-enap-designsystem` | 1.2.1.369 | 其他 | 否 | - |
 | `wagtail-feathers` | 1.0.2 | 其他 | 否 | - |
@@ -77,6 +78,7 @@
 | `wallet-helper` | 1.1.3 | 其他 | 否 | - |
 | `wallet-py3k` | 0.0.4 | 其他 | 否 | 2026-07-13 |
 | `WallGo` | 1.1.2 | 其他 | 否 | - |
+| `wallpaper_fetcher` | 0.2.10 | 其他 | 否 | - |
 | `wallycore` | 1.5.6 | 其他 | 是 | 2026-09-09 |
 | `walrus` | 0.9.8 | 其他 | 否 | 2026-09-09 |
 | `walsh` | 0.3.2 | 其他 | 否 | - |
@@ -112,6 +114,7 @@
 | `wasm-cli` | 1.6.0 | 其他 | 否 | - |
 | `wasm-tools` | 1.0.3 | 其他 | 否 | 2026-08-29 |
 | `wasmtime` | 49.0.0 | 其他 | 是 | - |
+| `wasp-ocean` | 1.0.2 | 其他 | 否 | - |
 | `wassima` | 2.1.3 | 其他 | 否 | 2026-08-19 |
 | `Wastimate` | 3.2.2 | 其他 | 否 | - |
 | `watchdog` | 2.1.9 | 基础设施与云服务 | 是 | 2026-08-25 |
@@ -183,6 +186,7 @@
 | `waystone` | 0.1.0 | 其他 | 否 | 2026-08-30 |
 | `waywarp_scanner` | 0.2.0 | 其他 | 否 | - |
 | `wbdata` | 1.1.0 | 其他 | 否 | 2026-08-28 |
+| `wbdutil` | 0.2.0 | 其他 | 否 | - |
 | `wbfdm` | 1.65.2 | 其他 | 否 | 2026-09-16 |
 | `wbgapi` | 1.0.14 | 其他 | 否 | 2026-07-06 |
 | `wbtasks` | 1.65.2 | 其他 | 否 | 2026-09-17 |
@@ -190,6 +194,7 @@
 | `wcommon` | 3.0.0 | 其他 | 否 | - |
 | `wcpan-drive-cli` | 5.0.0 | 其他 | 否 | - |
 | `wcpan-drive-core` | 6.0.0 | 其他 | 否 | - |
+| `wcpan-drive-crypt` | 6.0.0 | 其他 | 否 | - |
 | `wcpan-drive-google` | 11.0.0 | 其他 | 否 | - |
 | `wdbo-criterion` | 2.2.1 | 其他 | 是 | 2026-08-19 |
 | `wdmtoolbox` | 16.2.3 | 其他 | 是 | - |
@@ -287,6 +292,7 @@
 | `weewx` | 5.5.0 | 其他 | 否 | 2026-08-30 |
 | `weft` | 0.9.96 | 其他 | 否 | 2026-08-27 |
 | `wehandle-aws-utils` | 0.1.3 | 基础设施与云服务 | 否 | - |
+| `wei-data-shu` | 0.7.1 | 数据科学与计算 | 否 | - |
 | `weighted-cardinality-estimation` | 0.0.2 | 其他 | 是 | 2026-08-01 |
 | `weighted_levenshtein` | 0.2.2 | 其他 | 是 | 2026-08-30 |
 | `weilink` | 0.6.2 | 其他 | 否 | - |
@@ -428,6 +434,7 @@
 | `wikwork` | 1.3.0 | 其他 | 否 | - |
 | `wildberries-api` | 2.3.0 | Web 与网络 | 否 | - |
 | `wildberries-sdk` | 0.1.143 | 其他 | 否 | 2026-09-15 |
+| `wildlamp` | 1.0.7 | 其他 | 否 | - |
 | `wiliot-core` | 6.0.0rc4 | 其他 | 是 | - |
 | `wiliot_api` | 5.0.0 | Web 与网络 | 否 | 2026-09-17 |
 | `wiliot_tools` | 5.0.0rc6 | 其他 | 否 | - |
@@ -471,6 +478,7 @@
 | `wisent-gradio` | 0.1.1 | 其他 | 否 | - |
 | `wisent-wire-sdk` | 0.8.0rc2 | 其他 | 否 | - |
 | `wisrovi-python` | 2.0.0 | 其他 | 否 | - |
+| `wiswa` | 0.4.0 | 其他 | 否 | - |
 | `witan` | 0.14.0 | 其他 | 是 | 2026-08-01 |
 | `withcache` | 0.13.3 | 其他 | 否 | - |
 | `withings-sync` | 6.0.2 | 其他 | 否 | - |
@@ -505,6 +513,7 @@
 | `wnutils` | 4.0.1 | 其他 | 否 | - |
 | `wodby` | 4.7.0 | 其他 | 否 | - |
 | `wofry` | 1.0.36 | 其他 | 否 | - |
+| `wofryokona` | 0.0.6 | 其他 | 否 | - |
 | `wolframalpha` | 5.1.4 | 其他 | 否 | - |
 | `wolfssl` | 5.9.2.post0 | 其他 | 是 | - |
 | `wolth` | 0.12.0 | 其他 | 否 | - |
@@ -514,10 +523,12 @@
 | `woo-api` | 0.0.151 | Web 与网络 | 否 | 2026-09-14 |
 | `woocommerce` | 3.0.0 | 其他 | 否 | 2026-07-08 |
 | `woodelf_explainer` | 0.4.6 | 其他 | 否 | - |
+| `woodglue` | 0.0.6 | 其他 | 否 | - |
 | `woofipro-api` | 0.0.153 | Web 与网络 | 否 | 2026-09-14 |
 | `wool` | 0.14.0 | 其他 | 否 | 2026-08-30 |
 | `word-levenshtein` | 0.0.3 | 其他 | 是 | - |
 | `word-mcp-live` | 1.6.20 | AI 与机器学习 | 否 | - |
+| `word-vba` | 0.5.1 | 其他 | 否 | - |
 | `word2number` | 1.1 | 其他 | 否 | 2026-08-20 |
 | `word2vec-matryoshka` | 0.1.5 | 其他 | 是 | 2026-08-02 |
 | `wordcloud` | 1.9.6 | 其他 | 是 | 2026-06-09 |
@@ -534,6 +545,7 @@
 | `WordPResT` | 0.1.2 | 其他 | 否 | - |
 | `words2num2` | 0.3.1 | 其他 | 是 | - |
 | `wordsegment-rs` | 0.3.0 | 其他 | 是 | 2026-08-26 |
+| `wordsmith-engine` | 0.4.0 | 其他 | 否 | - |
 | `wordviz` | 0.7.0 | 其他 | 否 | - |
 | `workadays` | 2023.12.30 | 其他 | 否 | 2026-07-06 |
 | `workbench-bridges` | 0.2.11 | 其他 | 否 | - |
@@ -557,10 +569,12 @@
 | `wormsim-rs` | 0.1.1 | 其他 | 是 | 2026-08-02 |
 | `wowipy` | 1.1.90 | 其他 | 否 | - |
 | `wowsql` | 3.9.0 | 其他 | 否 | - |
+| `wowsql-cli` | 1.7.0 | 其他 | 否 | - |
 | `wpgtk` | 6.7.1 | 其他 | 否 | - |
 | `wpipe` | 2.5.3 | 其他 | 否 | 2026-09-15 |
 | `wpipe-mcp` | 0.4.0 | AI 与机器学习 | 否 | - |
 | `wpipe-steps` | 1.0.1 | 其他 | 否 | 2026-09-09 |
+| `wpn` | 0.4.2 | 其他 | 否 | - |
 | `wpscan` | 0.5 | 其他 | 否 | 2026-07-31 |
 | `wpt-interop` | 0.2.3 | 其他 | 是 | 2026-08-02 |
 | `wptserve` | 4.0.3 | 其他 | 否 | 2026-08-08 |
@@ -638,10 +652,12 @@
 | `wwpdb.utils.wf` | 1.2.1 | 其他 | 否 | - |
 | `www-authenticate` | 0.9.2 | 其他 | 否 | 2026-07-04 |
 | `www-confluence-mcp` | 1.2.0 | AI 与机器学习 | 否 | - |
+| `www-jira-mcp` | 1.1.5 | AI 与机器学习 | 否 | - |
 | `www-search-mcp` | 1.3.3 | AI 与机器学习 | 否 | - |
 | `wx-crypt` | 0.0.3 | 其他 | 否 | - |
 | `wxc_sdk` | 1.38.0 | 其他 | 否 | - |
 | `wxz-cli` | 1.0.16 | 其他 | 否 | - |
+| `wynntilsresolver` | 1.5.0 | 其他 | 否 | - |
 | `wyoming` | 1.10.2 | 其他 | 否 | 2026-09-09 |
 | `wyoming-faster-whisper` | 3.6.0 | 其他 | 否 | - |
 | `wyoming-mlx-whisper` | 1.5.0 | 其他 | 否 | - |

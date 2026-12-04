@@ -1,4 +1,4 @@
-# Z 开头的 Python 包（356 个）
+# Z 开头的 Python 包（365 个）
 
 > [返回项目首页](../README.md)
 
@@ -29,6 +29,7 @@
 | `z4d-certified-devices` | 8.580 | 其他 | 否 | - |
 | `z4d-certified-devices` | 8.582 | 其他 | 否 | 2026-09-14 |
 | `z85base91` | 0.0.6a8 | 其他 | 是 | 2026-09-16 |
+| `z8ter` | 0.3.0 | 其他 | 否 | - |
 | `zabbix-cli-uio` | 3.7.0 | 其他 | 否 | - |
 | `zabbix-utils` | 2.0.4 | 其他 | 否 | 2026-07-05 |
 | `zabbixci` | 0.3.15b1 | 其他 | 否 | - |
@@ -39,6 +40,7 @@
 | `zai-sdk` | 0.2.3 | 其他 | 否 | - |
 | `zaishiyishiheji` | 0.0.22 | 其他 | 否 | - |
 | `zaishiyishihejipage` | 0.1.6 | 其他 | 否 | - |
+| `zakkistore-sdk` | 1.0.5 | 其他 | 否 | - |
 | `zakuro-ai` | 0.2.23 | AI 与机器学习 | 否 | - |
 | `zalando-cli-bundle` | 24.21.0 | 其他 | 是 | - |
 | `zalando-kubectl` | 1.36.3.417 | 其他 | 否 | 2026-08-26 |
@@ -51,6 +53,7 @@
 | `zanshincli` | 2.3.4 | 其他 | 是 | - |
 | `zanshinsdk` | 2.3.1 | 其他 | 否 | - |
 | `zaojun` | 1.7.4 | 其他 | 否 | - |
+| `zap` | 2.2 | 其他 | 否 | - |
 | `zap-downloader` | 1.0.11 | 其他 | 否 | - |
 | `zapgpt` | 3.6.3 | 其他 | 否 | - |
 | `zappa` | 0.62.1 | 其他 | 否 | - |
@@ -61,6 +64,7 @@
 | `zarrs` | 0.2.3 | 其他 | 是 | 2026-09-02 |
 | `zathura-language-server` | 0.1.4 | 其他 | 否 | - |
 | `zaxis` | 1.0.6 | 其他 | 否 | - |
+| `zbig` | 0.2.2 | 其他 | 否 | - |
 | `zbitvector` | 1.7.0 | 其他 | 是 | 2026-09-16 |
 | `zbq` | 1.2.0 | 其他 | 否 | - |
 | `zbToolLib` | 2.0.9.1 | 其他 | 否 | - |
@@ -118,6 +122,8 @@
 | `zephyr-python-api` | 0.1.0 | Web 与网络 | 否 | 2026-07-16 |
 | `zephyr_4.4.0_hci` | 0.1.5 | 其他 | 否 | - |
 | `zephyr_4.4.0_hci_usb_nrf52840dk_acl_502` | 0.1.5 | 其他 | 否 | - |
+| `zephyr_4.4.0_hci_usb_nrf5340dk_acl_502` | 0.1.5 | 其他 | 否 | - |
+| `zephyr_4.4.0_hci_usb_nrf5340dk_default` | 0.1.5 | 其他 | 否 | - |
 | `zeptomail` | 1.0.0 | 其他 | 否 | - |
 | `zeq-galaxy-tools` | 1.287.124 | 其他 | 否 | - |
 | `zernio-sdk` | 1.4.668 | 其他 | 否 | 2026-09-09 |
@@ -196,6 +202,7 @@
 | `zip2tz` | 0.1.7 | 其他 | 否 | - |
 | `zipapps` | 2026.4.17 | 其他 | 否 | - |
 | `zipcode-features` | 0.1.7 | 其他 | 否 | - |
+| `zipcode3` | 1.0.3 | 其他 | 否 | - |
 | `zipcodes` | 3.0.0 | 其他 | 是 | 2026-07-09 |
 | `zipfile-deflate64` | 0.2.0 | 其他 | 是 | 2026-07-04 |
 | `zipfile-zstd` | 0.0.4 | 其他 | 否 | 2026-07-14 |
@@ -223,6 +230,7 @@
 | `zmanim-core-bindings` | 0.2.7 | 其他 | 是 | 2026-09-09 |
 | `zmp-authentication-provider` | 1.0.0 | 其他 | 否 | - |
 | `zmqruntime` | 0.2.2 | 其他 | 否 | 2026-09-17 |
+| `znvault` | 2.0.0 | 其他 | 否 | - |
 | `zocalo` | 1.5.0 | 其他 | 否 | 2026-09-15 |
 | `ZODB` | 6.4 | 其他 | 否 | - |
 | `zodbpickle` | 4.4 | 其他 | 是 | 2026-08-16 |
@@ -347,6 +355,7 @@
 | `zuu` | 202602.1.5 | 其他 | 否 | - |
 | `zview` | 0.13.1 | 其他 | 否 | - |
 | `zwave-js-server-python` | 0.73.1 | 其他 | 否 | 2026-08-25 |
+| `zwishh` | 0.1.20 | 其他 | 否 | - |
 | `zx` | 0.13.15 | 其他 | 是 | 2026-08-25 |
 | `zxcvbn` | 4.5.0 | 其他 | 否 | - |
 | `zxcvbn-rs-py` | 0.3.0 | 其他 | 是 | 2026-08-02 |

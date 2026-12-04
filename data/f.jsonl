@@ -5,6 +5,7 @@
 {"id":47054,"name":"f3-data-models","version":"1.2.1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":37252,"name":"f3dasm","version":"2.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54597,"name":"f3dx","version":"0.0.19","adapted":true,"completed_at":"-","category":"other"}
+{"id":57057,"name":"f3dx-cache","version":"0.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":47724,"name":"f40-toolkit","version":"1.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36306,"name":"f4enix","version":"0.21.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2974,"name":"f5-icontrol-rest","version":"1.3.13","adapted":false,"completed_at":"2026-07-08","category":"other"}
@@ -139,6 +140,7 @@
 {"id":50160,"name":"fancy-dataclass","version":"0.11.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":221,"name":"fancy-subprocess","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":1185,"name":"fancycompleter","version":"0.11.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57058,"name":"fandanGO-aria","version":"2.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":52269,"name":"fandango-fuzzer","version":"1.2.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":56571,"name":"fanfic-downloader","version":"0.3.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":29870,"name":"FanFicFare","version":"4.60.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
@@ -159,6 +161,7 @@
 {"id":6009,"name":"fast-bencode","version":"1.1.8","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":7607,"name":"fast-blurhash","version":"0.4.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":47734,"name":"Fast-Controller","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57059,"name":"fast-cryptography","version":"0.1.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":39145,"name":"fast-dcp","version":"0.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":6010,"name":"fast-demo","version":"3.8","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":10479,"name":"fast-depends","version":"3.0.8","adapted":false,"completed_at":"2026-08-05","category":"other"}
@@ -208,6 +211,7 @@
 {"id":32997,"name":"fast_dash","version":"0.6.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":35152,"name":"fast_kepler","version":"0.5.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":27059,"name":"fast_stringcase","version":"1.2.0b7","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":57060,"name":"fasta-checksum-utils","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":10480,"name":"fasta2a","version":"0.6.1","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":52785,"name":"fastadmin","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55461,"name":"fastaframes","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -247,6 +251,7 @@
 {"id":5380,"name":"fastapi-injector","version":"0.9.0","adapted":false,"completed_at":"2026-07-23","category":"web-network"}
 {"id":47056,"name":"fastapi-jwt-harmony","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":6652,"name":"fastapi-keycloak-middleware","version":"1.6.0","adapted":false,"completed_at":"2026-07-28","category":"web-network"}
+{"id":57061,"name":"fastapi-keycloak-sso","version":"0.1.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":1186,"name":"fastapi-limiter","version":"0.2.0","adapted":false,"completed_at":"2026-07-04","category":"web-network"}
 {"id":35154,"name":"fastapi-limiter-valkey","version":"0.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":54860,"name":"fastapi-listing","version":"0.4.0","adapted":false,"completed_at":"-","category":"web-network"}
@@ -269,6 +274,7 @@
 {"id":41994,"name":"fastapi-redis-utils","version":"2.0.15","adapted":false,"completed_at":"-","category":"database"}
 {"id":54861,"name":"fastapi-refine","version":"0.4.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":56185,"name":"fastapi-ronin","version":"1.0.1","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57062,"name":"fastapi-router-lazy","version":"0.2.2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":47743,"name":"fastapi-router-versioning","version":"1.0.3","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":42998,"name":"fastapi-shield","version":"0.1.9","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":32998,"name":"fastapi-spawn","version":"0.5.4","adapted":false,"completed_at":"-","category":"web-network"}
@@ -277,6 +283,7 @@
 {"id":23384,"name":"fastapi-sso","version":"0.21.1","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":47744,"name":"fastapi-standalone-di","version":"0.11.1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":41995,"name":"fastapi-storages","version":"0.5.0","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57063,"name":"fastapi-stream-ui","version":"0.1.4","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":20206,"name":"fastapi-swagger","version":"0.4.58","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":52270,"name":"fastapi-tailwind","version":"2.0.4a1","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":35155,"name":"fastapi-task-manager","version":"1.1.1","adapted":false,"completed_at":"-","category":"web-network"}
@@ -325,6 +332,7 @@
 {"id":3317,"name":"fastcov","version":"1.17","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":3318,"name":"fastcrc","version":"0.3.6","adapted":true,"completed_at":"2026-08-18","category":"other"}
 {"id":43633,"name":"fastcrud","version":"0.22.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57064,"name":"fastcrypter","version":"2.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":56054,"name":"fastcs-pandablocks","version":"0.2.0a6","adapted":false,"completed_at":"-","category":"other"}
 {"id":47749,"name":"fastdfe","version":"1.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":7612,"name":"fastdi-core","version":"0.1.4","adapted":true,"completed_at":"2026-07-30","category":"other"}
@@ -339,6 +347,7 @@
 {"id":37865,"name":"fasteners","version":"0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":11964,"name":"fasteners","version":"0.20","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":222,"name":"fastentrypoints","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
+{"id":57065,"name":"faster-api-web","version":"0.2.14","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":43000,"name":"faster-async-lru","version":"2.0.5","adapted":true,"completed_at":"-","category":"other"}
 {"id":31856,"name":"faster-async-lru","version":"2.0.5.3","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":7189,"name":"faster-eth-abi","version":"5.2.30","adapted":true,"completed_at":"2026-07-29","category":"other"}
@@ -360,6 +369,7 @@
 {"id":6022,"name":"fastgl","version":"0.1.11","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":15159,"name":"fastgoertzel","version":"1.0.2","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":38000,"name":"fasthardware","version":"3.0.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57066,"name":"fasthep-toolbench","version":"2026.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":53772,"name":"fasthtml-auth","version":"0.3.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":53363,"name":"fasthttp-client","version":"1.3.21","adapted":true,"completed_at":"-","category":"other"}
 {"id":23386,"name":"fasthx","version":"3.2.2","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -383,6 +393,7 @@
 {"id":3703,"name":"fastmcp","version":"3.4.4","adapted":false,"completed_at":"2026-07-11","category":"other"}
 {"id":29883,"name":"fastmcp-dishka","version":"0.2.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":41997,"name":"fastmcp-extensions","version":"0.33.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57067,"name":"fastmcp-openapi","version":"0.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":23387,"name":"fastmcp-pvl-core","version":"4.11.3","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":5793,"name":"fastmcp-slim","version":"3.4.4","adapted":false,"completed_at":"2026-07-25","category":"other"}
 {"id":47751,"name":"fastmind","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
@@ -433,6 +444,7 @@
 {"id":20211,"name":"fastspec","version":"0.2.1","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":41998,"name":"fastspec","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":50559,"name":"fastspecfit","version":"3.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57068,"name":"fastsprout-core","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47753,"name":"faststrap","version":"0.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51581,"name":"faststream-concurrent-aiokafka","version":"0.6.5","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":34248,"name":"faststream-outbox","version":"0.13.1","adapted":false,"completed_at":"-","category":"other"}
@@ -508,6 +520,7 @@
 {"id":53985,"name":"fda-toolkit","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7618,"name":"fdasrsf","version":"2.6.10","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":6033,"name":"fdce","version":"0.1.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57069,"name":"fdemmer-easy-thumbnails","version":"3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":20213,"name":"fdk","version":"0.1.117","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":29890,"name":"fdk","version":"0.1.119","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":50451,"name":"fdq","version":"0.1.16","adapted":false,"completed_at":"-","category":"other"}
@@ -543,6 +556,7 @@
 {"id":3940,"name":"feedgenerator","version":"2.2.1","adapted":false,"completed_at":"2026-07-13","category":"other"}
 {"id":389,"name":"feedparser","version":"6.0.12","adapted":false,"completed_at":"2026-07-01","category":"other"}
 {"id":37260,"name":"feedsearch-crawler","version":"2.1.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57070,"name":"feeed","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36313,"name":"feems","version":"0.18.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47763,"name":"feffery_leaflet_components","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":24185,"name":"feincms3","version":"6.0.1","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -563,6 +577,7 @@
 {"id":34256,"name":"feret","version":"1.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":47767,"name":"FermaCongress","version":"1.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":18180,"name":"fernet","version":"1.0.1","adapted":false,"completed_at":"2026-08-18","category":"other"}
+{"id":57071,"name":"ferpy","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38006,"name":"ferrastra","version":"1.0.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":24841,"name":"ferret-scan","version":"2.3.3","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":29891,"name":"ferrmion","version":"0.13.1","adapted":true,"completed_at":"2026-09-17","category":"other"}
@@ -608,6 +623,7 @@
 {"id":29893,"name":"ffseval","version":"1.4.1","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":29894,"name":"ffsubsync","version":"0.5.1","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":32463,"name":"fftools","version":"2.1.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57072,"name":"ffxpy","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35159,"name":"fgex","version":"4.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":22233,"name":"fgivenx","version":"2.5.2","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":54715,"name":"fgmetric","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -634,6 +650,7 @@
 {"id":55462,"name":"fiddler-langchain","version":"1.1.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":35160,"name":"fiddler-langgraph","version":"1.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":37264,"name":"fiddler-otel","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57073,"name":"fidelity-helper","version":"0.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":20214,"name":"fideslang","version":"3.1.4","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53371,"name":"fido-mds","version":"2026.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":51586,"name":"fido2","version":"2.2.1","adapted":false,"completed_at":"-","category":"other"}
@@ -687,13 +704,17 @@
 {"id":47780,"name":"filehash-tool","version":"2.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34261,"name":"filekits","version":"0.2.27","adapted":false,"completed_at":"-","category":"other"}
 {"id":35749,"name":"filelock","version":"3.29.7","adapted":false,"completed_at":"-","category":"other"}
+{"id":57074,"name":"filemanager-pilcs","version":"0.2.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":56573,"name":"filename-templates","version":"1.4.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57075,"name":"filenorm","version":"1.4.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":6042,"name":"filepattern","version":"2.2.4","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":1651,"name":"files-com","version":"1.6.413","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":35162,"name":"files3","version":"0.11.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":4292,"name":"fileseq","version":"3.3.0","adapted":false,"completed_at":"2026-07-15","category":"other"}
 {"id":43635,"name":"Fileseq","version":"3.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42007,"name":"fileshiftlib","version":"0.1.12","adapted":true,"completed_at":"-","category":"other"}
+{"id":57076,"name":"filesmith","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57077,"name":"filesnap","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":1652,"name":"filesplit","version":"4.1.0","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":18181,"name":"filestack-python","version":"4.0.0","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":53373,"name":"filestore","version":"2.0.0b1","adapted":false,"completed_at":"-","category":"other"}
@@ -735,6 +756,7 @@
 {"id":47785,"name":"finchge","version":"1.0.1b15","adapted":false,"completed_at":"-","category":"other"}
 {"id":1654,"name":"find-libpython","version":"0.5.1","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":36318,"name":"find-project-root","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57078,"name":"find_reference_genomes","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":15165,"name":"findent","version":"4.3.6","adapted":true,"completed_at":"2026-08-15","category":"other"}
 {"id":51589,"name":"finder-enrichment-db-client","version":"0.1.15","adapted":false,"completed_at":"-","category":"database"}
 {"id":47786,"name":"finder-enrichment-db-contracts","version":"0.1.14","adapted":false,"completed_at":"-","category":"database"}
@@ -745,8 +767,10 @@
 {"id":610,"name":"findspark","version":"2.0.1","adapted":false,"completed_at":"2026-07-03","category":"data-science"}
 {"id":39163,"name":"finedata-mcp","version":"0.3.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":7620,"name":"finelpy","version":"0.2.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57079,"name":"finetune-openai-whisper","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":53162,"name":"finetuning-scheduler","version":"2.13.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":55323,"name":"finflowdata","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57080,"name":"fingerprint-fqa","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":10835,"name":"fingerprint-pro-server-api-sdk","version":"8.14.0","adapted":false,"completed_at":"2026-08-06","category":"web-network"}
 {"id":22746,"name":"fingerprint_server_sdk","version":"9.5.0","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":43003,"name":"fingerprints","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -758,6 +782,7 @@
 {"id":5870,"name":"finmath","version":"0.1.16","adapted":false,"completed_at":"2026-07-26","category":"other"}
 {"id":46498,"name":"finmind","version":"2.0.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":47787,"name":"finmind-mcp","version":"0.0.8","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57081,"name":"finnbar","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":1655,"name":"finnhub-python","version":"2.4.29","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":29898,"name":"finops-mcp","version":"0.8.213","adapted":false,"completed_at":"2026-09-15","category":"ai-ml"}
 {"id":36319,"name":"finpy-mcp","version":"0.7.5","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -766,6 +791,7 @@
 {"id":23389,"name":"fintekkers-ledger-models","version":"0.4.12","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":29899,"name":"fintoc","version":"2.24.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":44690,"name":"FinToolsAP","version":"3.0.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57082,"name":"fintoolsom","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":43638,"name":"fints","version":"5.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":38008,"name":"finufft","version":"2.5.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":56574,"name":"finval","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
@@ -820,6 +846,7 @@
 {"id":3941,"name":"fitparse","version":"1.2.0","adapted":false,"completed_at":"2026-07-13","category":"other"}
 {"id":34262,"name":"fitscube","version":"2.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":7621,"name":"fitsio","version":"1.4.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57083,"name":"fittin-mcp","version":"0.1.5","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":35166,"name":"fiuai-sdk-agent","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":42012,"name":"fiuai_sdk_python","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46501,"name":"fivcplayground","version":"0.1.38","adapted":false,"completed_at":"-","category":"other"}
@@ -847,6 +874,7 @@
 {"id":26395,"name":"flagsmith-flag-engine","version":"11.0.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":34263,"name":"flagsmith-sql-flag-engine","version":"0.2.0","adapted":false,"completed_at":"-","category":"database"}
 {"id":54342,"name":"flair-brookslab","version":"3.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57084,"name":"flake-rigid","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":4799,"name":"flake8","version":"7.3.0","adapted":false,"completed_at":"2026-07-16","category":"dev-test"}
 {"id":1189,"name":"flake8-annotations","version":"3.2.0","adapted":false,"completed_at":"2026-07-04","category":"dev-test"}
 {"id":1657,"name":"flake8-annotations-complexity","version":"0.1.0","adapted":false,"completed_at":"2026-07-05","category":"dev-test"}
@@ -1057,6 +1085,7 @@
 {"id":23398,"name":"flask_request_validator","version":"5.0.0","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":20225,"name":"flask_simplelogin","version":"0.3.0","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
 {"id":42018,"name":"flask_tabler_icons","version":"3.46.0.20260803","adapted":false,"completed_at":"-","category":"web-network"}
+{"id":57085,"name":"flaskapi_guard","version":"4.1.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":37269,"name":"flaskz","version":"1.8.6rc1","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":34266,"name":"flatagents","version":"4.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":15055,"name":"flatbuffers","version":"25.12.19","adapted":false,"completed_at":"2026-09-17","category":"other"}
@@ -1111,6 +1140,7 @@
 {"id":22241,"name":"flet-webview","version":"0.86.5","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":56343,"name":"flet-wizards","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54346,"name":"fletable","version":"0.0.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57086,"name":"fletchck","version":"1.1.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":55509,"name":"fletchr-core","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56241,"name":"fletchr-measurand","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55337,"name":"fletchr-uintn","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1144,6 +1174,7 @@
 {"id":39176,"name":"flip-utils","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25726,"name":"flipflop","version":"1.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":31860,"name":"flipjump","version":"1.5.0","adapted":true,"completed_at":"2026-08-25","category":"other"}
+{"id":57087,"name":"flipnote","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":22753,"name":"FlipperNested","version":"2.3.5","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":20227,"name":"flipt","version":"1.6.3","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":44696,"name":"flipt-client","version":"1.4.4","adapted":false,"completed_at":"-","category":"other"}
@@ -1209,6 +1240,7 @@
 {"id":5872,"name":"flufl-bounce","version":"5.0.1","adapted":false,"completed_at":"2026-07-26","category":"other"}
 {"id":5045,"name":"flufl-i18n","version":"6.0.0","adapted":false,"completed_at":"2026-07-17","category":"other"}
 {"id":25728,"name":"flufl.lock","version":"9.1.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57088,"name":"fluidattacks_batch_job_sdk","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39182,"name":"fluidattacks_cloudflare_sdk","version":"3.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47811,"name":"fluidattacks_etl_utils","version":"5.1.2","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":53378,"name":"fluidattacks_integrates_dal","version":"2.3.2","adapted":false,"completed_at":"-","category":"other"}
@@ -1229,12 +1261,14 @@
 {"id":55510,"name":"fluxengine","version":"4.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47812,"name":"fluxgate","version":"0.9.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":42026,"name":"fluxload","version":"1.2.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57089,"name":"fluxmeter","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56504,"name":"fluxstate-security","version":"1.1.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":55286,"name":"fly-common","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":39184,"name":"Flyan","version":"0.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":37273,"name":"flybasedownloads","version":"4.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36332,"name":"flyerapi","version":"1.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":34273,"name":"flyfun-common","version":"0.6.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57090,"name":"flying-state-machines","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37274,"name":"flymyai","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44698,"name":"flynt","version":"1.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":23404,"name":"flypipe","version":"6.1.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -1300,9 +1334,13 @@
 {"id":7627,"name":"focal-stats","version":"0.1.2","adapted":false,"completed_at":"2026-07-30","category":"data-science"}
 {"id":42031,"name":"focus-timer-ai-mcp","version":"1.0.12","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":39189,"name":"focus_cpt","version":"0.1.9","adapted":true,"completed_at":"-","category":"other"}
+{"id":57091,"name":"fofa-quake-hunter-mcp","version":"0.2.0","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57092,"name":"fog.buildtools","version":"1.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":39190,"name":"fogis-api-client-timmyBird","version":"0.8.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":6059,"name":"foldcomp","version":"1.0.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57093,"name":"folder-manager-py","version":"0.3.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":55263,"name":"folder-structure-generator","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57094,"name":"foldkit","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33499,"name":"foledol-django","version":"0.1.25","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":51595,"name":"foliage","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6060,"name":"foliar","version":"0.4.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
@@ -1344,6 +1382,8 @@
 {"id":40523,"name":"foreignthon","version":"0.5.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":55349,"name":"foreignthon-es","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54383,"name":"foreignthon-ta","version":"0.2.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57095,"name":"forevd","version":"0.3.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57096,"name":"forevr","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":11970,"name":"forex-python","version":"1.9.2","adapted":false,"completed_at":"2026-08-08","category":"other"}
 {"id":49576,"name":"forexy","version":"2026.7.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29932,"name":"forge-manager-mcp","version":"4.18.0a6","adapted":false,"completed_at":"2026-09-15","category":"ai-ml"}
@@ -1356,6 +1396,7 @@
 {"id":22758,"name":"format-docstring","version":"0.4.0","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":6061,"name":"formate-js","version":"0.1.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":35970,"name":"formatize","version":"1.0.19","adapted":true,"completed_at":"-","category":"other"}
+{"id":57097,"name":"formatting-library","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39194,"name":"formed","version":"0.0.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":43008,"name":"FormEncode","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47825,"name":"formepdf","version":"0.10.5","adapted":false,"completed_at":"-","category":"office"}
@@ -1384,6 +1425,7 @@
 {"id":46506,"name":"foundry-dev-tools","version":"2.1.25","adapted":false,"completed_at":"-","category":"other"}
 {"id":26859,"name":"foundry-platform-sdk","version":"1.105.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":37277,"name":"Fount-Core","version":"0.1.7.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57098,"name":"fourgy","version":"0.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37278,"name":"fourinsight-api","version":"0.1.22","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":37279,"name":"fourinsight-engineroom-utils","version":"0.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36336,"name":"fournex","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
@@ -1396,6 +1438,7 @@
 {"id":2633,"name":"foxglove-schemas-protobuf","version":"0.3.0","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":18765,"name":"foxglove-sdk","version":"0.26.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":36338,"name":"foxinternalclient","version":"6.1.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57099,"name":"foxmath","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42034,"name":"foxops","version":"2.8.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55571,"name":"foxplot","version":"2.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29937,"name":"fparser","version":"0.2.5","adapted":false,"completed_at":"2026-09-09","category":"other"}
@@ -1411,6 +1454,7 @@
 {"id":20237,"name":"fprime-tools","version":"4.3.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":51596,"name":"fprime-xtce","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29938,"name":"fps","version":"0.6.7","adapted":false,"completed_at":"2026-09-16","category":"other"}
+{"id":57100,"name":"fps_akernel_task","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":46507,"name":"fps_auth","version":"0.10.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":34278,"name":"fps_auth_fief","version":"0.10.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":23406,"name":"fps_contents","version":"0.11.4","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -1454,12 +1498,15 @@
 {"id":34282,"name":"fractal-specifications","version":"3.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29939,"name":"fractal-task-tools","version":"0.5.0","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":47832,"name":"fractal-tasks-utils","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57101,"name":"fractal-uzh-converters","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":4297,"name":"fractional-indexing","version":"0.1.3","adapted":false,"completed_at":"2026-07-15","category":"other"}
 {"id":33501,"name":"fragment-api-py","version":"11.0.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":39197,"name":"fragment-stars-api","version":"2.1.5","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":51598,"name":"fragment-ton-api","version":"0.1.23","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":7629,"name":"fragmentcolor","version":"0.12.3","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":56576,"name":"fragmented-keys","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57102,"name":"fragmentmnp","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57103,"name":"frame-search","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35971,"name":"franca-idl","version":"0.1.11","adapted":true,"completed_at":"-","category":"other"}
 {"id":47833,"name":"frankfurtermcp","version":"0.4.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":7630,"name":"frankik","version":"1.0.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
@@ -1480,6 +1527,7 @@
 {"id":35723,"name":"fredapi","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":37281,"name":"fredcode","version":"0.7.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":1205,"name":"free-email-domains","version":"1.0.2","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57104,"name":"free_energy_landscape","version":"2.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":51600,"name":"free_proxy","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":33503,"name":"FreeAeon-Fractal","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":49577,"name":"FreeAeon-ML","version":"0.3.8","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -1503,6 +1551,7 @@
 {"id":44016,"name":"freeze-core","version":"0.7.6","adapted":true,"completed_at":"-","category":"other"}
 {"id":52277,"name":"freeze-core","version":"0.8.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":3707,"name":"freezegun","version":"1.5.5","adapted":false,"completed_at":"2026-07-11","category":"other"}
+{"id":57105,"name":"freitag.releaser","version":"4.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47836,"name":"french-cities","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46033,"name":"frenetix","version":"0.1.0rc1","adapted":true,"completed_at":"-","category":"other"}
 {"id":31863,"name":"frenetix","version":"0.4.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
@@ -1558,6 +1607,7 @@
 {"id":18767,"name":"frozenlist","version":"1.3.3","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":18768,"name":"frozenlist","version":"1.4.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":4808,"name":"frozenlist","version":"1.8.0","adapted":true,"completed_at":"2026-07-16","category":"other"}
+{"id":57106,"name":"frpclnt","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47839,"name":"frplib","version":"0.2.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":34283,"name":"frugy","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":29949,"name":"fruxon","version":"0.10.9","adapted":false,"completed_at":"2026-09-17","category":"other"}
@@ -1571,6 +1621,7 @@
 {"id":2986,"name":"fspath","version":"20230629","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":2243,"name":"fsrs","version":"6.3.1","adapted":false,"completed_at":"2026-07-06","category":"other"}
 {"id":6065,"name":"fsrs-rs-python","version":"0.9.2","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57107,"name":"fsspreadsheet","version":"7.0.1","adapted":false,"completed_at":"-","category":"office"}
 {"id":47840,"name":"fstrm","version":"0.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":43010,"name":"ft-pandas-ta","version":"0.3.16","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":6066,"name":"ft-utils","version":"0.1.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
@@ -1581,8 +1632,11 @@
 {"id":47841,"name":"fte","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22761,"name":"ftea","version":"0.1.10","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":26139,"name":"ftfy","version":"6.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57108,"name":"ftgo","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":43011,"name":"ftir-prep","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":26860,"name":"FTL-Extract","version":"0.11.0","adapted":true,"completed_at":"2026-09-09","category":"other"}
+{"id":57109,"name":"ftlite","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57110,"name":"ftmgram","version":"3.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47064,"name":"ftputil","version":"5.2.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":56577,"name":"ftree-kg","version":"0.13.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36341,"name":"fts-tool","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1601,6 +1655,7 @@
 {"id":34285,"name":"fujin-cli","version":"0.27.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35175,"name":"fujin-secrets-1password","version":"0.27.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":35176,"name":"fujin-secrets-bitwarden","version":"0.27.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57111,"name":"fujin-secrets-env","version":"0.27.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":33506,"name":"fulcra-api","version":"0.1.40","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":56682,"name":"fulcrum-trust","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56162,"name":"fulfil-cli","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -1642,6 +1697,7 @@
 {"id":33509,"name":"furones","version":"0.3.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":32479,"name":"furu","version":"0.0.67","adapted":false,"completed_at":"-","category":"other"}
 {"id":36345,"name":"fusaware-instruments","version":"0.1.16","adapted":false,"completed_at":"-","category":"other"}
+{"id":57112,"name":"fuse-augmentations","version":"0.10.0.dev0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47843,"name":"fuse-generator","version":"7.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":42037,"name":"fusepoint","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29954,"name":"fusesoc","version":"2.4.6","adapted":true,"completed_at":"2026-09-10","category":"other"}

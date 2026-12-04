@@ -1,4 +1,4 @@
-# K 开头的 Python 包（649 个）
+# K 开头的 Python 包（670 个）
 
 > [返回项目首页](../README.md)
 
@@ -22,6 +22,7 @@
 | `kaas-cli` | 0.1.310 | 其他 | 否 | - |
 | `kaava` | 2026.6.20 | 其他 | 否 | - |
 | `kabinet` | 1.0.3 | 其他 | 否 | 2026-08-31 |
+| `kabukit` | 0.20.0 | 其他 | 否 | - |
 | `kadoa_sdk` | 0.20.0 | 其他 | 否 | 2026-09-16 |
 | `kafe2` | 2.11.0 | 其他 | 否 | - |
 | `kafka-connect-py` | 1.0.0 | 基础设施与云服务 | 否 | 2026-07-17 |
@@ -132,6 +133,7 @@
 | `karrio_generic` | 2026.1.32 | 其他 | 否 | 2026-09-14 |
 | `karrio_geodis` | 2026.1.32 | 其他 | 否 | - |
 | `karrio_gls` | 2026.1.32 | 其他 | 否 | - |
+| `karrio_hay_post` | 2026.1.32 | 其他 | 否 | - |
 | `karrio_landmark` | 2026.1.32 | 其他 | 否 | - |
 | `karrio_laposte` | 2026.1.32 | 其他 | 否 | - |
 | `karrio_mydhl` | 2026.1.32 | 其他 | 否 | - |
@@ -175,6 +177,7 @@
 | `kazoo` | 2.11.0 | 其他 | 否 | - |
 | `kbasic` | 0.3.19 | 其他 | 否 | 2026-08-29 |
 | `kbc-clustering` | 0.5.2 | 其他 | 否 | - |
+| `kbeacon-ble` | 1.0.0rc5 | 其他 | 否 | - |
 | `kblaunch` | 0.3.13 | 其他 | 否 | - |
 | `kbnf` | 0.4.2 | 其他 | 是 | 2026-08-15 |
 | `kbputils` | 0.2.11 | 其他 | 否 | - |
@@ -196,6 +199,7 @@
 | `KDEpy` | 1.1.12 | 其他 | 是 | 2026-09-08 |
 | `kdrag-scryer` | 0.2.0 | 其他 | 是 | 2026-07-30 |
 | `kdream` | 0.10.5 | 其他 | 否 | - |
+| `kdskillhub-zack` | 1.0.3 | 其他 | 否 | - |
 | `kdtree` | - | 其他 | 否 | 2026-06-30 |
 | `kea-exporter` | 0.7.1 | 其他 | 否 | - |
 | `keap-core-v2-sdk` | 2.0.21 | 其他 | 否 | 2026-08-31 |
@@ -206,6 +210,7 @@
 | `keboola.vcr` | 0.5.0 | 其他 | 否 | 2026-08-29 |
 | `keboola_streamlit` | 0.2.0 | 其他 | 否 | 2026-08-29 |
 | `kececinumbers` | 1.0.6 | 其他 | 否 | - |
+| `kececisquares` | 0.1.8 | 其他 | 否 | - |
 | `kedro` | 1.5.0 | 其他 | 否 | 2026-07-04 |
 | `kedro-databricks` | 0.18.1 | 其他 | 否 | 2026-08-26 |
 | `kedro-sumz-utils` | 3.0.3 | 其他 | 否 | - |
@@ -236,8 +241,10 @@
 | `kelvin-python-sdk` | 0.4.6 | 其他 | 否 | 2026-08-27 |
 | `kelviq-sdk` | 2.7.3 | 其他 | 否 | - |
 | `kemi` | 0.4.0 | 其他 | 否 | - |
+| `kenat` | 2.0.0 | 其他 | 否 | - |
 | `kenlm` | 0.3.0 | 其他 | 是 | 2026-08-08 |
 | `kensho-kfinance` | 7.1.1 | 其他 | 否 | 2026-09-15 |
+| `keon` | 0.1.3 | 其他 | 否 | - |
 | `kepderiv` | 1.0.9 | 其他 | 是 | - |
 | `keplars` | 2.9.0 | 其他 | 否 | - |
 | `kepler.echo` | 0.3.1 | 其他 | 否 | - |
@@ -256,6 +263,7 @@
 | `kernels-data` | 0.16.1 | 数据科学与计算 | 是 | 2026-09-09 |
 | `kernmini` | 0.1.16 | 其他 | 是 | - |
 | `kernpy` | 1.9.3 | 其他 | 否 | - |
+| `kerntop` | 0.2.0 | 其他 | 否 | - |
 | `keshro` | 0.1.42 | 其他 | 否 | - |
 | `keshro-mcp` | 0.1.42 | AI 与机器学习 | 否 | - |
 | `kestra` | 1.3.0 | 其他 | 否 | 2026-07-16 |
@@ -308,6 +316,7 @@
 | `khy-os` | 1.1.7 | 其他 | 否 | 2026-08-25 |
 | `kiarina-agi-base` | 2.7.0 | 其他 | 否 | - |
 | `kiarina-agi-file` | 2.21.3 | 其他 | 否 | - |
+| `kiarina-agi-image` | 2.21.1 | 基础设施与云服务 | 否 | - |
 | `kiarina-currency` | 2.3.1 | 其他 | 否 | - |
 | `kiarina-i18n` | 2.3.1 | 其他 | 否 | - |
 | `kiarina-lib-anthropic` | 2.3.1 | 其他 | 否 | - |
@@ -319,6 +328,7 @@
 | `kiarina-lib-redisearch` | 2.17.0 | 数据库与存储 | 否 | - |
 | `kiarina-lib-slack` | 2.3.1 | 其他 | 否 | - |
 | `kiarina-llm` | 1.37.0 | AI 与机器学习 | 否 | - |
+| `kiarina-utils-app` | 2.4.0 | 其他 | 否 | - |
 | `kiarina-utils-common` | 2.18.0 | 其他 | 否 | - |
 | `kiarina-utils-file` | 2.17.0 | 其他 | 否 | - |
 | `kibana-agent` | 0.7.3 | AI 与机器学习 | 否 | - |
@@ -347,6 +357,7 @@
 | `kingkybel-pyfundamentals` | 0.4.6 | 其他 | 否 | - |
 | `kingspan-connect-sensor` | 4.2.1 | 基础设施与云服务 | 否 | - |
 | `kink` | 0.9.0 | 其他 | 否 | 2026-07-08 |
+| `kinms_fitter` | 0.5.15 | 其他 | 否 | - |
 | `kinnoo` | 0.10.0 | 其他 | 否 | - |
 | `kinocut` | 0.0.1 | 其他 | 否 | 2026-08-29 |
 | `kinto` | 26.3.3 | 其他 | 否 | 2026-09-15 |
@@ -358,9 +369,11 @@
 | `kipart` | 2.8.0 | 其他 | 否 | - |
 | `kiprio-mcp` | 0.6.0 | AI 与机器学习 | 否 | - |
 | `kirimel-python` | 2.0.2 | 其他 | 否 | - |
+| `kirimemail-smtp-sdk` | 1.5.0 | Web 与网络 | 否 | - |
 | `kiru` | 0.1.11 | 其他 | 是 | 2026-07-30 |
 | `kisa-utils` | 0.47.4 | 其他 | 是 | - |
 | `kisiac` | 2.0.0 | 其他 | 否 | - |
+| `kiso` | 0.1.0b0 | 其他 | 否 | - |
 | `kiss-icp` | 1.2.0 | 其他 | 是 | 2026-08-15 |
 | `kiss_matcher` | 1.0.2 | 其他 | 是 | - |
 | `kisskh-downloader` | 0.2.3 | 其他 | 否 | - |
@@ -415,6 +428,7 @@
 | `klujax` | 0.5.0 | 其他 | 是 | - |
 | `klujax` | 0.5.2 | 其他 | 是 | - |
 | `klvm-tools-rs` | 0.4.0 | 其他 | 是 | - |
+| `klyk` | 0.4.1 | 其他 | 否 | - |
 | `km3net-testdata` | 0.4.31 | 其他 | 否 | 2026-09-09 |
 | `kmeans` | 1.0.2 | 其他 | 是 | 2026-06-06 |
 | `kmeans1d` | 0.5.0 | 其他 | 是 | 2026-08-03 |
@@ -476,10 +490,12 @@
 | `kombo` | 1.3.5 | 其他 | 否 | 2026-08-06 |
 | `kombu` | 5.6.2 | 其他 | 否 | 2026-07-11 |
 | `kombu-pyamqp-threadsafe` | 0.7.1 | 其他 | 否 | - |
+| `komi-learn` | 0.5.0 | 其他 | 否 | - |
 | `komix` | 0.5.2 | 其他 | 否 | - |
 | `komm` | 0.32.1 | 其他 | 否 | 2026-08-31 |
 | `komodo-api` | 2.2.0b3 | Web 与网络 | 否 | - |
 | `komootgpx` | 1.6.2 | 其他 | 否 | - |
+| `komorebi_mpl` | 0.1.0 | 其他 | 否 | - |
 | `kompos` | 0.12.8 | 其他 | 否 | - |
 | `kompress` | 0.3.20260707 | 其他 | 否 | 2026-08-29 |
 | `komputer-ai-sdk` | 0.19.0 | AI 与机器学习 | 否 | - |
@@ -505,6 +521,7 @@
 | `kore-fileformat` | 1.8.0 | 其他 | 否 | - |
 | `korean-lunar-calendar` | 0.4.0 | 其他 | 否 | 2026-07-03 |
 | `korean-rnd-regs-mcp` | 0.51.0 | AI 与机器学习 | 否 | 2026-08-29 |
+| `korean_bank_tx_crawler` | 0.4.1 | 其他 | 否 | - |
 | `koreanize-matplotlib` | 0.1.1 | 数据科学与计算 | 否 | 2026-07-07 |
 | `koreanstocks` | 0.5.10 | 其他 | 否 | - |
 | `koreshield` | 0.4.1 | 其他 | 否 | - |
@@ -553,8 +570,10 @@
 | `krionis-orchestrator` | 1.1.0 | 其他 | 否 | - |
 | `krippendorff` | - | 其他 | 否 | 2026-06-30 |
 | `kroger-api` | 0.3.1 | Web 与网络 | 否 | - |
+| `kroger-mcp` | 0.3.1 | AI 与机器学习 | 否 | - |
 | `kronicle-sdk` | 0.3.3 | 其他 | 否 | - |
 | `kronicler` | 0.1.3 | 其他 | 是 | 2026-07-30 |
+| `kroxy` | 1.0.4 | 其他 | 否 | - |
 | `krrood` | 26.7.0 | 其他 | 否 | - |
 | `krules-companion-client` | 3.4.0 | 其他 | 否 | - |
 | `krutrim_client` | 0.5.9 | 其他 | 否 | - |
@@ -605,6 +624,7 @@
 | `kubesdk` | 0.3.4 | 其他 | 否 | - |
 | `kubesplit` | 0.6.0 | 其他 | 否 | 2026-09-16 |
 | `kubevim-vivnfm-client` | 0.0.5a15 | 其他 | 否 | - |
+| `kubex-core` | 0.1.0b2 | 其他 | 否 | - |
 | `kubeyard` | 1.2.3 | 其他 | 否 | - |
 | `kubit-otel` | 0.7.3 | 其他 | 否 | - |
 | `kubsome` | 1.13.32 | 其他 | 否 | - |
@@ -616,6 +636,7 @@
 | `kuest-py-order-utils` | 0.3.8 | 其他 | 否 | - |
 | `kuflow-rest` | 3.4.0 | 其他 | 否 | - |
 | `kuflow-temporal-activity-robotframework` | 3.4.0 | 开发工具与测试 | 否 | - |
+| `kuflow-temporal-workflow-kuflow` | 3.4.0 | 其他 | 否 | - |
 | `kugelaudio` | 1.9.0 | 其他 | 否 | 2026-08-25 |
 | `kuhl-haus-magpie` | 0.5.11 | 其他 | 否 | - |
 | `kuhl-haus-mdp` | 0.4.17 | 其他 | 否 | 2026-09-17 |

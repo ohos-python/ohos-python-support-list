@@ -1,4 +1,4 @@
-# Y 开头的 Python 包（238 个）
+# Y 开头的 Python 包（247 个）
 
 > [返回项目首页](../README.md)
 
@@ -58,6 +58,7 @@
 | `yan_logger` | 0.2.2 | 其他 | 否 | - |
 | `yandex-ai-studio-sdk` | 0.22.1 | AI 与机器学习 | 否 | 2026-09-15 |
 | `yandex-book-api` | 2.0.0 | Web 与网络 | 否 | 2026-09-13 |
+| `yandex-cli` | 0.16.1 | 其他 | 否 | - |
 | `yandex-query-client` | 0.1.4 | 其他 | 否 | - |
 | `yandexcloud` | 0.403.0 | 其他 | 否 | 2026-08-25 |
 | `yang.ncdiff` | 26.7 | 其他 | 否 | - |
@@ -69,6 +70,7 @@
 | `yantrikdb-hermes-plugin` | 0.18.3 | 其他 | 否 | - |
 | `yantrikdb-mcp` | 0.19.2 | AI 与机器学习 | 否 | - |
 | `yaozarrs` | 0.3.1 | 其他 | 否 | 2026-09-15 |
+| `yaparai` | 0.5.1 | 其他 | 否 | - |
 | `yapecs` | 0.5.0 | 其他 | 否 | 2026-08-25 |
 | `yapf` | 0.43.0 | 其他 | 否 | - |
 | `yappi` | 1.6.10 | 其他 | 是 | 2026-06-09 |
@@ -82,6 +84,7 @@
 | `yara-x` | 1.19.0 | 其他 | 是 | 2026-08-02 |
 | `yardang` | 0.9.2 | 其他 | 否 | 2026-08-31 |
 | `yardi-sdk` | 0.3.0 | 其他 | 否 | - |
+| `yardmaster` | 0.1.5 | 其他 | 否 | - |
 | `yardstick` | 0.16.2 | 其他 | 否 | - |
 | `yarg` | 0.1.10 | 其他 | 否 | 2026-07-04 |
 | `yargi-mcp` | 0.2.2 | AI 与机器学习 | 是 | - |
@@ -95,6 +98,7 @@
 | `yarnlock` | 1.2.0 | 其他 | 是 | 2026-08-02 |
 | `yasbd-lib` | 0.15.1 | 其他 | 否 | - |
 | `yascc` | 0.3.23 | 其他 | 是 | 2026-08-03 |
+| `yascheduler` | 1.6.1 | 基础设施与云服务 | 否 | - |
 | `yaspin` | 3.4.0 | 其他 | 否 | 2026-07-03 |
 | `yasumi` | 0.3.2 | 其他 | 是 | 2026-08-13 |
 | `yatl` | 20260805.1 | 其他 | 否 | 2026-08-25 |
@@ -109,6 +113,7 @@
 | `ybuild` | 0.5.0 | 其他 | 否 | - |
 | `yclade` | 0.6.0 | 其他 | 否 | - |
 | `ycleptic` | 2.3.0 | 其他 | 否 | - |
+| `ycp` | 0.0.10 | 其他 | 否 | - |
 | `ydb` | 3.31.4 | 其他 | 否 | - |
 | `ydb-dbapi` | 0.1.23 | 其他 | 否 | - |
 | `ydb-sqlalchemy` | 0.1.22 | 数据库与存储 | 否 | - |
@@ -116,6 +121,7 @@
 | `ydl2` | 0.3.2 | 其他 | 否 | - |
 | `yeelight` | 0.7.16 | 其他 | 否 | 2026-07-13 |
 | `yellowdog-cli` | 10.8.5 | 其他 | 否 | - |
+| `yellowdog-ray` | 2.0.0 | 数据科学与计算 | 否 | - |
 | `yellowdog-sdk` | 15.4.2 | 其他 | 否 | - |
 | `yema` | 0.1.12 | 其他 | 否 | - |
 | `yemot-api` | 0.1.33 | Web 与网络 | 否 | - |
@@ -188,6 +194,7 @@
 | `yt-search-py` | 1.1.0 | 其他 | 否 | 2026-09-13 |
 | `yt2cli` | 1.0.1 | 其他 | 否 | - |
 | `yta-audio-narration-common` | 0.4.8 | 基础设施与云服务 | 否 | - |
+| `yta-audio-narration-edgetts` | 0.1.2 | 基础设施与云服务 | 否 | - |
 | `yta-audio-narration-ttsmp3` | 0.2.3 | 基础设施与云服务 | 否 | - |
 | `yta-constants` | 0.2.4 | 其他 | 否 | - |
 | `yta-fastapi-docker-common` | 0.0.17 | 基础设施与云服务 | 否 | - |
@@ -199,6 +206,7 @@
 | `yta-general` | 0.3.4 | 其他 | 否 | - |
 | `yta-google-drive-downloader` | 0.3.3 | 其他 | 否 | - |
 | `yta-httpx` | 0.0.28 | Web 与网络 | 否 | - |
+| `yta-logger` | 0.2.0 | 其他 | 否 | - |
 | `yta-programming` | 0.2.8 | 其他 | 否 | - |
 | `yta-programming-env` | 0.4.1 | 其他 | 否 | - |
 | `yta-programming-path` | 0.3.0 | 其他 | 否 | - |
@@ -238,6 +246,7 @@
 | `yxsdk` | 0.4.7 | 其他 | 否 | - |
 | `yyds-auto` | 1.0.8 | 其他 | 否 | - |
 | `yyds-logger` | 0.8.1 | 其他 | 否 | - |
+| `yyds-notify-os` | 0.3.1 | 其他 | 否 | - |
 | `yyds-pip` | 0.4.7 | 其他 | 否 | - |
 | `yyds-pip-audit` | 0.3.1 | 其他 | 否 | - |
 | `yyjson` | 4.0.6 | 其他 | 是 | 2026-08-02 |

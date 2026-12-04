@@ -36,6 +36,7 @@
 {"id":51549,"name":"earthengine-api","version":"1.7.48","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":31842,"name":"earthkit-hydro","version":"1.4.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":27775,"name":"earthkit-utils","version":"1.0.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
+{"id":57025,"name":"earthlib","version":"1.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":51550,"name":"earthscope-cli","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45590,"name":"earthscope-sdk","version":"1.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":39083,"name":"easemysql","version":"1.3.1","adapted":false,"completed_at":"-","category":"database"}
@@ -50,9 +51,11 @@
 {"id":42979,"name":"easy-thumbnails","version":"2.10.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":39085,"name":"easy2d","version":"0.5.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":35130,"name":"easy_acumatica","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57026,"name":"easy_video","version":"0.0.8","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":29820,"name":"easyapi-django","version":"1.8.3","adapted":false,"completed_at":"2026-09-17","category":"web-network"}
 {"id":56567,"name":"easyathome-ble","version":"0.2.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":36275,"name":"easyborg","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57027,"name":"easybot-qq","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":26120,"name":"easydev","version":"0.14.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":597,"name":"easydict","version":"1.13","adapted":false,"completed_at":"2026-08-18","category":"other"}
 {"id":54341,"name":"easydock","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -75,6 +78,7 @@
 {"id":39089,"name":"easyspec","version":"1.0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55684,"name":"easyvae","version":"1.3.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54360,"name":"easywave-home-control","version":"0.3.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57028,"name":"easyworkenv","version":"0.3.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":24832,"name":"eba-xbridge","version":"2.1.0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":39090,"name":"ebas-io","version":"4.6.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":598,"name":"ebcdic","version":"2.0.1","adapted":false,"completed_at":"2026-07-03","category":"other"}
@@ -101,6 +105,7 @@
 {"id":39092,"name":"echemplot","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":53344,"name":"echo-mcp","version":"0.1.7","adapted":true,"completed_at":"-","category":"ai-ml"}
 {"id":37228,"name":"echo-opt","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57029,"name":"echopose-sdk","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47629,"name":"echr-extractor","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":24163,"name":"eciespy","version":"0.4.6","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":49933,"name":"eckit","version":"2.3.0","adapted":true,"completed_at":"-","category":"other"}
@@ -154,6 +159,7 @@
 {"id":44654,"name":"edge-mdt-cl","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":18754,"name":"edge-mender","version":"0.3.0","adapted":true,"completed_at":"2026-08-19","category":"other"}
 {"id":14146,"name":"edge-tts","version":"7.2.8","adapted":false,"completed_at":"2026-08-11","category":"other"}
+{"id":57030,"name":"edgee","version":"1.0.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":10473,"name":"edgegrid-python","version":"2.0.7","adapted":false,"completed_at":"2026-08-05","category":"other"}
 {"id":37230,"name":"edgellm-bench","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":153,"name":"edges","version":"1.3.2","adapted":true,"completed_at":"2026-06-17","category":"other"}
@@ -161,6 +167,7 @@
 {"id":37986,"name":"edgevdb","version":"0.2.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":41953,"name":"edginghockeyscraper","version":"0.1.17","adapted":false,"completed_at":"-","category":"other"}
 {"id":52932,"name":"edgraph_platform_client","version":"0.0.52","adapted":false,"completed_at":"-","category":"other"}
+{"id":57031,"name":"edgymeow","version":"0.0.20","adapted":false,"completed_at":"-","category":"other"}
 {"id":24164,"name":"edi_energy_scraper","version":"2.4.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":35135,"name":"edictum","version":"0.19.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":56501,"name":"edify","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
@@ -173,6 +180,7 @@
 {"id":1633,"name":"editorconfig","version":"0.17.1","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":49934,"name":"edlib","version":"1.3.9","adapted":true,"completed_at":"-","category":"other"}
 {"id":3309,"name":"edlib","version":"1.3.9.post1","adapted":true,"completed_at":"2026-07-09","category":"other"}
+{"id":57032,"name":"edmgr","version":"1.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47637,"name":"edms","version":"0.7.1.post0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1177,"name":"edn-format","version":"0.7.5","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":50665,"name":"edos","version":"1.15.2","adapted":false,"completed_at":"-","category":"other"}
@@ -282,6 +290,7 @@
 {"id":47644,"name":"eis_partner","version":"1.24.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44658,"name":"ejkernel","version":"0.0.80.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54158,"name":"Ekl_mgenomics","version":"1.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57033,"name":"ekmire","version":"2.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":32450,"name":"eko","version":"0.15.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":53848,"name":"ekosis","version":"0.17.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2219,"name":"eks-token","version":"0.3.0","adapted":false,"completed_at":"2026-07-06","category":"other"}
@@ -335,6 +344,7 @@
 {"id":39098,"name":"elke27","version":"0.3.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":29832,"name":"elkm1-lib","version":"2.2.15","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":47649,"name":"ella-sdk","version":"1.2.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57034,"name":"ellalgo","version":"0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":34214,"name":"ellf-broker-sdk","version":"7.0.32","adapted":false,"completed_at":"-","category":"other"}
 {"id":44660,"name":"ellf-cli","version":"17.0.127","adapted":false,"completed_at":"-","category":"other"}
 {"id":29833,"name":"ellf-pam-sdk","version":"23.4.14","adapted":false,"completed_at":"2026-09-13","category":"other"}
@@ -369,6 +379,7 @@
 {"id":47653,"name":"embedize","version":"1.0.13","adapted":false,"completed_at":"-","category":"other"}
 {"id":36286,"name":"embedl-deploy","version":"0.8.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":32981,"name":"embedl-hub","version":"2026.5.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57035,"name":"embedrag","version":"0.7.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33467,"name":"EmbedXMP","version":"0.11.0.dev1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52989,"name":"ember-qc","version":"1.4.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":54405,"name":"emblase","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
@@ -475,6 +486,7 @@
 {"id":3311,"name":"english-words","version":"2.0.2","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":47668,"name":"engram-ltm","version":"0.2.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":56569,"name":"engram-notion-mcp","version":"1.1.1","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57036,"name":"engrammatic","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":42984,"name":"engression","version":"0.1.15","adapted":false,"completed_at":"-","category":"other"}
 {"id":51558,"name":"enhanced-mcp-memory","version":"2.6.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":55106,"name":"enhlib","version":"0.0.14","adapted":false,"completed_at":"-","category":"other"}
@@ -526,6 +538,7 @@
 {"id":3313,"name":"env-tools","version":"2.4.0","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":44666,"name":"env_canada","version":"0.19.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37240,"name":"envara","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57037,"name":"envarify","version":"1.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":56432,"name":"envbool","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29836,"name":"envdrift","version":"11.0.4","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":56675,"name":"envertor","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
@@ -599,13 +612,16 @@
 {"id":52266,"name":"epicallypowerful","version":"1.0.5","adapted":true,"completed_at":"-","category":"other"}
 {"id":47681,"name":"epicenv","version":"1.6.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":5988,"name":"epiclibcpp","version":"0.1.9","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57038,"name":"epics-bridge","version":"5.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31848,"name":"epicscorelibs","version":"7.0.10.99.0.1","adapted":true,"completed_at":"2026-08-16","category":"other"}
 {"id":49938,"name":"epicscorelibs","version":"7.0.10.99.0.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":26391,"name":"epicsmacrolib","version":"0.6.1","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":11518,"name":"epik8s-tools","version":"0.16.4","adapted":false,"completed_at":"2026-08-07","category":"other"}
 {"id":47682,"name":"epimodels","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57039,"name":"episia","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":41150,"name":"epistasis-v2","version":"1.3.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":52267,"name":"epistemic-graph","version":"2.27.7","adapted":true,"completed_at":"-","category":"other"}
+{"id":57040,"name":"epistemic-vectors","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":44668,"name":"epitran","version":"1.35.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":2618,"name":"epiweeks","version":"2.4.0","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":44669,"name":"eplang","version":"10.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -633,6 +649,7 @@
 {"id":25113,"name":"equipop","version":"1.40.7","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":54156,"name":"equos","version":"3.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":29843,"name":"era5cli","version":"2.1.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
+{"id":57041,"name":"eracun_generator","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":1181,"name":"eradicate","version":"3.0.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":6648,"name":"erasure-coding","version":"0.2.1","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":34225,"name":"erbsland-sphinx-ansi","version":"1.2.4","adapted":false,"completed_at":"-","category":"dev-test"}
@@ -640,6 +657,7 @@
 {"id":7597,"name":"ergo-lib-python","version":"0.28.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":24171,"name":"ergon-framework-python","version":"0.2.4","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":36291,"name":"ergon-platform-sdk","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57042,"name":"eric-ide-server","version":"26.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":24837,"name":"eric-sse","version":"3.0.0.0a0","adapted":false,"completed_at":"2026-08-30","category":"other"}
 {"id":46487,"name":"ErisPulse","version":"2.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55676,"name":"ErisPulse-GitHubParser","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
@@ -649,6 +667,7 @@
 {"id":45593,"name":"ErisPulse-YunhuUserAdapter","version":"4.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47689,"name":"erkc63","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":20192,"name":"erlpack","version":"1.0.1","adapted":true,"completed_at":"2026-08-25","category":"other"}
+{"id":57043,"name":"erm","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5989,"name":"erodius","version":"0.0.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":35142,"name":"erp-xm-kt-cbase","version":"1.0.2","adapted":true,"completed_at":"-","category":"other"}
 {"id":37859,"name":"erpbrasil.base","version":"2.4.2","adapted":false,"completed_at":"-","category":"other"}
@@ -663,6 +682,7 @@
 {"id":36292,"name":"ersilia","version":"0.1.61","adapted":false,"completed_at":"-","category":"other"}
 {"id":37245,"name":"es-aces","version":"0.7.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":54797,"name":"es-query-gen","version":"1.15.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57044,"name":"es-user","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":42985,"name":"es_client","version":"9.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":7599,"name":"esaxx-py","version":"0.2.7","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":34226,"name":"esbmtk","version":"0.14.3.1.post0","adapted":false,"completed_at":"-","category":"other"}
@@ -774,6 +794,7 @@
 {"id":32985,"name":"etl-entities","version":"3.0.4","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":33473,"name":"etl_utilities","version":"2.0.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":49560,"name":"etlantic-airflow","version":"0.48.0","adapted":false,"completed_at":"-","category":"system-cloud"}
+{"id":57045,"name":"etlantic-fastapi","version":"0.48.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":37247,"name":"etlantic-keyring","version":"0.48.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":34227,"name":"etlantic-pandas","version":"0.48.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":34228,"name":"etlantic-polars","version":"0.48.0","adapted":false,"completed_at":"-","category":"data-science"}
@@ -782,6 +803,7 @@
 {"id":36297,"name":"etlup","version":"4.2.14","adapted":false,"completed_at":"-","category":"other"}
 {"id":54275,"name":"etomofiles","version":"0.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":39120,"name":"etool","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57046,"name":"etoolkit","version":"2.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":36298,"name":"etos_client","version":"9.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":29849,"name":"etos_lib","version":"5.5.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":32986,"name":"ETS_CookBook","version":"1.2.8","adapted":false,"completed_at":"-","category":"other"}
@@ -804,12 +826,14 @@
 {"id":23376,"name":"euroleague_api","version":"0.1.1","adapted":false,"completed_at":"2026-08-28","category":"web-network"}
 {"id":3316,"name":"eurostat","version":"1.1.1","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":18175,"name":"eutils","version":"0.6.1","adapted":false,"completed_at":"2026-08-18","category":"other"}
+{"id":57047,"name":"ev-recharge-sdk","version":"2.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":5866,"name":"ev-sdk","version":"0.1.5","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":40512,"name":"evakit","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37250,"name":"eval-banana","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":50441,"name":"eval-hub-sdk","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":37991,"name":"eval-hub-server","version":"1.0.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":3862,"name":"eval-type-backport","version":"0.4.0","adapted":false,"completed_at":"2026-07-12","category":"other"}
+{"id":57048,"name":"evalcards","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":56078,"name":"evalcheck42","version":"0.6.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":37251,"name":"evalgate-sdk","version":"3.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39122,"name":"evalguardai","version":"2.2.3","adapted":false,"completed_at":"-","category":"other"}
@@ -881,12 +905,14 @@
 {"id":6649,"name":"evobandits","version":"0.0.6","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":39124,"name":"evodex","version":"2.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53962,"name":"evofr","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57049,"name":"evoid","version":"0.6.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":53358,"name":"evolution_of_algebraic_terms","version":"2.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":32993,"name":"evolutionary-policy-optimization","version":"0.2.22","adapted":false,"completed_at":"-","category":"other"}
 {"id":29851,"name":"evolutionhttp","version":"0.1.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":24174,"name":"evolve-sdk","version":"0.0.52.dev903","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":32455,"name":"evolver-tools","version":"38.0.25","adapted":false,"completed_at":"-","category":"other"}
 {"id":53359,"name":"evomaster","version":"6.1.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57050,"name":"evosegment","version":"0.0.9","adapted":false,"completed_at":"-","category":"other"}
 {"id":49562,"name":"evovaq","version":"1.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":39125,"name":"evt3","version":"0.4.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":18760,"name":"evtx","version":"0.12.1","adapted":true,"completed_at":"2026-08-19","category":"other"}
@@ -924,8 +950,10 @@
 {"id":23377,"name":"excel-grapher","version":"6.3.3","adapted":false,"completed_at":"2026-08-28","category":"office"}
 {"id":54508,"name":"excel-importer","version":"0.1.61","adapted":false,"completed_at":"-","category":"office"}
 {"id":26392,"name":"excel-mcp-server","version":"0.1.8","adapted":false,"completed_at":"2026-09-09","category":"office"}
+{"id":57051,"name":"excel-vis","version":"0.1.5","adapted":false,"completed_at":"-","category":"office"}
 {"id":47704,"name":"excel-vision-mcp","version":"1.2.0","adapted":false,"completed_at":"-","category":"office"}
 {"id":47705,"name":"excel2sbol","version":"2.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57052,"name":"excelstyler","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":463,"name":"exceptiongroup","version":"1.3.1","adapted":false,"completed_at":"2026-07-02","category":"other"}
 {"id":53360,"name":"excergic-token","version":"2.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":44679,"name":"exchange-calendars-extensions","version":"0.10.4","adapted":false,"completed_at":"-","category":"other"}
@@ -966,6 +994,7 @@
 {"id":55649,"name":"exoverses","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":53211,"name":"exovetter","version":"0.0.16","adapted":false,"completed_at":"-","category":"other"}
 {"id":34234,"name":"expandai","version":"0.37.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57053,"name":"expandpath","version":"1.1.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":606,"name":"expandvars","version":"1.1.2","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":2973,"name":"expects","version":"0.9.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":607,"name":"expecttest","version":"0.3.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
@@ -1031,12 +1060,15 @@
 {"id":29863,"name":"eyes-robotframework","version":"6.4.53","adapted":false,"completed_at":"2026-09-17","category":"dev-test"}
 {"id":41984,"name":"eyes17lib","version":"2.0.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":7604,"name":"ez-a-sync","version":"0.34.2","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57054,"name":"ez-optimize","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47716,"name":"ezarr","version":"1.3.2rc2","adapted":false,"completed_at":"-","category":"other"}
 {"id":47717,"name":"ezbak","version":"1.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":23379,"name":"ezbeq","version":"2.11.10","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":7605,"name":"ezc3d","version":"1.7.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
+{"id":57055,"name":"ezclermont","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47718,"name":"ezconfy","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":10826,"name":"ezdxf","version":"1.4.4","adapted":true,"completed_at":"2026-08-19","category":"other"}
+{"id":57056,"name":"ezesri","version":"0.3.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":29864,"name":"ezga-lib","version":"1.2.31","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":50670,"name":"ezgb","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47719,"name":"ezgo","version":"0.1.0","adapted":false,"completed_at":"-","category":"other"}

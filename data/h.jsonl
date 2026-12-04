@@ -36,6 +36,7 @@
 {"id":30091,"name":"ha-mqtt-discoverable","version":"0.25.2","adapted":false,"completed_at":"2026-09-17","category":"system-cloud"}
 {"id":55516,"name":"ha-mqtt-discoverable-cli","version":"0.25.2","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":20283,"name":"ha-philipsjs","version":"3.2.5","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57156,"name":"ha-sdk-python","version":"1.1.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":30092,"name":"ha-xthings-cloud","version":"1.0.5","adapted":false,"completed_at":"2026-09-13","category":"system-cloud"}
 {"id":54192,"name":"ha_mqtt_sdk","version":"0.8.4","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":3336,"name":"habachen","version":"0.6.0","adapted":true,"completed_at":"2026-07-09","category":"other"}
@@ -48,6 +49,7 @@
 {"id":6098,"name":"hacktools","version":"0.40.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":49591,"name":"hades-cli","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":46038,"name":"hadolint-bin","version":"2.15.1","adapted":true,"completed_at":"-","category":"other"}
+{"id":57908,"name":"hadolint-py","version":"2.15.1.3","adapted":true,"completed_at":"-","category":"other"}
 {"id":55920,"name":"hadsync","version":"0.2.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":240,"name":"hai","version":"-","adapted":false,"completed_at":"2026-06-30","category":"other"}
 {"id":47982,"name":"hai-agents","version":"1.0.7","adapted":false,"completed_at":"-","category":"ai-ml"}
@@ -70,17 +72,21 @@
 {"id":36396,"name":"haluguard","version":"0.5.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":40562,"name":"hammer-build","version":"0.4.3","adapted":true,"completed_at":"-","category":"dev-test"}
 {"id":50688,"name":"hammer-capsa","version":"0.12.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57157,"name":"hammer-cli","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":6099,"name":"hamming-codec","version":"0.3.5","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":6669,"name":"hammingdist","version":"1.4.0","adapted":true,"completed_at":"2026-07-28","category":"other"}
 {"id":1221,"name":"hammock","version":"0.2.4","adapted":false,"completed_at":"2026-07-04","category":"dev-test"}
+{"id":57158,"name":"hammock-plot","version":"1.2.1","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":2647,"name":"hampel","version":"1.0.2","adapted":false,"completed_at":"2026-07-07","category":"other"}
 {"id":39277,"name":"hamqth-mcp","version":"0.4.1","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57159,"name":"hAMRonization","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":47377,"name":"hamstest","version":"0.1.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":36397,"name":"hanaro","version":"1.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33539,"name":"handelsregister","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37321,"name":"handinger","version":"0.18.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":44727,"name":"handoff-fanout","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35204,"name":"HandsON-BuildHat-API","version":"1.1.0","adapted":true,"completed_at":"-","category":"web-network"}
+{"id":57160,"name":"handtruck","version":"0.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":49592,"name":"hane-mcp-client","version":"1.2.10","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":30096,"name":"hangman-solver-rs","version":"0.6.9","adapted":true,"completed_at":"2026-09-11","category":"other"}
 {"id":6100,"name":"hangman-solver-rs","version":"0.7.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
@@ -124,9 +130,11 @@
 {"id":632,"name":"harfile","version":"0.5.0","adapted":false,"completed_at":"2026-07-03","category":"other"}
 {"id":52721,"name":"harlequin-postgres","version":"1.3.1","adapted":false,"completed_at":"-","category":"database"}
 {"id":55470,"name":"harlogger","version":"6.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57161,"name":"harmony-hub-setup","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49593,"name":"harmony-service-lib","version":"3.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39278,"name":"harmonyos-dev-mcp","version":"0.9.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":22780,"name":"harmonypy","version":"2.0.0","adapted":true,"completed_at":"2026-08-27","category":"other"}
+{"id":57162,"name":"harness-convert","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55341,"name":"harness-evals","version":"0.19.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":30099,"name":"harness-featureflags","version":"1.7.5","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":36399,"name":"harness-init","version":"2.0.4","adapted":false,"completed_at":"-","category":"other"}
@@ -158,6 +166,7 @@
 {"id":26403,"name":"hat-sbs","version":"0.7.6","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":20284,"name":"hatanaka","version":"2.8.1","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":55872,"name":"hatch-angee","version":"0.2.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57163,"name":"hatch-django-collectstatic","version":"0.0.7","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":466,"name":"hatch-fancy-pypi-readme","version":"25.1.0","adapted":false,"completed_at":"2026-07-02","category":"other"}
 {"id":45621,"name":"hatch-jupyter-builder","version":"0.10.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":24223,"name":"hatch-jupyter-builder","version":"0.9.1","adapted":false,"completed_at":"2026-08-29","category":"data-science"}
@@ -256,6 +265,7 @@
 {"id":22262,"name":"hearthstone","version":"9.20.10","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":30111,"name":"hearthstone-data","version":"249896.1","adapted":false,"completed_at":"2026-09-14","category":"data-science"}
 {"id":24226,"name":"heat-translator","version":"3.5.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
+{"id":57164,"name":"heater-plot","version":"0.1.5","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":30112,"name":"heatmap_cli","version":"0.25.0","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":6109,"name":"heatmapcalc","version":"0.1.9","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":52299,"name":"heatpro","version":"0.3.5","adapted":true,"completed_at":"-","category":"other"}
@@ -266,10 +276,13 @@
 {"id":47995,"name":"heavyedge-classify","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":7654,"name":"heavyedge-distance","version":"1.0.0.post0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":56296,"name":"heavyedge-landmarks","version":"1.5.0.post0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57165,"name":"hebb","version":"1.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57166,"name":"hebbianvault-mcp","version":"0.6.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":37323,"name":"hebbrix-mcp","version":"0.5.6","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":39285,"name":"hebrewcal","version":"1.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39286,"name":"hecto","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47996,"name":"hectofinancial-mcp-server","version":"0.5.2","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57167,"name":"hedayat_media","version":"2.0.0","adapted":false,"completed_at":"-","category":"system-cloud"}
 {"id":54198,"name":"hedgebuddy","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":47997,"name":"HedgeTech","version":"0.3.1b5","adapted":false,"completed_at":"-","category":"other"}
 {"id":34341,"name":"hedit","version":"0.7.11.dev3","adapted":false,"completed_at":"-","category":"other"}
@@ -277,6 +290,7 @@
 {"id":52749,"name":"hedron-core","version":"0.54.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":52929,"name":"hedron-data","version":"0.54.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":47998,"name":"hedron-elements","version":"0.54.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57168,"name":"hedron-posit","version":"0.54.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30113,"name":"hedtools","version":"1.2.0","adapted":false,"completed_at":"2026-09-15","category":"other"}
 {"id":37324,"name":"hefesto-ai","version":"4.13.1","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":10851,"name":"hegel-core","version":"0.10.0","adapted":false,"completed_at":"2026-08-06","category":"other"}
@@ -298,6 +312,7 @@
 {"id":48000,"name":"helper-md-doc","version":"0.6.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48001,"name":"helper-plot-hangul","version":"0.6.0","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":31891,"name":"helpme-py","version":"0.2.2","adapted":true,"completed_at":"2026-09-02","category":"other"}
+{"id":57169,"name":"hema_scorecard_scraper","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":40568,"name":"henrri-connect","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":33033,"name":"hepai","version":"1.4.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":36403,"name":"hepdata_lib","version":"0.21.0","adapted":false,"completed_at":"-","category":"other"}
@@ -309,6 +324,7 @@
 {"id":32499,"name":"herds","version":"0.9.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":39287,"name":"here-search-demo","version":"0.36.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":30116,"name":"heretic-llm","version":"1.4.0","adapted":false,"completed_at":"2026-09-16","category":"ai-ml"}
+{"id":57170,"name":"heritage-vocab","version":"2.0.6","adapted":false,"completed_at":"-","category":"other"}
 {"id":49594,"name":"hermes-a365","version":"0.8.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":39288,"name":"hermes-bus","version":"0.7.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36404,"name":"hermes-bus-plugin","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
@@ -320,6 +336,7 @@
 {"id":54238,"name":"hermes-mine-bean","version":"0.5.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48003,"name":"hermes-notify","version":"0.8.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34345,"name":"hermes-okf","version":"0.5.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57171,"name":"hermes-plugin-pushary","version":"0.4.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":3338,"name":"heroku3","version":"5.2.1","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":55350,"name":"herokutl","version":"2.1.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":25136,"name":"heropen","version":"1.9.1","adapted":false,"completed_at":"2026-08-31","category":"other"}
@@ -375,13 +392,16 @@
 {"id":38029,"name":"hf-xet","version":"1.5.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":6114,"name":"hf-xet","version":"1.5.2","adapted":true,"completed_at":"2026-09-09","category":"other"}
 {"id":34349,"name":"hf-xet","version":"1.6.0","adapted":true,"completed_at":"-","category":"other"}
+{"id":57172,"name":"hf2ollama","version":"0.0.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":30124,"name":"hfortix","version":"0.5.164","adapted":false,"completed_at":"2026-09-17","category":"other"}
 {"id":49596,"name":"hfortix-core","version":"0.5.165","adapted":false,"completed_at":"-","category":"other"}
 {"id":24227,"name":"hfortix-fortios","version":"0.5.164","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":39289,"name":"hframe","version":"0.2.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":41161,"name":"hftbacktest","version":"2.4.4","adapted":true,"completed_at":"-","category":"other"}
 {"id":34350,"name":"hg-mcp","version":"0.10.4","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57173,"name":"hgbest-client-python","version":"2.4.4","adapted":false,"completed_at":"-","category":"other"}
 {"id":31893,"name":"hgeom","version":"2.0.5","adapted":true,"completed_at":"2026-08-25","category":"other"}
+{"id":57174,"name":"hgp-lib","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30125,"name":"hh-applicant-tool","version":"1.8.26","adapted":false,"completed_at":"2026-09-16","category":"other"}
 {"id":48009,"name":"hhc-n818op-plugins","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34351,"name":"hhcm_forest","version":"1.1.26","adapted":false,"completed_at":"-","category":"other"}
@@ -398,6 +418,7 @@
 {"id":45623,"name":"hidapi","version":"0.15.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":49956,"name":"hidapi","version":"0.9.0.post3","adapted":true,"completed_at":"-","category":"other"}
 {"id":3341,"name":"hiddenlayer-sdk","version":"3.8.0","adapted":false,"completed_at":"2026-07-09","category":"other"}
+{"id":57175,"name":"hide-deconv","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6115,"name":"hide-from-traceback","version":"1.0.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":53096,"name":"hideandseek","version":"0.3.28","adapted":false,"completed_at":"-","category":"other"}
 {"id":48010,"name":"hidroconta","version":"3.4.1","adapted":false,"completed_at":"-","category":"other"}
@@ -425,6 +446,7 @@
 {"id":37328,"name":"hikari-arc","version":"2.3.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":22783,"name":"hikari-lightbulb","version":"3.2.6","adapted":false,"completed_at":"2026-08-27","category":"other"}
 {"id":33544,"name":"hikari-miru","version":"4.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57176,"name":"hikari-persist","version":"0.1.0a6","adapted":false,"completed_at":"-","category":"other"}
 {"id":30127,"name":"hikconnect","version":"2.1.0","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":30128,"name":"hikerapi","version":"1.8.0","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":48012,"name":"hikigai-agentsdk","version":"0.2.6","adapted":false,"completed_at":"-","category":"other"}
@@ -433,13 +455,16 @@
 {"id":52862,"name":"hiku","version":"0.8.0rc30","adapted":false,"completed_at":"-","category":"other"}
 {"id":48014,"name":"HiLAM","version":"0.0.11","adapted":false,"completed_at":"-","category":"other"}
 {"id":22101,"name":"hilbertcurve","version":"1.0.5","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57177,"name":"hill.dataclassio","version":"0.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6117,"name":"hillmapper","version":"0.1.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":34352,"name":"hilltop-py","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57178,"name":"hilt-sdk","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":20287,"name":"himl","version":"0.22.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":30129,"name":"hindsight-client","version":"0.9.2","adapted":false,"completed_at":"2026-09-10","category":"other"}
 {"id":36409,"name":"hindsight-cline","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":39292,"name":"hindsight-langgraph","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":49597,"name":"hindsight-litellm","version":"0.5.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57179,"name":"hindsight-llamaindex","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":34353,"name":"hip-cargo","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":42104,"name":"hipaa-compliance-mcp","version":"1.0.15","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":53415,"name":"hippoformer","version":"0.0.19","adapted":false,"completed_at":"-","category":"other"}
@@ -449,7 +474,9 @@
 {"id":18209,"name":"hiredis","version":"3.3.1","adapted":true,"completed_at":"2026-08-18","category":"database"}
 {"id":6118,"name":"hiredis","version":"3.4.0","adapted":true,"completed_at":"2026-07-27","category":"database"}
 {"id":52301,"name":"hiredis","version":"3.4.2","adapted":true,"completed_at":"-","category":"database"}
+{"id":57180,"name":"hiro-commons","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36410,"name":"hiro_graph_client","version":"5.3.5","adapted":false,"completed_at":"-","category":"other"}
+{"id":57181,"name":"hirogate","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":26405,"name":"hishel","version":"1.3.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":31894,"name":"hissbytenotation","version":"0.4.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
 {"id":31895,"name":"hisss","version":"1.3.0","adapted":true,"completed_at":"2026-09-15","category":"other"}
@@ -463,6 +490,7 @@
 {"id":36411,"name":"hive-nectar","version":"1.0.7","adapted":false,"completed_at":"-","category":"other"}
 {"id":48015,"name":"hiveframe","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":37900,"name":"hivemind-bus-client","version":"1.0.15a2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57182,"name":"hivemind-ggwave","version":"0.0.3a2","adapted":false,"completed_at":"-","category":"other"}
 {"id":36412,"name":"hivemind-http-protocol","version":"0.0.8a2","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":39294,"name":"hivemind-manager","version":"8.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":22784,"name":"hivemind-plugin-manager","version":"0.9.0a7","adapted":false,"completed_at":"2026-08-27","category":"other"}
@@ -481,6 +509,8 @@
 {"id":43024,"name":"HLL","version":"3.0.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":53168,"name":"hlvox","version":"0.21.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48016,"name":"hmc-memory","version":"2.6.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57909,"name":"hmigbot-community","version":"0.1.12","adapted":true,"completed_at":"-","category":"other"}
+{"id":57910,"name":"hmigbot-community","version":"0.1.14","adapted":true,"completed_at":"-","category":"other"}
 {"id":54607,"name":"hmigbot-community","version":"0.1.5","adapted":true,"completed_at":"-","category":"other"}
 {"id":56718,"name":"hmigbot-community","version":"0.1.7","adapted":true,"completed_at":"-","category":"other"}
 {"id":56719,"name":"hmigbot-community","version":"0.1.8","adapted":true,"completed_at":"-","category":"other"}
@@ -562,6 +592,7 @@
 {"id":48024,"name":"hop3-installer","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":48025,"name":"hop3-testing","version":"0.7.1","adapted":false,"completed_at":"-","category":"dev-test"}
 {"id":42105,"name":"hop3-tui","version":"0.7.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57183,"name":"hopeit-agents.model-client","version":"0.1.1b2","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":35215,"name":"hopeit.apps-client","version":"0.30.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34354,"name":"hopeit.apps-visualizer","version":"0.30.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34355,"name":"hopeit.config-manager","version":"0.30.1","adapted":false,"completed_at":"-","category":"other"}
@@ -572,11 +603,13 @@
 {"id":20292,"name":"hoppr-cyclonedx-models","version":"0.8.0","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":24232,"name":"hopsworks-aiomysql","version":"0.2.2","adapted":false,"completed_at":"2026-08-29","category":"database"}
 {"id":3956,"name":"hopsworks-apigen","version":"1.0.5","adapted":false,"completed_at":"2026-07-13","category":"other"}
+{"id":57184,"name":"hopthru_api_python_client","version":"0.25.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":38033,"name":"hoptimal","version":"0.2.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":20293,"name":"horaedb-client","version":"2.0.0","adapted":true,"completed_at":"2026-08-25","category":"other"}
 {"id":23436,"name":"horde_model_reference","version":"7.6.1","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":52901,"name":"horde_sdk","version":"0.29.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":39300,"name":"horizon-hwm-store","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
+{"id":57185,"name":"horizondesk_sdk","version":"1.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":55994,"name":"horsebox","version":"0.11.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37330,"name":"horsetalk","version":"0.30.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":6121,"name":"horusdemodlib","version":"0.6.2","adapted":true,"completed_at":"2026-07-27","category":"other"}
@@ -589,6 +622,7 @@
 {"id":34358,"name":"hotdata","version":"0.10.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35216,"name":"hotdata-dlt-destination","version":"0.13.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":40571,"name":"hotframe","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57186,"name":"hotkoffee","version":"0.1.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":43025,"name":"hotmem","version":"0.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":42106,"name":"hotosm-auth","version":"0.2.12","adapted":false,"completed_at":"-","category":"other"}
 {"id":34359,"name":"hotpdf","version":"0.6.2","adapted":false,"completed_at":"-","category":"office"}
@@ -664,6 +698,7 @@
 {"id":30139,"name":"htmlgenerator","version":"1.2.33","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":1682,"name":"htmlmin2","version":"0.1.13","adapted":false,"completed_at":"2026-07-05","category":"other"}
 {"id":4818,"name":"htmlminf","version":"0.1.13","adapted":false,"completed_at":"2026-07-16","category":"other"}
+{"id":57187,"name":"htmlplayer","version":"0.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":1228,"name":"htmltools","version":"0.7.0","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":24235,"name":"htmy","version":"0.13.1","adapted":false,"completed_at":"2026-08-29","category":"other"}
 {"id":55114,"name":"hto","version":"1.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -710,6 +745,7 @@
 {"id":22271,"name":"httpx_pkcs12","version":"2.0.1","adapted":false,"completed_at":"2026-08-26","category":"web-network"}
 {"id":22790,"name":"httpxr","version":"0.30.24","adapted":true,"completed_at":"2026-08-27","category":"web-network"}
 {"id":20298,"name":"httpxyz","version":"0.31.2","adapted":false,"completed_at":"2026-08-25","category":"web-network"}
+{"id":57911,"name":"httpz-requests","version":"1.21.20","adapted":true,"completed_at":"-","category":"web-network"}
 {"id":42109,"name":"httpz_scanner","version":"3.1.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":3005,"name":"httsleep","version":"0.3.1","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":24238,"name":"htx","version":"0.0.158","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -798,6 +834,7 @@
 {"id":4819,"name":"hya","version":"0.4.0","adapted":false,"completed_at":"2026-07-16","category":"other"}
 {"id":37335,"name":"hyapp","version":"7.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":6124,"name":"hybgensea","version":"0.1.1","adapted":true,"completed_at":"2026-07-27","category":"other"}
+{"id":57188,"name":"hybrid-rsa-aes","version":"1.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":37336,"name":"hybro-hub","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":40576,"name":"HydDown","version":"0.50.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":35220,"name":"hydev","version":"6.4.0","adapted":false,"completed_at":"-","category":"other"}
@@ -819,6 +856,7 @@
 {"id":33039,"name":"hydroserverpy","version":"1.11.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":48050,"name":"hydrosovereign","version":"6.8.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":40578,"name":"hydrotoolbox","version":"2.3.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57189,"name":"hydrotools.waterdata_client","version":"0.9.0b0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36422,"name":"hydrus-api","version":"5.3.0","adapted":false,"completed_at":"-","category":"web-network"}
 {"id":48051,"name":"hydxlib","version":"1.7.8","adapted":false,"completed_at":"-","category":"other"}
 {"id":22791,"name":"HyFetch","version":"2.1.0","adapted":true,"completed_at":"2026-08-27","category":"other"}
@@ -846,6 +884,7 @@
 {"id":22273,"name":"hyperhdr-py-sickkick","version":"0.2.1","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":6126,"name":"hyperhyphen","version":"1.0.0","adapted":true,"completed_at":"2026-07-27","category":"other"}
 {"id":20302,"name":"hyperi-ci","version":"2.9.21","adapted":false,"completed_at":"2026-08-25","category":"other"}
+{"id":57190,"name":"hyperion-sdk","version":"1.0.2","adapted":false,"completed_at":"-","category":"other"}
 {"id":31899,"name":"hyperjet","version":"1.5.0","adapted":true,"completed_at":"2026-09-03","category":"other"}
 {"id":22793,"name":"hyperlight-hyperjson","version":"0.1.12","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":3006,"name":"hyperlight-sandbox-python-guest","version":"0.5.0","adapted":false,"completed_at":"2026-07-08","category":"other"}
@@ -855,11 +894,13 @@
 {"id":25138,"name":"hyperliquid-sdk","version":"0.7.6","adapted":false,"completed_at":"2026-08-31","category":"other"}
 {"id":20303,"name":"hyperloglog","version":"0.1.8","adapted":false,"completed_at":"2026-08-25","category":"other"}
 {"id":53743,"name":"hypermedia","version":"6.0.1","adapted":false,"completed_at":"-","category":"other"}
+{"id":57191,"name":"hypermemory-cli","version":"2.0.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":31900,"name":"hypern","version":"1.1.4","adapted":true,"completed_at":"2026-08-31","category":"other"}
 {"id":48057,"name":"hyperneuronai","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":45628,"name":"hyperopt","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48058,"name":"hyperping","version":"1.9.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48059,"name":"hyperplane-eval","version":"0.1.14","adapted":false,"completed_at":"-","category":"other"}
+{"id":57192,"name":"hyperprobe-agent","version":"1.2.25","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":35735,"name":"HyperPyYAML","version":"1.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":22794,"name":"hyperscan","version":"0.8.2","adapted":true,"completed_at":"2026-08-27","category":"other"}
 {"id":47090,"name":"hyperscript","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
@@ -890,6 +931,7 @@
 {"id":53773,"name":"hypso2_calibration","version":"26.5.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":34367,"name":"hypster","version":"0.9.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":55356,"name":"hyrrokkin","version":"0.1.9","adapted":false,"completed_at":"-","category":"other"}
+{"id":57912,"name":"hysteria2","version":"2.12.1.1","adapted":true,"completed_at":"-","category":"other"}
 {"id":39308,"name":"hytek-parser","version":"2.4.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":48061,"name":"hytop","version":"0.1.10","adapted":false,"completed_at":"-","category":"other"}
 {"id":26868,"name":"hyundai_kia_connect_api","version":"4.28.0","adapted":false,"completed_at":"2026-09-09","category":"web-network"}

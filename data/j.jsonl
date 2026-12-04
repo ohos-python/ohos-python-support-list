@@ -56,6 +56,8 @@
 {"id":26630,"name":"jaraco.context","version":"6.1.2","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":30209,"name":"jaraco.test","version":"5.7.0","adapted":false,"completed_at":"2026-09-15","category":"dev-test"}
 {"id":54809,"name":"jaraco.xonsh","version":"1.0.4","adapted":false,"completed_at":"-","category":"other"}
+{"id":57220,"name":"jarbin-toolkit-action","version":"0.1.2.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57221,"name":"jarbin-toolkit-config","version":"0.1.2.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":2658,"name":"jarowinkler","version":"2.0.1","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":48137,"name":"jarviscore-framework","version":"1.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":32520,"name":"jarvislabs","version":"0.2.17","adapted":false,"completed_at":"-","category":"other"}
@@ -114,6 +116,7 @@
 {"id":33573,"name":"jcode","version":"0.5.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":52825,"name":"jcodemunch-mcp","version":"1.108.288","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":1240,"name":"jcs","version":"0.2.1","adapted":false,"completed_at":"2026-07-04","category":"other"}
+{"id":57222,"name":"jd-lowest-price-mcp","version":"0.4.0","adapted":false,"completed_at":"-","category":"ai-ml"}
 {"id":34398,"name":"jdata","version":"0.9.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":23455,"name":"jdatamunch-mcp","version":"1.31.8","adapted":false,"completed_at":"2026-08-28","category":"ai-ml"}
 {"id":23456,"name":"jdatetime","version":"5.3.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
@@ -143,6 +146,7 @@
 {"id":5806,"name":"jellyfish","version":"1.2.1","adapted":true,"completed_at":"2026-07-25","category":"other"}
 {"id":56722,"name":"jellyfish","version":"1.3.0","adapted":true,"completed_at":"-","category":"other"}
 {"id":39343,"name":"jellyfishlights-py","version":"0.8.2","adapted":false,"completed_at":"-","category":"other"}
+{"id":57223,"name":"jellyjoin","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":36455,"name":"jemail","version":"0.1b1","adapted":false,"completed_at":"-","category":"other"}
 {"id":30214,"name":"jenkins-job-builder","version":"6.5.0","adapted":false,"completed_at":"2026-09-09","category":"other"}
 {"id":42148,"name":"jenkins_jobs","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
@@ -169,6 +173,7 @@
 {"id":42149,"name":"jetson-stats","version":"7.2.1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":30217,"name":"jettask","version":"1.0.88","adapted":false,"completed_at":"2026-09-14","category":"other"}
 {"id":56584,"name":"jewei-mcp-mssql","version":"0.1.16","adapted":false,"completed_at":"-","category":"ai-ml"}
+{"id":57224,"name":"jews","version":"0.1.5","adapted":false,"completed_at":"-","category":"other"}
 {"id":22281,"name":"jf-ingest","version":"0.0.306","adapted":false,"completed_at":"2026-08-26","category":"other"}
 {"id":23461,"name":"jfjoch-client","version":"1.0.0rc161","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":34401,"name":"jfox-cli","version":"1.7.1","adapted":false,"completed_at":"-","category":"other"}
@@ -185,6 +190,7 @@
 {"id":7666,"name":"jiff","version":"0.2.0","adapted":true,"completed_at":"2026-07-30","category":"other"}
 {"id":39344,"name":"jiggle_version","version":"2.2.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":30220,"name":"jigsawstack","version":"0.4.6","adapted":false,"completed_at":"2026-09-10","category":"system-cloud"}
+{"id":57225,"name":"jimit","version":"6.9.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":39345,"name":"jina-haystack","version":"1.3.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":3012,"name":"jinja-cli","version":"1.2.2","adapted":false,"completed_at":"2026-07-08","category":"other"}
 {"id":24258,"name":"jinja-tree","version":"0.9.0","adapted":false,"completed_at":"2026-08-29","category":"other"}
@@ -362,6 +368,7 @@
 {"id":44741,"name":"json_repair","version":"0.63.3","adapted":false,"completed_at":"-","category":"other"}
 {"id":48164,"name":"json_schema_himarc","version":"2.9.30","adapted":false,"completed_at":"-","category":"other"}
 {"id":18218,"name":"json_timeseries","version":"0.1.7","adapted":false,"completed_at":"2026-08-18","category":"data-science"}
+{"id":57226,"name":"json_to_many","version":"0.6.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":1249,"name":"jsonalias","version":"0.1.2","adapted":false,"completed_at":"2026-07-04","category":"other"}
 {"id":4104,"name":"jsonapi-requests","version":"0.8.0","adapted":false,"completed_at":"2026-07-14","category":"web-network"}
 {"id":657,"name":"jsonargparse","version":"-","adapted":false,"completed_at":"2026-07-03","category":"other"}
@@ -407,7 +414,9 @@
 {"id":3589,"name":"jsonpointer","version":"3.1.1","adapted":false,"completed_at":"2026-07-10","category":"other"}
 {"id":33574,"name":"JsonPreprocessor","version":"0.12.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":2667,"name":"jsonquerylang","version":"2.1.0","adapted":false,"completed_at":"2026-07-07","category":"other"}
+{"id":57227,"name":"jsonquotefixer","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":3731,"name":"jsonref","version":"1.1.0","adapted":false,"completed_at":"2026-07-11","category":"other"}
+{"id":57228,"name":"jsonreflow","version":"0.8.0","adapted":false,"completed_at":"-","category":"other"}
 {"id":30228,"name":"jsonresolver","version":"0.5.2","adapted":false,"completed_at":"2026-09-13","category":"other"}
 {"id":3355,"name":"jsonrpcclient","version":"4.0.3","adapted":false,"completed_at":"2026-07-09","category":"other"}
 {"id":3015,"name":"jsonrpclib","version":"0.2.1","adapted":false,"completed_at":"2026-07-08","category":"other"}
@@ -531,6 +540,7 @@
 {"id":30244,"name":"jupyterlab_commands_toolkit","version":"0.1.6","adapted":false,"completed_at":"2026-09-13","category":"data-science"}
 {"id":36465,"name":"jupyterlab_diff","version":"0.7.1","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":55377,"name":"jupyterlab_edit_markdown_at_content_extension","version":"1.0.17","adapted":false,"completed_at":"-","category":"data-science"}
+{"id":57229,"name":"jupyterlab_epub","version":"0.1.5","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":33056,"name":"jupyterlab_export_markdown_extension","version":"1.6.23","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":54175,"name":"jupyterlab_export_svg_as_png_extension","version":"1.1.6","adapted":false,"completed_at":"-","category":"data-science"}
 {"id":55264,"name":"jupyterlab_github_markdown_alerts_extension","version":"1.0.21","adapted":false,"completed_at":"-","category":"data-science"}
@@ -599,3 +609,4 @@
 {"id":23467,"name":"jyhelper","version":"26.8.20.0","adapted":false,"completed_at":"2026-08-28","category":"other"}
 {"id":49620,"name":"jyotichart","version":"6.0.1","adapted":false,"completed_at":"-","category":"other"}
 {"id":52905,"name":"jyotishganit","version":"0.1.3","adapted":false,"completed_at":"-","category":"other"}
+{"id":57230,"name":"jzhou_utils","version":"0.2.0","adapted":false,"completed_at":"-","category":"other"}
