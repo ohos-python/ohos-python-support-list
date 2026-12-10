@@ -42,6 +42,14 @@ def read_snapshot(path):
     return metadata, by_key
 
 
+DEFAULT_RUNTIME = "3.12（默认）"
+
+def runtime_label(value, listed):
+    if value in ("未核验", DEFAULT_RUNTIME):
+        return "3.12"
+    return value
+
+
 def correct(snapshot_path, apply=False):
     metadata, cnb = read_snapshot(snapshot_path)
     original = SOURCE.read_bytes()
@@ -54,7 +62,7 @@ def correct(snapshot_path, apply=False):
                 header.append(line)
             continue
         fields = [value.strip() for value in line.strip().strip("|").split("|")]
-        if len(fields) != 5 or fields[3] not in {"是", "否"}:
+        if len(fields) not in (5, 6) or fields[3] not in {"是", "否"}:
             raise ValueError(f"Invalid source row: {line}")
         pair = key(fields[1], fields[2])
         status = "是" if pair in cnb else "否"
@@ -63,6 +71,10 @@ def correct(snapshot_path, apply=False):
         fields[3] = status
         if pair in retained:
             duplicate_rows.append({"removed": fields, "retained_original_id": retained[pair][0]})
+            if len(fields) == 6:
+                old = retained[pair]
+                versions = set((old[5] if len(old) == 6 else "未核验").split(", ") + fields[5].split(", ")) - {"未核验", DEFAULT_RUNTIME}
+                old[5:] = [", ".join(sorted(versions)) or "未核验"]
             # Keep the first spelling and the latest recorded success date.
             if fields[4] != "-" and fields[4] > retained[pair][4]:
                 retained[pair][4] = fields[4]
@@ -79,7 +91,8 @@ def correct(snapshot_path, apply=False):
     while len(header) > 1 and not header[1].strip():
         header.pop(1)
     header[1:1] = ["", NOTE, ""]
-    rows = [f"| {i} | {row[1]} | {row[2]} | {row[3]} | {row[4]} |"
+    extended = any("已适配 Python 版本" in line for line in header)
+    rows = [f"| {i} | {row[1]} | {row[2]} | {row[3]} | {row[4]} |" + (" " + runtime_label(row[5] if len(row) == 6 else "未核验", row[3] == "是") + " |" if extended else "")
             for i, row in enumerate(retained.values(), 1)]
     updated = ("\n".join(header + rows) + "\n").encode("utf-8")
     summary = {

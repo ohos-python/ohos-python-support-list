@@ -1,1587 +1,1631 @@
-# G 开头的 Python 包（1,581 个）
+# G 开头的 Python 包（1,625 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `g2ltk` | 1.2.9 | 其他 | 否 | - |
-| `g2opy` | 2.3.0 | 其他 | 是 | - |
-| `g2p` | 2.3.2 | 其他 | 否 | 2026-09-14 |
-| `g2p_barranquenho` | 0.2.1a1 | 其他 | 否 | - |
-| `g3d` | 2.6.11 | 其他 | 否 | - |
-| `g4f` | 8.3.1 | 其他 | 否 | 2026-09-09 |
-| `g711` | 1.6.5 | 其他 | 是 | 2026-07-29 |
-| `g722_1_mod` | 0.0.10 | 其他 | 是 | 2026-08-18 |
-| `g8-mcp-server` | 0.47.0 | AI 与机器学习 | 否 | - |
-| `ga4gh.cat_vrs` | 0.8.0a2 | 其他 | 否 | 2026-09-13 |
-| `ga4gh.vrs` | 2.4.0a3 | 其他 | 否 | - |
-| `gable` | 0.67.0 | 其他 | 否 | 2026-08-25 |
-| `gabriel-client` | 5.2.0 | 其他 | 否 | 2026-08-25 |
-| `gabriel-protocol` | 5.1 | 其他 | 否 | - |
-| `gabriel-server` | 5.2.0 | 其他 | 否 | - |
-| `gabse` | 0.1.10 | 其他 | 否 | - |
-| `gac` | 3.41.2 | 其他 | 否 | 2026-09-15 |
-| `gadjid` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `gadjo` | 2.44 | 其他 | 否 | - |
-| `gaggiuino_api` | 0.2.0 | Web 与网络 | 否 | - |
-| `gaiahealpixcache` | 0.4.0 | 其他 | 否 | - |
-| `gaitkit` | 1.4.9 | 其他 | 是 | - |
-| `galactic` | 0.5.0.0 | 其他 | 否 | - |
-| `galactic-helper-core` | 0.5.0.0 | 其他 | 否 | - |
-| `galaxy-config` | 26.1.1 | 其他 | 否 | - |
-| `galaxy-importer` | 0.5.0 | 其他 | 否 | 2026-08-06 |
-| `galaxy-mcp` | 1.9.0 | AI 与机器学习 | 否 | - |
-| `galaxy-navigation` | 26.1.1 | 其他 | 否 | - |
-| `galaxy-objectstore` | 26.1.1 | 其他 | 否 | - |
-| `galaxy-release-util` | 0.4.2 | 其他 | 否 | 2026-09-09 |
-| `galaxy-tool-shed-schema` | 26.1.1 | 其他 | 否 | - |
-| `galaxy-tool-source` | 0.3.7 | 其他 | 否 | - |
-| `galaxy-tool-util-models` | 26.1.1 | 其他 | 否 | - |
-| `galaxy-util` | 26.1.1 | 其他 | 否 | 2026-09-14 |
-| `galdr` | 0.7.0 | 其他 | 否 | - |
-| `gale-shapley-algorithm` | 1.8.0 | 其他 | 否 | - |
-| `GALFITools` | 1.36.0 | 其他 | 否 | - |
-| `galileo-adk` | 2.0.1 | 其他 | 否 | - |
-| `galileoQC` | 1.0.4 | 其他 | 否 | - |
-| `gallagher-restapi` | 2.1.3 | 其他 | 否 | - |
-| `gallama` | 0.1.5 | 其他 | 否 | - |
-| `galois` | 0.4.11 | 其他 | 否 | - |
-| `GalSim` | 2.8.5 | 其他 | 是 | - |
-| `galtea` | 4.41.0 | 其他 | 否 | 2026-08-28 |
-| `gam7` | 7.47.7 | 其他 | 否 | 2026-09-14 |
-| `gama_client` | 2.0.1 | 其他 | 否 | - |
-| `game-api-client` | 0.1.0 | 基础设施与云服务 | 否 | - |
-| `game-of-cards` | 0.0.27 | 基础设施与云服务 | 否 | - |
-| `game-utils` | 1.1.3.1 | 基础设施与云服务 | 否 | - |
-| `game_state` | 2.5.0 | 基础设施与云服务 | 否 | - |
-| `gamedig` | 0.9.0 | 其他 | 是 | 2026-08-18 |
-| `gamesheet-sdk-py` | 0.4.38 | 其他 | 否 | 2026-09-17 |
-| `gamest` | 4.1.12 | 其他 | 否 | - |
-| `gametools-global-mapping` | 0.1.77 | 其他 | 否 | - |
-| `gamma-pytools` | 3.0.2 | 其他 | 否 | 2026-07-28 |
-| `Gammatone` | 1.0.3 | 其他 | 否 | - |
-| `gampixpy` | 0.3.5 | 其他 | 否 | - |
-| `gamsapi` | 54.4.0 | 其他 | 是 | 2026-09-16 |
-| `gando` | 2.3.0 | 其他 | 否 | 2026-08-30 |
-| `gandula` | 2.1.0 | 其他 | 否 | - |
-| `ganesh-rs` | 0.27.1 | 其他 | 是 | 2026-08-18 |
-| `gangway` | 0.1.6 | 其他 | 否 | - |
-| `gapic-generator` | 1.38.0 | 其他 | 否 | 2026-09-15 |
-| `gapmm2` | 26.5.22 | 其他 | 否 | - |
-| `gaql-console` | 0.4.0 | 其他 | 否 | - |
-| `garaga` | 1.1.0 | 其他 | 是 | - |
-| `gardena-bluetooth` | 2.10.1 | 其他 | 否 | 2026-08-25 |
-| `gardening-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
-| `gardening_tools` | 0.3.5 | 其他 | 否 | - |
-| `garf-core` | 1.3.1 | 其他 | 否 | - |
-| `garf-executors` | 1.6.1 | 其他 | 否 | 2026-08-26 |
-| `garf-google-ads` | 1.2.1 | 其他 | 否 | - |
-| `garf-io` | 1.3.5 | 其他 | 否 | 2026-09-15 |
-| `garita` | 0.33.0 | 其他 | 否 | - |
-| `garlic-cli` | 0.2.3 | 其他 | 否 | - |
-| `garlicconfig` | 1.4.1 | 其他 | 是 | 2026-07-27 |
-| `garmin-fit-sdk` | 21.212.0 | 其他 | 否 | 2026-08-06 |
-| `garmin-training-toolkit-sdk` | 0.8.0 | 其他 | 否 | - |
-| `garminconnect` | 0.3.17 | 其他 | 否 | - |
-| `garth` | 0.8.0 | 其他 | 否 | - |
-| `garth-ng` | 2.0.0a1 | 其他 | 否 | - |
-| `gasp-py` | 1.3.6 | 其他 | 是 | 2026-09-09 |
-| `gasparse` | 0.0.6a0 | 其他 | 是 | 2026-07-27 |
-| `gast` | 0.7.0 | 其他 | 否 | 2026-07-06 |
-| `gaston` | 0.6.0 | 其他 | 否 | - |
-| `gate-api` | 7.2.123 | Web 与网络 | 否 | 2026-08-25 |
-| `gate-api` | 7.2.129 | Web 与网络 | 否 | 2026-09-13 |
-| `gate-io-api` | 0.0.154 | Web 与网络 | 否 | 2026-08-29 |
-| `gate.cat` | 0.4.18 | 其他 | 否 | - |
-| `gateforge-sdk` | 0.3.7 | 其他 | 否 | - |
-| `gateway-defender` | 0.2.5 | 其他 | 否 | - |
-| `gather` | 2026.5.31.62123 | 其他 | 否 | - |
-| `gathers` | 0.3.1 | 其他 | 是 | 2026-07-22 |
-| `GAthon` | 0.1.7 | 其他 | 是 | - |
-| `gatilegrid` | 1.2.0b0 | 其他 | 否 | - |
-| `gato-x` | 1.4.0 | 其他 | 是 | - |
-| `gator-command` | 2.8.0 | 其他 | 否 | 2026-08-31 |
-| `gatorgrader` | 1.1.3 | 其他 | 否 | 2026-08-28 |
-| `gatus-api` | 1.2.0 | Web 与网络 | 否 | - |
-| `gaudi-linter` | 0.2.2 | 其他 | 否 | - |
-| `gaussian-process-api` | 0.6.0 | Web 与网络 | 是 | - |
-| `gaussian_suite` | 1.15.1 | 其他 | 否 | - |
-| `gava-connect-plus` | 0.7.0 | 其他 | 否 | - |
-| `gavicore` | 0.2.1.dev1 | 其他 | 否 | - |
-| `gazebo` | 0.10.0 | 其他 | 否 | - |
-| `gazu` | 1.2.1 | 其他 | 否 | 2026-08-26 |
-| `gb-io` | 0.4.0 | 其他 | 是 | - |
-| `gbd_mapping` | 5.0.5 | 其他 | 否 | - |
-| `gbd_tools` | 5.3.0 | 其他 | 否 | - |
-| `gbdc` | 0.4.0 | 其他 | 是 | 2026-07-30 |
-| `gbdc` | 0.4.2 | 其他 | 是 | 2026-09-17 |
-| `gbfs-toolkit` | 2.0.0 | 其他 | 否 | - |
-| `gbkomi` | 0.1.0 | 其他 | 否 | - |
-| `gbp-ps` | 1.11.0 | 其他 | 否 | - |
-| `gbpcli` | 3.5.0 | 其他 | 否 | - |
-| `gbx-py` | 0.3.1 | 其他 | 是 | 2026-09-16 |
-| `gc-google-services-api` | 2.4.3 | Web 与网络 | 否 | - |
-| `gcc` | 0.12.1 | 其他 | 否 | 2026-07-23 |
-| `gcc` | 16.1.0 | 其他 | 否 | 2026-07-30 |
-| `gce-rescue` | 2.4.0 | 其他 | 否 | - |
-| `gceimgutils` | 1.5.0 | 其他 | 否 | - |
-| `gcip2` | 0.1.8 | 其他 | 否 | - |
-| `gcl_iam` | 1.3.2 | 其他 | 否 | 2026-09-16 |
-| `gcl_looper` | 1.2.3 | 其他 | 否 | 2026-08-27 |
-| `gcld3` | 3.0.13 | 其他 | 是 | 2026-08-28 |
-| `gcloud-aio-auth` | 5.4.4 | 其他 | 否 | 2026-07-11 |
-| `gcloud-aio-datastore` | 9.2.1 | 其他 | 否 | 2026-07-26 |
-| `gcloud-aio-pubsub` | 6.3.0 | 其他 | 否 | 2026-07-17 |
-| `gcloud-aio-storage` | 9.6.4 | 其他 | 否 | 2026-07-11 |
-| `gcloud-rest-auth` | 5.5.0 | 其他 | 否 | 2026-07-25 |
-| `gcloud-rest-bigquery` | 7.1.0 | 其他 | 否 | 2026-08-18 |
-| `gcloud-rest-datastore` | 9.2.1 | 其他 | 否 | 2026-08-04 |
-| `gcloud-rest-taskqueue` | 7.0.0 | 其他 | 否 | 2026-08-19 |
-| `gcm-diagnostics` | 1.4.3 | 其他 | 否 | - |
-| `gco` | 2.0.2 | 其他 | 是 | 2026-07-30 |
-| `gco-wrapper` | 3.0.9 | 其他 | 是 | 2026-08-15 |
-| `gcode-thumbnail-tool` | 0.1.3 | 其他 | 否 | - |
-| `gcode2image` | 2.4.3 | 其他 | 否 | - |
-| `gconfigs` | 2.0.0 | 其他 | 否 | - |
-| `gcoordinator` | 0.0.24 | 其他 | 否 | - |
-| `gcore` | 0.55.0 | 其他 | 否 | - |
-| `gcp-docuploader` | 0.8.0 | 其他 | 否 | 2026-09-15 |
-| `gcp-sphinx-docfx-yaml` | 3.3.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `gcp-storage-emulator` | 2024.8.3 | 其他 | 否 | 2026-08-28 |
-| `gcp_utils_sds` | 0.2.6 | 其他 | 否 | - |
-| `gcpath` | 0.15.0 | 其他 | 否 | - |
-| `gcphcp` | 1.0.5 | 其他 | 否 | - |
-| `gcsa` | 2.7.0 | 其他 | 否 | 2026-08-07 |
-| `gcube-cli` | 0.4.1 | 其他 | 否 | - |
-| `gcve` | 0.13.0 | 其他 | 否 | - |
-| `GDAL` | 2.4.0 | 其他 | 是 | - |
-| `GDAL` | 3.4.0 | 其他 | 是 | - |
-| `GDAL` | 3.4.1 | 其他 | 是 | - |
-| `gdal-utils` | 3.13.3.0 | 其他 | 否 | - |
-| `gdaps` | 0.18.0 | 其他 | 否 | - |
-| `gdariodev_agent_dev_environment` | 0.0.84b22 | AI 与机器学习 | 否 | - |
-| `gdbmongo` | 0.16.0 | 其他 | 否 | - |
-| `gdmath` | 1.5.4 | 其他 | 否 | 2026-08-18 |
-| `gdocz-sdk` | 0.5.0 | 其他 | 否 | - |
-| `gdpr-compliance-ai-mcp` | 1.1.14 | AI 与机器学习 | 否 | - |
-| `gdrive-organizer` | 0.1.0b15 | 其他 | 否 | - |
-| `gdspy` | 1.6.13 | 其他 | 是 | - |
-| `gdsr` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `gdstk` | 1.0.1 | 其他 | 是 | 2026-08-19 |
-| `gdxcc` | 8.33.2.post1 | 其他 | 是 | 2026-07-27 |
-| `gdxpds` | 4.0.0 | 其他 | 否 | - |
-| `gearbox` | 0.5.0 | 其他 | 否 | - |
-| `geci_caller` | 2.1.0 | 其他 | 否 | - |
-| `geci_janitor` | 0.16.2 | 其他 | 否 | - |
-| `geci_plots` | 0.12.1 | 其他 | 否 | - |
-| `geckodriver-autoinstaller` | 0.1.0 | 其他 | 否 | 2026-07-04 |
-| `geckoterminal-py` | 0.3.1 | 其他 | 否 | - |
-| `gedcom-navigator` | 1.11.0 | 其他 | 否 | - |
-| `gedcom7` | 1.1.0 | 其他 | 否 | 2026-09-09 |
-| `gedcomx_v1` | 1.0.25 | 其他 | 否 | - |
-| `geddit` | 2.2.0 | 其他 | 否 | 2026-09-13 |
-| `geek_cafe_saas_sdk` | 0.283.0 | 其他 | 否 | - |
-| `Gefyra` | 2.5.4 | 其他 | 否 | 2026-09-17 |
-| `gehomesdk` | 2026.5.4 | 其他 | 否 | 2026-07-16 |
-| `geih-analisis` | 0.1.9 | 其他 | 是 | - |
-| `gekim` | 0.7.11 | 其他 | 否 | - |
-| `geks` | 0.0.1 | 其他 | 是 | 2026-07-27 |
-| `geler-CERTIC` | 0.5.5 | 其他 | 否 | - |
-| `gem-suite` | 0.1.6 | 其他 | 是 | - |
-| `gemact` | 1.3.0 | 其他 | 否 | - |
-| `gemato` | 20.13 | 其他 | 否 | - |
-| `gemf_map` | 1.0.4 | 其他 | 否 | - |
-| `gemfileparser2` | 0.9.4 | 其他 | 否 | 2026-07-13 |
-| `gemina` | 0.14.0 | 其他 | 否 | - |
-| `gemini-calo` | 0.7.3 | 其他 | 否 | - |
-| `gemini-research-mcp` | 0.15.1 | AI 与机器学习 | 否 | - |
-| `gemini-rotate` | 0.2.2 | 其他 | 否 | - |
-| `gemini-seminar-client` | 2.0.1 | 其他 | 否 | - |
-| `gemma-miner` | 0.2.0 | 其他 | 否 | - |
-| `gemmi` | 0.7.5 | 其他 | 是 | 2026-08-19 |
-| `gemmi-program` | 0.7.5 | 其他 | 是 | 2026-07-30 |
-| `gemmology-mineral-database` | 2.3.0 | 数据库与存储 | 否 | - |
-| `gempy_engine` | 2026.1.0a1 | 其他 | 否 | - |
-| `gemstack` | 2.0.0 | 其他 | 否 | - |
-| `gemtext` | 1.1.0 | 其他 | 否 | - |
-| `gen-dsp` | 0.3.4 | 其他 | 否 | - |
-| `gen-worker` | 0.126.0 | 其他 | 否 | - |
-| `gen3-metadata` | 1.5.0 | 其他 | 否 | - |
-| `gen3_validator` | 2.3.0 | 其他 | 否 | - |
-| `Gen3SchemaDev` | 4.0.0 | 其他 | 否 | - |
-| `genai-bench` | 0.0.5 | 其他 | 否 | - |
-| `genai-otel-instrument` | 1.20.2 | 其他 | 否 | 2026-09-17 |
-| `genai-prices` | 0.0.72 | 其他 | 否 | 2026-09-09 |
-| `GenAIRR` | 1.0.0 | 其他 | 是 | 2026-08-27 |
-| `genanki` | 0.13.1 | 其他 | 否 | 2026-07-09 |
-| `genbadge` | 1.1.3 | 其他 | 否 | - |
-| `genblaze` | 0.4.5 | 其他 | 否 | - |
-| `genblaze-cli` | 0.3.6 | 其他 | 否 | - |
-| `genblaze-core` | 0.3.8 | 其他 | 否 | - |
-| `genblaze-decart` | 0.3.3 | 其他 | 否 | - |
-| `genblaze-gmicloud` | 0.3.5 | 其他 | 否 | - |
-| `genblaze-google` | 0.3.4 | 其他 | 否 | - |
-| `genblaze-lmnt` | 0.3.3 | 其他 | 否 | - |
-| `genblaze-luma` | 0.3.2 | 其他 | 否 | - |
-| `genblaze-nvidia` | 0.3.3 | 其他 | 否 | - |
-| `genblaze-openai` | 0.3.4 | 其他 | 否 | - |
-| `genblaze-replicate` | 0.3.4 | 其他 | 否 | - |
-| `genblaze-runway` | 0.3.3 | 其他 | 否 | - |
-| `genblaze-s3` | 0.3.6 | 其他 | 否 | - |
-| `gencast` | 1.3.8 | 其他 | 否 | - |
-| `gender-guesser-br` | 1.2.0 | 其他 | 否 | - |
-| `genderize` | 0.3.1 | 其他 | 否 | 2026-07-17 |
-| `gendisc` | 0.1.1 | 其他 | 否 | - |
-| `genDWD` | 0.1.7 | 其他 | 否 | - |
-| `geneea-nlp-client` | 1.7.0 | AI 与机器学习 | 否 | 2026-08-31 |
-| `GeneFior` | 0.10.2 | 其他 | 否 | - |
-| `genelastic` | 0.14.0 | 其他 | 否 | - |
-| `geneplexus` | 3.0.1 | 其他 | 否 | - |
-| `general-superstaq` | 0.5.68 | 其他 | 否 | 2026-09-14 |
-| `general_calculator_zsd` | 2.0.1 | 其他 | 否 | - |
-| `generalindex` | 0.2.9 | 其他 | 否 | 2026-08-28 |
-| `GeneralManager` | 0.74.0 | 其他 | 否 | 2026-08-25 |
-| `generate-fastapi-typed-routes` | 0.4.0 | Web 与网络 | 否 | - |
-| `generate-gizmosql-token` | 1.2.0 | 其他 | 否 | - |
-| `generate-project` | 2.4.0.post1 | 其他 | 否 | - |
-| `generate-test-data-for-wknn` | 0.0.9 | 开发工具与测试 | 否 | - |
-| `generateApiKey` | 0.4.8 | 其他 | 否 | - |
-| `generation-models` | 0.12.0 | 其他 | 否 | 2026-08-30 |
-| `generative-ai-hub-sdk` | 4.12.4 | AI 与机器学习 | 否 | 2026-09-09 |
-| `generic-connection-pool` | 0.8.1 | 其他 | 否 | 2026-08-25 |
-| `generic-lang` | 2.1.0 | 其他 | 是 | 2026-07-27 |
-| `generic-llm-api-client` | 0.4.5 | AI 与机器学习 | 否 | - |
-| `generic-llm-memorizer` | 0.2.4 | AI 与机器学习 | 否 | - |
-| `generic-sync-local` | 0.0.5 | 其他 | 否 | - |
-| `genesis` | 2026.7.1 | 其他 | 否 | - |
-| `genesis_devtools` | 1.2.27 | 其他 | 否 | - |
-| `genetics-viz` | 0.9.0 | 其他 | 否 | - |
-| `GENetLib` | 1.3.2 | 其他 | 否 | - |
-| `geneview` | 0.8.2 | 其他 | 否 | - |
-| `geniac` | 3.8.1 | 其他 | 否 | - |
-| `genice-core` | 1.6.1 | 其他 | 否 | - |
-| `genieclust` | 1.3.0 | 其他 | 是 | 2026-07-27 |
-| `genieutils-py` | 0.1.2 | 其他 | 否 | - |
-| `genius-agent` | 3.0.2 | AI 与机器学习 | 否 | - |
-| `genja-py` | 0.3.0 | 其他 | 是 | - |
-| `GenKI` | 0.2.3 | 其他 | 否 | - |
-| `genkit-plugin-flask` | 0.7.0 | Web 与网络 | 否 | - |
-| `genkit-plugin-ollama` | 0.7.0 | 其他 | 是 | - |
-| `genlist-butler` | 1.7.2 | 其他 | 否 | - |
-| `genmod` | 3.12.0 | 其他 | 否 | - |
-| `genmount` | 0.1.2 | 其他 | 否 | - |
-| `genocide` | 236 | 其他 | 否 | - |
-| `genome_entropy` | 0.2.0 | 其他 | 否 | - |
-| `GenomeViewer` | 0.1.9 | 其他 | 否 | - |
-| `GenPackageDoc` | 0.44.0 | 其他 | 否 | - |
-| `genpattern` | 0.0.3 | 其他 | 是 | 2026-07-27 |
-| `genro-tytx` | 0.12.2 | 其他 | 否 | - |
-| `gensay` | 0.11.0 | 其他 | 否 | - |
-| `genshi` | 0.7.11 | 其他 | 否 | 2026-07-07 |
-| `genshin` | 1.7.29 | 其他 | 否 | - |
-| `genshin-impact` | 0.1.9.dev1 | 其他 | 否 | - |
-| `gensim` | 4.4.0 | AI 与机器学习 | 是 | 2026-06-08 |
-| `genson` | 1.2.2 | 其他 | 否 | 2026-08-08 |
-| `genson` | 1.4.0 | 其他 | 否 | 2026-07-15 |
-| `gensor` | 0.4.1 | 其他 | 否 | - |
-| `gentiq` | 0.14.0b2 | 其他 | 否 | - |
-| `GenTS` | 1.2.0 | 其他 | 否 | - |
-| `genvexnabto` | 1.5.2 | 其他 | 否 | 2026-09-09 |
-| `genvm-linter` | 0.11.0 | 其他 | 否 | 2026-09-09 |
-| `genx3server` | 3.8.10 | 其他 | 否 | - |
-| `genzagents` | 0.5.13 | 其他 | 否 | - |
-| `geo-optimizer-skill` | 4.16.4 | 其他 | 否 | 2026-09-15 |
-| `geo-trace` | 0.0.1 | 其他 | 是 | 2026-07-27 |
-| `geo2zip` | 0.1.7 | 其他 | 否 | - |
-| `geoana` | 0.8.1 | 其他 | 是 | 2026-08-27 |
-| `GeoAnalyze` | 1.3.0 | 其他 | 否 | - |
-| `geoapps-utils` | 0.7.0 | 其他 | 否 | - |
-| `geoarrow-c` | 0.3.1 | 其他 | 是 | 2026-07-09 |
-| `geoarrow-pandas` | 0.1.1 | 数据科学与计算 | 是 | 2026-09-11 |
-| `geoarrow-pyarrow` | 0.2.0 | 数据科学与计算 | 否 | 2026-08-06 |
-| `geoarrow-rust-core` | 0.6.3 | 其他 | 是 | 2026-09-09 |
-| `geoarrow-types` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `geobuf` | 2.0.1 | 其他 | 否 | 2026-07-23 |
-| `geocat.comp` | 2026.4.0 | 其他 | 否 | - |
-| `geoclide` | 4.0.0 | 其他 | 否 | - |
-| `geoconformal` | 0.3.0 | 其他 | 否 | - |
-| `geodatasets` | 2026.5.1 | 其他 | 否 | 2026-09-09 |
-| `geodatasim` | 0.6.5 | 其他 | 否 | - |
-| `geodepy` | 0.7.0 | 其他 | 否 | 2026-09-09 |
-| `geodesic_interpolate` | 1.0.0 | 其他 | 否 | 2026-08-28 |
-| `geodezyx` | 5.2.0 | 其他 | 否 | - |
-| `geodrive` | 0.0.17 | 其他 | 否 | - |
-| `geoeq` | 0.1.3 | 其他 | 否 | - |
-| `geofikpy` | 0.0.4 | 其他 | 是 | - |
-| `geoflowkit` | 0.3.3 | 其他 | 否 | - |
-| `geogram` | 0.0.7 | 其他 | 是 | - |
-| `geographiclib` | 2.1 | 其他 | 否 | 2026-07-01 |
-| `geogst` | 2.1.1 | 其他 | 否 | - |
-| `geoguessr_async` | 2.1.1 | 其他 | 否 | - |
-| `geoh5-interop` | 1.4.1rc2 | 其他 | 否 | - |
-| `geohash2` | 1.1 | 其他 | 否 | 2026-08-19 |
-| `geohashr` | 1.6.0 | 其他 | 是 | 2026-07-27 |
-| `geohexgrid` | 3.0.3 | 其他 | 否 | - |
-| `geoid-toolkit` | 1.1.3 | 其他 | 否 | - |
-| `geoindex-rs` | 0.2.1 | 其他 | 是 | 2026-08-15 |
-| `geoip2` | 5.3.0 | 其他 | 否 | 2026-09-09 |
-| `geoip2fast` | 1.2.2 | 其他 | 否 | 2026-08-18 |
-| `geojson` | 3.3.0 | 其他 | 否 | 2026-07-03 |
-| `geojson-pydantic` | 2.1.1 | 其他 | 否 | 2026-07-04 |
-| `geojson_utils` | 0.0.3 | 其他 | 否 | 2026-08-27 |
-| `geokdtree` | 1.2.4 | 其他 | 是 | 2026-08-15 |
-| `geolens` | 1.14.1 | 其他 | 否 | - |
-| `geolens-cli` | 1.14.1 | 其他 | 否 | - |
-| `geolens-mcp` | 1.14.1 | AI 与机器学习 | 否 | - |
-| `geolib` | 1.0.7 | 其他 | 否 | 2026-07-08 |
-| `geomad` | 1.0.0 | 其他 | 是 | 2026-08-16 |
-| `geomdl` | 5.4.0 | 其他 | 否 | 2026-08-08 |
-| `geomet` | 1.1.0 | 其他 | 否 | 2026-07-05 |
-| `geometry_api_v2` | 1.15.0 | Web 与网络 | 否 | - |
-| `geometryai` | 0.1.8 | 其他 | 否 | - |
-| `geomlib-advanced` | 0.2.0 | 其他 | 否 | - |
-| `geomloss` | 0.3.1 | 其他 | 否 | - |
-| `geomodels` | 1.0.0 | 其他 | 是 | 2026-07-30 |
-| `geomoz` | 0.1.4 | 其他 | 否 | - |
-| `geonames_tagger` | 1.1.0 | 其他 | 否 | - |
-| `geonamescache` | 3.0.1 | 其他 | 否 | 2026-07-04 |
-| `geonode-oauth-toolkit` | 2.2.3.1 | Web 与网络 | 否 | - |
-| `geonode-pinax-notifications` | 6.0.0.4 | 其他 | 否 | - |
-| `geop4th` | 0.12.0 | 其他 | 否 | - |
-| `geopack` | 1.0.13 | 其他 | 否 | - |
-| `geopandas` | 1.1.4 | 数据科学与计算 | 否 | - |
-| `geopandas-ai` | 0.0.36 | 数据科学与计算 | 否 | - |
-| `geopapyrus` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `GeoPatch` | 1.2.9 | 其他 | 否 | - |
-| `geopy` | 2.5.0 | 其他 | 否 | - |
-| `geopyv` | 0.1.0 | 其他 | 是 | - |
-| `geoRDDprep` | 0.1.7 | 其他 | 否 | - |
-| `george` | 0.4.4 | 其他 | 是 | 2026-09-08 |
-| `georgian-hyphenation` | 2.3.0 | 其他 | 否 | - |
-| `georss_client` | 2026.6.1 | 其他 | 否 | 2026-08-25 |
-| `georss_generic_client` | 2026.6.0 | 其他 | 否 | 2026-08-25 |
-| `georss_ign_sismologia_client` | 2026.6.0 | 其他 | 否 | 2026-08-25 |
-| `georss_qld_bushfire_alert_client` | 2026.6.0 | 其他 | 否 | 2026-09-13 |
-| `geos` | 3.14.1 | 其他 | 否 | 2026-07-27 |
-| `geoservercloud` | 0.8.10 | 其他 | 否 | - |
-| `geoservercloud-mcp` | 1.0.1.dev29565507996 | AI 与机器学习 | 否 | - |
-| `geospace` | 0.5.9 | 其他 | 否 | - |
-| `geotech-references` | 1.3.3 | 其他 | 否 | - |
-| `geotext` | 0.4.0 | 其他 | 否 | 2026-07-16 |
-| `geotorch` | 0.4.0 | AI 与机器学习 | 否 | 2026-09-15 |
-| `geoxgb` | 0.3.4 | 其他 | 是 | 2026-07-30 |
-| `geoxgboost` | 1.1.0 | AI 与机器学习 | 否 | - |
-| `gepa` | 0.1.4 | 其他 | 否 | - |
-| `germanlegaltexts` | 0.4.1 | 其他 | 否 | - |
-| `gerrit-clone` | 2.2.1 | 其他 | 否 | - |
-| `gestion_fechas` | 6.2.0 | 其他 | 否 | - |
-| `get-annotations` | 0.1.2 | 其他 | 否 | 2026-07-07 |
-| `get-chrome-driver` | 1.5.3 | 其他 | 否 | 2026-09-15 |
-| `get-class-material` | 0.2.19 | 其他 | 否 | - |
-| `get-danmu` | 0.3.13 | 其他 | 否 | - |
-| `get-gecko-driver` | 1.5.3 | 其他 | 否 | 2026-09-16 |
-| `get-subscribe` | 1.0.31 | 其他 | 否 | - |
-| `get-weather-data` | 6.1.0 | 数据科学与计算 | 否 | - |
-| `getanyapi` | 0.28.0 | 其他 | 否 | - |
-| `getbible` | 2.0.0 | 其他 | 否 | - |
-| `getch` | 1.0 | 其他 | 是 | 2026-08-15 |
-| `getchlib` | 2.0.1 | 其他 | 是 | - |
-| `getdents` | 1.0.0 | 其他 | 是 | 2026-07-30 |
-| `getenmagen` | 0.2.5 | 其他 | 否 | - |
-| `getgauge-cli` | 1.6.35 | 其他 | 是 | - |
-| `getimg` | 0.3.0 | 其他 | 否 | - |
-| `getinvoke` | 0.10.6 | 其他 | 否 | - |
-| `getjump` | 2.10.2 | 其他 | 否 | - |
-| `getlino` | 26.7.0 | 其他 | 否 | - |
-| `getmail` | 6.20.1 | 其他 | 否 | - |
-| `getmail6` | 6.20.1 | 其他 | 否 | 2026-09-16 |
-| `getname` | - | 其他 | 否 | 2026-06-30 |
-| `getpatter` | 0.7.0 | 其他 | 否 | - |
-| `getplayercard` | 0.4.4 | 其他 | 是 | 2026-07-31 |
-| `getSequence` | 3.0.1 | 其他 | 否 | - |
-| `getsonar-mcp` | 0.1.9 | AI 与机器学习 | 否 | - |
-| `getstack` | 0.19.1 | 其他 | 否 | - |
-| `getstream` | 5.0.0 | 其他 | 否 | 2026-08-25 |
-| `getterdone` | 1.1.7 | 其他 | 否 | - |
-| `gettranslated-cli` | 1.6.1 | 其他 | 否 | - |
-| `gevent` | 25.4.1 | 其他 | 是 | 2026-06-06 |
-| `gevent` | 26.9.0 | 其他 | 是 | - |
-| `geventhttpclient` | 2.3.9 | 其他 | 是 | 2026-08-04 |
-| `gevety-mcp` | 0.11.0 | AI 与机器学习 | 否 | - |
-| `gf-complete` | 0.2.0 | 其他 | 否 | 2026-07-28 |
-| `gf-complete` | 1 | 其他 | 否 | - |
-| `gf-complete` | 1.0 | 其他 | 否 | 2026-07-28 |
-| `gf2-lin-algebra` | 1.0.1 | 其他 | 是 | 2026-07-28 |
-| `gfagraphs` | 0.3.21 | 其他 | 否 | - |
-| `gfftk` | 26.5.22 | 其他 | 否 | - |
-| `gffutils` | 0.14 | 其他 | 否 | 2026-07-28 |
-| `gfit` | 0.4 | 其他 | 否 | - |
-| `gflanguages` | 0.7.10 | 其他 | 否 | 2026-09-14 |
-| `gflex` | 2.0.0b2 | 其他 | 否 | - |
-| `gfmetadata` | 0.2.5 | 其他 | 否 | 2026-08-26 |
-| `gfModParser` | 1.2.1 | 其他 | 否 | - |
-| `gfnff` | 0.2.0 | 其他 | 是 | - |
-| `gfort2py` | 3.0.1 | 其他 | 否 | - |
-| `gfpgan` | 1.3.8 | 其他 | 是 | - |
-| `gfw-common` | 0.14.1 | 其他 | 否 | 2026-08-29 |
-| `ggca` | 1.0.1 | 其他 | 是 | 2026-07-28 |
-| `gggdtparser` | 0.1.6 | 其他 | 否 | - |
-| `ggit` | 0.6.0 | 其他 | 否 | - |
-| `gglasso` | 0.3.0 | 其他 | 否 | - |
-| `ggltasks` | 0.2.6 | 其他 | 否 | - |
-| `ggplot2-python` | 4.0.2.9000.post7 | 其他 | 否 | - |
-| `ggsci` | 2.2.0 | 其他 | 否 | - |
-| `ggscout` | 0.32.0 | 其他 | 是 | - |
-| `gguf` | 0.19.0 | 其他 | 否 | 2026-07-02 |
-| `gguf-connector` | 3.6.9 | 其他 | 否 | - |
-| `gguf-durian` | 0.0.9 | 其他 | 否 | - |
-| `ggwave` | 0.4.3 | 其他 | 是 | - |
-| `gh-actions-updater` | 0.1.7 | 其他 | 否 | - |
-| `gh-bin` | 2.100.0 | 其他 | 是 | - |
-| `gh-bin` | 2.102.0 | 其他 | 是 | - |
-| `gh-cherry-pick` | 1.5.0 | 其他 | 否 | - |
-| `gh-inspector` | 0.5.0 | 其他 | 否 | - |
-| `gh-md-to-html` | 1.21.3 | 其他 | 否 | - |
-| `gh-profiler` | 0.9.0 | 开发工具与测试 | 否 | - |
-| `gh-space-shooter` | 2.0.5 | 其他 | 否 | 2026-08-25 |
-| `gh-toolkit` | 0.27.0 | 其他 | 否 | 2026-09-14 |
-| `gh_release_install` | 0.15.0 | 其他 | 否 | 2026-08-30 |
-| `gha-artifact-client` | 0.2.2 | 其他 | 否 | - |
-| `gha-workflow-linter` | 1.5.1 | 其他 | 否 | - |
-| `gha_runner` | 0.7.0 | 其他 | 否 | 2026-08-28 |
-| `gha_timer` | 1.1.1 | 其他 | 否 | 2026-09-14 |
-| `ghalton` | 0.6.1 | 其他 | 是 | 2026-08-15 |
-| `ghapi` | 2.1.3 | 其他 | 否 | 2026-09-09 |
-| `gharc` | 0.1.4 | 其他 | 否 | - |
-| `ghcr-badge` | 2.0.0 | 其他 | 否 | 2026-08-31 |
-| `gheasy` | 0.0.7 | 其他 | 否 | - |
-| `gheim` | 0.1.7 | 其他 | 否 | - |
-| `gherkin-official` | 24.0.0 | 其他 | 否 | 2026-08-25 |
-| `gherkin-official` | 42.0.0 | 其他 | 否 | 2026-08-18 |
-| `GHEtool` | 2.4.1 | 其他 | 否 | 2026-09-17 |
-| `gheymat` | 0.4.0 | 其他 | 否 | 2026-08-25 |
-| `ghga-jsonsubschema` | 0.1.2 | 其他 | 否 | - |
-| `ghga_connector` | 3.1.1 | 其他 | 否 | 2026-09-15 |
-| `ghga_event_schemas` | 13.0.0 | 其他 | 否 | 2026-08-25 |
-| `ghga_service_commons` | 8.0.0 | 其他 | 否 | 2026-09-13 |
-| `ghkss` | 1.0.3 | 其他 | 是 | 2026-09-09 |
-| `ghmap` | 2.0.5 | 其他 | 否 | 2026-08-25 |
-| `ghome-foyer-api` | 1.2.2 | Web 与网络 | 否 | 2026-07-07 |
-| `ghost-pii-pydantic` | 0.2.3 | 其他 | 否 | - |
-| `ghostcaptcha-client` | 1.4.1 | 其他 | 否 | - |
-| `ghostfetch` | 2026.8.6.2 | 其他 | 否 | - |
-| `ghostfolio` | 0.10.0 | 其他 | 否 | 2026-09-15 |
-| `ghosttrace-osint` | 1.0.4 | 其他 | 否 | - |
-| `ghostvision` | 1.0.0 | 其他 | 否 | 2026-08-28 |
-| `ghp-import` | 2.1.0 | 其他 | 否 | 2026-07-05 |
-| `ghpr-py` | 0.2.0 | 其他 | 否 | 2026-09-15 |
-| `ghreq` | 0.8.0 | 其他 | 否 | - |
-| `ghstack` | 0.15.0 | 其他 | 否 | 2026-07-06 |
-| `ghttp-tool` | 0.3.1 | 其他 | 否 | - |
-| `ghud` | 0.2.4 | 其他 | 否 | - |
-| `giant-search` | 1.2.0 | 其他 | 否 | - |
-| `giantcontext` | 1.136.0 | 其他 | 否 | - |
-| `giantkelp-ai` | 0.1.16 | AI 与机器学习 | 否 | - |
-| `gibberish-detector` | 0.1.1 | 其他 | 否 | 2026-07-07 |
-| `giddy` | 2.3.9 | 其他 | 否 | - |
-| `gidgethub` | 6.0.0 | 其他 | 否 | - |
-| `gidgetlab` | 2.1.2 | 其他 | 否 | 2026-08-28 |
-| `gidgetlab-kit` | 0.7.3 | 其他 | 否 | - |
-| `giflib` | 6.1.3 | 其他 | 否 | 2026-07-25 |
-| `gifmemore` | 1.1.5 | 其他 | 否 | - |
-| `gifsicle-bin` | 1.96.4 | 其他 | 是 | 2026-09-13 |
-| `giftpy` | 3.4.29 | Web 与网络 | 否 | 2026-08-30 |
-| `gigachat` | 0.2.1 | 其他 | 否 | 2026-08-28 |
-| `gigamux` | 0.6.1 | 其他 | 否 | - |
-| `gigavector` | 0.8.24 | 其他 | 是 | 2026-08-18 |
-| `gigwa-mcp` | 1.7.0 | AI 与机器学习 | 否 | - |
-| `gilda` | 1.6.1 | 其他 | 否 | - |
-| `gilknocker` | 0.4.2 | 其他 | 是 | - |
-| `gimli.units` | 0.4.0 | 其他 | 是 | 2026-08-27 |
-| `gimmegit` | 3.0.2 | 其他 | 否 | - |
-| `gimmik` | 4.0 | 其他 | 否 | 2026-08-29 |
-| `gimpact` | 1.0.2 | 其他 | 是 | 2026-09-02 |
-| `ginga` | 7.3.0 | 其他 | 否 | 2026-08-25 |
-| `gint` | 0.2.0 | 其他 | 是 | 2026-07-29 |
-| `giotto-ph` | 0.2.4 | 其他 | 是 | - |
-| `giql` | 0.5 | 其他 | 否 | - |
-| `gira-cli` | 3.1.3 | 其他 | 否 | - |
-| `girder-audit-logs` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 |
-| `girder-authorized-upload` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-autojoin` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-client` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 |
-| `girder-download-statistics` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-google-analytics` | 5.0.17.dev2 | 数据科学与计算 | 否 | - |
-| `girder-gravatar` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-hashsum-download` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-homepage` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-import-tracker` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-item-licenses` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-oauth` | 5.0.17.dev2 | Web 与网络 | 否 | 2026-09-13 |
-| `girder-plugin-worker` | 5.0.17.dev2 | 其他 | 否 | 2026-09-14 |
-| `girder-readme` | 5.0.17.dev2 | 其他 | 否 | 2026-09-14 |
-| `girder-slicer-cli-web` | 1.5.15.dev6 | Web 与网络 | 否 | 2026-08-25 |
-| `girder-terms` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-thumbnails` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-user-quota` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-virtual-folders` | 5.0.17.dev2 | 其他 | 否 | - |
-| `girder-worker` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 |
-| `girsh` | 0.1.38 | 其他 | 否 | - |
-| `giskard` | 3.0.0rc1 | 其他 | 否 | 2026-09-13 |
-| `giskard-agents` | 1.0.2rc1 | AI 与机器学习 | 否 | 2026-08-29 |
-| `giskard-hub` | 3.2.0b3 | 其他 | 否 | - |
-| `giskard-scan` | 1.0.0rc1 | 其他 | 否 | - |
-| `gismap` | 0.6.1 | 其他 | 否 | - |
-| `gist-neko` | 1.29 | 其他 | 否 | - |
-| `GistSight` | 1.2.0 | 其他 | 否 | - |
-| `gisweb-tenants` | 0.7.1 | 其他 | 否 | - |
-| `git-a-grip` | 0.12.0 | 其他 | 否 | - |
-| `git-analyser` | 0.5.0 | 其他 | 否 | - |
-| `git-batch` | 5.1.10 | 其他 | 否 | - |
-| `git-bot-feedback` | 0.2.1 | 其他 | 是 | - |
-| `git-cai-cli` | 0.16.2 | 其他 | 否 | - |
-| `git-changelog` | 2.9.7 | 其他 | 否 | 2026-09-09 |
-| `git-check-rebase` | 0.10 | 其他 | 否 | - |
-| `git-cliff` | 2.13.1 | 其他 | 是 | 2026-09-09 |
-| `git-clog` | 0.3.3 | 其他 | 否 | - |
-| `git-codeowners` | 1.1.2 | 其他 | 是 | 2026-08-18 |
-| `git-commit-guard` | 0.24.0 | 其他 | 否 | - |
-| `git-copilot-commit` | 0.7.1 | 其他 | 否 | - |
-| `git-credentials` | 1.0.0 | 其他 | 否 | 2026-07-09 |
-| `git-delete-merged-branches` | 7.6.1 | 其他 | 否 | - |
-| `git-diff` | 0.1.4 | 其他 | 是 | - |
-| `git-explain` | 2.5.1 | 其他 | 否 | - |
-| `git-filter-repo` | 2.47.0 | 其他 | 否 | 2026-07-14 |
-| `git-gcm` | 2.0.2 | 其他 | 否 | - |
-| `git-helper-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
-| `git-history-extraction` | 0.11.2 | 其他 | 否 | - |
-| `git-hooks-1c` | 9.11.3 | 其他 | 否 | - |
-| `git-machete` | 3.44.1 | 其他 | 否 | 2026-09-16 |
-| `git-maintainer-tools` | 1.1.1 | 其他 | 否 | - |
-| `git-me-the-url` | 2.2.0 | 其他 | 否 | 2026-08-08 |
-| `git-module-manager` | 0.6.5 | 其他 | 否 | - |
-| `git-neko` | 1.29 | 其他 | 否 | - |
-| `git-open` | 2.0.0 | 其他 | 否 | - |
-| `git-p4son` | 0.3.1 | 其他 | 否 | - |
-| `git-pnp` | 3.2.0 | 其他 | 否 | - |
-| `git-proj` | 0.6.4 | 其他 | 否 | - |
-| `git-project` | 0.0.37 | 其他 | 否 | - |
-| `git-project-core-plugins` | 0.0.25 | 其他 | 是 | - |
-| `git-pw` | 2.8.1 | 其他 | 否 | 2026-08-30 |
-| `git-remote-codecommit` | 1.17 | 其他 | 否 | 2026-08-09 |
-| `git-remote-dropbox` | 2.1.0 | 其他 | 否 | - |
-| `git-remote-s3` | 0.3.2 | 其他 | 否 | 2026-07-08 |
-| `git-review` | 2.5.0 | 其他 | 否 | 2026-07-13 |
-| `git-reviewers` | 0.13.8 | 其他 | 否 | - |
-| `git-secret-protector` | 1.9.1 | 其他 | 否 | - |
-| `git-to-doc` | 0.4.1 | 其他 | 否 | - |
-| `git-up` | 2.5.0 | 其他 | 否 | - |
-| `git-url-parse` | 1.2.2 | 其他 | 否 | 2026-07-07 |
-| `git-url-parse-rs` | 0.4.6 | 其他 | 是 | 2026-07-27 |
-| `git-viewer` | 1.26.0 | 其他 | 否 | - |
-| `git-wheel` | 2.50.1 | 其他 | 是 | - |
-| `git-worm` | 0.6.0 | 其他 | 否 | - |
-| `gitaut` | 1.0.19 | 其他 | 否 | - |
-| `gitbolt` | 0.0.0.dev25 | 其他 | 否 | - |
-| `gitcad-core` | 0.9.13 | 其他 | 否 | - |
-| `gitcad-ecad` | 0.9.13 | 其他 | 否 | - |
-| `gitcalver` | 20260730.1 | 其他 | 否 | - |
-| `gitcast` | 1.0.39 | 其他 | 否 | - |
-| `gitcode-api` | 1.3.4 | Web 与网络 | 否 | 2026-08-28 |
-| `gitcode-cli` | 0.12.0 | 其他 | 是 | - |
-| `gitdb` | 4.0.12 | 其他 | 否 | 2026-07-10 |
-| `gitdb2` | 4.0.2 | 其他 | 否 | 2026-07-17 |
-| `gitea-async-sdk` | 1.26.2 | 其他 | 否 | - |
-| `gitea-mcp` | 0.5.1 | AI 与机器学习 | 否 | - |
-| `giterator` | 1.1.0 | 其他 | 否 | - |
-| `gites` | 0.5.8 | 其他 | 否 | - |
-| `gitflow-analytics` | 4.0.0 | 数据科学与计算 | 否 | - |
-| `gith` | 0.6.0 | 其他 | 否 | - |
-| `githead` | 1.2.2 | 其他 | 否 | 2026-09-09 |
-| `github-action-utils` | 1.1.0 | 其他 | 否 | 2026-07-04 |
-| `github-agent` | 1.4.2 | AI 与机器学习 | 否 | - |
-| `github-backup` | 0.65.1 | 其他 | 否 | 2026-08-25 |
-| `github-changelog-md` | 0.9.9 | 其他 | 否 | 2026-08-28 |
-| `github-copilot-sdk` | 1.0.2 | 其他 | 否 | 2026-08-07 |
-| `github-copilot-sdk` | 1.0.8 | 其他 | 否 | 2026-08-07 |
-| `github-custom-actions` | 2.3.2 | 其他 | 否 | - |
-| `github-dependents-info` | 3.2.1 | 其他 | 否 | - |
-| `github-haystack` | 2.1.0 | 其他 | 否 | - |
-| `github-heatmap` | 2.3.0 | 其他 | 否 | 2026-07-27 |
-| `github-org-manager` | 0.7.12 | 其他 | 否 | - |
-| `github-security-report` | 0.11.3 | 基础设施与云服务 | 否 | - |
-| `github-sync-agent` | 0.3.0 | AI 与机器学习 | 否 | - |
-| `github-twin` | 0.0.17 | 其他 | 否 | - |
-| `github2gerrit` | 1.4.4 | 其他 | 否 | - |
-| `github_activity` | 1.1.7 | 其他 | 否 | - |
-| `github_monitor` | 2.6.3 | 其他 | 否 | - |
-| `github_reserved_names` | 2026.6.1 | 其他 | 否 | 2026-09-14 |
-| `GitHubKit` | 0.16.1 | 其他 | 否 | - |
-| `GitHubKit-schemas` | 26.8.14 | 其他 | 否 | 2026-08-31 |
-| `GitHubKit-schemas-2022-11-28` | 26.8.14 | 其他 | 否 | - |
-| `GitHubKit-schemas-2026-03-10` | 26.8.14 | 其他 | 否 | 2026-08-25 |
-| `githubpy` | 2.0.0 | 其他 | 否 | 2026-07-16 |
-| `gitignorant` | 0.4.0 | 其他 | 否 | 2026-07-09 |
-| `gitignore-find` | 1.2.0 | 其他 | 是 | 2026-07-30 |
-| `gitignore-parser` | 0.1.13 | 其他 | 否 | 2026-08-18 |
-| `gitignore-parser` | 0.1.9 | 其他 | 否 | 2026-08-18 |
-| `gitignorefile` | 1.1.2 | 其他 | 否 | 2026-07-06 |
-| `gitingest` | 0.3.1 | 其他 | 否 | - |
-| `gitlab-cicd-python-wrapper` | 0.0.46 | 其他 | 否 | - |
-| `gitlab-projects-migrate` | 6.9.0 | 其他 | 否 | - |
-| `gitlab-ps-utils` | 0.22.0 | 其他 | 否 | - |
-| `gitlab_evaluate` | 0.46.0 | 其他 | 否 | - |
-| `GitlabParser` | 1.1.0 | 其他 | 否 | - |
-| `gitlabracadabra` | 2.8.1 | 其他 | 是 | - |
-| `gitlint` | 0.19.1 | 其他 | 否 | 2026-07-04 |
-| `gitlint-core` | 0.19.1 | 其他 | 否 | 2026-07-04 |
-| `gitlint-rai` | 1.0.2 | 其他 | 否 | - |
-| `gitlogstats` | 1.0.6 | 其他 | 否 | - |
-| `gitlytics` | 0.6.3 | 其他 | 否 | - |
-| `gitman` | 3.8.1 | 其他 | 否 | 2026-09-10 |
-| `gitmatch` | 0.3.0 | 其他 | 否 | 2026-07-13 |
-| `gitme-ai` | 0.1.3 | AI 与机器学习 | 否 | - |
-| `gito.bot` | 4.4.3 | 其他 | 否 | 2026-08-29 |
-| `giton` | 0.1.25 | 其他 | 否 | - |
-| `gitopenlib` | 0.2.29.37 | 其他 | 否 | 2026-09-17 |
-| `gitops` | 1.7.1 | 其他 | 否 | - |
-| `gitpure` | 1.0.6 | 其他 | 是 | 2026-09-15 |
-| `GitPython` | 3.1.51 | 其他 | 否 | 2026-08-29 |
-| `gitrepoxmlparser` | 0.3.3 | 其他 | 否 | - |
-| `gitsource` | 0.0.5 | 其他 | 否 | - |
-| `gitstats` | 2.5.0 | 其他 | 否 | - |
-| `gitsvg` | 0.3.0 | 其他 | 否 | - |
-| `gitted` | 0.0.23 | 其他 | 否 | - |
-| `gittielabs-agentflow` | 0.9.0 | 其他 | 否 | - |
-| `giturlparse` | 0.15.0 | 其他 | 否 | 2026-07-01 |
-| `gitwise-cli` | 0.36.1 | 其他 | 否 | - |
-| `gitz` | 1.9.0 | 其他 | 否 | - |
-| `givenergy-modbus` | 2.13.0 | 其他 | 否 | 2026-08-26 |
-| `Gixy-Next` | 0.6.0 | 其他 | 否 | - |
-| `gixy-ng` | 0.2.51 | 其他 | 否 | 2026-08-25 |
-| `gizmosql` | 1.36.0 | 其他 | 否 | - |
-| `gjson` | 1.2.0 | 其他 | 否 | 2026-08-30 |
-| `gkbus` | 0.4.88 | 其他 | 否 | - |
-| `gkeepapi` | 0.17.1 | 其他 | 否 | 2026-07-08 |
-| `gkhtm` | 0.0.10 | 其他 | 是 | - |
-| `gkt` | 3.13.6 | 其他 | 否 | - |
-| `glab-discussion` | 0.3.0 | 其他 | 否 | - |
-| `gladia-normalization` | 0.3.1 | 其他 | 否 | - |
-| `gladiaio-sdk` | 1.0.4 | 其他 | 否 | 2026-07-27 |
-| `gladiaio-sdk` | 1.0.5 | 其他 | 否 | 2026-07-27 |
-| `gladier` | 0.11.0 | 其他 | 否 | - |
-| `glaium` | 0.5.2 | 其他 | 否 | - |
-| `glance-store` | 5.6.0 | 其他 | 否 | 2026-07-28 |
-| `glance-tempest-plugin` | 0.16.0 | 其他 | 否 | - |
-| `glance_store` | 5.7.0 | 其他 | 否 | - |
-| `glancecli` | 0.1.4 | 其他 | 是 | 2026-08-27 |
-| `glancewatch` | 1.2.9 | 其他 | 否 | - |
-| `glassflow` | 4.1.0 | 其他 | 否 | - |
-| `glasspipe` | 0.2.0 | 其他 | 否 | - |
-| `glassport` | 0.6.10 | 其他 | 否 | - |
-| `glasswall` | 5.12.4 | 其他 | 否 | 2026-08-30 |
-| `glassworm-hunter` | 1.0.5 | 其他 | 否 | - |
-| `glchat-sdk` | 0.1.0b5 | 其他 | 否 | - |
-| `glcontext` | 3.0.0 | 其他 | 是 | 2026-06-08 |
-| `gldf-rs-python` | 0.4.0 | 其他 | 是 | 2026-08-19 |
-| `glean-api-client` | 0.17.3 | Web 与网络 | 否 | 2026-09-10 |
-| `glean-indexing-sdk` | 1.0.0rc0 | 其他 | 否 | - |
-| `glean-parser` | 20.0.1 | 其他 | 否 | 2026-09-09 |
-| `glean-sdk` | 69.0.0 | 其他 | 是 | 2026-07-22 |
-| `GlennOPT` | 1.5.5 | 其他 | 否 | - |
-| `glest` | 0.0.1 | 其他 | 否 | - |
-| `glfw` | 2.10.0 | 其他 | 是 | 2026-07-07 |
-| `glfw` | 2.11.0 | 其他 | 是 | - |
-| `glicko2` | 2.1.0 | 其他 | 否 | 2026-08-18 |
-| `glide-py` | 0.10.0 | 其他 | 否 | - |
-| `glin-profanity` | 3.4.0 | 其他 | 否 | - |
-| `gliner-cpp` | 0.1 | 其他 | 是 | - |
-| `glinkfix` | 2.2.2 | 其他 | 否 | - |
-| `glitch-this` | - | 其他 | 否 | 2026-06-30 |
-| `glitters` | 0.2.1 | 其他 | 是 | - |
-| `glob2` | 0.7 | 其他 | 否 | 2026-07-04 |
-| `global-entry-scanner` | 0.3.0 | 其他 | 否 | - |
-| `global-loop-engine` | 0.1.7 | 其他 | 否 | - |
-| `global-open-sdk-python` | 1.5.5 | 其他 | 否 | - |
-| `globalmind` | 0.0.8 | 其他 | 否 | - |
-| `globalwarmingpotentials` | 0.13.2 | 其他 | 否 | - |
-| `globlin` | 0.2.1 | 其他 | 是 | 2026-08-15 |
-| `globmatch` | 2.0.0 | 其他 | 否 | 2026-07-05 |
-| `globus-cli` | 3.43.0 | 其他 | 否 | 2026-09-16 |
-| `globus-compute-sdk` | 4.19.0 | 其他 | 否 | - |
-| `globus-identity-mapping` | 0.6.0 | 其他 | 否 | 2026-08-29 |
-| `globus-registered-api` | 1.0.1 | Web 与网络 | 否 | - |
-| `glocaltokens` | 0.7.6 | 其他 | 否 | - |
-| `glom` | 25.12.0 | 其他 | 否 | 2026-09-17 |
-| `glomos` | 0.3.4 | 其他 | 否 | - |
-| `glon` | 0.1.28 | 其他 | 否 | - |
-| `glpi-provider` | 0.3.9 | 其他 | 否 | - |
-| `glpi-utils` | 1.4.5 | 其他 | 否 | - |
-| `glpic` | 99.0.202605052013 | 其他 | 否 | - |
-| `glpk` | 5 | 其他 | 否 | - |
-| `glpk` | 5.0 | 其他 | 否 | 2026-07-28 |
-| `glreview` | 0.6.0 | 其他 | 否 | - |
-| `gltf_draco_transcoder` | 0.3.1 | 其他 | 是 | 2026-09-09 |
-| `glue-core` | 1.27.0 | 其他 | 否 | 2026-09-15 |
-| `glue-jupyter` | 0.29.0 | 数据科学与计算 | 否 | 2026-09-15 |
-| `gluellm` | 1.10.0 | 其他 | 否 | - |
-| `gluestick` | 3.0.19 | 其他 | 否 | 2026-08-25 |
-| `gluetool` | 3.4 | 其他 | 否 | - |
-| `gluex-ccdb` | 0.2.2 | 其他 | 是 | 2026-08-25 |
-| `gluex-lumi` | 0.3.2 | 其他 | 是 | - |
-| `gluex-rcdb` | 0.2.2 | 其他 | 是 | 2026-09-09 |
-| `glum` | 3.4.1 | 其他 | 是 | 2026-09-09 |
-| `gluonts` | 0.17.0 | 其他 | 否 | - |
-| `glviskit` | 0.1.1 | 其他 | 是 | 2026-09-10 |
-| `glycoforge` | 0.3.0 | 其他 | 否 | - |
-| `glycorender` | 0.4.0 | 其他 | 否 | 2026-08-30 |
-| `glycowork` | 1.9.0 | 其他 | 否 | - |
-| `glyphh` | 2.6.7 | 其他 | 否 | 2026-08-26 |
-| `glyphik` | 0.0.1a18 | 其他 | 否 | 2026-08-28 |
-| `gmalg` | 1.1.2 | 其他 | 否 | 2026-08-29 |
-| `gmc-mcp` | 0.2.5 | AI 与机器学习 | 否 | - |
-| `gmcapsule` | 0.10.0 | 其他 | 否 | - |
-| `GmGM` | 0.5.7 | 其他 | 否 | - |
-| `gmic` | 3.6.3.post1 | 其他 | 是 | - |
-| `gmo_fx` | 0.15.0 | 其他 | 否 | - |
-| `gmp` | 0.0.17 | 其他 | 否 | - |
-| `gmp` | 6.3.0 | 其他 | 否 | 2026-07-25 |
-| `gmpacket` | 0.1.10 | 其他 | 否 | - |
-| `gmpy2` | 2.2.1 | 其他 | 是 | 2026-06-06 |
-| `gmqtt` | 0.7.0 | 基础设施与云服务 | 否 | 2026-07-08 |
-| `gmr` | 2.0.3 | 其他 | 否 | 2026-08-18 |
-| `gmsofttest` | 0.0.78 | 其他 | 否 | - |
-| `gmssl` | 3.2.2 | 其他 | 否 | 2026-07-09 |
-| `gmt-python-sdk` | 0.44.0 | 其他 | 否 | - |
-| `gnani-vachana` | 0.7.9 | 其他 | 否 | - |
-| `gnat` | 0.2.0 | 其他 | 是 | 2026-07-30 |
-| `gnatpy` | 0.4.1 | 其他 | 否 | - |
-| `gncxml` | 0.8.0 | 其他 | 否 | - |
-| `gnetcli_adapter` | 2.8.4 | 其他 | 否 | - |
-| `gnetclisdk` | 1.3.11 | 其他 | 否 | 2026-09-17 |
-| `gnews` | 0.8.2 | 其他 | 否 | 2026-07-08 |
-| `gnobjects` | 0.0.71 | 其他 | 否 | 2026-08-31 |
-| `gnocchiclient` | 7.2.0 | 其他 | 否 | - |
-| `gnosis-mcp` | 0.14.1 | AI 与机器学习 | 否 | - |
-| `gnps` | 0.6.11 | 其他 | 否 | - |
-| `gnre-automacao` | 3.0.8 | 其他 | 否 | - |
-| `gns3-mcp` | 0.54.2 | AI 与机器学习 | 否 | - |
-| `gntplib` | 3.0.10 | 其他 | 否 | - |
-| `gnubg` | 1.1.0a16 | 其他 | 是 | 2026-09-09 |
-| `gnubg-nn` | 1.1.0a9 | 其他 | 是 | 2026-07-30 |
-| `gnumake` | 4.4.1 | 其他 | 是 | 2026-07-27 |
-| `gnupg` | 2.3.1 | 其他 | 否 | - |
-| `gnureadline` | 8.3.3 | 其他 | 是 | 2026-09-09 |
-| `go-task-bin` | 3.53.1 | 其他 | 是 | - |
-| `go-vendor-tools` | 0.13.0 | 其他 | 否 | - |
-| `go2rtc-client` | 0.4.0 | 其他 | 否 | - |
-| `go3` | 1.0.0 | 其他 | 是 | 2026-07-30 |
-| `goable-sdk` | 0.10.0 | 其他 | 否 | - |
-| `goad-py` | 1.3.5 | 其他 | 是 | 2026-07-30 |
-| `goal` | 2.1.300 | 其他 | 否 | - |
-| `goatools` | 1.6.5 | 其他 | 否 | 2026-08-25 |
-| `GOBC_PA` | 2.0 | 其他 | 否 | - |
-| `goblintools` | 0.9.2 | 其他 | 否 | - |
-| `gocam` | 0.12.0 | 其他 | 否 | - |
-| `gocardless_pro` | 3.7.2 | 其他 | 否 | 2026-09-09 |
-| `godel-py` | 3.18.1 | 其他 | 否 | - |
-| `godml` | 1.3.0 | 其他 | 否 | - |
-| `godotiq` | 0.5.16 | 其他 | 否 | - |
-| `gods-eye-geospatial-mcp` | 1.2.9 | 数据科学与计算 | 否 | - |
-| `godslayer` | 1.2.0 | 其他 | 否 | - |
-| `gofeatureflag-python-provider` | 1.2.0 | 其他 | 否 | 2026-08-06 |
-| `gofetch-client` | 0.5.0 | 其他 | 否 | - |
-| `gogeo-client-agentos` | 0.2.17 | 其他 | 否 | - |
-| `gogettr` | 0.9.2 | 其他 | 否 | - |
-| `gohighlevel-api-client` | 3.0.0 | Web 与网络 | 否 | 2026-08-25 |
-| `goldcast-cl-logger` | 0.6.3 | 其他 | 否 | - |
-| `golden-suite` | 0.5.0 | 其他 | 否 | - |
-| `goldenanalysis-native` | 0.2.0 | 其他 | 是 | - |
-| `goldencheck` | 3.5.0 | 其他 | 否 | - |
-| `goldencheck-native` | 0.2.0 | 其他 | 是 | - |
-| `goldenflow` | 2.2.0 | 其他 | 否 | - |
-| `goldenflow-native` | 0.28.0 | 其他 | 是 | 2026-09-18 |
-| `goldenfuzz` | 0.2.0 | 其他 | 是 | 2026-09-18 |
-| `goldenmatch` | 3.13.1 | 其他 | 否 | - |
-| `goldenmatch-native` | 0.2.2 | 其他 | 是 | 2026-09-15 |
-| `goldenmatch-native` | 0.2.3 | 其他 | 是 | - |
-| `goldenphonetic` | 0.2.0 | 其他 | 是 | 2026-09-15 |
-| `goldenpipe` | 1.5.0 | 其他 | 否 | - |
-| `GoldenViz` | 0.1.1 | 其他 | 否 | - |
-| `goldrush` | 0.5.1 | 其他 | 否 | - |
-| `golf-mcp` | 0.3.0 | AI 与机器学习 | 是 | - |
-| `gologin` | 2026.6.24 | 其他 | 否 | 2026-08-25 |
-| `gong-nl-db-mcp` | 0.1.8 | 数据库与存储 | 否 | - |
-| `gongwen-skill` | 2.1.0 | 其他 | 否 | - |
-| `goodconf` | 7.1.0 | 其他 | 否 | 2026-08-26 |
-| `gooddata-api-client` | 1.73.0 | Web 与网络 | 否 | 2026-09-13 |
-| `goodman_focus` | 2.1.0 | 其他 | 否 | - |
-| `goodmem` | 0.1.28 | 其他 | 否 | - |
-| `goodmem-client` | 1.5.14 | 其他 | 否 | - |
-| `goodreads-user-scraper` | 2.5.1 | 其他 | 否 | - |
-| `goodsync` | 0.0.6 | 其他 | 是 | 2026-07-27 |
-| `goodvibes` | 4.3.0 | 其他 | 否 | - |
-| `goofish-cli` | 0.3.0 | 其他 | 否 | - |
-| `google` | 3.0.0 | 其他 | 否 | 2026-07-03 |
-| `google-adk-community` | 0.5.0 | 其他 | 否 | - |
-| `google-ads` | 32.0.0 | 其他 | 是 | 2026-09-10 |
-| `google-ads-datamanager` | 0.9.1 | 其他 | 否 | 2026-08-25 |
-| `google-ads-marketingplatform-admin` | 0.6.0 | 其他 | 否 | - |
-| `google-ads-stubs` | 27.0.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `google-ai-generativelanguage` | 0.12.0 | AI 与机器学习 | 否 | 2026-08-05 |
-| `google-ai-scraper` | 0.2.13 | AI 与机器学习 | 否 | - |
-| `google-ai-search-chat` | 0.1.8 | AI 与机器学习 | 否 | - |
-| `google-analytics-admin` | 0.30.1 | 数据科学与计算 | 否 | 2026-08-29 |
-| `google-analytics-data` | 0.23.0 | 数据科学与计算 | 否 | 2026-08-27 |
-| `google-analytics-mcp` | 2.11.3 | 数据科学与计算 | 否 | - |
-| `google-api-core` | 2.31.0 | Web 与网络 | 否 | 2026-07-14 |
-| `google-api-python-client-stubs` | 1.39.0 | 开发工具与测试 | 否 | 2026-08-05 |
-| `google-api-wrapper2` | 1.0.22 | Web 与网络 | 否 | - |
-| `google-apps-card` | 0.7.0 | 其他 | 否 | 2026-07-23 |
-| `google-apps-chat` | 0.10.7 | 其他 | 否 | - |
-| `google-apps-events-subscriptions` | 0.6.0 | 其他 | 否 | - |
-| `google-apps-meet` | 0.5.0 | 其他 | 否 | 2026-09-11 |
-| `google-apps-script-type` | 0.8.0 | 其他 | 否 | - |
-| `google-area120-tables` | 0.15.0 | 其他 | 否 | - |
-| `google-auth` | 2.56.0 | 其他 | 否 | 2026-07-15 |
-| `google-auth-httplib2` | 0.4.0 | 其他 | 否 | 2026-07-10 |
-| `google-auth-oauthlib` | 1.4.0 | 其他 | 否 | 2026-08-04 |
-| `google-auth-stubs` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-18 |
-| `google-benchmark` | 1.9.5 | 开发工具与测试 | 是 | 2026-07-23 |
-| `google-cloud-access-approval` | 1.20.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-access-context-manager` | 0.6.1 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `google-cloud-advisorynotifications` | 0.7.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-agentidentitycredentials` | 0.1.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-alloydb` | 0.11.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-alloydb-connectors` | 0.5.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-api-gateway` | 1.16.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-api-keys` | 0.9.0 | 基础设施与云服务 | 否 | 2026-07-21 |
-| `google-cloud-apigee-connect` | 1.16.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-apigee-registry` | 0.10.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-apihub` | 0.7.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-appengine-admin` | 1.19.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-appengine-logging` | 1.10.0 | 基础设施与云服务 | 否 | 2026-07-14 |
-| `google-cloud-apphub` | 0.5.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-asset` | 4.4.0 | 基础设施与云服务 | 否 | 2026-09-10 |
-| `google-cloud-assured-workloads` | 2.4.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-audit-log` | 0.6.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-automl` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-bare-metal-solution` | 1.14.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-batch` | 0.22.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-cloud-beyondcorp-appconnections` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-beyondcorp-appconnectors` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-beyondcorp-appgateways` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-beyondcorp-clientconnectorservices` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-beyondcorp-clientgateways` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-biglake` | 0.5.0 | 基础设施与云服务 | 否 | 2026-07-15 |
-| `google-cloud-bigquery-analyticshub` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `google-cloud-bigquery-biglake` | 0.8.0 | 基础设施与云服务 | 否 | 2026-07-16 |
-| `google-cloud-bigquery-data-exchange` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `google-cloud-bigquery-datapolicies` | 0.10.0 | 基础设施与云服务 | 否 | 2026-07-28 |
-| `google-cloud-bigquery-datatransfer` | 3.23.0 | 基础设施与云服务 | 否 | 2026-07-14 |
-| `google-cloud-bigquery-logging` | 1.10.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-cloud-bigquery-migration` | 0.15.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-bigquery-reservation` | 1.25.0 | 基础设施与云服务 | 否 | 2026-08-10~08-11 |
-| `google-cloud-bigquery-reservation` | 1.27.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-bigquery-reservation` | 1.28.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-bigquery-storage` | 2.39.0 | 基础设施与云服务 | 否 | 2026-07-15 |
-| `google-cloud-bigtable` | 2.48.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-billing` | 1.21.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-binary-authorization` | 1.19.1 | 基础设施与云服务 | 否 | 2026-09-16 |
-| `google-cloud-build` | 3.38.0 | 开发工具与测试 | 否 | 2026-07-12 |
-| `google-cloud-build` | 3.38.1 | 开发工具与测试 | 否 | 2026-08-25 |
-| `google-cloud-channel` | 1.28.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-chronicle` | 0.6.2 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `google-cloud-cloudcontrolspartner` | 0.6.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-commerce-consumer-procurement` | 0.6.0 | 基础设施与云服务 | 否 | 2026-09-17 |
-| `google-cloud-common` | 1.11.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-compute` | 1.52.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-compute-v1beta` | 0.12.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-confidentialcomputing` | 0.11.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-config` | 0.7.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-container` | 2.66.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-containeranalysis` | 2.22.1 | 基础设施与云服务 | 否 | 2026-08-25 |
-| `google-cloud-core` | 2.6.0 | 基础设施与云服务 | 否 | 2026-07-15 |
-| `google-cloud-data-fusion` | 1.17.0 | 数据科学与计算 | 否 | - |
-| `google-cloud-data-qna` | 0.14.0 | 数据科学与计算 | 否 | - |
-| `google-cloud-databasecenter` | 0.9.0 | 数据库与存储 | 否 | - |
-| `google-cloud-datacatalog` | 3.31.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-datacatalog-lineage` | 0.7.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-dataflow-client` | 0.14.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-dataform` | 0.11.2 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-datalabeling` | 1.17.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-dataplex` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-12 |
-| `google-cloud-dataproc-metastore` | 1.23.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-datastore` | 2.26.0 | 基础设施与云服务 | 否 | 2026-08-27 |
-| `google-cloud-datastream` | 1.19.0 | 基础设施与云服务 | 否 | 2026-09-10 |
-| `google-cloud-deploy` | 2.11.0 | 基础设施与云服务 | 否 | 2026-09-13 |
-| `google-cloud-developerconnect` | 0.6.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-dialogflow` | 2.51.0 | 基础设施与云服务 | 否 | 2026-08-29 |
-| `google-cloud-dialogflow-cx` | 2.9.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-discoveryengine` | 0.20.4 | 基础设施与云服务 | 否 | - |
-| `google-cloud-dms` | 1.16.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-documentai` | 3.15.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-cloud-documentai-toolbox` | 0.17.3 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-cloud-domains` | 1.14.0 | 基础设施与云服务 | 否 | 2026-08-30 |
-| `google-cloud-edgecontainer` | 0.8.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-edgenetwork` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-enterpriseknowledgegraph` | 0.6.1 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `google-cloud-error-reporting` | 1.16.1 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-essential-contacts` | 1.14.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-eventarc` | 1.21.0 | 基础设施与云服务 | 否 | 2026-09-13 |
-| `google-cloud-eventarc-publishing` | 0.10.1 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `google-cloud-firestore` | 2.28.0 | 数据库与存储 | 否 | 2026-07-11 |
-| `google-cloud-functions` | 1.25.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-gdchardwaremanagement` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-geminidataanalytics` | 0.13.1 | 数据科学与计算 | 否 | 2026-09-13 |
-| `google-cloud-gke-backup` | 0.8.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-gke-connect-gateway` | 0.13.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-gke-hub` | 1.25.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-gke-multicloud` | 0.9.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-gsuiteaddons` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-iam` | 2.24.0 | 基础设施与云服务 | 否 | 2026-08-04 |
-| `google-cloud-iam-logging` | 1.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-iamconnectorcredentials` | 0.1.1 | 基础设施与云服务 | 否 | 2026-09-13 |
-| `google-cloud-iap` | 1.22.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-ids` | 1.14.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-jupyter-config` | 0.0.15 | 数据科学与计算 | 否 | - |
-| `google-cloud-kms` | 3.16.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-kms-inventory` | 0.6.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-language` | 2.21.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-life-sciences` | 0.12.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-managed-identities` | 1.16.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-managedkafka` | 0.4.1 | 基础设施与云服务 | 否 | 2026-08-28 |
-| `google-cloud-media-translation` | 0.14.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-memcache` | 1.16.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-memorystore` | 0.5.4 | 基础设施与云服务 | 否 | 2026-08-26 |
-| `google-cloud-migrationcenter` | 0.4.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-mldiagnostics` | 1.0.9 | 基础设施与云服务 | 否 | - |
-| `google-cloud-modelarmor` | 0.7.1 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-monitoring` | 2.31.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-monitoring-dashboards` | 3.0.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-cloud-monitoring-metrics-scopes` | 1.13.0 | 基础设施与云服务 | 否 | 2026-09-17 |
-| `google-cloud-ndb` | 2.7.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-netapp` | 0.10.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-network-connectivity` | 2.17.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-network-management` | 1.37.0 | 基础设施与云服务 | 否 | 2026-09-17 |
-| `google-cloud-network-security` | 0.13.3 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `google-cloud-network-services` | 0.10.2 | 基础设施与云服务 | 否 | - |
-| `google-cloud-notebooks` | 1.18.0 | 数据科学与计算 | 否 | - |
-| `google-cloud-optimization` | 1.15.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-orchestration-airflow` | 1.22.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-org-policy` | 1.18.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-os-config` | 1.25.0 | 基础设施与云服务 | 否 | 2026-08-05 |
-| `google-cloud-os-login` | 2.22.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-parallelstore` | 0.6.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-parametermanager` | 0.4.3 | 基础设施与云服务 | 否 | - |
-| `google-cloud-phishing-protection` | 1.18.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-policy-troubleshooter` | 1.17.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-policysimulator` | 0.4.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-policytroubleshooter-iam` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-private-ca` | 1.19.0 | 基础设施与云服务 | 否 | 2026-09-13 |
-| `google-cloud-private-catalog` | 0.12.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-privilegedaccessmanager` | 0.4.1 | 基础设施与云服务 | 否 | 2026-07-09 |
-| `google-cloud-profiler` | 4.1.0 | 开发工具与测试 | 否 | 2026-08-19 |
-| `google-cloud-profiler-wheels` | 4.0.0 | 开发工具与测试 | 是 | 2026-07-27 |
-| `google-cloud-quotas` | 0.6.2 | 基础设施与云服务 | 否 | 2026-09-10 |
-| `google-cloud-recaptcha-enterprise` | 1.33.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-recommendations-ai` | 0.13.1 | 基础设施与云服务 | 否 | 2026-08-27 |
-| `google-cloud-recommender` | 2.22.0 | 基础设施与云服务 | 否 | 2026-07-28 |
-| `google-cloud-redis` | 2.22.0 | 数据库与存储 | 否 | 2026-09-11 |
-| `google-cloud-redis-cluster` | 0.5.1 | 数据库与存储 | 否 | 2026-07-11 |
-| `google-cloud-resource-manager` | 1.18.0 | 基础设施与云服务 | 否 | 2026-08-11 |
-| `google-cloud-retail` | 2.14.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-run` | 0.16.1 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-runtimeconfig` | 0.37.0 | 基础设施与云服务 | 否 | 2026-08-11 |
-| `google-cloud-saasplatform-saasservicemgmt` | 0.7.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-scheduler` | 2.20.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-secret-manager` | 2.29.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-securesourcemanager` | 0.6.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-securitycentermanagement` | 0.5.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-service-control` | 1.20.0 | 基础设施与云服务 | 否 | 2026-07-08 |
-| `google-cloud-service-directory` | 1.18.0 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `google-cloud-service-management` | 1.17.0 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `google-cloud-service-usage` | 1.18.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-shell` | 1.16.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-source-context` | 1.11.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-spanner` | 3.71.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-speech` | 2.40.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-storage` | 3.13.0 | 基础设施与云服务 | 否 | 2026-07-28 |
-| `google-cloud-storage-control` | 1.15.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-storage-transfer` | 1.21.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-storagebatchoperations` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-storageinsights` | 0.5.0 | 基础设施与云服务 | 否 | 2026-08-26 |
-| `google-cloud-support` | 0.5.2 | 基础设施与云服务 | 否 | 2026-08-26 |
-| `google-cloud-talent` | 2.21.0 | 基础设施与云服务 | 否 | 2026-08-26 |
-| `google-cloud-tasks` | 2.23.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-telcoautomation` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-testutils` | 1.9.2 | 基础设施与云服务 | 否 | 2026-09-13 |
-| `google-cloud-texttospeech` | 2.37.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-tpu` | 1.28.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-trace` | 1.20.0 | 基础设施与云服务 | 否 | 2026-09-11 |
-| `google-cloud-translate` | 3.27.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-vectorsearch` | 0.11.4 | 基础设施与云服务 | 否 | - |
-| `google-cloud-video-live-stream` | 1.17.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-video-stitcher` | 0.11.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-video-transcoder` | 1.22.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-videointelligence` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `google-cloud-vision` | 3.15.0 | 基础设施与云服务 | 否 | 2026-07-11 |
-| `google-cloud-visionai` | 0.5.1 | 基础设施与云服务 | 否 | - |
-| `google-cloud-vm-migration` | 1.17.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-vmwareengine` | 1.12.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-vpc-access` | 1.17.0 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `google-cloud-webrisk` | 1.23.0 | 基础设施与云服务 | 否 | - |
-| `google-cloud-workflows` | 1.23.0 | 基础设施与云服务 | 否 | 2026-07-14 |
-| `google-cloud-workstations` | 0.8.1 | 基础设施与云服务 | 否 | - |
-| `google-crc32c` | 1.5.0 | 其他 | 是 | - |
-| `google-crc32c` | 1.7.1 | 其他 | 是 | - |
-| `google-crc32c` | 1.8.0 | 其他 | 是 | 2026-07-25 |
-| `google-csv-helper` | 1.4.1 | 其他 | 否 | - |
-| `google-genai-haystack` | 4.7.1 | 其他 | 否 | - |
-| `google-geo-type` | 0.7.1 | 其他 | 否 | - |
-| `google-i18n-address` | 3.1.1 | 其他 | 否 | - |
-| `google-maps-addressvalidation` | 0.7.0 | 其他 | 否 | 2026-07-08 |
-| `google-maps-areainsights` | 0.5.0 | 其他 | 否 | - |
-| `google-maps-fleetengine` | 0.6.0 | 其他 | 否 | - |
-| `google-maps-fleetengine-delivery` | 0.6.0 | 其他 | 否 | - |
-| `google-maps-geocode` | 0.3.0 | 其他 | 否 | 2026-09-15 |
-| `google-maps-places` | 0.9.1 | 其他 | 否 | - |
-| `google-maps-routeoptimization` | 0.5.1 | 其他 | 否 | - |
-| `google-maps-routing` | 0.11.0 | 其他 | 否 | 2026-09-14 |
-| `google-maps-solar` | 0.6.0 | 其他 | 否 | - |
-| `google-news-api` | 0.0.16 | Web 与网络 | 否 | - |
-| `google-oauth2-tool` | 0.0.3 | 其他 | 否 | 2026-07-06 |
-| `google-pasta` | 0.2.0 | 其他 | 否 | 2026-07-12 |
-| `google-play-scraper` | 1.2.7 | 其他 | 否 | - |
-| `google-pso-data-validator` | 8.9.2 | 数据科学与计算 | 否 | - |
-| `google-re2` | 1.0 | 其他 | 是 | 2026-09-09 |
-| `google-re2` | 1.1.20250805 | 其他 | 是 | 2026-09-18 |
-| `google-re2` | 1.1.20251105 | 其他 | 是 | 2026-08-18 |
-| `google-reauth` | 0.1.1 | 其他 | 否 | 2026-07-04 |
-| `google-resumable-media` | 2.10.2 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `google-scholar-search-mcp` | 1.1.2 | AI 与机器学习 | 否 | - |
-| `google-search-console-mcp` | 0.10.4 | AI 与机器学习 | 否 | - |
-| `google-shopping-css` | 0.6.0 | 其他 | 否 | - |
-| `google-shopping-merchant-accounts` | 1.6.0 | 其他 | 否 | 2026-09-13 |
-| `google-shopping-merchant-datasources` | 1.5.0 | 其他 | 否 | - |
-| `google-shopping-merchant-inventories` | 1.6.0 | 其他 | 否 | 2026-09-17 |
-| `google-shopping-merchant-issueresolution` | 1.4.0 | 其他 | 否 | - |
-| `google-shopping-merchant-lfp` | 1.4.0 | 其他 | 否 | - |
-| `google-shopping-merchant-notifications` | 1.4.0 | 其他 | 否 | - |
-| `google-shopping-merchant-ordertracking` | 1.4.0 | 其他 | 否 | - |
-| `google-shopping-merchant-productstudio` | 0.5.0 | 其他 | 否 | - |
-| `google-shopping-merchant-promotions` | 1.4.0 | 其他 | 否 | - |
-| `google-shopping-merchant-quota` | 1.5.0 | 其他 | 否 | 2026-09-17 |
-| `google-shopping-merchant-reports` | 1.5.0 | 其他 | 否 | - |
-| `google-shopping-merchant-reviews` | 0.6.0 | 其他 | 否 | - |
-| `google-shopping-type` | 1.5.0 | 其他 | 否 | 2026-09-09 |
-| `google-workspace-mcp` | 2.0.9 | AI 与机器学习 | 否 | 2026-08-28 |
-| `google-yamlfmt` | 0.21.0 | 其他 | 是 | 2026-09-09 |
-| `google_images_download` | 3.0.1 | 基础设施与云服务 | 否 | - |
-| `googleapis-common-protos` | 1.75.0 | 其他 | 否 | 2026-07-14 |
-| `googleauthentication` | 0.0.18 | 其他 | 否 | - |
-| `googlemaps` | 4.10.0 | 其他 | 否 | 2026-07-03 |
-| `googlenewsdecoder` | 0.1.7 | 其他 | 否 | 2026-07-07 |
-| `googlesearch-python` | 1.3.0 | 其他 | 否 | 2026-07-04 |
-| `googlesearch-tool` | 2.1.0 | 其他 | 否 | - |
-| `googletrans` | 3.1.0a0 | 其他 | 否 | 2026-08-20 |
-| `googletrans` | 4.0.2 | 其他 | 否 | 2026-08-18 |
-| `goombay` | 0.24.11 | 其他 | 否 | - |
-| `goose3` | 3.1.22 | 其他 | 否 | 2026-08-27 |
-| `goosebit` | 0.2.12 | 其他 | 否 | - |
-| `goosehost-cli` | 1.0.31 | 其他 | 否 | - |
-| `goosetown` | 0.5.2 | 其他 | 否 | - |
-| `gopad` | 2.7.1 | 其他 | 否 | - |
-| `gopher-mcp-python` | 0.1.34 | AI 与机器学习 | 否 | - |
-| `gopherhole` | 0.8.0 | 其他 | 否 | - |
-| `gophermap` | 1.0.0 | 其他 | 否 | - |
-| `gopro-api` | 0.0.12 | Web 与网络 | 否 | - |
-| `gopro-overlay` | 0.134.0 | 其他 | 否 | - |
-| `gopy-ha-proton-drive` | 0.0.7 | 其他 | 是 | - |
-| `goreverselookup` | 1.0.77 | 其他 | 否 | - |
-| `gotailwind` | 0.4.0 | 其他 | 否 | 2026-08-25 |
-| `gotenberg-client` | 7.0.0 | 其他 | 否 | 2026-09-09 |
-| `gotohuman` | 0.2.4 | 其他 | 否 | - |
-| `gotrackit` | 0.3.26 | 其他 | 否 | - |
-| `gotranx` | 1.8.0 | 其他 | 否 | - |
-| `gotrue` | 2.12.4 | 其他 | 否 | 2026-08-27 |
-| `gou2tool` | 0.3.45 | 其他 | 是 | - |
-| `goupil` | 1.3.3 | 其他 | 是 | - |
-| `gov-uk-dashboards` | 33.5.1 | 其他 | 否 | 2026-07-28 |
-| `govee-api-laggat` | 0.2.2 | Web 与网络 | 否 | 2026-08-25 |
-| `govee-ble` | 1.4.0 | 其他 | 否 | 2026-08-25 |
-| `govee-local-api` | 3.0.0 | Web 与网络 | 否 | 2026-08-25 |
-| `governor-audit` | 1.2.4 | 其他 | 否 | - |
-| `govuk-bank-holidays` | 0.19 | 其他 | 否 | 2026-08-06 |
-| `govuk-frontend-django` | 0.22.0 | Web 与网络 | 否 | - |
-| `govuk-frontend-jinja` | 4.1.0 | 其他 | 否 | - |
-| `gp-furo-theme` | 0.1.0a37 | 其他 | 否 | 2026-09-16 |
-| `gp-libs` | 0.0.19 | 其他 | 否 | 2026-09-14 |
-| `gp-sphinx` | 0.1.0a37 | 开发工具与测试 | 否 | 2026-09-15 |
-| `gpac` | 2.0.0 | 其他 | 否 | - |
-| `gpack` | 0.2.3 | 其他 | 否 | - |
-| `gpas` | 3.1.2 | 其他 | 否 | - |
-| `gpcam` | 8.5.0 | 其他 | 否 | 2026-09-09 |
-| `gPCE_model` | 1.0.1 | 其他 | 否 | - |
-| `gpgi` | 2.1.0 | 其他 | 是 | 2026-07-27 |
-| `gpgraph-v2` | 1.1.2 | 其他 | 是 | - |
-| `gpiod` | 2.5.0 | 其他 | 是 | 2026-08-16 |
-| `gpiozero` | 2.0.1.post3 | 其他 | 否 | 2026-08-29 |
-| `gpjax` | 0.18.0 | 其他 | 否 | - |
-| `gpkit-core` | 0.4.2 | 其他 | 否 | - |
-| `gpkit-models` | 0.1.8 | 其他 | 否 | - |
-| `gplaydl` | 4.2.1 | 其他 | 否 | 2026-08-28 |
-| `gplib` | 0.19.2 | 其他 | 否 | - |
-| `gpmap-v2` | 1.0.1 | 其他 | 是 | - |
-| `gpmap-v2` | 1.0.2 | 其他 | 是 | - |
-| `gppt` | 5.0.0 | 其他 | 否 | - |
-| `gprof2dot` | 2025.4.14 | 其他 | 否 | 2026-07-03 |
-| `gprofiler-official` | 1.0.0 | 开发工具与测试 | 否 | 2026-07-03 |
-| `gpsoauth` | 2.0.0 | 其他 | 否 | 2026-09-09 |
-| `gpt-oss` | 0.0.9 | 其他 | 否 | - |
-| `gpt2giga` | 0.3.0 | 其他 | 否 | - |
-| `gpt2giga-harness` | 0.5.0a1 | 其他 | 否 | - |
-| `gptables` | 2.0.1 | 其他 | 否 | - |
-| `gptauthor` | 1.1.1 | 其他 | 是 | - |
-| `gptcache` | 0.1.44 | 其他 | 否 | - |
-| `gptcmd` | 2.4.1 | 其他 | 否 | - |
-| `gptcmd-anthropic` | 2.7.0 | 其他 | 否 | - |
-| `gptdriver-client` | 2.4.0 | 其他 | 否 | - |
-| `gptme` | 0.33.1.dev20260820 | 其他 | 否 | 2026-09-15 |
-| `gptree-graft` | 0.5.2 | 其他 | 否 | - |
-| `gpu-server-monitor` | 0.4.0 | 其他 | 否 | - |
-| `gpuai-sdk` | 0.3.0 | 其他 | 否 | - |
-| `gpualert` | 0.1.5 | 其他 | 否 | - |
-| `gpumesh` | 3.0.0 | 其他 | 否 | - |
-| `GPUniq` | 3.5.6 | 其他 | 否 | - |
-| `gpuq` | 1.5.6 | 其他 | 是 | 2026-07-27 |
-| `gpustack-runner` | 0.1.27.post4 | 其他 | 否 | 2026-08-27 |
-| `gputil` | 1.4.0 | 其他 | 否 | 2026-08-19 |
-| `gpvolve-v2` | 1.2.0 | 其他 | 是 | - |
-| `gpx` | 2026.3.0 | 其他 | 否 | 2026-08-28 |
-| `gpx-link` | 1.28.0 | 其他 | 否 | - |
-| `gpx-poi-enricher` | 1.15.0 | 其他 | 否 | - |
-| `gpxpy` | 1.6.2 | 其他 | 否 | 2026-07-05 |
-| `gpytorch-qr` | 0.9.0 | AI 与机器学习 | 否 | 2026-08-30 |
-| `gpytranslate` | 2.1.0 | 其他 | 否 | - |
-| `gpyutils` | 0.16.0 | 其他 | 否 | - |
-| `gq-sdk` | 0.1.13 | 其他 | 否 | - |
-| `gqlclient` | 2.1.0 | 其他 | 否 | - |
-| `gr_tradinggame` | 0.1.15 | 其他 | 否 | - |
-| `grabba` | 0.0.17 | 其他 | 否 | - |
-| `gracenote2epg` | 2.0.0 | 其他 | 否 | - |
-| `grad-agent` | 0.2.5 | AI 与机器学习 | 否 | - |
-| `grad-cam` | 1.5.5 | 其他 | 否 | 2026-08-08 |
-| `grad-tts` | 0.0.4 | 其他 | 是 | 2026-07-27 |
-| `gradabeam` | 0.1.2 | 其他 | 否 | 2026-08-31 |
-| `gradescope-mean` | 0.0.20.post1 | 其他 | 否 | - |
-| `gradexp` | 0.1.28 | 其他 | 否 | - |
-| `gradfield` | 0.5.0 | 其他 | 否 | - |
-| `gradient` | 3.12.2 | 其他 | 否 | - |
-| `gradient-free-optimizers` | 1.13.0 | 其他 | 否 | - |
-| `gradientgrove` | 0.1.6 | 其他 | 是 | - |
-| `gradio_client` | 2.5.0 | 其他 | 否 | 2026-09-09 |
-| `gradio_imageslider` | 0.0.20 | 其他 | 否 | - |
-| `gradio_pdf` | 0.0.24 | 通用办公 | 否 | - |
-| `gradio_rangeslider` | 0.0.8 | 其他 | 否 | 2026-09-09 |
-| `gradio_workflowcanvas` | 0.0.11 | 其他 | 否 | - |
-| `gradium` | 0.6.2 | 其他 | 否 | - |
-| `gradlint` | 1.1.5 | 其他 | 是 | - |
-| `gradnorm-pytorch` | 0.2.3 | AI 与机器学习 | 否 | - |
-| `gradpyent` | 0.10.1 | 其他 | 否 | - |
-| `gradysim` | 0.8.0 | 其他 | 否 | - |
-| `grafana-api-sdk` | 0.9.1 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `grafana-assistant` | 0.0.24 | 基础设施与云服务 | 是 | - |
-| `grafana-client` | 5.1.0 | 基础设施与云服务 | 否 | 2026-08-06 |
-| `grafana-django-saml2-auth` | 3.21.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `grafana-foundation-sdk` | 1769699998!10.1.0 | 基础设施与云服务 | 否 | 2026-07-15 |
-| `grafanalib` | 0.7.1 | 基础设施与云服务 | 否 | 2026-07-06 |
-| `grafap` | 2.0 | 其他 | 否 | - |
-| `grafeas` | 1.23.0 | 其他 | 否 | 2026-08-05 |
-| `grafeo` | 0.5.42 | 其他 | 是 | 2026-07-30 |
-| `graffl` | 0.9.6 | 其他 | 否 | - |
-| `grafi` | 0.0.36 | 其他 | 否 | - |
-| `graflo` | 1.10.5 | 其他 | 否 | - |
-| `graiax-silkcoder` | 0.3.6 | 其他 | 是 | 2026-07-30 |
-| `grakelx` | 0.1.13 | 其他 | 是 | - |
-| `gram-pytools` | 0.2.4 | 其他 | 是 | 2026-07-30 |
-| `gramly` | 1.2.0 | 其他 | 否 | - |
-| `grammar-fix-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
-| `grand-cypher` | 1.2.0 | 其他 | 否 | - |
-| `grand-graph` | 0.8.0 | 其他 | 否 | 2026-08-26 |
-| `grandjury` | 2.3.3 | 其他 | 否 | - |
-| `granian` | 2.8.1 | 其他 | 是 | 2026-08-15 |
-| `granite-assets` | 0.1.7 | 其他 | 否 | - |
-| `granite-suite` | 0.5.1 | 其他 | 否 | - |
-| `granted` | 2.0.2555570 | 其他 | 否 | - |
-| `granular-configuration-language` | 2.5.0 | 其他 | 否 | - |
-| `grapdb` | 0.29.0 | 其他 | 否 | - |
-| `graph-jsp-env` | 1.1.1 | 其他 | 否 | - |
-| `graph-lib` | 0.4.8 | 其他 | 否 | 2026-08-31 |
-| `graph-notebook` | 5.3.0 | 数据科学与计算 | 否 | 2026-09-16 |
-| `graph-retriever` | 0.8.0 | 其他 | 否 | - |
-| `graph-tools` | 1.15 | 其他 | 否 | - |
-| `graphbench-lib` | 0.2.0 | 其他 | 否 | - |
-| `graphbit` | 0.6.8 | 其他 | 是 | - |
-| `graphconnectionmanager` | 0.1.9 | 其他 | 否 | - |
-| `graphconstructor` | 0.4.0 | 其他 | 否 | - |
-| `grapheme` | 0.6.0 | 其他 | 否 | 2026-07-24 |
-| `graphemeu` | 0.11.0 | 其他 | 否 | - |
-| `graphene` | 3.4.3 | 其他 | 否 | 2026-07-11 |
-| `graphene-directives` | 0.5.1 | 其他 | 否 | 2026-08-25 |
-| `graphene-django-cud` | 0.13.1 | Web 与网络 | 否 | 2026-09-13 |
-| `graphene-django-query-optimizer` | 0.10.15 | Web 与网络 | 否 | 2026-07-23 |
-| `graphene-federation` | 3.3.0 | 其他 | 否 | 2026-06-30 |
-| `graphene-pydantic` | 0.6.1 | 其他 | 否 | 2026-07-06 |
-| `graphene-sqlalchemy-filter` | 1.14.0 | 数据库与存储 | 否 | - |
-| `graphfocus` | 0.3.1 | 其他 | 否 | - |
-| `graphframes-py` | 0.12.1 | 其他 | 否 | 2026-08-05 |
-| `graphglot` | 0.14.2 | 其他 | 否 | - |
-| `graphiant_sdk` | 26.7.0 | 其他 | 否 | 2026-09-15 |
-| `graphillion` | 2.1 | 其他 | 是 | - |
-| `Graphinate` | 0.15.1 | 其他 | 否 | - |
-| `graphinglib` | 1.6.1 | 其他 | 否 | - |
-| `graphistry` | 0.58.0 | 其他 | 否 | 2026-09-15 |
-| `graphitesend` | 0.10.0 | 其他 | 否 | 2026-07-09 |
-| `graphiti-core` | 0.30.1 | 其他 | 否 | - |
-| `graphix` | 0.4 | 其他 | 否 | 2026-09-17 |
-| `graphlagoon` | 0.26.0 | 其他 | 否 | - |
-| `graphlearning` | 1.7.5 | 其他 | 是 | - |
-| `graphlib` | - | 其他 | 否 | 2026-06-30 |
-| `graphlib-backport` | 1.1.0 | 其他 | 否 | 2026-07-04 |
-| `graphlib2` | 0.4.7 | 其他 | 是 | 2026-08-18 |
-| `graphlint` | 0.6.0 | 其他 | 否 | - |
-| `graphlit-client` | 1.0.20260711001 | 其他 | 否 | 2026-08-25 |
-| `graphmark` | 0.9.1 | 其他 | 否 | - |
-| `graphn` | 0.1.2 | 其他 | 否 | 2026-08-29 |
-| `graphon-client` | 0.19.0 | 其他 | 否 | 2026-08-31 |
-| `graphor` | 0.26.0 | 其他 | 否 | - |
-| `graphora` | 0.5.0 | 其他 | 否 | - |
-| `graphql-api` | 1.6.9 | Web 与网络 | 否 | 2026-08-31 |
-| `graphql-core` | 3.2.12 | Web 与网络 | 否 | 2026-09-09 |
-| `graphql-core-promise` | 3.4.2 | Web 与网络 | 否 | 2026-06-30 |
-| `graphql-http` | 2.4.0 | Web 与网络 | 否 | - |
-| `graphql-mcp` | 2.1.5 | AI 与机器学习 | 否 | - |
-| `graphql-server` | 3.0.0 | Web 与网络 | 否 | 2026-09-17 |
-| `graphql-server-core` | 2.0.0 | Web 与网络 | 否 | 2026-07-04 |
-| `graphql_query` | 1.4.0 | Web 与网络 | 否 | - |
-| `graphqlclient` | 0.2.4 | Web 与网络 | 否 | 2026-08-18 |
-| `graphrag-chunking` | 3.1.1 | 其他 | 否 | 2026-09-15 |
-| `graphrag-eval` | 6.4.0 | 其他 | 否 | - |
-| `graphrag-sdk` | 1.4.0 | 其他 | 否 | 2026-09-15 |
-| `graphrag-storage` | 3.1.1 | 其他 | 否 | 2026-09-15 |
-| `graphrecords` | 0.5.0 | 其他 | 是 | 2026-08-19 |
-| `graphscope-flex` | 0.31.0a20260820 | 其他 | 否 | 2026-09-14 |
-| `graphsense-lib` | 2.15.4 | 其他 | 否 | 2026-09-17 |
-| `graphsense-python` | 2.15.1 | 其他 | 否 | - |
-| `graphserve` | 0.2.3 | 其他 | 否 | - |
-| `graphsift` | 4.14.0 | 其他 | 否 | - |
-| `graphsignal` | 0.20.4 | 其他 | 否 | 2026-09-09 |
-| `graphsignal-context` | 0.1.6 | 其他 | 否 | - |
-| `GraphSPME` | 0.0.1 | 其他 | 是 | 2026-09-17 |
-| `graphtransliterator` | 1.4.1 | 其他 | 否 | - |
-| `graphtty` | 0.1.8 | 其他 | 否 | 2026-07-07 |
-| `graphviper` | 0.0.51 | 其他 | 否 | - |
-| `graphviz2drawio` | 1.2.0 | 其他 | 否 | - |
-| `graphyte` | 1.7.1 | 其他 | 否 | 2026-07-08 |
-| `graqle` | 0.83.0 | 其他 | 否 | 2026-09-15 |
-| `grasp_agents` | 1.0.29 | AI 与机器学习 | 否 | 2026-09-16 |
-| `graspologic-native` | 1.2.5 | 其他 | 是 | 2026-09-09 |
-| `graspologic-native` | 1.3.1 | 其他 | 是 | 2026-08-19 |
-| `grass_gis_helpers` | 4.0.0 | 其他 | 否 | - |
-| `grav_sim` | 1.0.0 | 其他 | 是 | 2026-07-22 |
-| `gravi-cli` | 0.13.19 | 其他 | 否 | - |
-| `gravi-model-client` | 0.7.0 | 其他 | 否 | 2026-08-27 |
-| `gravis` | 0.1.0 | 其他 | 否 | 2026-07-06 |
-| `gravitas` | 0.2.12 | 其他 | 是 | 2026-07-22 |
-| `graviton-sdk` | 0.1.7 | 其他 | 否 | - |
-| `gravity` | 1.2.4 | 其他 | 否 | 2026-09-10 |
-| `gravity-toolkit` | 1.2.7 | 其他 | 是 | - |
-| `gravity_controller_operator` | 2.3.0 | 其他 | 否 | - |
-| `gravy` | 1.2.0 | 其他 | 否 | - |
-| `grayskull` | 3.1.1 | 数据科学与计算 | 否 | 2026-09-16 |
-| `Grayven` | 0.6.0 | 数据科学与计算 | 否 | - |
-| `grazer-skill` | 2.0.1 | 其他 | 否 | - |
-| `grazie-api-gateway-client` | 0.3.3 | Web 与网络 | 否 | 2026-07-23 |
-| `grblhud` | 1.7.12 | 其他 | 否 | - |
-| `grdb` | 0.11.0 | 其他 | 否 | - |
-| `grdpcli` | 2.1.20 | 其他 | 否 | - |
-| `great-docs` | 0.17.0 | 开发工具与测试 | 否 | 2026-09-17 |
-| `great-generator` | 0.1.7 | 其他 | 否 | - |
-| `great-tables` | 1.1.0 | 其他 | 否 | - |
-| `greatfet` | 2026.0.0 | 其他 | 否 | - |
-| `greatgramps` | 0.3.8 | 其他 | 否 | - |
-| `greatminds` | 2.7.8 | 其他 | 否 | 2026-09-16 |
-| `greedyboruta` | 1.0.0 | 其他 | 否 | - |
-| `greedyFAS` | 1.19.9 | 其他 | 否 | - |
-| `greeks-package` | 1.2.2 | 其他 | 否 | - |
-| `greenback` | 1.3.0 | 其他 | 否 | 2026-07-02 |
-| `greenery` | 4.2.2 | 其他 | 否 | 2026-07-16 |
-| `greenflash` | 1.4.0 | 其他 | 否 | - |
-| `greenideas` | 1.0.0 | 其他 | 否 | - |
-| `greenlet` | 3.1.1 | 其他 | 是 | 2026-09-15 |
-| `greenlet` | 3.3.2 | 其他 | 是 | 2026-08-15 |
-| `greenlet` | 3.5.0 | 其他 | 是 | 2026-08-15 |
-| `greenlet` | 3.5.1 | 其他 | 是 | 2026-06-11 |
-| `greenlet` | 3.5.5 | 其他 | 是 | 2026-09-10 |
-| `greenlet` | 3.5.6 | 其他 | 是 | - |
-| `greenstream_config` | 4.21.0 | 其他 | 否 | - |
-| `grelmicro` | 0.40.0 | 其他 | 否 | 2026-09-17 |
-| `gremlinapi` | 0.20.1 | 其他 | 否 | 2026-08-28 |
-| `gremlinpython` | 3.8.1 | 其他 | 否 | 2026-07-25 |
-| `grep-ast` | 0.9.0 | 其他 | 否 | - |
-| `grepbible` | 0.4.0 | 其他 | 否 | - |
-| `grepsr-cli` | 0.10.31 | 其他 | 否 | - |
-| `grequests` | 0.7.0 | Web 与网络 | 否 | 2026-07-05 |
-| `gretl` | 1.1.0 | 其他 | 否 | - |
-| `grex` | 1.0.2 | 其他 | 是 | 2026-07-30 |
-| `greynoise` | 3.1.0 | 其他 | 否 | 2026-08-25 |
-| `grgrjax` | 0.4.8 | 其他 | 否 | - |
-| `gri-convolve` | 0.5.0 | 其他 | 否 | - |
-| `gri-geosim` | 0.4.1 | 其他 | 否 | - |
-| `gri-memoize` | 0.2.3 | 其他 | 否 | - |
-| `gri-obs` | 0.3.1 | 其他 | 否 | - |
-| `gri-pos` | 0.2.3 | 其他 | 否 | - |
-| `gri-signal` | 0.2.4 | 其他 | 否 | - |
-| `gri-utils` | 0.5.2 | 其他 | 否 | - |
-| `gribberish` | 1.7.0 | 其他 | 是 | 2026-09-02 |
-| `gribberish-spire` | 0.23.0 | 其他 | 是 | 2026-09-15 |
-| `grid-data-models` | 2.3.7 | 数据科学与计算 | 否 | - |
-| `grid-minion` | 0.4.5 | 其他 | 否 | - |
-| `grid_api` | 1.12.1 | Web 与网络 | 否 | - |
-| `gridappsd-field-bus` | 2026.7.3 | 其他 | 否 | - |
-| `gridappsd-python` | 2026.7.3 | 其他 | 否 | - |
-| `gridbook` | 0.8.10 | 其他 | 否 | - |
-| `gridborg-rs` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `griddataformats` | 1.2.0 | 其他 | 否 | 2026-07-07 |
-| `gridio` | 1.0.5 | 其他 | 是 | 2026-07-27 |
-| `gridpf` | 0.4.0 | 其他 | 否 | - |
-| `gridseispy` | 0.2.31 | 其他 | 是 | - |
-| `gridstate` | 1.10.0 | 其他 | 否 | - |
-| `gridtools-cpp` | 2.3.9 | 其他 | 否 | 2026-08-08 |
-| `gridworks-base` | 0.5.12 | 其他 | 否 | - |
-| `gridx-prescient` | 2.2.3 | 其他 | 否 | 2026-09-15 |
-| `griffe` | 2.2.0 | 其他 | 否 | - |
-| `griffe-fieldz` | 0.5.0 | 其他 | 否 | 2026-07-12 |
-| `griffe-inherited-docstrings` | 1.1.3 | 其他 | 否 | 2026-07-06 |
-| `griffe-pydantic` | 1.3.1 | 其他 | 否 | 2026-07-15 |
-| `griffe-typingdoc` | 0.3.1 | 其他 | 否 | 2026-06-30 |
-| `griffe-warnings-deprecated` | 1.1.1 | 其他 | 否 | 2026-07-09 |
-| `griffe2md` | 1.5.0 | 其他 | 否 | 2026-07-15 |
-| `griffecli` | 2.2.0 | 其他 | 否 | 2026-09-09 |
-| `griffelib` | 2.3.0 | 其他 | 否 | - |
-| `grikod3` | 0.1.6 | 其他 | 是 | - |
-| `grimp` | 3.15 | 其他 | 是 | 2026-07-15 |
-| `grimp` | 3.17 | 其他 | 是 | - |
-| `grin` | 1.3.0 | 其他 | 否 | 2026-07-06 |
-| `grip` | 4.6.2 | 其他 | 否 | - |
-| `griphtui` | 0.2.2 | 其他 | 否 | - |
-| `gristle` | 0.12.0 | 其他 | 否 | - |
-| `gritql` | 0.2.0 | 其他 | 否 | 2026-07-13 |
-| `grizz` | 0.1.1 | 其他 | 否 | - |
-| `grizzly-framework` | 1.3.0 | 其他 | 否 | - |
-| `grizzly-loadtester-common` | 0.3.0 | 其他 | 否 | - |
-| `grobid-client-python` | 0.1.5 | 其他 | 否 | 2026-08-25 |
-| `grocery-sim` | 0.1.7 | 其他 | 否 | - |
-| `grocy-py` | 1.0.0 | 其他 | 否 | 2026-08-25 |
-| `Grok3API` | 0.2.1 | 其他 | 否 | - |
-| `grokfeed` | 0.6.1 | 其他 | 否 | - |
-| `grokipedia-api` | 0.3.1 | Web 与网络 | 否 | - |
-| `gromacs` | 0.0.0 | 其他 | 否 | 2026-08-19 |
-| `gron` | 1.4.0 | 其他 | 否 | 2026-08-18 |
-| `groovy` | 0.1.2 | 其他 | 否 | - |
-| `groq` | 1.7.0 | 其他 | 否 | - |
-| `grotte` | 0.2.0 | 其他 | 否 | - |
-| `groundfield` | 0.15.0 | 其他 | 否 | - |
-| `groundmark` | 0.6.0 | 其他 | 否 | - |
-| `groundskeeping` | 0.6.0 | 其他 | 否 | - |
-| `groupdocs-comparison-cloud` | 26.5 | 基础设施与云服务 | 否 | - |
-| `groupdocs-conversion-cloud` | 26.8 | 基础设施与云服务 | 否 | - |
-| `growattServer` | 2.2.0 | 其他 | 否 | 2026-08-25 |
-| `growbikenet` | 0.13.0 | 其他 | 否 | - |
-| `growflowbilling-client` | 1.10.0 | 其他 | 否 | - |
-| `growpal` | 0.1.6 | 其他 | 否 | - |
-| `growth-mcp` | 1.0.0 | AI 与机器学习 | 否 | - |
-| `growthbook` | 3.0.0 | 其他 | 否 | 2026-09-09 |
-| `growtoward` | 1.0.2 | 其他 | 否 | - |
-| `grpc-google-iam-v1` | 0.14.4 | Web 与网络 | 否 | 2026-08-28 |
-| `grpc-google-logging-v2` | 0.11.1 | Web 与网络 | 否 | 2026-08-31 |
-| `grpc-stubs` | 1.53.0.6 | 开发工具与测试 | 否 | 2026-07-03 |
-| `grpc_requests` | 0.1.21 | Web 与网络 | 否 | - |
-| `grpchook` | 0.0.11 | Web 与网络 | 否 | - |
-| `grpcio` | 1.56.0 | Web 与网络 | 是 | 2026-08-20 |
-| `grpcio` | 1.66.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.67.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.68.0 | Web 与网络 | 是 | 2026-09-12 |
-| `grpcio` | 1.71.0 | Web 与网络 | 是 | - |
-| `grpcio` | 1.75.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.78.0 | Web 与网络 | 是 | 2026-09-10 |
-| `grpcio` | 1.78.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.80.0 | Web 与网络 | 是 | 2026-06-08 |
-| `grpcio` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 |
-| `grpcio` | 1.81.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.83.0 | Web 与网络 | 是 | 2026-08-15 |
-| `grpcio` | 1.83.1 | Web 与网络 | 是 | 2026-09-09 |
-| `grpcio` | 1.84.0 | Web 与网络 | 是 | 2026-09-15 |
-| `grpcio` | 1.84.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.85.0 | Web 与网络 | 是 | - |
-| `grpcio` | 1.85.1 | Web 与网络 | 是 | - |
-| `grpcio` | 1.85.3 | Web 与网络 | 是 | - |
-| `grpcio` | 1.85.4 | Web 与网络 | 是 | - |
-| `grpcio-channelz` | 1.84.0 | Web 与网络 | 否 | - |
-| `grpcio-csds` | 1.83.0 | Web 与网络 | 否 | 2026-09-09 |
-| `grpcio-gcp` | 0.2.2 | Web 与网络 | 否 | 2026-07-15 |
-| `grpcio-health-checking` | 1.83.1 | Web 与网络 | 否 | 2026-09-10 |
-| `grpcio-observability` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 |
-| `grpcio-reflection` | 1.82.1 | Web 与网络 | 否 | 2026-08-29 |
-| `grpcio-status` | 1.82.1 | Web 与网络 | 否 | 2026-07-15 |
-| `grpcio-status` | 1.83.1 | Web 与网络 | 是 | 2026-09-09 |
-| `grpcio-testing` | 1.83.1 | 开发工具与测试 | 否 | 2026-09-10 |
-| `grpcio-tools` | 1.80.0 | Web 与网络 | 是 | - |
-| `grpcio-tools` | 1.80.0rc1 | Web 与网络 | 是 | 2026-09-13 |
-| `grpcio-tools` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 |
-| `grpcio-tools` | 1.83.0 | Web 与网络 | 是 | 2026-09-12 |
-| `grpcio-tools` | 1.84.0 | Web 与网络 | 是 | - |
-| `grpclib` | 0.4.7 | Web 与网络 | 否 | 2026-08-18 |
-| `grpfpy` | 0.1.22 | 其他 | 是 | 2026-08-19 |
-| `grub2-theme-preview` | 2.10.0 | 其他 | 否 | - |
-| `gruut-lang-de` | 2.0.1 | 其他 | 否 | 2026-07-14 |
-| `gruut_lang_en` | 2.0.1 | 其他 | 否 | - |
-| `gruut_lang_es` | 2.0.1 | 其他 | 否 | 2026-08-18 |
-| `gruut_lang_fr` | 2.0.2 | 其他 | 否 | 2026-08-25 |
-| `grz-check` | 0.4.0 | 其他 | 是 | - |
-| `grz-cli` | 2.0.0 | 其他 | 否 | - |
-| `grz-common` | 3.0.0 | 其他 | 否 | - |
-| `grz-pydantic-models` | 3.0.0 | 其他 | 否 | - |
-| `grzctl` | 4.0.0 | 其他 | 否 | - |
-| `gs_quant` | 2.1.18 | 其他 | 否 | - |
-| `gsab` | 0.10.0 | 其他 | 否 | - |
-| `gsctl` | 0.31.0a20260820 | 其他 | 否 | - |
-| `gsd` | 5.0.1 | 其他 | 是 | - |
-| `gseapy` | 1.1.9 | 其他 | 是 | 2026-09-04 |
-| `gseapy` | 1.3.1 | 其他 | 是 | 2026-08-27 |
-| `gsheetstables` | 5.1.1 | 其他 | 否 | - |
-| `gshock-api` | 2.0.46 | Web 与网络 | 是 | - |
-| `gsi-protocol-installer` | 1.4.4 | 其他 | 否 | - |
-| `gsplot` | 0.3.0 | 其他 | 否 | - |
-| `gspread` | 6.2.1 | 其他 | 否 | 2026-07-11 |
-| `gspread-formatting` | 1.2.1 | 其他 | 否 | 2026-08-08 |
-| `gspread_asyncio` | 3.0.0 | 其他 | 否 | - |
-| `GSpreadPlus` | 0.5.3 | 其他 | 否 | - |
-| `gssapi` | 1.11.1 | 其他 | 是 | - |
-| `gssapi` | 1.12.0 | 其他 | 是 | - |
-| `gst-indent` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `gstools` | 1.7.0 | 其他 | 否 | - |
-| `gstools_cython` | 1.2.0 | 其他 | 是 | 2026-08-18 |
-| `gsvd4py` | 0.2.2 | 其他 | 否 | - |
-| `gsw` | 3.6.23 | 其他 | 否 | 2026-08-05 |
-| `gt-all-minilm-l6-v2` | 0.1.0 | 其他 | 否 | - |
-| `gt_api` | 0.317.5 | Web 与网络 | 否 | - |
-| `gtagora-connector` | 1.8.0 | 其他 | 否 | - |
-| `gtars` | 0.9.2 | 其他 | 是 | 2026-08-15 |
-| `gtdb-tree` | 0.1.9 | 其他 | 是 | 2026-07-27 |
-| `gtdbtk` | 2.7.2 | 其他 | 否 | - |
-| `gtfparse` | 2.8.0 | 其他 | 否 | 2026-09-13 |
-| `gtfreader` | 0.2.0 | 其他 | 是 | 2026-09-17 |
-| `gtfreader` | 0.3.0 | 其他 | 是 | - |
-| `gtfreader` | 0.3.1 | 其他 | 是 | - |
-| `gtfs-digester` | 0.4.0 | 其他 | 否 | - |
-| `gtfsutils` | 0.2.5 | 其他 | 否 | - |
-| `gtime` | 0.8.4 | 其他 | 否 | - |
-| `gtirb` | 2.3.2 | 其他 | 否 | - |
-| `gtlab` | 0.2.7 | 其他 | 否 | - |
-| `gtm-linear` | 0.1.1 | 其他 | 否 | - |
-| `gto` | 1.10.1 | 其他 | 否 | - |
-| `gtpyhop` | 2.0.2 | 其他 | 是 | - |
-| `gtravyl` | 0.1.6 | 其他 | 否 | - |
-| `gts-agency_python-sdk` | 0.0.1rc14 | 其他 | 否 | - |
-| `guacalib` | 0.28 | 其他 | 否 | - |
-| `guacamole` | 0.9.2 | 其他 | 否 | 2026-07-16 |
-| `guara` | 0.0.25 | 其他 | 否 | - |
-| `guard-agent` | 2.8.1 | AI 与机器学习 | 否 | - |
-| `guard-core-mcp` | 0.1.7 | AI 与机器学习 | 否 | - |
-| `guardana-cli` | 0.22.0 | 其他 | 否 | - |
-| `guardana-core` | 0.22.0 | 其他 | 否 | - |
-| `guardana-report` | 0.22.0 | 其他 | 否 | - |
-| `guardana-rules` | 0.22.0 | 其他 | 否 | - |
-| `guardian` | 0.2.3 | 其他 | 是 | 2026-06-17 |
-| `guardian-runtime` | 1.3.0 | 其他 | 否 | - |
-| `guardian-type-enforcer` | 4.0.5 | 其他 | 是 | 2026-09-09 |
-| `GuardianUnivalle-Benito-Yucra` | 1.1.45 | 其他 | 否 | 2026-08-30 |
-| `guardnet` | 0.1.5 | 其他 | 否 | - |
-| `guardops` | 1.0.1 | 其他 | 否 | - |
-| `guardpycfn` | 0.1.0 | 其他 | 是 | 2026-08-05 |
-| `guardrails-ai` | 0.11.0 | AI 与机器学习 | 否 | 2026-09-13 |
-| `guardrails-ai-sdk` | 0.5.0 | AI 与机器学习 | 否 | - |
-| `guardrails-ai-types` | 0.5.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `guardrails-api` | 0.4.4 | Web 与网络 | 否 | 2026-08-25 |
-| `guardrails-api-client` | 0.4.0 | Web 与网络 | 否 | 2026-07-21 |
-| `guardrails_hub_types` | 0.0.4 | 开发工具与测试 | 否 | 2026-08-18 |
-| `guava-rt` | 0.5.1 | 其他 | 否 | - |
-| `guavahash` | 1.0.2 | 其他 | 是 | 2026-07-30 |
-| `guess-the-duck` | 1.0.2 | 其他 | 否 | - |
-| `guess_language-spirit` | 0.5.4 | 其他 | 否 | - |
-| `guessing-game-proton` | 0.1.2 | 基础设施与云服务 | 是 | 2026-07-27 |
-| `guessit` | 4.4.0 | 其他 | 否 | 2026-09-09 |
-| `gufo_http` | 0.7.0 | Web 与网络 | 是 | 2026-09-09 |
-| `gufo_ping` | 0.7.0 | 其他 | 是 | 2026-09-09 |
-| `gufo_snmp` | 0.12.0 | 其他 | 是 | 2026-09-10 |
-| `GuGa` | 1.5.2 | 其他 | 否 | - |
-| `gui_library` | 0.11.6 | 基础设施与云服务 | 否 | - |
-| `guidance` | 0.3.1 | 其他 | 否 | 2026-09-09 |
-| `guidelinely` | 1.0.39 | 其他 | 否 | - |
-| `GuildWars2-API-Client` | 0.8.0 | Web 与网络 | 否 | - |
-| `guile` | 0.6.0 | 其他 | 否 | - |
-| `guillotina` | 7.1.4 | 其他 | 是 | - |
-| `guillotina_audit` | 3.0.2 | 其他 | 否 | - |
-| `guillotina_elasticsearch` | 9.0.1 | 数据库与存储 | 否 | - |
-| `guillotina_gcloudstorage` | 7.0.0 | 其他 | 否 | - |
-| `gulagcleaner` | 0.16.4 | 其他 | 是 | 2026-07-27 |
-| `gumloop` | 0.4.7 | 其他 | 否 | - |
-| `gumnut-sdk` | 0.158.0 | 其他 | 否 | - |
-| `gundi-client-v2` | 3.6.3 | 其他 | 否 | - |
-| `gundi-core` | 1.13.0 | 其他 | 否 | - |
-| `gunfolds` | 0.0.33 | 其他 | 否 | - |
-| `gunicorn` | 26.0.0 | Web 与网络 | 否 | 2026-07-10 |
-| `gunpowder` | 1.5.0 | 其他 | 否 | - |
-| `guntamatic` | 1.9.3 | 其他 | 否 | 2026-08-25 |
-| `guppy-neuro` | 2.0.0b1 | 其他 | 否 | - |
-| `guppy3` | 3.1.7 | 其他 | 是 | - |
-| `gurk` | 2.1.1 | 其他 | 否 | - |
-| `gurucloud-kb` | 0.1.9 | 其他 | 否 | - |
-| `gurux_dlms` | 1.0.202 | 其他 | 否 | 2026-09-15 |
-| `gushwork-rag` | 0.2.6 | 其他 | 否 | - |
-| `gv-cli` | 1.10.9 | 其他 | 否 | - |
-| `gvar` | 13.1.9 | 其他 | 是 | 2026-07-30 |
-| `gvgen` | 1 | 其他 | 否 | - |
-| `gvgen` | 1.0 | 其他 | 否 | 2026-07-08 |
-| `gvm-tools` | 26.1.0 | 其他 | 否 | 2026-08-26 |
-| `gvmkit-build` | 0.3.19 | 开发工具与测试 | 是 | 2026-08-04 |
-| `gvsbuild` | 2026.8.0 | 其他 | 否 | - |
-| `gw_dsl_parser` | 0.1.49.1 | 其他 | 否 | - |
-| `gwcloud-python` | 2.1.0 | 其他 | 否 | - |
-| `gwcs` | 1.0.3 | 其他 | 否 | 2026-08-06 |
-| `gwdatafind` | 2.1.1 | 其他 | 否 | - |
-| `gwenflow` | 1.2.1 | 其他 | 否 | - |
-| `gwframe` | 0.8.4 | 其他 | 是 | - |
-| `gwlearn` | 0.2.0 | 其他 | 否 | 2026-09-15 |
-| `gwModels` | 0.2.0 | 其他 | 否 | - |
-| `gworkspace-mcp` | 0.6.0 | AI 与机器学习 | 否 | 2026-08-31 |
-| `gwosc` | 0.8.3 | 其他 | 否 | 2026-08-25 |
-| `gws-cli` | 1.5.0 | 其他 | 否 | - |
-| `gwseq-io` | 0.1.11 | 其他 | 是 | - |
-| `gwz` | 0.10.5 | 其他 | 是 | - |
-| `gx2` | 1.4.1 | 其他 | 否 | - |
-| `gxabm` | 2.14.0 | 其他 | 否 | - |
-| `gxformat2` | 0.27.0 | 其他 | 否 | 2026-08-06 |
-| `gym` | 0.23.0 | 其他 | 否 | 2026-08-19 |
-| `gym` | 0.26.2 | 其他 | 否 | 2026-08-19 |
-| `gym-cas` | 1.1.8 | 其他 | 否 | - |
-| `gym-collabsort` | 0.4.0 | 其他 | 否 | - |
-| `gym-notices` | 0.1.0 | 其他 | 否 | 2026-07-15 |
-| `gymnasium` | 1.3.0 | 其他 | 否 | - |
-| `gymnasium_2048` | 0.1.1 | 其他 | 否 | - |
-| `gyp-next` | 0.22.2 | 其他 | 否 | 2026-09-15 |
-| `gyver-attrs-converter` | 0.4.2 | 其他 | 是 | 2026-07-30 |
-| `gzinfo` | 1.0.3 | 其他 | 否 | 2026-08-26 |
-| `gzip-stream` | 1.2.0 | 其他 | 否 | 2026-07-14 |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `g2ltk` | 1.2.9 | 其他 | 否 | - | 3.12 |
+| `g2opy` | 2.3.0 | 其他 | 是 | - | 3.12 |
+| `g2p` | 2.3.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `g2p_barranquenho` | 0.2.1a1 | 其他 | 否 | - | 3.12 |
+| `g3d` | 2.6.11 | 其他 | 否 | - | 3.12 |
+| `g4f` | 8.3.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `g711` | 1.6.5 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `g722_1_mod` | 0.0.10 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `g8-mcp-server` | 0.47.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `ga4gh.cat_vrs` | 0.8.0a2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `ga4gh.vrs` | 2.4.0a3 | 其他 | 否 | - | 3.12 |
+| `ga_scheduler` | 2.8.5 | 基础设施与云服务 | 否 | - | 3.12 |
+| `gable` | 0.67.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gabriel-client` | 5.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gabriel-protocol` | 5.1 | 其他 | 否 | - | 3.12 |
+| `gabriel-server` | 5.2.0 | 其他 | 否 | - | 3.12 |
+| `gabse` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `gac` | 3.41.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gadjid` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gadjo` | 2.44 | 其他 | 否 | - | 3.12 |
+| `gaftools` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `gaggiuino_api` | 0.2.0 | Web 与网络 | 否 | - | 3.12 |
+| `gaiahealpixcache` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gaitkit` | 1.4.9 | 其他 | 是 | - | 3.12 |
+| `galactic` | 0.5.0.0 | 其他 | 否 | - | 3.12 |
+| `galactic-helper-core` | 0.5.0.0 | 其他 | 否 | - | 3.12 |
+| `galaxy-config` | 26.1.1 | 其他 | 否 | - | 3.12 |
+| `galaxy-importer` | 0.5.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `galaxy-mcp` | 1.9.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `galaxy-navigation` | 26.1.1 | 其他 | 否 | - | 3.12 |
+| `galaxy-objectstore` | 26.1.1 | 其他 | 否 | - | 3.12 |
+| `galaxy-release-util` | 0.4.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `galaxy-tool-shed-schema` | 26.1.1 | 其他 | 否 | - | 3.12 |
+| `galaxy-tool-source` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `galaxy-tool-util-models` | 26.1.1 | 其他 | 否 | - | 3.12 |
+| `galaxy-util` | 26.1.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `galdr` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `gale-shapley-algorithm` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `GALFITools` | 1.36.0 | 其他 | 否 | - | 3.12 |
+| `galib` | 2.1 | 其他 | 否 | - | 3.12 |
+| `galileo-adk` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `galileoQC` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `gallagher-restapi` | 2.1.3 | 其他 | 否 | - | 3.12 |
+| `gallama` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `galois` | 0.4.11 | 其他 | 否 | - | 3.12 |
+| `galprime` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `GalSim` | 2.8.5 | 其他 | 是 | - | 3.12 |
+| `galtea` | 4.41.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gam7` | 7.47.7 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `gama_client` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `game-api-client` | 0.1.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `game-of-cards` | 0.0.27 | 基础设施与云服务 | 否 | - | 3.12 |
+| `game-utils` | 1.1.3.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `game_state` | 2.5.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `gamedig` | 0.9.0 | 其他 | 是 | 2026-08-18 | 3.12, 3.13, 3.14, 3.15 |
+| `gamesheet-sdk-py` | 0.4.38 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gamest` | 4.1.12 | 其他 | 否 | - | 3.12 |
+| `gametools-global-mapping` | 0.1.77 | 其他 | 否 | - | 3.12 |
+| `gamma-pytools` | 3.0.2 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `Gammatone` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `gampixpy` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `gamsapi` | 54.4.0 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `gando` | 2.3.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `gandula` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `ganesh-rs` | 0.27.1 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `gangway` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `gapic-generator` | 1.38.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gapmm2` | 26.5.22 | 其他 | 否 | - | 3.12 |
+| `gapTrick` | 1.2.21 | 其他 | 否 | - | 3.12 |
+| `gaql-console` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `garaga` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `gardena-bluetooth` | 2.10.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gardening-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `gardening_tools` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `garf-core` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `garf-executors` | 1.6.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `garf-google-ads` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `garf-io` | 1.3.5 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `garita` | 0.33.0 | 其他 | 否 | - | 3.12 |
+| `garlic-cli` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `garlicconfig` | 1.4.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `garmin-fit-sdk` | 21.212.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `garmin-training-toolkit-sdk` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `garminconnect` | 0.3.17 | 其他 | 否 | - | 3.12 |
+| `garth` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `garth-ng` | 2.0.0a1 | 其他 | 否 | - | 3.12 |
+| `gasp-py` | 1.3.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `gasparse` | 0.0.6a0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `gast` | 0.7.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `gaston` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `gate-api` | 7.2.123 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `gate-api` | 7.2.129 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `gate-io-api` | 0.0.154 | Web 与网络 | 否 | 2026-08-29 | 3.12 |
+| `gate.cat` | 0.4.18 | 其他 | 否 | - | 3.12 |
+| `gateforge-sdk` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `gateway-defender` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `gather` | 2026.5.31.62123 | 其他 | 否 | - | 3.12 |
+| `gathers` | 0.3.1 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `GAthon` | 0.1.7 | 其他 | 是 | - | 3.12 |
+| `gatilegrid` | 1.2.0b0 | 其他 | 否 | - | 3.12 |
+| `gato-x` | 1.4.0 | 其他 | 是 | - | 3.12 |
+| `gator-command` | 2.8.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `gatorgrader` | 1.1.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gatus-api` | 1.2.0 | Web 与网络 | 否 | - | 3.12 |
+| `gaudi-linter` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `gaussian-process-api` | 0.6.0 | Web 与网络 | 是 | - | 3.12 |
+| `gaussian_suite` | 1.15.1 | 其他 | 否 | - | 3.12 |
+| `gava-connect-plus` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `gavicore` | 0.2.1.dev1 | 其他 | 否 | - | 3.12 |
+| `gazebo` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `gazu` | 1.2.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `gb-io` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `gbd_mapping` | 5.0.5 | 其他 | 否 | - | 3.12 |
+| `gbd_tools` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `gbdc` | 0.4.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gbdc` | 0.4.2 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `gbfs-toolkit` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `gbkomi` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `gbp-ps` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `gbpcli` | 3.5.0 | 其他 | 否 | - | 3.12 |
+| `gbx-py` | 0.3.1 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `gc-google-services-api` | 2.4.3 | Web 与网络 | 否 | - | 3.12 |
+| `gcc` | 0.12.1 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `gcc` | 16.1.0 | 其他 | 否 | 2026-07-30 | 3.12 |
+| `gce-rescue` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `gceimgutils` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `gcip2` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `gcl_iam` | 1.3.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `gcl_looper` | 1.2.3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `gcld3` | 3.0.13 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `gcloud-aio-auth` | 5.4.4 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `gcloud-aio-datastore` | 9.2.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `gcloud-aio-pubsub` | 6.3.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `gcloud-aio-storage` | 9.6.4 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `gcloud-rest-auth` | 5.5.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `gcloud-rest-bigquery` | 7.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gcloud-rest-datastore` | 9.2.1 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `gcloud-rest-taskqueue` | 7.0.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `gcm-diagnostics` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `gco` | 2.0.2 | 其他 | 是 | 2026-07-30 | 3.12, 3.13, 3.14, 3.15 |
+| `gco-wrapper` | 3.0.9 | 其他 | 是 | 2026-08-15 | 3.12, 3.13, 3.14, 3.15 |
+| `gcode-thumbnail-tool` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `gcode2image` | 2.4.3 | 其他 | 否 | - | 3.12 |
+| `gconfigs` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `gcoordinator` | 0.0.24 | 其他 | 否 | - | 3.12 |
+| `gcore` | 0.55.0 | 其他 | 否 | - | 3.12 |
+| `gcp-docuploader` | 0.8.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gcp-sphinx-docfx-yaml` | 3.3.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `gcp-storage-emulator` | 2024.8.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gcp_utils_sds` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `gcpath` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `gcphcp` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `gcsa` | 2.7.0 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `gcube-cli` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `gcve` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `GDAL` | 2.4.0 | 其他 | 是 | - | 3.12 |
+| `GDAL` | 3.4.0 | 其他 | 是 | - | 3.12 |
+| `GDAL` | 3.4.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `gdal-utils` | 3.13.3.0 | 其他 | 否 | - | 3.12 |
+| `gdaps` | 0.18.0 | 其他 | 否 | - | 3.12 |
+| `gdariodev_agent_dev_environment` | 0.0.84b22 | AI 与机器学习 | 否 | - | 3.12 |
+| `gdbmongo` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `gdmath` | 1.5.4 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gdocz-sdk` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `gdpr-compliance-ai-mcp` | 1.1.14 | AI 与机器学习 | 否 | - | 3.12 |
+| `gdrive-organizer` | 0.1.0b15 | 其他 | 否 | - | 3.12 |
+| `gdspy` | 1.6.13 | 其他 | 是 | - | 3.12 |
+| `gdsr` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `gdstk` | 1.0.1 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `gdxcc` | 8.33.2.post1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gdxpds` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `gearbox` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `geci_caller` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `geci_janitor` | 0.16.2 | 其他 | 否 | - | 3.12 |
+| `geci_plots` | 0.12.1 | 其他 | 否 | - | 3.12 |
+| `geckodriver-autoinstaller` | 0.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `geckoterminal-py` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `gedcom-navigator` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `gedcom7` | 1.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gedcomx_v1` | 1.0.25 | 其他 | 否 | - | 3.12 |
+| `geddit` | 2.2.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `geek_cafe_saas_sdk` | 0.283.0 | 其他 | 否 | - | 3.12 |
+| `Gefyra` | 2.5.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gehomesdk` | 2026.5.4 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `geih-analisis` | 0.1.9 | 其他 | 是 | - | 3.12 |
+| `gekim` | 0.7.11 | 其他 | 否 | - | 3.12 |
+| `geks` | 0.0.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `geler-CERTIC` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `gem-suite` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `gemact` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `gemato` | 20.13 | 其他 | 否 | - | 3.12 |
+| `gemf_map` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `gemfileparser2` | 0.9.4 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `gemina` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `gemini-calo` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `gemini-research-mcp` | 0.15.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `gemini-rotate` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `gemini-seminar-client` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `gemma-miner` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `gemmi` | 0.7.5 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14, 3.15 |
+| `gemmi-program` | 0.7.5 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gemmology-mineral-database` | 2.3.0 | 数据库与存储 | 否 | - | 3.12 |
+| `gempy_engine` | 2026.1.0a1 | 其他 | 否 | - | 3.12 |
+| `gemstack` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `gemstone_engine` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `gemtext` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `gen-dsp` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `gen-worker` | 0.126.0 | 其他 | 否 | - | 3.12 |
+| `gen3-metadata` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `gen3_validator` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `Gen3SchemaDev` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `genai-bench` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `genai-otel-instrument` | 1.20.2 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `genai-prices` | 0.0.72 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `GenAIRR` | 1.0.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `genanki` | 0.13.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `genbadge` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `genblaze` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `genblaze-cli` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `genblaze-core` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `genblaze-decart` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `genblaze-gmicloud` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `genblaze-google` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `genblaze-lmnt` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `genblaze-luma` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `genblaze-nvidia` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `genblaze-openai` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `genblaze-replicate` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `genblaze-runway` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `genblaze-s3` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `gencast` | 1.3.8 | 其他 | 否 | - | 3.12 |
+| `gender-guesser-br` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `genderize` | 0.3.1 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `gendisc` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `genDWD` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `geneea-nlp-client` | 1.7.0 | AI 与机器学习 | 否 | 2026-08-31 | 3.12 |
+| `GeneFior` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `genelastic` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `geneplexus` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `general-superstaq` | 0.5.68 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `general_calculator_zsd` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `generalindex` | 0.2.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `GeneralManager` | 0.74.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `generate-fastapi-typed-routes` | 0.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `generate-gizmosql-token` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `generate-project` | 2.4.0.post1 | 其他 | 否 | - | 3.12 |
+| `generate-test-data-for-wknn` | 0.0.9 | 开发工具与测试 | 否 | - | 3.12 |
+| `generateApiKey` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `generation-models` | 0.12.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `generative-ai-hub-sdk` | 4.12.4 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `generic-connection-pool` | 0.8.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `generic-lang` | 2.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `generic-llm-api-client` | 0.4.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `generic-llm-memorizer` | 0.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `generic-sync-local` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `genesis` | 2026.7.1 | 其他 | 否 | - | 3.12 |
+| `genesis_devtools` | 1.2.27 | 其他 | 否 | - | 3.12 |
+| `genetics-viz` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `GENetLib` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `geneva-mcp` | 1.0.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `geneview` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `geniac` | 3.8.1 | 其他 | 否 | - | 3.12 |
+| `genice-core` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `genieclust` | 1.3.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `genieutils-py` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `genius-agent` | 3.0.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `genja-py` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `GenKI` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `genkit-plugin-flask` | 0.7.0 | Web 与网络 | 否 | - | 3.12 |
+| `genkit-plugin-ollama` | 0.7.0 | 其他 | 是 | - | 3.12 |
+| `genlist-butler` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `genmod` | 3.12.0 | 其他 | 否 | - | 3.12 |
+| `genmount` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `genocide` | 236 | 其他 | 否 | - | 3.12 |
+| `genome_entropy` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `GenomeViewer` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `GenPackageDoc` | 0.44.0 | 其他 | 否 | - | 3.12 |
+| `genpattern` | 0.0.3 | 其他 | 是 | 2026-07-27 | 3.13, 3.14, 3.15 |
+| `genro-tytx` | 0.12.2 | 其他 | 否 | - | 3.12 |
+| `gensay` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `genshi` | 0.7.11 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `genshin` | 1.7.29 | 其他 | 否 | - | 3.12 |
+| `genshin-impact` | 0.1.9.dev1 | 其他 | 否 | - | 3.12 |
+| `gensim` | 4.4.0 | AI 与机器学习 | 是 | 2026-06-08 | 3.12 |
+| `genson` | 1.2.2 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `genson` | 1.4.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `gensor` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `gentiq` | 0.14.0b2 | 其他 | 否 | - | 3.12 |
+| `GenTS` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `genvexnabto` | 1.5.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `genvm-linter` | 0.11.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `genx3server` | 3.8.10 | 其他 | 否 | - | 3.12 |
+| `genzagents` | 0.5.13 | 其他 | 否 | - | 3.12 |
+| `geo-optimizer-skill` | 4.16.4 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `geo-trace` | 0.0.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `geo2zip` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `geoana` | 0.8.1 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `GeoAnalyze` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `geoapps-utils` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `geoarrow-c` | 0.3.1 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `geoarrow-pandas` | 0.1.1 | 数据科学与计算 | 是 | 2026-09-11 | 3.12 |
+| `geoarrow-pyarrow` | 0.2.0 | 数据科学与计算 | 否 | 2026-08-06 | 3.12 |
+| `geoarrow-rust-core` | 0.6.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `geoarrow-types` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `geobuf` | 2.0.1 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `geocat.comp` | 2026.4.0 | 其他 | 否 | - | 3.12 |
+| `geoclide` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `geoconformal` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `geodatasets` | 2026.5.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `geodatasim` | 0.6.5 | 其他 | 否 | - | 3.12 |
+| `geodepy` | 0.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `geodesic_interpolate` | 1.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `geodezyx` | 5.2.0 | 其他 | 否 | - | 3.12 |
+| `geodrive` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `geoengine_api_client` | 0.9.4 | Web 与网络 | 否 | - | 3.12 |
+| `geoeq` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `geofikpy` | 0.0.4 | 其他 | 是 | - | 3.12 |
+| `geoflowkit` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `geogram` | 0.0.7 | 其他 | 是 | - | 3.12 |
+| `geographiclib` | 2.1 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `geogst` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `geoguessr_async` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `geoh5-interop` | 1.4.1rc2 | 其他 | 否 | - | 3.12 |
+| `geohash2` | 1.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `geohashr` | 1.6.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14 |
+| `geohexgrid` | 3.0.3 | 其他 | 否 | - | 3.12 |
+| `geoid-toolkit` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `geoindex-rs` | 0.2.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `geoip2` | 5.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `geoip2fast` | 1.2.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `geojson` | 3.3.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `geojson-pydantic` | 2.1.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `geojson_utils` | 0.0.3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `geokdtree` | 1.2.4 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `geolens` | 1.14.1 | 其他 | 否 | - | 3.12 |
+| `geolens-cli` | 1.14.1 | 其他 | 否 | - | 3.12 |
+| `geolens-mcp` | 1.14.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `geolib` | 1.0.7 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `geomad` | 1.0.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `geomdl` | 5.4.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `geomet` | 1.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `geometry_api_v2` | 1.15.0 | Web 与网络 | 否 | - | 3.12 |
+| `geometryai` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `geomlib-advanced` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `geomloss` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `geomodels` | 1.0.0 | 其他 | 是 | 2026-07-30 | 3.12, 3.13, 3.14, 3.15 |
+| `geomoz` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `geonames_tagger` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `geonamescache` | 3.0.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `geonode-oauth-toolkit` | 2.2.3.1 | Web 与网络 | 否 | - | 3.12 |
+| `geonode-pinax-notifications` | 6.0.0.4 | 其他 | 否 | - | 3.12 |
+| `geop4th` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `geopack` | 1.0.13 | 其他 | 否 | - | 3.12 |
+| `geopandas` | 1.1.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `geopandas-ai` | 0.0.36 | 数据科学与计算 | 否 | - | 3.12 |
+| `geopapyrus` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `GeoPatch` | 1.2.9 | 其他 | 否 | - | 3.12 |
+| `geopy` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `geopyv` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `geoRDDprep` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `george` | 0.4.4 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `georgian-hyphenation` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `georss_client` | 2026.6.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `georss_generic_client` | 2026.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `georss_ign_sismologia_client` | 2026.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `georss_qld_bushfire_alert_client` | 2026.6.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `geos` | 3.14.1 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `geoservercloud` | 0.8.10 | 其他 | 否 | - | 3.12 |
+| `geoservercloud-mcp` | 1.0.1.dev29565507996 | AI 与机器学习 | 否 | - | 3.12 |
+| `geospace` | 0.5.9 | 其他 | 否 | - | 3.12 |
+| `geotech-references` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `geotext` | 0.4.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `geotorch` | 0.4.0 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `geoxgb` | 0.3.4 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `geoxgboost` | 1.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `geoxplain` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `gepa` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `germanlegaltexts` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `gerrit-clone` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `gestion_fechas` | 6.2.0 | 其他 | 否 | - | 3.12 |
+| `get-annotations` | 0.1.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `get-chrome-driver` | 1.5.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `get-class-material` | 0.2.19 | 其他 | 否 | - | 3.12 |
+| `get-danmu` | 0.3.13 | 其他 | 否 | - | 3.12 |
+| `get-gecko-driver` | 1.5.3 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `get-subscribe` | 1.0.31 | 其他 | 否 | - | 3.12 |
+| `get-weather-data` | 6.1.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `getanyapi` | 0.28.0 | 其他 | 否 | - | 3.12 |
+| `getbible` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `getch` | 1.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `getchlib` | 2.0.1 | 其他 | 是 | - | 3.12 |
+| `getdents` | 1.0.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `getenmagen` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `getgauge-cli` | 1.6.35 | 其他 | 是 | - | 3.12 |
+| `getimg` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `getinvoke` | 0.10.6 | 其他 | 否 | - | 3.12 |
+| `getjump` | 2.10.2 | 其他 | 否 | - | 3.12 |
+| `getlino` | 26.7.0 | 其他 | 否 | - | 3.12 |
+| `getmail` | 6.20.1 | 其他 | 否 | - | 3.12 |
+| `getmail6` | 6.20.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `getname` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `getpatter` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `getplayercard` | 0.4.4 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `getSequence` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `getsonar-mcp` | 0.1.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `getstack` | 0.19.1 | 其他 | 否 | - | 3.12 |
+| `getstream` | 5.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `getterdone` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `gettranslated-cli` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `gevent` | 25.4.1 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `gevent` | 26.9.0 | 其他 | 是 | - | 3.12 |
+| `geventhttpclient` | 2.3.9 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `gevety-mcp` | 0.11.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `gf-complete` | 0.2.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `gf-complete` | 1 | 其他 | 否 | - | 3.12 |
+| `gf-complete` | 1.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `gf2-lin-algebra` | 1.0.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `gfagraphs` | 0.3.21 | 其他 | 否 | - | 3.12 |
+| `gfftk` | 26.5.22 | 其他 | 否 | - | 3.12 |
+| `gffutils` | 0.14 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `gfit` | 0.4 | 其他 | 否 | - | 3.12 |
+| `gflanguages` | 0.7.10 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `gflex` | 2.0.0b2 | 其他 | 否 | - | 3.12 |
+| `gfmetadata` | 0.2.5 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `gfModParser` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `gfnff` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `gfort2py` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `gfpgan` | 1.3.8 | 其他 | 是 | - | 3.12 |
+| `gfw-common` | 0.14.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ggca` | 1.0.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13 |
+| `gggdtparser` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `ggit` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `gglasso` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `ggltasks` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `ggplot2-python` | 4.0.2.9000.post7 | 其他 | 否 | - | 3.12 |
+| `ggsci` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `ggscout` | 0.32.0 | 其他 | 是 | - | 3.12 |
+| `gguf` | 0.19.0 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `gguf-connector` | 3.6.9 | 其他 | 否 | - | 3.12 |
+| `gguf-durian` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `ggwave` | 0.4.3 | 其他 | 是 | - | 3.12 |
+| `gh-actions-updater` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `gh-analyzer` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `gh-bin` | 2.100.0 | 其他 | 是 | - | 3.12 |
+| `gh-bin` | 2.102.0 | 其他 | 是 | - | 3.12 |
+| `gh-cherry-pick` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `gh-inspector` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `gh-md-to-html` | 1.21.3 | 其他 | 否 | - | 3.12 |
+| `gh-profiler` | 0.9.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `gh-space-shooter` | 2.0.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gh-toolkit` | 0.27.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `gh_release_install` | 0.15.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `gha-artifact-client` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `gha-workflow-linter` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `gha_runner` | 0.7.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gha_timer` | 1.1.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `ghalton` | 0.6.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `ghapi` | 2.1.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gharc` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `ghcr-badge` | 2.0.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `gheasy` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `gheim` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `gherkin-official` | 24.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gherkin-official` | 42.0.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `GHEtool` | 2.4.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gheymat` | 0.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ghga-jsonsubschema` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `ghga_connector` | 3.1.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `ghga_event_schemas` | 13.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ghga_service_commons` | 8.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `ghkss` | 1.0.3 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `ghmap` | 2.0.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ghome-foyer-api` | 1.2.2 | Web 与网络 | 否 | 2026-07-07 | 3.12 |
+| `ghost-pii-pydantic` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `ghostcaptcha-client` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `ghostfetch` | 2026.8.6.2 | 其他 | 否 | - | 3.12 |
+| `ghostfolio` | 0.10.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `ghosttrace-osint` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `ghostvision` | 1.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `ghp-import` | 2.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `ghpr-py` | 0.2.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `ghreq` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `ghstack` | 0.15.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `ghttp-tool` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `ghud` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `giant-search` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `giantcontext` | 1.136.0 | 其他 | 否 | - | 3.12 |
+| `giantkelp-ai` | 0.1.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `gibberish-detector` | 0.1.1 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `giddy` | 2.3.9 | 其他 | 否 | - | 3.12 |
+| `gidgethub` | 6.0.0 | 其他 | 否 | - | 3.12 |
+| `gidgetlab` | 2.1.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gidgetlab-kit` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `giflib` | 6.1.3 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `gifmemore` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `gifsicle-bin` | 1.96.4 | 其他 | 是 | 2026-09-13 | 3.12 |
+| `giftpy` | 3.4.29 | Web 与网络 | 否 | 2026-08-30 | 3.12 |
+| `gigachat` | 0.2.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gigamux` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `gigavector` | 0.8.24 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `gigwa-mcp` | 1.7.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `gilda` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `gilknocker` | 0.4.2 | 其他 | 是 | - | 3.12 |
+| `gimli.units` | 0.4.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `gimmegit` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `gimmik` | 4.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `gimpact` | 1.0.2 | 其他 | 是 | 2026-09-02 | 3.12, 3.13, 3.14, 3.15 |
+| `ginga` | 7.3.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gint` | 0.2.0 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14, 3.15 |
+| `giotto-ph` | 0.2.4 | 其他 | 是 | - | 3.12 |
+| `giql` | 0.5 | 其他 | 否 | - | 3.12 |
+| `gira-cli` | 3.1.3 | 其他 | 否 | - | 3.12 |
+| `girder-audit-logs` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `girder-authorized-upload` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-autojoin` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-client` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `girder-download-statistics` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-google-analytics` | 5.0.17.dev2 | 数据科学与计算 | 否 | - | 3.12 |
+| `girder-gravatar` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-hashsum-download` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-homepage` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-import-tracker` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-item-licenses` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-oauth` | 5.0.17.dev2 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `girder-plugin-worker` | 5.0.17.dev2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `girder-readme` | 5.0.17.dev2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `girder-slicer-cli-web` | 1.5.15.dev6 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `girder-terms` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-thumbnails` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-user-quota` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-virtual-folders` | 5.0.17.dev2 | 其他 | 否 | - | 3.12 |
+| `girder-worker` | 5.0.17.dev2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `girsh` | 0.1.38 | 其他 | 否 | - | 3.12 |
+| `giskard` | 3.0.0rc1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `giskard-agents` | 1.0.2rc1 | AI 与机器学习 | 否 | 2026-08-29 | 3.12 |
+| `giskard-hub` | 3.2.0b3 | 其他 | 否 | - | 3.12 |
+| `giskard-scan` | 1.0.0rc1 | 其他 | 否 | - | 3.12 |
+| `gismap` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `gist-neko` | 1.29 | 其他 | 否 | - | 3.12 |
+| `GistSight` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `gisweb-tenants` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `git-a-grip` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `git-analyser` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `git-batch` | 5.1.10 | 其他 | 否 | - | 3.12 |
+| `git-bot-feedback` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `git-cai-cli` | 0.16.2 | 其他 | 否 | - | 3.12 |
+| `git-changelog` | 2.9.7 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `git-check-rebase` | 0.10 | 其他 | 否 | - | 3.12 |
+| `git-cliff` | 2.13.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `git-clog` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `git-codeowners` | 1.1.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `git-commit-guard` | 0.24.0 | 其他 | 否 | - | 3.12 |
+| `git-copilot-commit` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `git-credentials` | 1.0.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `git-delete-merged-branches` | 7.6.1 | 其他 | 否 | - | 3.12 |
+| `git-diff` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `git-explain` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `git-filter-repo` | 2.47.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `git-gcm` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `git-helper-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `git-history-extraction` | 0.11.2 | 其他 | 否 | - | 3.12 |
+| `git-hooks-1c` | 9.11.3 | 其他 | 否 | - | 3.12 |
+| `git-machete` | 3.44.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `git-maintainer-tools` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `git-me-the-url` | 2.2.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `git-module-manager` | 0.6.5 | 其他 | 否 | - | 3.12 |
+| `git-neko` | 1.29 | 其他 | 否 | - | 3.12 |
+| `git-open` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `git-p4son` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `git-pnp` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `git-proj` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `git-project` | 0.0.37 | 其他 | 否 | - | 3.12 |
+| `git-project-core-plugins` | 0.0.25 | 其他 | 是 | - | 3.12 |
+| `git-pw` | 2.8.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `git-remote-codecommit` | 1.17 | 其他 | 否 | 2026-08-09 | 3.12 |
+| `git-remote-dropbox` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `git-remote-s3` | 0.3.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `git-review` | 2.5.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `git-reviewers` | 0.13.8 | 其他 | 否 | - | 3.12 |
+| `git-secret-protector` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `git-surgeon-cli` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `git-to-doc` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `git-up` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `git-url-parse` | 1.2.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `git-url-parse-rs` | 0.4.6 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `git-viewer` | 1.26.0 | 其他 | 否 | - | 3.12 |
+| `git-wheel` | 2.50.1 | 其他 | 是 | - | 3.12 |
+| `git-worm` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `git_project_status` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `gitaut` | 1.0.19 | 其他 | 否 | - | 3.12 |
+| `gitbolt` | 0.0.0.dev25 | 其他 | 否 | - | 3.12 |
+| `gitcad-core` | 0.9.13 | 其他 | 否 | - | 3.12 |
+| `gitcad-ecad` | 0.9.13 | 其他 | 否 | - | 3.12 |
+| `gitcalver` | 20260730.1 | 其他 | 否 | - | 3.12 |
+| `gitcast` | 1.0.39 | 其他 | 否 | - | 3.12 |
+| `gitcode-api` | 1.3.4 | Web 与网络 | 否 | 2026-08-28 | 3.12 |
+| `gitcode-cli` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `gitdb` | 4.0.12 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `gitdb2` | 4.0.2 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `gitea-async-sdk` | 1.26.2 | 其他 | 否 | - | 3.12 |
+| `gitea-mcp` | 0.5.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `giterator` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `gites` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `gitflow-analytics` | 4.0.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `gith` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `githead` | 1.2.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `github-action-utils` | 1.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `github-agent` | 1.4.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `github-backup` | 0.65.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `github-changelog-md` | 0.9.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `github-copilot-sdk` | 1.0.2 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `github-copilot-sdk` | 1.0.8 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `github-custom-actions` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `github-dependents-info` | 3.2.1 | 其他 | 否 | - | 3.12 |
+| `github-haystack` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `github-heatmap` | 2.3.0 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `github-org-manager` | 0.7.12 | 其他 | 否 | - | 3.12 |
+| `github-security-report` | 0.11.3 | 基础设施与云服务 | 否 | - | 3.12 |
+| `github-sync-agent` | 0.3.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `github-twin` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `github2gerrit` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `github_activity` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `github_monitor` | 2.6.3 | 其他 | 否 | - | 3.12 |
+| `github_reserved_names` | 2026.6.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `GitHubKit` | 0.16.1 | 其他 | 否 | - | 3.12 |
+| `GitHubKit-schemas` | 26.8.14 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `GitHubKit-schemas-2022-11-28` | 26.8.14 | 其他 | 否 | - | 3.12 |
+| `GitHubKit-schemas-2026-03-10` | 26.8.14 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `githubpy` | 2.0.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `gitignorant` | 0.4.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `gitignore-find` | 1.2.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gitignore-parser` | 0.1.13 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gitignore-parser` | 0.1.9 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gitignorefile` | 1.1.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `gitingest` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `gitlab-backup` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `gitlab-cicd-python-wrapper` | 0.0.46 | 其他 | 否 | - | 3.12 |
+| `gitlab-projects-migrate` | 6.9.0 | 其他 | 否 | - | 3.12 |
+| `gitlab-ps-utils` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `gitlab_evaluate` | 0.46.0 | 其他 | 否 | - | 3.12 |
+| `GitlabParser` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `gitlabracadabra` | 2.8.1 | 其他 | 是 | - | 3.12 |
+| `gitlint` | 0.19.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `gitlint-core` | 0.19.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `gitlint-rai` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `gitlogstats` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `gitlytics` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `gitman` | 3.8.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `gitmatch` | 0.3.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `gitme-ai` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `gito.bot` | 4.4.3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `giton` | 0.1.25 | 其他 | 否 | - | 3.12 |
+| `gitopenlib` | 0.2.29.37 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gitops` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `gitpure` | 1.0.6 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `GitPython` | 3.1.51 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `gitrepoxmlparser` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `gitsource` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `gitstats` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `gitsvg` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `gitted` | 0.0.23 | 其他 | 否 | - | 3.12 |
+| `gittielabs-agentflow` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `giturlparse` | 0.15.0 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `gitversion-simple` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `gitwise-cli` | 0.36.1 | 其他 | 否 | - | 3.12 |
+| `gitww` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `gitz` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `givenergy-modbus` | 2.13.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `Gixy-Next` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `gixy-ng` | 0.2.51 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gizmosql` | 1.36.0 | 其他 | 否 | - | 3.12 |
+| `gjson` | 1.2.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `gkbus` | 0.4.88 | 其他 | 否 | - | 3.12 |
+| `gkeepapi` | 0.17.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `gkhtm` | 0.0.10 | 其他 | 是 | - | 3.12 |
+| `gkt` | 3.13.6 | 其他 | 否 | - | 3.12 |
+| `glab-discussion` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `gladia-normalization` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `gladiaio-sdk` | 1.0.4 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `gladiaio-sdk` | 1.0.5 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `gladier` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `glaium` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `glance-store` | 5.6.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `glance-tempest-plugin` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `glance_store` | 5.7.0 | 其他 | 否 | - | 3.12 |
+| `glancecli` | 0.1.4 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `glancewatch` | 1.2.9 | 其他 | 否 | - | 3.12 |
+| `glassflow` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `glasspipe` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `glassport` | 0.6.10 | 其他 | 否 | - | 3.12 |
+| `glasswall` | 5.12.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `glasswarp` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `glassworm-hunter` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `glchat-sdk` | 0.1.0b5 | 其他 | 否 | - | 3.12 |
+| `glcontext` | 3.0.0 | 其他 | 是 | 2026-06-08 | 3.12 |
+| `gldf-rs-python` | 0.4.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `glean-api-client` | 0.17.3 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `glean-indexing-sdk` | 1.0.0rc0 | 其他 | 否 | - | 3.12 |
+| `glean-parser` | 20.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `glean-sdk` | 69.0.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `glee-sdk` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `GlennOPT` | 1.5.5 | 其他 | 否 | - | 3.12 |
+| `glest` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `glfw` | 2.10.0 | 其他 | 是 | 2026-07-07 | 3.12 |
+| `glfw` | 2.11.0 | 其他 | 是 | - | 3.12 |
+| `glicko2` | 2.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `glide-py` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `glin-profanity` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `gliner-cpp` | 0.1 | 其他 | 是 | - | 3.12 |
+| `glinkfix` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `glitch-this` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `glitters` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `glob2` | 0.7 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `global-entry-scanner` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `global-loop-engine` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `global-open-sdk-python` | 1.5.5 | 其他 | 否 | - | 3.12 |
+| `globalmind` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `globalwarmingpotentials` | 0.13.2 | 其他 | 否 | - | 3.12 |
+| `globeapi` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `globlin` | 0.2.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `globmatch` | 2.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `globus-cli` | 3.43.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `globus-compute-sdk` | 4.19.0 | 其他 | 否 | - | 3.12 |
+| `globus-identity-mapping` | 0.6.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `globus-registered-api` | 1.0.1 | Web 与网络 | 否 | - | 3.12 |
+| `glocaltokens` | 0.7.6 | 其他 | 否 | - | 3.12 |
+| `glom` | 25.12.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `glomos` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `glon` | 0.1.28 | 其他 | 否 | - | 3.12 |
+| `glpi-provider` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `glpi-utils` | 1.4.5 | 其他 | 否 | - | 3.12 |
+| `glpic` | 99.0.202605052013 | 其他 | 否 | - | 3.12 |
+| `glpk` | 5 | 其他 | 否 | - | 3.12 |
+| `glpk` | 5.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `glreview` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `gltf_draco_transcoder` | 0.3.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `glue-core` | 1.27.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `glue-jupyter` | 0.29.0 | 数据科学与计算 | 否 | 2026-09-15 | 3.12 |
+| `gluebox` | 0.0.31 | 其他 | 否 | - | 3.12 |
+| `gluellm` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `gluestick` | 3.0.19 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gluetool` | 3.4 | 其他 | 否 | - | 3.12 |
+| `gluex-ccdb` | 0.2.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `gluex-lumi` | 0.3.2 | 其他 | 是 | - | 3.12 |
+| `gluex-rcdb` | 0.2.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `glum` | 3.4.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `gluonts` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `glviskit` | 0.1.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `glycoforge` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `glycorender` | 0.4.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `glycowork` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `glyphh` | 2.6.7 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `glyphik` | 0.0.1a18 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gmail-archiver` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `gmalg` | 1.1.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `gmaps-mcp` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `gmc-mcp` | 0.2.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `gmcapsule` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `gmcm-django-tracing` | 2.2.1 | Web 与网络 | 否 | - | 3.12 |
+| `GmGM` | 0.5.7 | 其他 | 否 | - | 3.12 |
+| `gmic` | 3.6.3.post1 | 其他 | 是 | - | 3.12 |
+| `gmo_fx` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `gmp` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `gmp` | 6.3.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `gmpacket` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `gmpy2` | 2.2.1 | 其他 | 是 | 2026-06-06 | 3.12, 3.13, 3.14, 3.15 |
+| `gmqtt` | 0.7.0 | 基础设施与云服务 | 否 | 2026-07-08 | 3.12 |
+| `gmr` | 2.0.3 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gmsofttest` | 0.0.78 | 其他 | 否 | - | 3.12 |
+| `gmssl` | 3.2.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `gmt-python-sdk` | 0.44.0 | 其他 | 否 | - | 3.12 |
+| `gnani-vachana` | 0.7.9 | 其他 | 否 | - | 3.12 |
+| `gnat` | 0.2.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gnatpy` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `gncore` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `gncxml` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `gnetcli_adapter` | 2.8.4 | 其他 | 否 | - | 3.12 |
+| `gnetclisdk` | 1.3.11 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gnews` | 0.8.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `gnobjects` | 0.0.71 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `gnocchiclient` | 7.2.0 | 其他 | 否 | - | 3.12 |
+| `gnosis-mcp` | 0.14.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `gnps` | 0.6.11 | 其他 | 否 | - | 3.12 |
+| `gnre-automacao` | 3.0.8 | 其他 | 否 | - | 3.12 |
+| `gns3-mcp` | 0.54.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `gntplib` | 3.0.10 | 其他 | 否 | - | 3.12 |
+| `gnubg` | 1.1.0a16 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `gnubg-nn` | 1.1.0a9 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gnumake` | 4.4.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gnupg` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `gnureadline` | 8.3.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `go-task-bin` | 3.53.1 | 其他 | 是 | - | 3.12 |
+| `go-vendor-tools` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `go2rtc-client` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `go3` | 1.0.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `goable-sdk` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `goad-py` | 1.3.5 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `goal` | 2.1.300 | 其他 | 否 | - | 3.12 |
+| `goatools` | 1.6.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `GOBC_PA` | 2.0 | 其他 | 否 | - | 3.12 |
+| `goblintools` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `gocam` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `gocardless_pro` | 3.7.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `godel-py` | 3.18.1 | 其他 | 否 | - | 3.12 |
+| `godml` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `godotiq` | 0.5.16 | 其他 | 否 | - | 3.12 |
+| `gods-eye-geospatial-mcp` | 1.2.9 | 数据科学与计算 | 否 | - | 3.12 |
+| `godslayer` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `gofeatureflag-python-provider` | 1.2.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `gofetch-client` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `gogeo-client-agentos` | 0.2.17 | 其他 | 否 | - | 3.12 |
+| `gogettr` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `gohighlevel-api-client` | 3.0.0 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `goldcast-cl-logger` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `golden-suite` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `goldenanalysis-native` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `goldencheck` | 3.5.0 | 其他 | 否 | - | 3.12 |
+| `goldencheck-native` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `goldenflow` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `goldenflow-native` | 0.28.0 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `goldenfuzz` | 0.2.0 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `goldenmatch` | 3.13.1 | 其他 | 否 | - | 3.12 |
+| `goldenmatch-native` | 0.2.2 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `goldenmatch-native` | 0.2.3 | 其他 | 是 | - | 3.12 |
+| `goldenphonetic` | 0.2.0 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `goldenpipe` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `GoldenViz` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `goldie` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `goldrush` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `golemcpp` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `golemcpp-waflib` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `golf-mcp` | 0.3.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `gologin` | 2026.6.24 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gong-nl-db-mcp` | 0.1.8 | 数据库与存储 | 否 | - | 3.12 |
+| `gongwen-skill` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `goodconf` | 7.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `gooddata-api-client` | 1.73.0 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `goodman_focus` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `goodmem` | 0.1.28 | 其他 | 否 | - | 3.12 |
+| `goodmem-client` | 1.5.14 | 其他 | 否 | - | 3.12 |
+| `goodreads-user-scraper` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `goodsync` | 0.0.6 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `goodvibes` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `goofish-cli` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `google` | 3.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `google-adk-community` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `google-ads` | 32.0.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `google-ads-datamanager` | 0.9.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `google-ads-marketingplatform-admin` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-ads-stubs` | 27.0.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `google-ai-generativelanguage` | 0.12.0 | AI 与机器学习 | 否 | 2026-08-05 | 3.12 |
+| `google-ai-scraper` | 0.2.13 | AI 与机器学习 | 否 | - | 3.12 |
+| `google-ai-search-chat` | 0.1.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `google-analytics-admin` | 0.30.1 | 数据科学与计算 | 否 | 2026-08-29 | 3.12 |
+| `google-analytics-data` | 0.23.0 | 数据科学与计算 | 否 | 2026-08-27 | 3.12 |
+| `google-analytics-mcp` | 2.11.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-api-core` | 2.31.0 | Web 与网络 | 否 | 2026-07-14 | 3.12 |
+| `google-api-python-client-stubs` | 1.39.0 | 开发工具与测试 | 否 | 2026-08-05 | 3.12 |
+| `google-api-wrapper2` | 1.0.22 | Web 与网络 | 否 | - | 3.12 |
+| `google-apps-card` | 0.7.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `google-apps-chat` | 0.10.7 | 其他 | 否 | - | 3.12 |
+| `google-apps-events-subscriptions` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-apps-meet` | 0.5.0 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `google-apps-script-type` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `google-area120-tables` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `google-auth` | 2.56.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `google-auth-httplib2` | 0.4.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `google-auth-oauthlib` | 1.4.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `google-auth-stubs` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `google-benchmark` | 1.9.5 | 开发工具与测试 | 是 | 2026-07-23 | 3.12 |
+| `google-cloud-access-approval` | 1.20.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-access-context-manager` | 0.6.1 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `google-cloud-advisorynotifications` | 0.7.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-agentidentitycredentials` | 0.1.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-alloydb` | 0.11.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-alloydb-connectors` | 0.5.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-api-gateway` | 1.16.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-api-keys` | 0.9.0 | 基础设施与云服务 | 否 | 2026-07-21 | 3.12 |
+| `google-cloud-apigee-connect` | 1.16.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-apigee-registry` | 0.10.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-apihub` | 0.7.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-appengine-admin` | 1.19.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-appengine-logging` | 1.10.0 | 基础设施与云服务 | 否 | 2026-07-14 | 3.12 |
+| `google-cloud-apphub` | 0.5.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-asset` | 4.4.0 | 基础设施与云服务 | 否 | 2026-09-10 | 3.12 |
+| `google-cloud-assured-workloads` | 2.4.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-audit-log` | 0.6.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-automl` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-bare-metal-solution` | 1.14.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-batch` | 0.22.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-cloud-beyondcorp-appconnections` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-beyondcorp-appconnectors` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-beyondcorp-appgateways` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-beyondcorp-clientconnectorservices` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-beyondcorp-clientgateways` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-biglake` | 0.5.0 | 基础设施与云服务 | 否 | 2026-07-15 | 3.12 |
+| `google-cloud-biglake-hive` | 0.3.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-bigquery-analyticshub` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-bigquery-biglake` | 0.8.0 | 基础设施与云服务 | 否 | 2026-07-16 | 3.12 |
+| `google-cloud-bigquery-data-exchange` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-bigquery-datapolicies` | 0.10.0 | 基础设施与云服务 | 否 | 2026-07-28 | 3.12 |
+| `google-cloud-bigquery-datatransfer` | 3.23.0 | 基础设施与云服务 | 否 | 2026-07-14 | 3.12 |
+| `google-cloud-bigquery-logging` | 1.10.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-cloud-bigquery-migration` | 0.15.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-bigquery-reservation` | 1.25.0 | 基础设施与云服务 | 否 | 2026-08-10~08-11 | 3.12 |
+| `google-cloud-bigquery-reservation` | 1.27.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-bigquery-reservation` | 1.28.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-bigquery-storage` | 2.39.0 | 基础设施与云服务 | 否 | 2026-07-15 | 3.12 |
+| `google-cloud-bigtable` | 2.48.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-billing` | 1.21.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-binary-authorization` | 1.19.1 | 基础设施与云服务 | 否 | 2026-09-16 | 3.12 |
+| `google-cloud-build` | 3.38.0 | 开发工具与测试 | 否 | 2026-07-12 | 3.12 |
+| `google-cloud-build` | 3.38.1 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `google-cloud-channel` | 1.28.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-chronicle` | 0.6.2 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `google-cloud-cloudcontrolspartner` | 0.6.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-commerce-consumer-procurement` | 0.6.0 | 基础设施与云服务 | 否 | 2026-09-17 | 3.12 |
+| `google-cloud-common` | 1.11.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-compute` | 1.52.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-compute-v1beta` | 0.12.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-confidentialcomputing` | 0.11.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-config` | 0.7.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-container` | 2.66.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-containeranalysis` | 2.22.1 | 基础设施与云服务 | 否 | 2026-08-25 | 3.12 |
+| `google-cloud-core` | 2.6.0 | 基础设施与云服务 | 否 | 2026-07-15 | 3.12 |
+| `google-cloud-data-fusion` | 1.17.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-data-qna` | 0.14.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-databasecenter` | 0.9.0 | 数据库与存储 | 否 | - | 3.12 |
+| `google-cloud-datacatalog` | 3.31.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-datacatalog-lineage` | 0.7.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-dataflow-client` | 0.14.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-dataform` | 0.11.2 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-datalabeling` | 1.17.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-dataplex` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-12 | 3.12 |
+| `google-cloud-dataproc-metastore` | 1.23.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-datastore` | 2.26.0 | 基础设施与云服务 | 否 | 2026-08-27 | 3.12 |
+| `google-cloud-datastream` | 1.19.0 | 基础设施与云服务 | 否 | 2026-09-10 | 3.12 |
+| `google-cloud-deploy` | 2.11.0 | 基础设施与云服务 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-developerconnect` | 0.6.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-dialogflow` | 2.51.0 | 基础设施与云服务 | 否 | 2026-08-29 | 3.12 |
+| `google-cloud-dialogflow-cx` | 2.9.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-discoveryengine` | 0.20.4 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-dms` | 1.16.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-documentai` | 3.15.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-cloud-documentai-toolbox` | 0.17.3 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-cloud-domains` | 1.14.0 | 基础设施与云服务 | 否 | 2026-08-30 | 3.12 |
+| `google-cloud-edgecontainer` | 0.8.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-edgenetwork` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-enterpriseknowledgegraph` | 0.6.1 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `google-cloud-error-reporting` | 1.16.1 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-essential-contacts` | 1.14.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-eventarc` | 1.21.0 | 基础设施与云服务 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-eventarc-publishing` | 0.10.1 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `google-cloud-firestore` | 2.28.0 | 数据库与存储 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-functions` | 1.25.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-gdchardwaremanagement` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-geminidataanalytics` | 0.13.1 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-gke-backup` | 0.8.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-gke-connect-gateway` | 0.13.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-gke-hub` | 1.25.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-gke-multicloud` | 0.9.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-gsuiteaddons` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-iam` | 2.24.0 | 基础设施与云服务 | 否 | 2026-08-04 | 3.12 |
+| `google-cloud-iam-logging` | 1.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-iamconnectorcredentials` | 0.1.1 | 基础设施与云服务 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-iap` | 1.22.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-ids` | 1.14.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-jupyter-config` | 0.0.15 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-kms` | 3.16.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-kms-inventory` | 0.6.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-language` | 2.21.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-life-sciences` | 0.12.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-managed-identities` | 1.16.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-managedkafka` | 0.4.1 | 基础设施与云服务 | 否 | 2026-08-28 | 3.12 |
+| `google-cloud-media-translation` | 0.14.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-memcache` | 1.16.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-memorystore` | 0.5.4 | 基础设施与云服务 | 否 | 2026-08-26 | 3.12 |
+| `google-cloud-migrationcenter` | 0.4.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-mldiagnostics` | 1.0.9 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-modelarmor` | 0.7.1 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-monitoring` | 2.31.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-monitoring-dashboards` | 3.0.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-cloud-monitoring-metrics-scopes` | 1.13.0 | 基础设施与云服务 | 否 | 2026-09-17 | 3.12 |
+| `google-cloud-ndb` | 2.7.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-netapp` | 0.10.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-network-connectivity` | 2.17.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-network-management` | 1.37.0 | 基础设施与云服务 | 否 | 2026-09-17 | 3.12 |
+| `google-cloud-network-security` | 0.13.3 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `google-cloud-network-services` | 0.10.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-notebooks` | 1.18.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-cloud-optimization` | 1.15.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-orchestration-airflow` | 1.22.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-org-policy` | 1.18.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-os-config` | 1.25.0 | 基础设施与云服务 | 否 | 2026-08-05 | 3.12 |
+| `google-cloud-os-login` | 2.22.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-parallelstore` | 0.6.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-parametermanager` | 0.4.3 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-phishing-protection` | 1.18.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-policy-troubleshooter` | 1.17.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-policysimulator` | 0.4.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-policytroubleshooter-iam` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-private-ca` | 1.19.0 | 基础设施与云服务 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-private-catalog` | 0.12.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-privilegedaccessmanager` | 0.4.1 | 基础设施与云服务 | 否 | 2026-07-09 | 3.12 |
+| `google-cloud-profiler` | 4.1.0 | 开发工具与测试 | 否 | 2026-08-19 | 3.12 |
+| `google-cloud-profiler-wheels` | 4.0.0 | 开发工具与测试 | 是 | 2026-07-27 | 3.12 |
+| `google-cloud-quotas` | 0.6.2 | 基础设施与云服务 | 否 | 2026-09-10 | 3.12 |
+| `google-cloud-recaptcha-enterprise` | 1.33.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-recommendations-ai` | 0.13.1 | 基础设施与云服务 | 否 | 2026-08-27 | 3.12 |
+| `google-cloud-recommender` | 2.22.0 | 基础设施与云服务 | 否 | 2026-07-28 | 3.12 |
+| `google-cloud-redis` | 2.22.0 | 数据库与存储 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-redis-cluster` | 0.5.1 | 数据库与存储 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-resource-manager` | 1.18.0 | 基础设施与云服务 | 否 | 2026-08-11 | 3.12 |
+| `google-cloud-retail` | 2.14.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-run` | 0.16.1 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-runtimeconfig` | 0.37.0 | 基础设施与云服务 | 否 | 2026-08-11 | 3.12 |
+| `google-cloud-saasplatform-saasservicemgmt` | 0.7.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-scheduler` | 2.20.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-secret-manager` | 2.29.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-securesourcemanager` | 0.6.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-securitycentermanagement` | 0.5.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-service-control` | 1.20.0 | 基础设施与云服务 | 否 | 2026-07-08 | 3.12 |
+| `google-cloud-service-directory` | 1.18.0 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `google-cloud-service-management` | 1.17.0 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `google-cloud-service-usage` | 1.18.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-shell` | 1.16.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-source-context` | 1.11.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-spanner` | 3.71.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-speech` | 2.40.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-storage` | 3.13.0 | 基础设施与云服务 | 否 | 2026-07-28 | 3.12 |
+| `google-cloud-storage-control` | 1.15.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-storage-transfer` | 1.21.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-storagebatchoperations` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-storageinsights` | 0.5.0 | 基础设施与云服务 | 否 | 2026-08-26 | 3.12 |
+| `google-cloud-support` | 0.5.2 | 基础设施与云服务 | 否 | 2026-08-26 | 3.12 |
+| `google-cloud-talent` | 2.21.0 | 基础设施与云服务 | 否 | 2026-08-26 | 3.12 |
+| `google-cloud-tasks` | 2.23.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-telcoautomation` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-testutils` | 1.9.2 | 基础设施与云服务 | 否 | 2026-09-13 | 3.12 |
+| `google-cloud-texttospeech` | 2.37.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-tpu` | 1.28.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-trace` | 1.20.0 | 基础设施与云服务 | 否 | 2026-09-11 | 3.12 |
+| `google-cloud-translate` | 3.27.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-vectorsearch` | 0.11.4 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-video-live-stream` | 1.17.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-video-stitcher` | 0.11.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-video-transcoder` | 1.22.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-videointelligence` | 2.20.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `google-cloud-vision` | 3.15.0 | 基础设施与云服务 | 否 | 2026-07-11 | 3.12 |
+| `google-cloud-visionai` | 0.5.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-vm-migration` | 1.17.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-vmwareengine` | 1.12.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-vpc-access` | 1.17.0 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `google-cloud-webrisk` | 1.23.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-cloud-workflows` | 1.23.0 | 基础设施与云服务 | 否 | 2026-07-14 | 3.12 |
+| `google-cloud-workstations` | 0.8.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `google-crc32c` | 1.5.0 | 其他 | 是 | - | 3.12 |
+| `google-crc32c` | 1.7.1 | 其他 | 是 | - | 3.12 |
+| `google-crc32c` | 1.8.0 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `google-csv-helper` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `google-genai-haystack` | 4.7.1 | 其他 | 否 | - | 3.12 |
+| `google-geo-type` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `google-i18n-address` | 3.1.1 | 其他 | 否 | - | 3.12 |
+| `google-maps-addressvalidation` | 0.7.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `google-maps-areainsights` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `google-maps-fleetengine` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-maps-fleetengine-delivery` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-maps-geocode` | 0.3.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `google-maps-places` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `google-maps-routeoptimization` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `google-maps-routing` | 0.11.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `google-maps-solar` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-news-api` | 0.0.16 | Web 与网络 | 否 | - | 3.12 |
+| `google-oauth2-tool` | 0.0.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `google-pasta` | 0.2.0 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `google-play-scraper` | 1.2.7 | 其他 | 否 | - | 3.12 |
+| `google-pso-data-validator` | 8.9.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `google-re2` | 1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `google-re2` | 1.1.20250805 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `google-re2` | 1.1.20251105 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `google-reauth` | 0.1.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `google-resumable-media` | 2.10.2 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `google-scholar-search-mcp` | 1.1.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `google-search-console-mcp` | 0.10.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `google-shopping-css` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-accounts` | 1.6.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `google-shopping-merchant-datasources` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-inventories` | 1.6.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `google-shopping-merchant-issueresolution` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-lfp` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-notifications` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-ordertracking` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-productstudio` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-promotions` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-quota` | 1.5.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `google-shopping-merchant-reports` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-merchant-reviews` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `google-shopping-type` | 1.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `google-workspace-mcp` | 2.0.9 | AI 与机器学习 | 否 | 2026-08-28 | 3.12 |
+| `google-yamlfmt` | 0.21.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `google_images_download` | 3.0.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `googleapis-common-protos` | 1.75.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `googleauthentication` | 0.0.18 | 其他 | 否 | - | 3.12 |
+| `googlemaps` | 4.10.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `googlenewsdecoder` | 0.1.7 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `googlesearch-python` | 1.3.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `googlesearch-tool` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `googletrans` | 3.1.0a0 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `googletrans` | 4.0.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `goombay` | 0.24.11 | 其他 | 否 | - | 3.12 |
+| `goopdl` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `goose3` | 3.1.22 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `goosebit` | 0.2.12 | 其他 | 否 | - | 3.12 |
+| `goosehost-cli` | 1.0.31 | 其他 | 否 | - | 3.12 |
+| `goosetown` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `gopad` | 2.7.1 | 其他 | 否 | - | 3.12 |
+| `gopher-mcp-python` | 0.1.34 | AI 与机器学习 | 否 | - | 3.12 |
+| `gopherhole` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `gophermap` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `gopro-api` | 0.0.12 | Web 与网络 | 否 | - | 3.12 |
+| `gopro-overlay` | 0.134.0 | 其他 | 否 | - | 3.12 |
+| `gopy-ha-proton-drive` | 0.0.7 | 其他 | 是 | - | 3.12 |
+| `goreverselookup` | 1.0.77 | 其他 | 否 | - | 3.12 |
+| `gotailwind` | 0.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gotenberg-client` | 7.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gotohuman` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `gotrackit` | 0.3.26 | 其他 | 否 | - | 3.12 |
+| `gotranx` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `gotrue` | 2.12.4 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `gou2tool` | 0.3.45 | 其他 | 是 | - | 3.12 |
+| `goupil` | 1.3.3 | 其他 | 是 | - | 3.12 |
+| `gov-uk-dashboards` | 33.5.1 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `govee-api-laggat` | 0.2.2 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `govee-ble` | 1.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `govee-local-api` | 3.0.0 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `governor-audit` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `govuk-bank-holidays` | 0.19 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `govuk-frontend-django` | 0.22.0 | Web 与网络 | 否 | - | 3.12 |
+| `govuk-frontend-jinja` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `gp-furo-theme` | 0.1.0a37 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `gp-libs` | 0.0.19 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `gp-sphinx` | 0.1.0a37 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `gpac` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `gpack` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `gpas` | 3.1.2 | 其他 | 否 | - | 3.12 |
+| `gpcam` | 8.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gPCE_model` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `gpconfig` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gpgi` | 2.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gpgraph-v2` | 1.1.2 | 其他 | 是 | - | 3.12 |
+| `gpiod` | 2.5.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `gpiozero` | 2.0.1.post3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `gpjax` | 0.18.0 | 其他 | 否 | - | 3.12 |
+| `gpkit-core` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `gpkit-models` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `gplaydl` | 4.2.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gplib` | 0.19.2 | 其他 | 否 | - | 3.12 |
+| `gpmap-v2` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `gpmap-v2` | 1.0.2 | 其他 | 是 | - | 3.12 |
+| `gppt` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `gprof2dot` | 2025.4.14 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `gprofiler-official` | 1.0.0 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `gpsoauth` | 2.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gpt-oss` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `gpt2giga` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `gpt2giga-harness` | 0.5.0a1 | 其他 | 否 | - | 3.12 |
+| `gptables` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `gptauthor` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `gptcache` | 0.1.44 | 其他 | 否 | - | 3.12 |
+| `gptcmd` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `gptcmd-anthropic` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `gptdriver-client` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `gptme` | 0.33.1.dev20260820 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gptree-graft` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `gpu-server-monitor` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gpuai-sdk` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `gpualert` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `gpumesh` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `GPUniq` | 3.5.6 | 其他 | 否 | - | 3.12 |
+| `gpuq` | 1.5.6 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gpustack-runner` | 0.1.27.post4 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `gputil` | 1.4.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `gpvolve-v2` | 1.2.0 | 其他 | 是 | - | 3.12 |
+| `gpx` | 2026.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gpx-link` | 1.28.0 | 其他 | 否 | - | 3.12 |
+| `gpx-poi-enricher` | 1.15.0 | 其他 | 否 | - | 3.12 |
+| `gpxpy` | 1.6.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `gpytorch-qr` | 0.9.0 | AI 与机器学习 | 否 | 2026-08-30 | 3.12 |
+| `gpytranslate` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `gpyutils` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `gq-sdk` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `gqlclient` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `gr_tradinggame` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `grabba` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `gracenote2epg` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `grad-agent` | 0.2.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `grad-cam` | 1.5.5 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `grad-tts` | 0.0.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gradabeam` | 0.1.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `gradescope-mean` | 0.0.20.post1 | 其他 | 否 | - | 3.12 |
+| `gradexp` | 0.1.28 | 其他 | 否 | - | 3.12 |
+| `gradfield` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `gradient` | 3.12.2 | 其他 | 否 | - | 3.12 |
+| `gradient-free-optimizers` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `gradientgrove` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `gradientsio` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `gradio_client` | 2.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gradio_imageslider` | 0.0.20 | 其他 | 否 | - | 3.12 |
+| `gradio_pdf` | 0.0.24 | 通用办公 | 否 | - | 3.12 |
+| `gradio_rangeslider` | 0.0.8 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gradio_workflowcanvas` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `gradium` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `gradlint` | 1.1.5 | 其他 | 是 | - | 3.12 |
+| `gradnorm-pytorch` | 0.2.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `gradpyent` | 0.10.1 | 其他 | 否 | - | 3.12 |
+| `gradysim` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `grafana-api-sdk` | 0.9.1 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `grafana-assistant` | 0.0.24 | 基础设施与云服务 | 是 | - | 3.12 |
+| `grafana-client` | 5.1.0 | 基础设施与云服务 | 否 | 2026-08-06 | 3.12 |
+| `grafana-django-saml2-auth` | 3.21.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `grafana-foundation-sdk` | 1769699998!10.1.0 | 基础设施与云服务 | 否 | 2026-07-15 | 3.12 |
+| `grafanalib` | 0.7.1 | 基础设施与云服务 | 否 | 2026-07-06 | 3.12 |
+| `grafap` | 2.0 | 其他 | 否 | - | 3.12 |
+| `grafeas` | 1.23.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `grafeo` | 0.5.42 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `graffl` | 0.9.6 | 其他 | 否 | - | 3.12 |
+| `grafi` | 0.0.36 | 其他 | 否 | - | 3.12 |
+| `graflet` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `graflo` | 1.10.5 | 其他 | 否 | - | 3.12 |
+| `graiax-silkcoder` | 0.3.6 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `grakelx` | 0.1.13 | 其他 | 是 | - | 3.12 |
+| `gram-pytools` | 0.2.4 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gramly` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `grammar-fix-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `grand-cypher` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `grand-graph` | 0.8.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `grandjury` | 2.3.3 | 其他 | 否 | - | 3.12 |
+| `granian` | 2.8.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `granite-assets` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `granite-suite` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `granted` | 2.0.2555570 | 其他 | 否 | - | 3.12 |
+| `granular-configuration-language` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `grapdb` | 0.29.0 | 其他 | 否 | - | 3.12 |
+| `graph-jsp-env` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `graph-lib` | 0.4.8 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `graph-notebook` | 5.3.0 | 数据科学与计算 | 否 | 2026-09-16 | 3.12 |
+| `graph-retriever` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `graph-tools` | 1.15 | 其他 | 否 | - | 3.12 |
+| `graphbench-lib` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `graphbit` | 0.6.8 | 其他 | 是 | - | 3.12 |
+| `graphconnectionmanager` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `graphconstructor` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `grapheme` | 0.6.0 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `graphemeu` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `graphene` | 3.4.3 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `graphene-directives` | 0.5.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `graphene-django-cud` | 0.13.1 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `graphene-django-query-optimizer` | 0.10.15 | Web 与网络 | 否 | 2026-07-23 | 3.12 |
+| `graphene-federation` | 3.3.0 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `graphene-pydantic` | 0.6.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `graphene-sqlalchemy-filter` | 1.14.0 | 数据库与存储 | 否 | - | 3.12 |
+| `graphfocus` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `graphframes-py` | 0.12.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `graphglot` | 0.14.2 | 其他 | 否 | - | 3.12 |
+| `graphiant_sdk` | 26.7.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `graphillion` | 2.1 | 其他 | 是 | - | 3.12 |
+| `Graphinate` | 0.15.1 | 其他 | 否 | - | 3.12 |
+| `graphinglib` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `graphistry` | 0.58.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `graphitesend` | 0.10.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `graphiti-core` | 0.30.1 | 其他 | 否 | - | 3.12 |
+| `graphix` | 0.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `graphlagoon` | 0.26.0 | 其他 | 否 | - | 3.12 |
+| `graphlearning` | 1.7.5 | 其他 | 是 | - | 3.12 |
+| `graphlib` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `graphlib-backport` | 1.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `graphlib2` | 0.4.7 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `graphlint` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `graphlit-client` | 1.0.20260711001 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `graphmark` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `graphn` | 0.1.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `graphon-client` | 0.19.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `graphor` | 0.26.0 | 其他 | 否 | - | 3.12 |
+| `graphora` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `graphql-api` | 1.6.9 | Web 与网络 | 否 | 2026-08-31 | 3.12 |
+| `graphql-core` | 3.2.12 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `graphql-core-promise` | 3.4.2 | Web 与网络 | 否 | 2026-06-30 | 3.12 |
+| `graphql-http` | 2.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `graphql-mcp` | 2.1.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `graphql-server` | 3.0.0 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `graphql-server-core` | 2.0.0 | Web 与网络 | 否 | 2026-07-04 | 3.12 |
+| `graphql_query` | 1.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `graphqlclient` | 0.2.4 | Web 与网络 | 否 | 2026-08-18 | 3.12 |
+| `graphrag-chunking` | 3.1.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `graphrag-eval` | 6.4.0 | 其他 | 否 | - | 3.12 |
+| `graphrag-sdk` | 1.4.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `graphrag-storage` | 3.1.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `graphrecords` | 0.5.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `graphscope-flex` | 0.31.0a20260820 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `graphsense-lib` | 2.15.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `graphsense-python` | 2.15.1 | 其他 | 否 | - | 3.12 |
+| `graphserve` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `graphsift` | 4.14.0 | 其他 | 否 | - | 3.12 |
+| `graphsignal` | 0.20.4 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `graphsignal-context` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `GraphSPME` | 0.0.1 | 其他 | 是 | 2026-09-17 | 3.12, 3.13, 3.14, 3.15 |
+| `graphstatesim` | 0.3.0 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `graphtransliterator` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `graphtty` | 0.1.8 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `graphviper` | 0.0.51 | 其他 | 否 | - | 3.12 |
+| `graphviz2drawio` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `graphyte` | 1.7.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `graqle` | 0.83.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `grasp_agents` | 1.0.29 | AI 与机器学习 | 否 | 2026-09-16 | 3.12 |
+| `graspologic-native` | 1.2.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `graspologic-native` | 1.3.1 | 其他 | 是 | 2026-08-19 | 3.13, 3.14, 3.15 |
+| `grass_gis_helpers` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `grav_sim` | 1.0.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `gravi-cli` | 0.13.19 | 其他 | 否 | - | 3.12 |
+| `gravi-model-client` | 0.7.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `gravis` | 0.1.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `gravitas` | 0.2.12 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `graviton-sdk` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `gravity` | 1.2.4 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `gravity-toolkit` | 1.2.7 | 其他 | 是 | - | 3.12 |
+| `gravity_controller_operator` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `gravy` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `grayskull` | 3.1.1 | 数据科学与计算 | 否 | 2026-09-16 | 3.12 |
+| `Grayven` | 0.6.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `grazer-skill` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `grazie-api-gateway-client` | 0.3.3 | Web 与网络 | 否 | 2026-07-23 | 3.12 |
+| `grblhud` | 1.7.12 | 其他 | 否 | - | 3.12 |
+| `grdb` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `grdpcli` | 2.1.20 | 其他 | 否 | - | 3.12 |
+| `great-docs` | 0.17.0 | 开发工具与测试 | 否 | 2026-09-17 | 3.12 |
+| `great-generator` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `great-scott` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `great-tables` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `greatfet` | 2026.0.0 | 其他 | 否 | - | 3.12 |
+| `greatgramps` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `greatminds` | 2.7.8 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `greedyboruta` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `greedyFAS` | 1.19.9 | 其他 | 否 | - | 3.12 |
+| `greeks-package` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `greenback` | 1.3.0 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `greenery` | 4.2.2 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `greenflash` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `greenideas` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `greenlet` | 3.1.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `greenlet` | 3.3.2 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `greenlet` | 3.5.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `greenlet` | 3.5.1 | 其他 | 是 | 2026-06-11 | 3.12 |
+| `greenlet` | 3.5.5 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `greenlet` | 3.5.6 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `greenstream_config` | 4.21.0 | 其他 | 否 | - | 3.12 |
+| `greenwood` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `greety` | 0.2.19 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `grelmicro` | 0.40.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `gremlinapi` | 0.20.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `gremlinpython` | 3.8.1 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `grep-ast` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `grepbible` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `grepsr-cli` | 0.10.31 | 其他 | 否 | - | 3.12 |
+| `grequests` | 0.7.0 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `gretl` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `grex` | 1.0.2 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `greynoise` | 3.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `grgrjax` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `gri-convolve` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `gri-geosim` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `gri-memoize` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `gri-multitrack` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `gri-nsepoch` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `gri-obs` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `gri-pos` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `gri-signal` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `gri-tracksim` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `gri-utils` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `gribberish` | 1.7.0 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `gribberish-spire` | 0.23.0 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `grid-data-models` | 2.3.7 | 数据科学与计算 | 否 | - | 3.12 |
+| `grid-minion` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `grid_api` | 1.12.1 | Web 与网络 | 否 | - | 3.12 |
+| `gridappsd-field-bus` | 2026.7.3 | 其他 | 否 | - | 3.12 |
+| `gridappsd-python` | 2026.7.3 | 其他 | 否 | - | 3.12 |
+| `gridbook` | 0.8.10 | 其他 | 否 | - | 3.12 |
+| `gridborg-rs` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13 |
+| `griddataformats` | 1.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `gridio` | 1.0.5 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gridpf` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gridseispy` | 0.2.31 | 其他 | 是 | - | 3.12 |
+| `gridstate` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `gridtools-cpp` | 2.3.9 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `gridworks-base` | 0.5.12 | 其他 | 否 | - | 3.12 |
+| `gridx-prescient` | 2.2.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `griffe` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `griffe-fieldz` | 0.5.0 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `griffe-inherited-docstrings` | 1.1.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `griffe-pydantic` | 1.3.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `griffe-typingdoc` | 0.3.1 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `griffe-warnings-deprecated` | 1.1.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `griffe2md` | 1.5.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `griffecli` | 2.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `griffelib` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `grikod3` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `grimp` | 3.15 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `grimp` | 3.17 | 其他 | 是 | - | 3.12 |
+| `grin` | 1.3.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `grip` | 4.6.2 | 其他 | 否 | - | 3.12 |
+| `griphtui` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `gristle` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `gritql` | 0.2.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `grizz` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `grizzly-framework` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `grizzly-loadtester-common` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `grobid-client-python` | 0.1.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `grocery-sim` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `grocy-py` | 1.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `Grok3API` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `grokfeed` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `grokipedia-api` | 0.3.1 | Web 与网络 | 否 | - | 3.12 |
+| `gromacs` | 0.0.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `gron` | 1.4.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `groovy` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `groq` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `grotte` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `groundfield` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `groundmark` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `groundskeeping` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `groupdocs-comparison-cloud` | 26.5 | 基础设施与云服务 | 否 | - | 3.12 |
+| `groupdocs-conversion-cloud` | 26.8 | 基础设施与云服务 | 否 | - | 3.12 |
+| `growattServer` | 2.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `growbikenet` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `growflowbilling-client` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `growflowbooking-client` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `growpal` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `growth-mcp` | 1.0.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `growthbook` | 3.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `growtoward` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `grpc-google-iam-v1` | 0.14.4 | Web 与网络 | 否 | 2026-08-28 | 3.12 |
+| `grpc-google-logging-v2` | 0.11.1 | Web 与网络 | 否 | 2026-08-31 | 3.12 |
+| `grpc-stubs` | 1.53.0.6 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `grpc_requests` | 0.1.21 | Web 与网络 | 否 | - | 3.12 |
+| `grpchook` | 0.0.11 | Web 与网络 | 否 | - | 3.12 |
+| `grpcio` | 1.56.0 | Web 与网络 | 是 | 2026-08-20 | 3.12 |
+| `grpcio` | 1.66.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.67.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.68.0 | Web 与网络 | 是 | 2026-09-12 | 3.12 |
+| `grpcio` | 1.71.0 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.75.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.78.0 | Web 与网络 | 是 | 2026-09-10 | 3.12 |
+| `grpcio` | 1.78.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.80.0 | Web 与网络 | 是 | 2026-06-08 | 3.12 |
+| `grpcio` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 | 3.12 |
+| `grpcio` | 1.81.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.83.0 | Web 与网络 | 是 | 2026-08-15 | 3.12 |
+| `grpcio` | 1.83.1 | Web 与网络 | 是 | 2026-09-09 | 3.12 |
+| `grpcio` | 1.84.0 | Web 与网络 | 是 | 2026-09-15 | 3.12 |
+| `grpcio` | 1.84.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.85.0 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.85.1 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.85.3 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio` | 1.85.4 | Web 与网络 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `grpcio` | 1.86.0 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio-channelz` | 1.84.0 | Web 与网络 | 否 | - | 3.12 |
+| `grpcio-csds` | 1.83.0 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `grpcio-gcp` | 0.2.2 | Web 与网络 | 否 | 2026-07-15 | 3.12 |
+| `grpcio-health-checking` | 1.83.1 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `grpcio-observability` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 | 3.12 |
+| `grpcio-reflection` | 1.82.1 | Web 与网络 | 否 | 2026-08-29 | 3.12 |
+| `grpcio-status` | 1.82.1 | Web 与网络 | 否 | 2026-07-15 | 3.12 |
+| `grpcio-status` | 1.83.1 | Web 与网络 | 是 | 2026-09-09 | 3.12 |
+| `grpcio-testing` | 1.83.1 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `grpcio-tools` | 1.59.0 | Web 与网络 | 是 | - | 3.13, 3.14, 3.15 |
+| `grpcio-tools` | 1.80.0 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio-tools` | 1.80.0rc1 | Web 与网络 | 是 | 2026-09-13 | 3.12 |
+| `grpcio-tools` | 1.81.0 | Web 与网络 | 是 | 2026-06-08 | 3.12 |
+| `grpcio-tools` | 1.83.0 | Web 与网络 | 是 | 2026-09-12 | 3.12 |
+| `grpcio-tools` | 1.84.0 | Web 与网络 | 是 | - | 3.12 |
+| `grpcio-tools` | 1.85.3 | Web 与网络 | 是 | - | 3.12 |
+| `grpclib` | 0.4.7 | Web 与网络 | 否 | 2026-08-18 | 3.12 |
+| `grpfpy` | 0.1.22 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `grub2-theme-preview` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `gruut-lang-de` | 2.0.1 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `gruut_lang_en` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `gruut_lang_es` | 2.0.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `gruut_lang_fr` | 2.0.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `grz-check` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `grz-cli` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `grz-common` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `grz-pydantic-models` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `grzctl` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `gs_quant` | 2.1.18 | 其他 | 否 | - | 3.12 |
+| `gsab` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `gsctl` | 0.31.0a20260820 | 其他 | 否 | - | 3.12 |
+| `gsd` | 5.0.1 | 其他 | 是 | - | 3.12 |
+| `gseapy` | 1.1.9 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `gseapy` | 1.3.1 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `gsheetstables` | 5.1.1 | 其他 | 否 | - | 3.12 |
+| `gshock-api` | 2.0.46 | Web 与网络 | 是 | - | 3.12 |
+| `gsi-protocol-installer` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `gsplot` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `gspread` | 6.2.1 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `gspread-formatting` | 1.2.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `gspread_asyncio` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `GSpreadPlus` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `gssapi` | 1.11.1 | 其他 | 是 | - | 3.12 |
+| `gssapi` | 1.12.0 | 其他 | 是 | - | 3.12 |
+| `gst-indent` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `gstools` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `gstools_cython` | 1.2.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `gsvd4py` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `gsw` | 3.6.23 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `gt-all-minilm-l6-v2` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `gt_api` | 0.317.5 | Web 与网络 | 否 | - | 3.12 |
+| `gtagora-connector` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `gtars` | 0.9.2 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `gtdb-tree` | 0.1.9 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gtdbtk` | 2.7.2 | 其他 | 否 | - | 3.12 |
+| `gtfparse` | 2.8.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `gtfreader` | 0.2.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `gtfreader` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `gtfreader` | 0.3.1 | 其他 | 是 | - | 3.12 |
+| `gtfs-digester` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gtfsutils` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `gtime` | 0.8.4 | 其他 | 否 | - | 3.12 |
+| `gtirb` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `gtlab` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `gtm-linear` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `gto` | 1.10.1 | 其他 | 否 | - | 3.12 |
+| `gtpyhop` | 2.0.2 | 其他 | 是 | - | 3.12 |
+| `gtravyl` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `gts-agency_python-sdk` | 0.0.1rc14 | 其他 | 否 | - | 3.12 |
+| `guacalib` | 0.28 | 其他 | 否 | - | 3.12 |
+| `guacamole` | 0.9.2 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `guara` | 0.0.25 | 其他 | 否 | - | 3.12 |
+| `guard-agent` | 2.8.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `guard-core-mcp` | 0.1.7 | AI 与机器学习 | 否 | - | 3.12 |
+| `guardana-cli` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `guardana-core` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `guardana-report` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `guardana-rules` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `guardian` | 0.2.3 | 其他 | 是 | 2026-06-17 | 3.12 |
+| `guardian-runtime` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `guardian-type-enforcer` | 2.0.0 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `guardian-type-enforcer` | 4.0.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `GuardianUnivalle-Benito-Yucra` | 1.1.45 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `guardnet` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `guardops` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `guardpycfn` | 0.1.0 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `guardrails-ai` | 0.11.0 | AI 与机器学习 | 否 | 2026-09-13 | 3.12 |
+| `guardrails-ai-sdk` | 0.5.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `guardrails-ai-types` | 0.5.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `guardrails-api` | 0.4.4 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `guardrails-api-client` | 0.4.0 | Web 与网络 | 否 | 2026-07-21 | 3.12 |
+| `guardrails_hub_types` | 0.0.4 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `guava-rt` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `guavahash` | 1.0.2 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `guess-the-duck` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `guess_language-spirit` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `guessing-game-proton` | 0.1.2 | 基础设施与云服务 | 是 | 2026-07-27 | 3.12 |
+| `guessit` | 4.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `gufo_http` | 0.7.0 | Web 与网络 | 是 | 2026-09-09 | 3.12 |
+| `gufo_ping` | 0.7.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14 |
+| `gufo_snmp` | 0.12.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `GuGa` | 1.5.2 | 其他 | 否 | - | 3.12 |
+| `gui_library` | 0.11.6 | 基础设施与云服务 | 否 | - | 3.12 |
+| `guidance` | 0.3.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `guidelinely` | 1.0.39 | 其他 | 否 | - | 3.12 |
+| `GuildWars2-API-Client` | 0.8.0 | Web 与网络 | 否 | - | 3.12 |
+| `guile` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `guillotina` | 7.1.4 | 其他 | 是 | - | 3.12 |
+| `guillotina_audit` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `guillotina_elasticsearch` | 9.0.1 | 数据库与存储 | 否 | - | 3.12 |
+| `guillotina_gcloudstorage` | 7.0.0 | 其他 | 否 | - | 3.12 |
+| `gulagcleaner` | 0.16.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `gum-wrapper` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `gumloop` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `gumnut-sdk` | 0.158.0 | 其他 | 否 | - | 3.12 |
+| `gundi-client-v2` | 3.6.3 | 其他 | 否 | - | 3.12 |
+| `gundi-core` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `gunfolds` | 0.0.33 | 其他 | 否 | - | 3.12 |
+| `gunicorn` | 26.0.0 | Web 与网络 | 否 | 2026-07-10 | 3.12 |
+| `gunpowder` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `guntamatic` | 1.9.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `guppy-neuro` | 2.0.0b1 | 其他 | 否 | - | 3.12 |
+| `guppy3` | 3.1.7 | 其他 | 是 | - | 3.12 |
+| `gurk` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `gurucloud-kb` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `gurux_dlms` | 1.0.202 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gushwork-rag` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `gv-cli` | 1.10.9 | 其他 | 否 | - | 3.12 |
+| `gvar` | 13.1.9 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gvgen` | 1 | 其他 | 否 | - | 3.12 |
+| `gvgen` | 1.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `gvm-tools` | 26.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `gvmkit-build` | 0.3.19 | 开发工具与测试 | 是 | 2026-08-04 | 3.12 |
+| `gvsbuild` | 2026.8.0 | 其他 | 否 | - | 3.12 |
+| `gw_dsl_parser` | 0.1.49.1 | 其他 | 否 | - | 3.12 |
+| `gwcloud-python` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `gwcs` | 1.0.3 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `gwdatafind` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `gwenflow` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `gwframe` | 0.8.4 | 其他 | 是 | - | 3.12 |
+| `gwlearn` | 0.2.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gwModels` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `gworkspace-mcp` | 0.6.0 | AI 与机器学习 | 否 | 2026-08-31 | 3.12 |
+| `gwosc` | 0.8.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `gws-cli` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `gwseq-io` | 0.1.11 | 其他 | 是 | - | 3.12 |
+| `gwz` | 0.10.5 | 其他 | 是 | - | 3.12 |
+| `gx2` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `gxabm` | 2.14.0 | 其他 | 否 | - | 3.12 |
+| `gxformat2` | 0.27.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `gym` | 0.23.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `gym` | 0.26.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `gym-cas` | 1.1.8 | 其他 | 否 | - | 3.12 |
+| `gym-collabsort` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `gym-notices` | 0.1.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `gymnasium` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `gymnasium_2048` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `gyp-next` | 0.22.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `gyver-attrs-converter` | 0.4.2 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `gzinfo` | 1.0.3 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `gzip-stream` | 1.2.0 | 其他 | 否 | 2026-07-14 | 3.12 |

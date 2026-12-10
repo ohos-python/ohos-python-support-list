@@ -1,1 +1,1 @@
-[{"id":54672,"name":"qjs-wasi-reactor.wasm","version":"0.16.2","adapted":true,"completed_at":"-","category":"other"},{"id":8057,"name":"qjson5","version":"1.0.3","adapted":true,"completed_at":"2026-07-31","category":"other"}]
+[{"id":54672,"name":"qjs-wasi-reactor.wasm","version":"0.16.2","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]},{"id":8057,"name":"qjson5","version":"1.0.3","adapted":true,"completed_at":"2026-07-31","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}]

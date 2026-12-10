@@ -1,9 +1,9 @@
 {
   "source_url": "https://cnb.cool/OpenHarmonyPCDeveloper/pypi",
-  "checked_at": "2026-12-04T15:31:20+08:00",
-  "package_count": 6983,
-  "version_count": 8188,
+  "checked_at": "2026-12-10T14:50:17+08:00",
+  "package_count": 7129,
+  "version_count": 8405,
   "rule": "normalized-name-and-exact-version",
-  "source_sha256": "47c472d46489f656923c24181692b2c45c4ad10a438e4fa7c52d6cc6a219689f",
-  "snapshot_sha256": "3ac2ec300592b8234e5eac85ae447c2fb8e6889fa4ba8368c43ee8dfc7cd9842"
+  "source_sha256": "67d3a99692523800e98c19c634c72abefed465d65dffa6206a68b860a0642f8b",
+  "snapshot_sha256": "ccf7603538a64879c050415d6f001bb78aaa77231f913f648b7a612c45218419"
 }

@@ -1,1 +1,1 @@
-[{"id":33360,"name":"c-struct-data-parser","version":"0.5.2","adapted":false,"completed_at":"-","category":"data-science"},{"id":35013,"name":"C_healthy","version":"0.3.0","adapted":false,"completed_at":"-","category":"other"}]
+[{"id":33360,"name":"c-struct-data-parser","version":"0.5.2","adapted":false,"completed_at":"-","category":"data-science","python_versions":["3.12"]},{"id":35013,"name":"C_healthy","version":"0.3.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}]

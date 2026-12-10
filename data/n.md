@@ -1,1105 +1,1135 @@
-# N 开头的 Python 包（1,099 个）
+# N 开头的 Python 包（1,129 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `n-commit` | 0.5.1 | 其他 | 是 | - |
-| `n-link-simulator` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `n-metrics` | 0.8.4 | 其他 | 是 | - |
-| `n1mm-mcp` | 0.1.5 | AI 与机器学习 | 否 | - |
-| `na-seq` | 0.3.5 | 其他 | 是 | 2026-07-27 |
-| `naas` | 3.0.0a0 | 其他 | 否 | 2026-08-29 |
-| `naas-drivers` | 1.0.0a0 | 其他 | 否 | - |
-| `NaaVRE_catalogue_jupyterlab` | 0.2.0 | 数据科学与计算 | 否 | - |
-| `NaaVRE_containerizer_jupyterlab` | 0.5.1 | 数据科学与计算 | 否 | - |
-| `NaaVRE_workflow_jupyterlab` | 0.6.2 | 数据科学与计算 | 否 | - |
-| `nab` | 0.0.14 | 其他 | 否 | - |
-| `nab-index` | 0.0.14 | 其他 | 否 | 2026-09-14 |
-| `nab-provider` | 0.0.14 | 其他 | 否 | 2026-09-15 |
-| `nab-python` | 0.0.13 | 其他 | 否 | - |
-| `nab-resolver` | 0.0.14 | 其他 | 否 | 2026-09-14 |
-| `nac-validate` | 2.0.0 | 其他 | 否 | 2026-08-31 |
-| `nac-yaml` | 2.0.0 | 其他 | 否 | 2026-08-27 |
-| `nachos` | 0.1.26 | 其他 | 否 | - |
-| `nacos-sdk-python` | 3.2.0 | 其他 | 否 | - |
-| `nacos-sdk-rust-binding-py` | 0.8.0 | 其他 | 是 | 2026-07-27 |
-| `nacwrap` | 1.2 | 其他 | 否 | - |
-| `nadi-py` | 0.8.1 | 其他 | 是 | 2026-07-27 |
-| `nadirclaw` | 0.22.0 | 其他 | 否 | - |
-| `nadouf-math` | 0.1.1 | 数据科学与计算 | 是 | 2026-07-27 |
-| `nadzoring` | 0.2.2 | 其他 | 否 | - |
-| `nafas` | 1.5 | 其他 | 否 | - |
-| `nagents` | 0.4.4 | 其他 | 否 | - |
-| `nagisa` | 0.2.11 | 其他 | 是 | - |
-| `nagisa` | 0.3.0 | 其他 | 是 | 2026-07-09 |
-| `nagoya-bus-mcp` | 0.10.0 | AI 与机器学习 | 否 | - |
-| `nai-security` | 1.12.2 | 基础设施与云服务 | 否 | - |
-| `naif_eop_high_prec` | 2026.5.9 | 其他 | 否 | 2026-09-15 |
-| `nalogovich` | 1.0.11 | 其他 | 否 | - |
-| `naluacq` | 0.4.11 | 其他 | 是 | - |
-| `namecheap-python` | 3.1.0 | 其他 | 否 | - |
-| `nameco` | 1.4.1 | 其他 | 否 | - |
-| `named` | 1.4.2 | 其他 | 否 | 2026-07-16 |
-| `namedivider-core` | 0.2.3 | 其他 | 是 | - |
-| `namedlist` | 1.8 | 其他 | 否 | 2026-07-09 |
-| `nameparser` | 1.4.0 | 其他 | 否 | 2026-07-15 |
-| `namer` | 1.19.20 | 其他 | 否 | 2026-08-31 |
-| `names-generator` | 0.2.0 | 其他 | 否 | 2026-07-06 |
-| `namespaces.py` | 1.0.1 | 其他 | 是 | 2026-08-15 |
-| `namespaxe` | 0.2.3 | 其他 | 否 | - |
-| `namex` | 0.1.0 | 其他 | 否 | 2026-07-05 |
-| `nami-surf` | 0.2.23 | 其他 | 否 | - |
-| `namings` | 1.0.8 | 其他 | 否 | - |
-| `Nanashi-OpenShock-MCP` | 0.0.1.6 | AI 与机器学习 | 否 | - |
-| `Nanashi-OpenShockPY` | 0.1.0.0 | 其他 | 否 | - |
-| `nanasqlite` | 1.6.0 | 数据库与存储 | 否 | - |
-| `nanite` | 4.2.3 | 其他 | 否 | 2026-08-29 |
-| `nanitics` | 0.15.0 | 其他 | 否 | - |
-| `nanmesh-memory` | 0.5.0 | 其他 | 否 | - |
-| `nano` | 1.2.0 | 其他 | 否 | 2026-08-25 |
-| `nano-banana-pro-cli` | 2026.8.9.0 | 其他 | 否 | - |
-| `nano-openclaw` | 0.0.57 | 其他 | 否 | 2026-08-31 |
-| `nano-pdf` | 0.2.1 | 通用办公 | 否 | - |
-| `nano-template` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `nano-vectordb` | 0.0.4.3 | 其他 | 否 | 2026-07-07 |
-| `nano-vm-mcp` | 0.4.6 | AI 与机器学习 | 否 | - |
-| `nano-wait` | 7.1.0 | 其他 | 否 | - |
-| `nanoargs` | 0.2.0 | 其他 | 否 | - |
-| `nanoarrow` | 0.8.0 | 其他 | 是 | 2026-07-31 |
-| `nanobanana-mcp-server` | 0.4.5 | AI 与机器学习 | 是 | 2026-09-15 |
-| `nanobind` | 2.13.0 | 其他 | 否 | 2026-07-14 |
-| `nanodisort` | 0.2.0 | 开发工具与测试 | 是 | - |
-| `nanodjango` | 0.16.3 | Web 与网络 | 是 | 2026-09-13 |
-| `nanoget` | 1.19.5 | 其他 | 否 | - |
-| `nanograd-bgriebel` | 0.1.4 | 其他 | 是 | 2026-08-15 |
-| `nanograph-sdk` | 0.2.3 | 其他 | 否 | - |
-| `nanohub-mcp` | 0.3.3 | AI 与机器学习 | 否 | - |
-| `nanohub-uidl` | 0.1.13 | 其他 | 否 | - |
-| `nanoid` | 2.0.0 | 其他 | 否 | 2026-07-03 |
-| `nanoimagingpack` | 2.1.5 | 其他 | 否 | - |
-| `nanokvm` | 1.2.0 | 其他 | 否 | - |
-| `nanolsap` | 0.1.4 | 其他 | 是 | 2026-07-31 |
-| `nanomanifold` | 0.8.0 | 其他 | 否 | - |
-| `nanonis_reader` | 0.3.0 | 其他 | 否 | - |
-| `nanopandas` | 0.0.dev1 | 数据科学与计算 | 是 | 2026-08-25 |
-| `nanopb` | 0.4.9.1 | 其他 | 否 | 2026-08-18 |
-| `nanoplot` | 1.47.2 | 其他 | 否 | 2026-08-31 |
-| `nanopub` | 2.2.2 | 其他 | 否 | - |
-| `nanopub-sign` | 0.2.0 | 其他 | 是 | 2026-08-16 |
-| `nanopy` | 28.0.1.post26 | 其他 | 是 | 2026-07-27 |
-| `nanoshot-stamp` | 0.1.0a6 | 其他 | 否 | - |
-| `nanosrv` | 0.2.0 | 其他 | 是 | - |
-| `nanotime` | 0.5.2 | 其他 | 否 | 2026-07-08 |
-| `nanots` | 0.31.0 | 其他 | 是 | - |
-| `nanowakeword` | 3.0.0 | 其他 | 否 | - |
-| `napari-metadata` | 0.4.0 | 其他 | 否 | - |
-| `napari-plugin-engine` | 0.2.1 | 其他 | 否 | 2026-07-08 |
-| `napari-spam` | 0.0.12 | 其他 | 是 | - |
-| `napf` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `napistu` | 0.11.1 | 其他 | 否 | - |
-| `narada` | 0.2.12 | 其他 | 否 | - |
-| `narada-core` | 0.1.9 | 其他 | 否 | - |
-| `nardial` | 0.3.3 | 其他 | 否 | - |
-| `narpyn` | 0.2.0 | 其他 | 否 | 2026-08-18 |
-| `narRaters` | 0.3.15 | 其他 | 否 | - |
-| `narumii` | 0.4.0 | 其他 | 否 | - |
-| `narwhals` | 2.26.0 | 其他 | 否 | - |
-| `nasap-net` | 1.3.0 | 其他 | 否 | - |
-| `nasdaq-data-link` | 1.0.4 | 数据科学与计算 | 否 | 2026-07-09 |
-| `nashopt` | 1.2.4 | 其他 | 否 | - |
-| `nassl` | 5.4.0 | 其他 | 是 | 2026-09-10 |
-| `nateeganmathpackagelinfinnum` | 0.1.10 | 其他 | 否 | - |
-| `nativ-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
-| `nativeblend` | 0.3.3.1 | 其他 | 否 | - |
-| `natizon` | 0.4.3 | 其他 | 否 | - |
-| `natnet` | 0.3.0 | 其他 | 否 | - |
-| `nats-py` | 2.15.0 | 其他 | 否 | 2026-07-03 |
-| `nats-server-bin` | 2.12.4 | 其他 | 是 | - |
-| `nats-sinks` | 0.4.3 | 其他 | 否 | - |
-| `natsapi` | 0.1.4 | 其他 | 否 | - |
-| `nattka` | 0.4.3 | 其他 | 否 | - |
-| `natural-agi-common` | 0.1.56 | 其他 | 否 | - |
-| `nautica` | 3.2.6 | 其他 | 否 | - |
-| `nautilus-open-any-terminal` | 0.8.3 | 其他 | 否 | - |
-| `nautilus_ibapi` | 10.46.1 | 其他 | 否 | 2026-08-25 |
-| `nav_rs` | 0.1.0 | 其他 | 是 | 2026-08-19 |
-| `navani` | 0.1.21 | 其他 | 否 | - |
-| `navconfig` | 2.4.1 | 其他 | 是 | - |
-| `navconfig` | 2.5.1 | 其他 | 是 | 2026-09-16 |
-| `navegador-automate` | 0.1.7 | 其他 | 否 | - |
-| `navi-pro` | 8.6.4 | 其他 | 否 | 2026-08-28 |
-| `navicat_marc` | 0.2.8 | 其他 | 否 | - |
-| `navtk` | 2.1.0.post8.dev0 | 其他 | 是 | 2026-09-10 |
-| `navv` | 4.2.0 | 其他 | 否 | - |
-| `nazo-image-utils` | 0.1.0 | 基础设施与云服务 | 是 | 2026-07-27 |
-| `nazo_rand` | 0.1.1 | 其他 | 是 | 2026-08-15 |
-| `nb-clean` | 4.0.1 | 其他 | 否 | 2026-07-23 |
-| `nb-cli` | 1.7.4 | 其他 | 否 | - |
-| `nb-cmd` | 0.3 | 其他 | 否 | - |
-| `nba-api` | 1.11.4 | Web 与网络 | 否 | 2026-08-06 |
-| `nbcheck` | 0.0.5 | 其他 | 否 | - |
-| `nbclass` | 1.5.3 | 其他 | 否 | - |
-| `nbclient` | 0.11.0 | 其他 | 否 | - |
-| `nbconvert` | 5.6.1 | 其他 | 否 | 2026-06-30 |
-| `nbdev` | 3.3.24 | 其他 | 否 | - |
-| `nbdev-apl` | 0.0.2383 | 其他 | 否 | 2026-07-27 |
-| `nbdev-django` | 0.0.2399 | Web 与网络 | 否 | 2026-07-24 |
-| `nbdev-numpy` | - | 数据科学与计算 | 否 | 2026-06-30 |
-| `nbdev-pandas` | - | 数据科学与计算 | 否 | 2026-06-30 |
-| `nbdev-pytorch` | 0.0.2385 | AI 与机器学习 | 否 | 2026-07-16 |
-| `nbdev-scipy` | 0.0.2376 | 数据科学与计算 | 否 | 2026-07-07 |
-| `nbdev-sphinx` | 0.0.2398 | 开发工具与测试 | 否 | 2026-07-06 |
-| `nbdev-stdlib` | 0.0.2404 | 其他 | 否 | 2026-07-16 |
-| `nbdime` | 4.0.4 | 其他 | 否 | - |
-| `nbdmux` | 0.9.2 | 其他 | 否 | 2026-09-09 |
-| `nber-cli` | 0.11.0 | 其他 | 否 | - |
-| `nbformat` | 5.10.4 | 其他 | 否 | 2026-07-11 |
-| `nbimgextract` | 0.3.0 | 其他 | 是 | 2026-07-27 |
-| `nbklu` | 0.3.0 | 其他 | 是 | 2026-07-27 |
-| `nbkp` | 1.0.2 | 其他 | 否 | - |
-| `nbmake` | 1.5.5 | 其他 | 否 | - |
-| `nbmath` | 1.4.0 | 其他 | 是 | - |
-| `nbparameterise` | - | 其他 | 否 | 2026-07-01 |
-| `nbqa` | 1.9.1 | 其他 | 否 | - |
-| `nbsite` | 0.10.0a1 | 其他 | 否 | 2026-08-28 |
-| `nbsphinx` | 0.9.8 | 开发工具与测试 | 否 | 2026-07-16 |
-| `nbsphinx-link` | 1.4.1 | 开发工具与测试 | 否 | 2026-09-14 |
-| `nbstripout` | 0.9.1 | 其他 | 否 | 2026-09-09 |
-| `nbstripout-fast` | 1.1.2 | 其他 | 是 | 2026-07-31 |
-| `nbt2dict` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `nbtoolbelt` | 2026.4.1 | 其他 | 否 | 2026-08-06 |
-| `nbxsync` | 1.0.5 | 其他 | 是 | - |
-| `nbzip` | 0.1.0 | 其他 | 否 | 2026-07-08 |
-| `nc` | 1.2.0 | 其他 | 否 | - |
-| `nc-claw` | 0.8.11 | 其他 | 是 | - |
-| `nc-py-api` | 0.30.3 | Web 与网络 | 否 | 2026-09-10 |
-| `nc-time-axis` | 1.4.1 | 其他 | 否 | 2026-07-08 |
-| `nc-user-terminator` | 0.1.23 | 其他 | 否 | - |
-| `ncae-sdk` | 0.1.17 | 其他 | 否 | - |
-| `ncatbot5` | 5.5.7 | 其他 | 否 | - |
-| `ncbi-datasets-pyclient` | 18.35.0 | 其他 | 否 | - |
-| `ncclient` | 0.7.1 | 其他 | 否 | - |
-| `ncdump-rich` | 0.5.4 | 其他 | 否 | - |
-| `ncftools` | 0.9.1 | 其他 | 否 | - |
-| `nchash-rs` | 0.1.0 | 其他 | 是 | 2026-08-25 |
-| `ncls` | 0.0.70 | 其他 | 是 | 2026-08-18 |
-| `nclutils` | 3.4.4 | 其他 | 否 | - |
-| `ncm` | 0.0.71 | 其他 | 否 | - |
-| `ncnn` | 1.0.20260526 | 其他 | 是 | 2026-09-01 |
-| `ncompress` | 1.0.2 | 其他 | 是 | 2026-07-10 |
-| `Ncore` | 0.9.834 | 其他 | 是 | 2026-07-22 |
-| `ncplot` | 0.4.0 | 其他 | 否 | - |
-| `ncrystal-core` | 4.4.6 | 其他 | 是 | 2026-07-27 |
-| `ncut_pytorch` | 3.2.0 | AI 与机器学习 | 否 | 2026-09-17 |
-| `ncw` | 0.5.5 | 其他 | 否 | - |
-| `nd2k` | 0.9.4 | 其他 | 否 | - |
-| `nd2py` | 3.4.1 | 其他 | 否 | - |
-| `ndbc-api` | 0.26.7.25.2 | Web 与网络 | 否 | - |
-| `ndcube` | 2.4.1 | 其他 | 否 | 2026-09-10 |
-| `ndeflib` | 0.3.3 | 其他 | 否 | 2026-07-06 |
-| `ndex2` | 3.12.0 | 其他 | 否 | 2026-09-14 |
-| `ndfind` | 0.4.1 | 其他 | 是 | 2026-07-31 |
-| `ndicapi` | 3.7.5 | 其他 | 是 | 2026-07-22 |
-| `ndicts` | 0.3.0 | 其他 | 否 | 2026-07-16 |
-| `ndimage-enaml` | 0.0.13 | 其他 | 否 | - |
-| `ndindex` | 1.10.1 | 其他 | 是 | 2026-08-18 |
-| `ndjson` | 0.3.1 | 其他 | 否 | 2026-07-03 |
-| `ndlib` | 6.0.1 | 其他 | 否 | 2026-08-29 |
-| `ndnc` | 0.0.6 | 其他 | 否 | - |
-| `ndonnx` | 0.21.0 | AI 与机器学习 | 否 | 2026-08-31 |
-| `ndp-ep` | 0.8.1 | 其他 | 否 | - |
-| `ndpolator` | 1.3.0 | 其他 | 是 | 2026-07-22 |
-| `ndpolator` | 1.3.1 | 其他 | 是 | 2026-09-17 |
-| `nds-mapviewer` | 2026.3.2.dev142 | 其他 | 否 | 2026-09-16 |
-| `ndsdk-scaffolding` | 1.0.6 | 其他 | 否 | - |
-| `ndslive-math` | 1.1.0 | 数据科学与计算 | 否 | - |
-| `ndslive-setup` | 2026.2.0.post2 | 其他 | 否 | - |
-| `ndtkit-api` | 0.0.32 | Web 与网络 | 是 | - |
-| `ndx-ethogram` | 0.1.0 | 其他 | 否 | - |
-| `ndx-guppy` | 0.1.0 | 其他 | 否 | - |
-| `ndx-pose` | 0.3.0 | 其他 | 否 | 2026-09-13 |
-| `ndx-sound` | 0.2.3 | 其他 | 否 | 2026-08-30 |
-| `ndx-vame` | 0.3.2 | 其他 | 否 | - |
-| `neakasa-litterbox-sdk` | 0.2.2 | 其他 | 否 | - |
-| `NearBeach` | 0.31.110 | 其他 | 否 | 2026-08-26 |
-| `nearust` | 0.6.1 | 其他 | 是 | 2026-07-31 |
-| `nebelung` | 2.14.4 | 其他 | 否 | - |
-| `nebula-sdk` | 1.6.2 | 其他 | 否 | 2026-08-30 |
-| `nebulaos` | 0.2.0a2.post6 | 其他 | 否 | - |
-| `necstdb` | 0.2.10 | 其他 | 否 | - |
-| `nectarallocationclient` | 2.1.0 | 其他 | 否 | 2026-08-27 |
-| `nedo-vision-worker` | 1.3.17 | 其他 | 否 | - |
-| `needle-python` | 0.6.0 | 其他 | 否 | 2026-08-08 |
-| `needletail` | 0.7.0 | 其他 | 是 | 2026-08-19 |
-| `needletail` | 0.7.3 | 其他 | 是 | 2026-08-28 |
-| `neewer` | 0.1.4 | 其他 | 否 | - |
-| `negmas` | 0.15.7 | 其他 | 否 | 2026-09-17 |
-| `negmas-llm` | 0.4.3 | AI 与机器学习 | 否 | - |
-| `negspacy` | 1.1.0 | AI 与机器学习 | 否 | 2026-09-10 |
-| `negspy` | 0.3.2 | 其他 | 否 | - |
-| `nekocli` | 7.2 | 其他 | 是 | - |
-| `nekomata` | 1.10.0 | 其他 | 否 | - |
-| `nekova-lang` | 1.13.0 | 其他 | 否 | - |
-| `nemo` | 8.0.2 | 其他 | 否 | 2026-09-10 |
-| `NEMO-allauth` | 3.0.0 | 其他 | 否 | - |
-| `NEMO-billing` | 5.0.4 | 其他 | 否 | 2026-09-15 |
-| `NEMO-CE` | 8.1.1 | 其他 | 否 | - |
-| `NEMO-custom-forms` | 1.3.14 | 其他 | 否 | - |
-| `nemo-evaluator` | 0.3.0 | 其他 | 否 | 2026-09-14 |
-| `NEMO-floor-plans` | 1.1.0 | 其他 | 否 | - |
-| `NEMO-hydra` | 0.3.0 | 其他 | 否 | - |
-| `NEMO-online-training` | 1.1.1 | 其他 | 否 | - |
-| `NEMO-osticket` | 2.1.0 | 其他 | 否 | - |
-| `NEMO-rs2-access` | 1.7.0 | 其他 | 否 | - |
-| `NEMO-user-details` | 1.12.1 | 其他 | 否 | - |
-| `nemoguardrails` | 0.24.0 | 其他 | 否 | 2026-09-10 |
-| `nemotron-graphic-elements-v1` | 1.0.1.dev20260713042733 | 其他 | 否 | 2026-09-14 |
-| `nemotron-page-elements-v3` | 3.0.2.dev20260720042916 | 其他 | 否 | 2026-08-30 |
-| `nemotron-table-structure-v1` | 1.0.1.dev20260720042916 | 其他 | 否 | 2026-09-14 |
-| `nemreader` | 1.0.0 | 其他 | 否 | - |
-| `NEMtropy` | 4.0.0 | 其他 | 否 | - |
-| `nemwriter` | 0.6.0 | 其他 | 否 | - |
-| `neo3crypto` | 0.4.4 | 其他 | 是 | 2026-08-06 |
-| `neo4j` | 6.3.0 | 数据库与存储 | 否 | 2026-09-09 |
-| `neo4j-agent-memory` | 0.5.0 | 数据库与存储 | 否 | 2026-09-14 |
-| `neo4j-driver` | 4.4.13 | 数据库与存储 | 否 | 2026-08-18 |
-| `neo4j-python-migrations` | 0.1.5 | 数据库与存储 | 否 | - |
-| `neo4j-rust-ext` | 6.2.0.0 | 数据库与存储 | 是 | 2026-07-09 |
-| `neo4j-viz` | 1.8.0 | 数据库与存储 | 否 | - |
-| `NeoBase` | 0.36.3 | 其他 | 否 | 2026-08-25 |
-| `neofin-toolbox` | 2.2.13 | 其他 | 否 | - |
-| `neofoodclub` | 1.0.20 | 其他 | 是 | 2026-07-22 |
-| `neogram` | 10.1.5 | 其他 | 否 | - |
-| `neograph` | 0.7.7 | 其他 | 否 | - |
-| `neologdn` | 0.5.6 | 其他 | 是 | 2026-07-27 |
-| `neologism` | 1.1.0 | 其他 | 否 | 2026-08-27 |
-| `neomodel` | 7.0.0 | 其他 | 否 | - |
-| `neon-data-models` | 0.0.3a5 | 数据科学与计算 | 否 | - |
-| `neon-minerva` | 0.4.1 | 其他 | 否 | - |
-| `neon_mq_connector` | 0.10.1a2 | 其他 | 否 | - |
-| `NeonBunny` | 1.13.0 | 其他 | 否 | - |
-| `neondroplets` | 1.0.8 | 其他 | 否 | - |
-| `neonrp` | 0.4.0 | 其他 | 否 | - |
-| `neonutilities` | 2.0.1 | 其他 | 否 | - |
-| `neopdf-cli` | 0.4.0 | 通用办公 | 是 | - |
-| `neops_workflow_engine_client` | 0.42.2b3 | 其他 | 否 | - |
-| `neosqlite` | 1.14.15 | 数据库与存储 | 否 | - |
-| `neoteroi-mkdocs` | 1.2.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `neotime` | 1.7.4 | 其他 | 否 | 2026-07-06 |
-| `nep-adapters` | 1.0.3 | 其他 | 是 | - |
-| `nepal-sub-divisions` | 0.0.11 | 其他 | 否 | - |
-| `nepali-datetime` | 1.0.8.5 | 其他 | 否 | 2026-08-25 |
-| `nepattern` | 0.7.8 | 其他 | 否 | 2026-08-25 |
-| `nepse-data-api` | 1.0.0.3 | 数据科学与计算 | 否 | - |
-| `neptoon` | 0.14.0 | 其他 | 否 | - |
-| `NepTrain` | 3.0.0 | 其他 | 否 | - |
-| `neptune-api` | 0.26.0 | Web 与网络 | 否 | 2026-07-03 |
-| `neptune-fetcher` | 0.23.0 | 其他 | 否 | 2026-08-28 |
-| `neptune-query` | 1.14.1 | 其他 | 否 | 2026-09-10 |
-| `neqsimapi-connector` | 1.2.0 | Web 与网络 | 否 | - |
-| `nequick` | 1.0.0 | 其他 | 是 | 2026-08-15 |
-| `nequip-allegro` | 0.8.3 | 其他 | 否 | - |
-| `nercone-fastget` | 9.0.0 | 其他 | 否 | - |
-| `nercone-kaede` | 3.2.1 | 其他 | 否 | - |
-| `nercone-modern` | 6.1.0 | 其他 | 否 | - |
-| `nereids-gui` | 0.3.0 | 基础设施与云服务 | 是 | - |
-| `neris_api_client` | 1.5.5 | Web 与网络 | 否 | 2026-08-30 |
-| `Nerium` | 0.15.0 | 其他 | 否 | - |
-| `neruva-control` | 0.10.1 | 其他 | 否 | - |
-| `neruva-mcp` | 0.58.0 | AI 与机器学习 | 否 | 2026-09-17 |
-| `neruva-record` | 0.30.0 | 其他 | 否 | - |
-| `nes-emulator-py` | 9.0.0 | 其他 | 是 | 2026-08-15 |
-| `nessie-py` | 1.1.1 | 其他 | 是 | 2026-09-04 |
-| `nest-asyncio` | 1.6.0 | 其他 | 否 | 2026-07-10 |
-| `nested-lookup` | 0.2.25 | 其他 | 否 | 2026-08-18 |
-| `nested-pandas` | 0.7.0 | 数据科学与计算 | 否 | 2026-08-25 |
-| `nested_ragged_tensors` | 0.3.0 | 其他 | 否 | 2026-08-29 |
-| `nestedtext` | 3.8 | 其他 | 否 | 2026-07-07 |
-| `nestipy` | 0.10.1 | 其他 | 否 | - |
-| `nestipy-cli` | 0.11.1 | 其他 | 否 | - |
-| `netaddr` | 1.3.0 | 其他 | 否 | 2026-09-09 |
-| `netaddr-pydantic` | 0.3.1 | 其他 | 否 | - |
-| `netapp-lib` | 2021.6.25 | 其他 | 否 | 2026-07-24 |
-| `netapp-ontap` | 9.18.1.0 | 其他 | 否 | 2026-08-01 |
-| `netbox-catalyst-center` | 1.9.0 | 其他 | 是 | - |
-| `netbox-custom-objects-tab` | 2.4.1 | 其他 | 是 | - |
-| `netbox-ipcalculator` | 1.4.11 | 其他 | 否 | 2026-07-24 |
-| `netbox-manager` | 0.20260810.0 | 其他 | 否 | - |
-| `netbox-sqlquery` | 0.2.0 | 其他 | 是 | - |
-| `netbox-super-cli` | 1.4.0 | 其他 | 否 | - |
-| `netbox-vcloud` | 0.2.8 | 其他 | 否 | - |
-| `netCDF4` | 1.7.3 | 数据科学与计算 | 是 | - |
-| `netCDF4` | 1.7.4 | 数据科学与计算 | 是 | 2026-09-09 |
-| `netCDF4` | 1.7.5 | 数据科学与计算 | 是 | - |
-| `netconf-client` | 3.6.0 | 其他 | 否 | 2026-09-09 |
-| `netdoc-collector` | 0.7.2 | 其他 | 否 | - |
-| `netdoc-sdk` | 0.7.2 | 其他 | 否 | - |
-| `NetEase-MusicBox` | 0.5.2 | 其他 | 否 | - |
-| `netext` | 0.5.0 | 其他 | 是 | 2026-07-31 |
-| `netflix-spectator-py` | 1.1.2 | 其他 | 否 | 2026-07-04 |
-| `nethsm` | 2.1.2 | 其他 | 否 | - |
-| `netifaces` | 0.11.0 | 其他 | 是 | 2026-07-15 |
-| `netifaces-binary` | 0.11.0 | 其他 | 是 | - |
-| `netifaces-plus` | 0.12.4 | 其他 | 是 | 2026-08-19 |
-| `netifaces-plus` | 0.12.5 | 其他 | 否 | 2026-08-10~08-11 |
-| `netifaces2` | 0.0.22 | 其他 | 否 | 2026-07-10 |
-| `netifaces2` | 0.1.0 | 其他 | 是 | 2026-08-15 |
-| `Netio` | 2.0.1 | 其他 | 否 | - |
-| `netius` | 1.58.1 | 其他 | 否 | 2026-08-25 |
-| `netlas` | 0.8.2 | 其他 | 否 | - |
-| `netlibpp` | 0.0.11 | 其他 | 是 | 2026-07-27 |
-| `netlify-builds` | 1.5.0 | 其他 | 否 | - |
-| `netlist_db` | 0.4.10 | 数据库与存储 | 是 | 2026-09-09 |
-| `netpath` | 0.48.0 | 其他 | 否 | 2026-08-30 |
-| `netpicker-netbox-plugin` | 1.1.2 | 其他 | 是 | - |
-| `netpulse-discovery` | 0.1.8 | 其他 | 是 | - |
-| `netra-profiler` | 0.5.1 | 开发工具与测试 | 否 | - |
-| `netra-sdk` | 0.1.99 | 其他 | 否 | 2026-09-15 |
-| `netrias_client` | 0.6.2 | 其他 | 否 | - |
-| `netrise-turbine-sdk` | 0.1.25 | 其他 | 否 | - |
-| `netron` | 9.1.5 | 其他 | 否 | 2026-07-16 |
-| `netsmith` | 0.3.0 | 其他 | 是 | - |
-| `netsnmp-cffi` | 0.2.1 | 其他 | 是 | - |
-| `netsome` | 0.4.5 | 其他 | 否 | - |
-| `netsuite` | 0.12.0 | 其他 | 否 | - |
-| `netsuitesdk` | 3.3.0 | 其他 | 否 | - |
-| `netutils` | 1.18.0 | 其他 | 否 | 2026-08-10~08-11 |
-| `netutils` | 1.19.1 | 其他 | 否 | - |
-| `netutils` | 1.19.2 | 其他 | 否 | - |
-| `networkconfparse` | 0.3.0 | Web 与网络 | 否 | - |
-| `networking-baremetal` | 8.0.0 | Web 与网络 | 否 | - |
-| `networking-generic-switch` | 7.6.0 | Web 与网络 | 否 | - |
-| `networking-l2gw` | 22.0.0 | Web 与网络 | 否 | - |
-| `networkit` | 11.2.1 | Web 与网络 | 是 | 2026-08-13 |
-| `networkkit` | 0.1.2 | Web 与网络 | 否 | - |
-| `networklab` | 26.8 | Web 与网络 | 否 | - |
-| `networkx-algo-common-subtree` | 0.2.2 | Web 与网络 | 是 | 2026-09-04 |
-| `networkx-graph` | 0.2.7 | Web 与网络 | 是 | 2026-08-04 |
-| `networkx-stubs` | 0.0.1 | 开发工具与测试 | 否 | 2026-07-13 |
-| `networkx-temporal` | 1.4.4 | Web 与网络 | 是 | - |
-| `neuprint-python` | 0.6.3 | 其他 | 否 | - |
-| `neural-amp-modeler` | 0.13.0 | AI 与机器学习 | 是 | - |
-| `neural-observatory` | 0.5.0 | AI 与机器学习 | 否 | - |
-| `neural_compressor` | 3.9 | AI 与机器学习 | 否 | - |
-| `NeuralCore` | 1.0.10 | AI 与机器学习 | 否 | - |
-| `NeuralFoil` | 0.3.3 | AI 与机器学习 | 否 | 2026-09-13 |
-| `neuralhive` | 1.1.9 | AI 与机器学习 | 否 | - |
-| `neuralk` | 1.2.0 | AI 与机器学习 | 否 | - |
-| `neuralnode` | 2.2.7 | AI 与机器学习 | 否 | - |
-| `neuralogic` | 0.9.1 | AI 与机器学习 | 否 | - |
-| `neuralspotx` | 0.7.17 | AI 与机器学习 | 否 | - |
-| `neuratelai-mcp` | 0.3.0 | AI 与机器学习 | 否 | - |
-| `neurite` | 0.3.2 | 其他 | 否 | 2026-08-28 |
-| `neuro-cortex-memory` | 3.24.0 | 其他 | 否 | - |
-| `Neuro-fPCA-fMRI` | 0.0.15 | 其他 | 否 | - |
-| `neuro-san` | 0.7.0 | 其他 | 否 | 2026-09-10 |
-| `neuro_api` | 4.0.0 | Web 与网络 | 否 | - |
-| `neurobench` | 2.3.0 | 其他 | 否 | - |
-| `neurocaps` | 0.37.5 | 其他 | 否 | - |
-| `neuroglancer` | 2.41.2 | 其他 | 是 | - |
-| `neuroHarmonize` | 2.5.1 | 其他 | 否 | - |
-| `neurokit2` | 0.2.13 | 其他 | 否 | 2026-08-06 |
-| `neurolinker-sdk` | 0.2.0 | 其他 | 否 | - |
-| `neuromem` | 0.23.0 | 其他 | 否 | 2026-09-14 |
-| `neuromorphic-drivers` | 0.17.0 | 其他 | 是 | 2026-07-27 |
-| `neuroncli` | 4.0.1 | 其他 | 否 | - |
-| `neuronpedia` | 1.2.1 | 其他 | 否 | - |
-| `NeuronsMemoryTestPipeline` | 0.3.0 | 其他 | 否 | - |
-| `neuronum` | 2026.8.1 | 其他 | 否 | 2026-08-29 |
-| `neurora` | 2.0.1 | 其他 | 否 | - |
-| `neuroshard-ai` | 0.2.114 | AI 与机器学习 | 否 | - |
-| `neurosleepnet` | 2.0.1 | 其他 | 否 | - |
-| `neurostore_sdk` | 1.2 | 其他 | 否 | - |
-| `neurotcs` | 1.85.1 | 其他 | 否 | - |
-| `neuroviz` | 0.4.0 | 其他 | 是 | 2026-07-31 |
-| `neutraltemplate` | 0.1.3 | 其他 | 是 | - |
-| `neutron-fwaas` | 22.0.1 | 其他 | 否 | - |
-| `neutron-lib` | 5.0.1 | 其他 | 否 | - |
-| `neutron-os` | 1.4.1 | 其他 | 否 | - |
-| `neutron-vpnaas` | 29.0.0.0b1 | 其他 | 否 | - |
-| `neutronapi` | 0.6.10 | 其他 | 否 | - |
-| `neverland-core` | 0.6.3 | 其他 | 否 | - |
-| `nevu-ui` | 0.8.2.post1 | 其他 | 是 | 2026-07-27 |
-| `new-destiny` | 0.3.6 | 其他 | 否 | - |
-| `new-pykube` | 26.7.0 | 其他 | 否 | 2026-08-29 |
-| `NewareNDA` | 2026.6.11 | 其他 | 否 | 2026-09-13 |
-| `newb` | 0.26.7 | 其他 | 否 | 2026-08-07 |
-| `newick` | 1.11.0 | 其他 | 否 | 2026-07-06 |
-| `newnewtulipy` | 0.4.6.5 | 其他 | 是 | 2026-09-02 |
-| `newrelic` | 13.5.0 | 其他 | 是 | - |
-| `newrelic-api` | 1.0.6 | Web 与网络 | 否 | 2026-07-17 |
-| `newrelic-as-code` | 0.2.1 | 其他 | 否 | - |
-| `newrelic-lambda-cli` | 0.9.18 | 其他 | 否 | 2026-08-30 |
-| `newrelic-telemetry-sdk` | 0.9.0 | 其他 | 否 | 2026-07-04 |
-| `news-fetch` | 1.0.0 | 其他 | 否 | - |
-| `news-recap` | 1.9.5 | 其他 | 否 | - |
-| `newspaper4k` | 0.9.6 | 其他 | 否 | - |
-| `newspy` | 2.2.23 | 其他 | 否 | - |
-| `newsworthycharts` | 1.93.2 | 其他 | 否 | 2026-09-09 |
-| `newtools` | 2.2.489 | 其他 | 否 | 2026-07-16 |
-| `newtulipy` | 0.4.6 | 其他 | 是 | 2026-09-09 |
-| `nexenv` | 1.5.2 | 其他 | 否 | - |
-| `nexia` | 2.13.0 | 其他 | 否 | 2026-09-14 |
-| `nexios` | 3.12.3 | 其他 | 否 | 2026-09-17 |
-| `nexios_contrib` | 0.5.0 | 其他 | 否 | - |
-| `nexium_exchanger` | 0.1.19 | 其他 | 否 | - |
-| `nexium_exchanger_bot` | 0.1.11 | 其他 | 否 | - |
-| `nexla-sdk` | 1.0.8 | 其他 | 否 | - |
-| `nexocyber-networks-operator-surface` | 0.4.0 | Web 与网络 | 否 | - |
-| `nexotype-mcp` | 0.8.5 | AI 与机器学习 | 否 | - |
-| `nexrag` | 0.5.0 | 其他 | 否 | - |
-| `next-plaid-client` | 1.7.0 | 其他 | 否 | - |
-| `nextcord` | - | 其他 | 否 | 2026-07-01 |
-| `nextfempy` | 0.4.6 | 其他 | 否 | - |
-| `nextion` | 3.0.0 | 其他 | 否 | - |
-| `nextlayer-sdk-python` | 1.2.1 | 其他 | 否 | - |
-| `nextmv` | 1.10.3 | 其他 | 否 | 2026-09-15 |
-| `nextnanopy` | 1.2.0 | 其他 | 否 | - |
-| `nextrngbook` | 0.2.0 | 其他 | 是 | 2026-07-27 |
-| `nexttoken` | 0.11.0 | 其他 | 否 | - |
-| `nexu` | 0.5.47 | 其他 | 否 | - |
-| `nexus-agentos` | 1.2.3 | 其他 | 否 | - |
-| `nexus-dev-toolkit` | 3.1.7 | 其他 | 否 | - |
-| `nexus-fleet` | 2.2.1 | 其他 | 否 | - |
-| `nexus-kit` | 0.5.2 | 其他 | 否 | - |
-| `nexus-kit-fastapi` | 0.3.1 | Web 与网络 | 否 | - |
-| `nexus-legal` | 0.27.0 | 其他 | 否 | - |
-| `nexus-rpc` | 1.4.0 | Web 与网络 | 否 | 2026-07-12 |
-| `nexus_api_client` | 3.95.3 | Web 与网络 | 否 | - |
-| `nexuscalc` | 3.2.0b2 | 其他 | 否 | - |
-| `NexusFine` | 0.1.0 | 其他 | 否 | - |
-| `nexusformat` | 2.0.3 | 其他 | 否 | 2026-08-26 |
-| `nexuslog` | 0.4.4 | 其他 | 是 | - |
-| `nexusmemo` | 0.2.6 | 其他 | 否 | - |
-| `nexustoken-sdk` | 0.6.6 | 其他 | 否 | - |
-| `NexusView714` | 0.0.11 | 其他 | 否 | - |
-| `NexusViewNew` | 0.0.7 | 其他 | 否 | - |
-| `nexusx` | 6.1.2 | 其他 | 否 | - |
-| `nf-meta` | 0.4.2 | 其他 | 否 | - |
-| `nf_robot` | 5.4.2 | 其他 | 否 | 2026-09-09 |
-| `nfinitmonkeys-cortex-sdk` | 2.2.0 | 其他 | 否 | - |
-| `nfixplanet` | 0.1.11 | 其他 | 否 | - |
-| `nflx-genie-client` | 3.6.19 | 其他 | 否 | 2026-07-07 |
-| `nfo` | 0.2.23 | 其他 | 否 | - |
-| `nfoursid` | 1.0.2 | 其他 | 否 | 2026-07-05 |
-| `nfpm` | 2.48.0 | 其他 | 是 | - |
-| `nfstream` | 6.6.0 | 其他 | 是 | - |
-| `ngawari` | 0.1.21 | 其他 | 否 | - |
-| `ngboost` | 0.5.11 | 其他 | 否 | - |
-| `ngclearn` | 3.2.0 | 其他 | 是 | - |
-| `ngcolombia` | 0.3.1 | 其他 | 否 | - |
-| `ngcsimlib` | 3.1.0 | 其他 | 否 | - |
-| `ngilive` | 0.5.16 | 其他 | 否 | - |
-| `nginx-lens` | 1.1.0 | 其他 | 否 | - |
-| `nginx-set-conf` | 1.18.0 | 其他 | 否 | - |
-| `ngio` | 1.0.1 | 其他 | 否 | 2026-09-17 |
-| `ngits-iot-db` | 0.16.2 | 数据库与存储 | 否 | - |
-| `nglpy` | 1.1.7 | 其他 | 是 | 2026-07-31 |
-| `nglstrike` | 7.0.0 | 其他 | 否 | - |
-| `nglui` | 4.7.4 | 其他 | 否 | - |
-| `ngram` | 4.0.3 | 其他 | 否 | 2026-07-07 |
-| `ngrok` | 1.7.0 | 其他 | 是 | - |
-| `ngsidekick` | 0.0.19 | 其他 | 否 | - |
-| `ngtaxkit` | 0.1.1 | 其他 | 否 | - |
-| `nh3` | 0.2.15 | 其他 | 是 | 2026-09-12 |
-| `nh3` | 0.2.18 | 其他 | 是 | - |
-| `nh3` | 0.2.19 | 其他 | 是 | - |
-| `nh3` | 0.2.21 | 其他 | 是 | - |
-| `nh3` | 0.2.22 | 其他 | 是 | 2026-08-25 |
-| `nh3` | 0.3.2 | 其他 | 是 | 2026-09-10 |
-| `nh3` | 0.3.3 | 其他 | 是 | - |
-| `nh3` | 0.3.4 | 其他 | 是 | - |
-| `nh3` | 0.3.5 | 其他 | 是 | 2026-06-06 |
-| `nh3` | 0.3.6 | 其他 | 是 | 2026-09-10 |
-| `nh3` | 0.3.7 | 其他 | 是 | 2026-08-25 |
-| `nhc` | 0.8.1 | 其他 | 否 | 2026-08-25 |
-| `nheri_simcenter` | 0.9.49 | 其他 | 否 | - |
-| `nhge` | 0.1.8.post1.dev0 | 其他 | 否 | - |
-| `nhl-api-py` | 3.3.0 | Web 与网络 | 否 | - |
-| `nhl-scrabble` | 0.0.17 | 其他 | 否 | - |
-| `nhs-number` | 2.1.0 | 其他 | 否 | 2026-08-25 |
-| `nhsuk-frontend-jinja` | 0.9.1 | 其他 | 否 | - |
-| `ni-python-styleguide` | 0.5.1 | 其他 | 否 | 2026-08-25 |
-| `ni.agentkit` | 0.8.0 | 其他 | 否 | - |
-| `ni.datastore` | 2.0.0 | 其他 | 否 | - |
-| `ni.measurements.data.v1.client` | 1.2.0.dev0 | 数据科学与计算 | 否 | - |
-| `ni.measurements.data.v1.proto` | 1.2.0.dev0 | 数据科学与计算 | 是 | - |
-| `ni.protobuf.types` | 1.3.0.dev0 | 开发工具与测试 | 否 | - |
-| `NiaAML` | 2.2.1 | 其他 | 否 | - |
-| `niaarm` | 0.4.7 | 其他 | 否 | - |
-| `niapy` | 2.7.1 | 其他 | 否 | 2026-08-25 |
-| `nibble-cli` | 1.0.0 | 其他 | 否 | - |
-| `nibe` | 2.24.0 | 其他 | 否 | 2026-08-25 |
-| `nice-go` | 1.0.2 | 其他 | 否 | 2026-09-13 |
-| `niceforms` | 3.7.1 | 其他 | 否 | - |
-| `nicegui` | 3.16.0 | 其他 | 否 | - |
-| `nicegui-highcharts` | 3.4.0 | 其他 | 否 | - |
-| `nicemail` | 0.2.3 | 其他 | 否 | - |
-| `nicemoe` | 1.0.0 | 其他 | 是 | - |
-| `nichenetpy` | 1.0.2 | 其他 | 否 | - |
-| `nicknames` | 1.0.1 | 其他 | 否 | 2026-07-07 |
-| `nicole` | 0.4.0 | 其他 | 否 | - |
-| `niconico.py-ma` | 2.1.0.post3 | 其他 | 否 | 2026-08-27 |
-| `nicopal` | 0.8.0 | 其他 | 否 | - |
-| `nidcpower` | 1.6.0 | 其他 | 否 | 2026-09-17 |
-| `nide` | 2026.8.16 | 其他 | 否 | - |
-| `nidigital` | 1.5.0 | 其他 | 否 | - |
-| `nielit-raspberrypi-practicals` | 1.0.3 | 其他 | 否 | - |
-| `niemafs` | 0.0.21 | 其他 | 否 | - |
-| `niet` | 3.2.0 | 其他 | 否 | 2026-07-06 |
-| `nifti-zarr` | 1.0.0rc7 | 其他 | 否 | - |
-| `nifti_mrs` | 1.4.1 | 其他 | 否 | - |
-| `nihtest` | 1.11.1 | 其他 | 否 | - |
-| `niimath` | 1.0.20260720 | 其他 | 是 | 2026-07-27 |
-| `niitaka-sdk` | 0.1.18 | 其他 | 否 | - |
-| `nikamap` | 1.3 | 其他 | 否 | - |
-| `NikGapps` | 3.98 | 其他 | 否 | 2026-08-28 |
-| `nikki_python` | 2.2.3 | 其他 | 否 | - |
-| `niklibrary` | 0.56 | 其他 | 否 | - |
-| `nikodym` | 1.11.0 | 其他 | 否 | - |
-| `Nikola` | 8.3.3 | 其他 | 否 | - |
-| `niltype` | 1.0.2 | 其他 | 否 | 2026-07-08 |
-| `nilvec` | 0.1.8 | 其他 | 是 | 2026-07-27 |
-| `nimodinst` | 1.5.0 | 其他 | 否 | - |
-| `nineth` | 0.13.1 | 其他 | 否 | 2026-08-25 |
-| `nineth-bridge` | 0.5.1 | 其他 | 否 | 2026-09-09 |
-| `ninja` | 1.10.2.3 | 其他 | 是 | - |
-| `ninja` | 1.11.1.2 | 其他 | 是 | 2026-09-09 |
-| `ninja` | 1.11.1.4 | 其他 | 是 | 2026-09-09 |
-| `ninja` | 1.13.0 | 其他 | 是 | 2026-08-27 |
-| `ninja-kafka-sdk` | 0.7.2 | 基础设施与云服务 | 否 | - |
-| `ninja_syntax` | 1.7.2 | 其他 | 否 | 2026-08-25 |
-| `ninjapear` | 1.6.0 | 其他 | 否 | 2026-08-30 |
-| `ninmeni` | 0.1.5 | 其他 | 否 | - |
-| `ninpol` | 1.0.2 | 其他 | 是 | 2026-07-27 |
-| `niondata` | 15.10.0 | 其他 | 否 | 2026-08-27 |
-| `nionswift` | 16.18.1 | 其他 | 否 | - |
-| `nionswift-eels-analysis` | 0.6.17 | 其他 | 否 | - |
-| `nionswift-io` | 15.6.0 | 其他 | 否 | 2026-08-27 |
-| `nionui` | 11.1.0 | 其他 | 否 | 2026-08-27 |
-| `nionutils` | 4.14.3 | 其他 | 是 | - |
-| `nip-config` | 0.12.4 | 其他 | 否 | - |
-| `nipy` | 0.6.1 | 其他 | 是 | 2026-08-27 |
-| `nipy-gradunwarp` | 1.2.2 | 其他 | 是 | 2026-07-31 |
-| `nipyapi` | 1.7.0 | 其他 | 否 | - |
-| `nipype` | 1.12.0 | 其他 | 否 | - |
-| `niquests` | 3.21.0 | 其他 | 否 | 2026-08-10~08-11 |
-| `niquests` | 3.21.1 | 其他 | 否 | - |
-| `niquests` | 3.21.2 | 其他 | 否 | - |
-| `niquests-cache` | 0.2.4 | 其他 | 否 | - |
-| `niquests-mock` | 0.5.0 | 开发工具与测试 | 否 | 2026-08-30 |
-| `nir` | 1.0.8 | 其他 | 否 | 2026-09-17 |
-| `nirium` | 0.9.0 | 其他 | 否 | - |
-| `nirixa` | 2.3.0 | 其他 | 否 | - |
-| `nirs4all-datasets` | 0.3.8 | 其他 | 是 | - |
-| `nirs4all-formats` | 0.2.7 | 其他 | 是 | - |
-| `nis2-compliance-mcp` | 1.3.11 | AI 与机器学习 | 否 | - |
-| `niscope` | 1.5.0 | 其他 | 否 | - |
-| `nist-rmf-ai-mcp` | 1.0.16 | AI 与机器学习 | 否 | - |
-| `nistchempy` | 2.0.0 | 其他 | 否 | - |
-| `nitime` | 0.12.1 | 其他 | 是 | 2026-08-25 |
-| `nitor-vault` | 2.8.1 | 其他 | 是 | 2026-08-25 |
-| `nitro-cli` | 1.0.17 | 其他 | 否 | - |
-| `nitro-dispatch` | 1.1.0 | 其他 | 否 | - |
-| `nitro-image` | 1.1.1 | 基础设施与云服务 | 否 | - |
-| `nitro-pandas` | 0.2.0 | 数据科学与计算 | 否 | - |
-| `nitro-ui` | 1.0.11 | 其他 | 否 | - |
-| `nitypes` | 1.1.0 | 其他 | 否 | 2026-07-16 |
-| `NiveshPy` | 1.0.0a9 | 其他 | 否 | - |
-| `nixeval` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `nixtla` | 0.8.0 | 其他 | 否 | 2026-09-09 |
-| `NJUlogin` | 5.1.1 | 其他 | 否 | - |
-| `nkeys` | 0.2.1 | 其他 | 否 | - |
-| `nkit-agents` | 0.3.3 | AI 与机器学习 | 否 | - |
-| `nkunyim_iam` | 2.0.1 | 其他 | 否 | 2026-08-29 |
-| `nl2cad-nlp` | 0.2.1 | AI 与机器学习 | 否 | - |
-| `nlbone` | 0.14.1 | 其他 | 否 | 2026-08-30 |
-| `nldcsc` | 0.3.90 | 其他 | 否 | 2026-08-30 |
-| `nlip-server` | 0.1.3 | 其他 | 否 | - |
-| `nlip_sdk` | 0.1.3 | 其他 | 否 | - |
-| `nllgrid` | 1.7 | 其他 | 否 | - |
-| `nlopt` | 2.11.0 | 其他 | 是 | 2026-08-02 |
-| `nlp-shap` | 0.1.16 | AI 与机器学习 | 否 | - |
-| `nlp2cmd` | 1.1.27 | 其他 | 否 | - |
-| `nlp2uri` | 0.4.19 | 其他 | 否 | - |
-| `nlp_text_preprocessing` | 0.2.1 | AI 与机器学习 | 否 | - |
-| `nlpearl` | 2.2.0 | 其他 | 否 | - |
-| `nlpo3` | 1.4.0 | 其他 | 是 | 2026-07-27 |
-| `nlpql` | 0.2.1 | 其他 | 是 | - |
-| `nlptoolkit_annotatedtree` | 1.0.24 | 其他 | 否 | - |
-| `nlptoolkit_deasciifier` | 1.0.20 | 其他 | 否 | - |
-| `nlptoolkit_framenet` | 1.0.11 | 其他 | 否 | - |
-| `nlptoolkit_morphologicaldisambiguation` | 1.0.18 | 其他 | 否 | - |
-| `nlptoolkit_namedentityrecognition` | 1.0.12 | 其他 | 否 | - |
-| `nlptoolkit_parsetree` | 1.0.15 | 其他 | 否 | - |
-| `nlptoolkit_sampling` | 1.0.8 | 其他 | 否 | - |
-| `nlptoolkit_spellchecker` | 1.0.28 | 其他 | 否 | - |
-| `nlptutti` | 0.0.0.19 | 其他 | 否 | 2026-08-25 |
-| `nltbuild` | 1.6.59 | 其他 | 否 | - |
-| `nltcache` | 1.0.15 | 其他 | 否 | - |
-| `nltfile` | 1.0.38 | 其他 | 否 | - |
-| `nltk` | 3.10.0 | 其他 | 否 | 2026-07-11 |
-| `nltlog` | 1.1.6 | 其他 | 否 | - |
-| `nltsecret` | 1.4.83 | 其他 | 否 | - |
-| `nlup` | 0.8 | 其他 | 否 | 2026-07-13 |
-| `nmcli` | 1.8.0 | 其他 | 否 | 2026-07-03 |
-| `nmdc_schema` | 11.23.0 | 其他 | 否 | 2026-08-28 |
-| `nmdc_submission_schema` | 11.23.1 | 其他 | 否 | - |
-| `nml` | 0.9.0 | 其他 | 是 | 2026-07-27 |
-| `nmrglue` | 0.12 | 其他 | 否 | - |
-| `nmrsim` | 0.7.1 | 其他 | 否 | - |
-| `nmslib` | 2.1.2 | 其他 | 是 | 2026-09-11 |
-| `nmslib-metabrainz` | 2.1.3 | 其他 | 是 | - |
-| `nmtc-mapper` | 0.5.0 | 其他 | 否 | - |
-| `nnaudio` | 0.3.4 | 其他 | 否 | - |
-| `nncg` | 0.5.0 | 其他 | 否 | - |
-| `nnef` | 1.0.10 | 其他 | 是 | 2026-07-27 |
-| `nnef_tools` | 1.0.11 | 其他 | 否 | 2026-08-26 |
-| `nnetsauce` | 0.53.2 | 其他 | 否 | - |
-| `nninteractive-client` | 2.5.1 | 其他 | 否 | - |
-| `nnote` | 0.3.5 | 其他 | 否 | - |
-| `no-api-sdk` | 0.1.22 | Web 与网络 | 是 | - |
-| `no_vtf` | 5.1.2 | 其他 | 否 | - |
-| `nob.py` | 1.4.0 | 其他 | 否 | - |
-| `nobody-pentest-mcp` | 2.0.6 | AI 与机器学习 | 否 | - |
-| `nocasedict` | 2.2.0 | 其他 | 否 | 2026-07-13 |
-| `nocodb-simple-client` | 1.3.6 | 其他 | 否 | 2026-09-09 |
-| `nocturne_py` | 0.2.4 | 其他 | 否 | - |
-| `node-semver` | 0.9.1 | 其他 | 否 | 2026-07-03 |
-| `node2vec` | 0.5.0 | 其他 | 否 | 2026-08-18 |
-| `nodeenv` | 1.10.0 | 其他 | 否 | 2026-07-10 |
-| `nodejs-wheel` | 24.16.0 | 其他 | 否 | 2026-07-26 |
-| `nodejs-wheel-binaries` | 24.16.0 | 其他 | 是 | 2026-07-22 |
-| `nodeloom-sdk` | 0.10.0 | 其他 | 否 | - |
-| `nodespecs` | 0.4.6 | 其他 | 否 | - |
-| `nodetool-core` | 0.7.8 | 其他 | 否 | - |
-| `nodii-approval` | 0.13.0 | 其他 | 否 | - |
-| `nodii-audit-chain` | 0.13.0 | 其他 | 否 | - |
-| `nodii-auth-sdk` | 0.15.0 | 其他 | 否 | - |
-| `nodii-db-rls` | 0.11.0 | 数据库与存储 | 否 | - |
-| `nodii-grpc-auth` | 0.14.0 | Web 与网络 | 否 | - |
-| `nodii-grpc-interceptors` | 0.6.1 | Web 与网络 | 否 | - |
-| `nodii-idempotency` | 0.9.0 | 其他 | 否 | - |
-| `nodii-replica-consumer` | 0.34.2 | 其他 | 否 | - |
-| `nodii-role-catalog` | 0.13.0 | 其他 | 否 | - |
-| `nodii-saga` | 0.9.1 | 其他 | 否 | - |
-| `nodii-telemetry` | 0.26.0 | 其他 | 否 | - |
-| `nodpy` | 0.4.9 | 其他 | 否 | - |
-| `nodriver` | 0.50.3 | 其他 | 否 | 2026-07-06 |
-| `nodus-mcp-server` | 0.1.12 | AI 与机器学习 | 否 | - |
-| `noidea` | 1.2.0 | 其他 | 否 | - |
-| `noise` | 1.2.2 | 其他 | 是 | 2026-08-20 |
-| `noisereduce` | 3.0.3 | 其他 | 否 | - |
-| `nokap` | 0.1.0 | 其他 | 是 | - |
-| `nolag` | 2.5.0 | 其他 | 否 | - |
-| `nomad-hpc` | 1.6.5 | 其他 | 否 | - |
-| `nomad-utility-workflows` | 0.3.2 | 其他 | 否 | - |
-| `nomadicml` | 0.1.53 | 其他 | 否 | - |
-| `nomadlad` | 1.1.0 | 其他 | 是 | 2026-07-31 |
-| `nomadnet` | 1.2.8 | 其他 | 否 | 2026-08-26 |
-| `nominal-api` | 0.1328.0 | Web 与网络 | 否 | 2026-07-27 |
-| `nominal-api` | 0.1347.0 | Web 与网络 | 否 | 2026-07-27 |
-| `nominal-streaming` | 0.9.3 | 其他 | 是 | 2026-08-25 |
-| `nomnomdata-engine` | 2.0.43 | 其他 | 否 | 2026-09-17 |
-| `nomyo` | 0.2.9 | 其他 | 否 | - |
-| `nonconform` | 1.1.1 | 其他 | 否 | - |
-| `none` | 0.1.1 | 其他 | 否 | 2026-09-09 |
-| `none-shall-parse` | 0.12.0 | 其他 | 否 | - |
-| `nonebot-adapter-discord` | 1.1.9 | 其他 | 否 | - |
-| `nonebot-adapter-minecraft` | 1.8.2 | 其他 | 否 | - |
-| `nonebot-adapter-qq` | 1.7.2 | 其他 | 否 | - |
-| `nonebot-plugin-alconna` | 0.62.1 | 其他 | 否 | 2026-08-25 |
-| `nonebot-plugin-apex-api-query` | 26.6.22 | Web 与网络 | 是 | - |
-| `nonebot-plugin-apod` | 1.3.1 | 其他 | 是 | - |
-| `nonebot-plugin-chikari-yinpa-fix` | 1.5.0.2 | 其他 | 是 | - |
-| `nonebot-plugin-deer-pipe` | 0.6.3 | 其他 | 是 | - |
-| `nonebot-plugin-genshinuid` | 6.0.0 | 其他 | 是 | - |
-| `nonebot-plugin-htmlkit` | 0.1.0rc5 | 其他 | 是 | - |
-| `nonebot-plugin-jx3` | 1.0.6 | 其他 | 是 | - |
-| `nonebot-plugin-mail` | 0.7.7 | 其他 | 是 | - |
-| `nonebot-plugin-quotation` | 0.1.2 | 其他 | 是 | - |
-| `nonebot-plugin-railwaytools` | 2.2.8 | 其他 | 是 | - |
-| `nonebot-plugin-ret2shell` | 0.1.2 | 其他 | 是 | - |
-| `nonebot-plugin-roblox-search` | 1.3.6 | 其他 | 否 | - |
-| `nonebot-plugin-shiro-web-console` | 0.2.2 | Web 与网络 | 是 | - |
-| `nonebot-plugin-uninfo` | 0.11.1 | 其他 | 否 | 2026-08-27 |
-| `nonebot2` | 2.5.0 | 其他 | 否 | 2026-07-23 |
-| `nonlinear` | 0.0.17 | 其他 | 否 | - |
-| `nonone` | 0.1.10 | 其他 | 否 | - |
-| `nonslop` | 0.1.5 | 其他 | 否 | - |
-| `noobase` | 0.0.8 | 其他 | 是 | - |
-| `noosphere-mcp` | 0.10.0 | AI 与机器学习 | 否 | - |
-| `nooverlap` | 0.2.1 | 其他 | 是 | 2026-07-28 |
-| `nopaque` | 0.7.0 | 其他 | 否 | - |
-| `noqa-runner` | 1.0.10 | 其他 | 否 | - |
-| `noraxy` | 0.1.11 | 其他 | 否 | - |
-| `nord-config-generator` | 2.0.2 | 其他 | 否 | - |
-| `nordea-analytics` | 1.22.10 | 数据科学与计算 | 否 | - |
-| `NorenRestApiOAuth` | 0.0.39 | 其他 | 否 | 2026-09-09 |
-| `NorenRestApiPy` | 0.0.22 | 其他 | 否 | 2026-08-25 |
-| `norfab` | 0.20.6 | 其他 | 否 | - |
-| `norfair` | 2.3.0 | 其他 | 否 | - |
-| `norfair-enough` | 2.4.3 | 其他 | 否 | - |
-| `norgatedata` | 1.0.77 | 其他 | 否 | 2026-08-26 |
-| `normal_grain_merge` | 0.1.3 | 其他 | 是 | 2026-08-15 |
-| `normality` | 3.1.0 | 其他 | 否 | - |
-| `normalize` | 3.1.0 | 其他 | 否 | - |
-| `norman-ai-cli` | 0.1.11 | AI 与机器学习 | 否 | - |
-| `normattiva2md` | 2.1.15 | 其他 | 否 | - |
-| `nornir-nautobot` | 4.4.0 | 其他 | 否 | 2026-09-15 |
-| `nornir-pyntc` | 3.2.0 | 其他 | 否 | - |
-| `nornir-rich` | 0.3.0 | 其他 | 否 | - |
-| `nornir-srl` | 0.4.3 | 其他 | 否 | - |
-| `nornir-utils` | 0.2.0 | 其他 | 否 | 2026-07-16 |
-| `nornir_jinja2` | 1.0.0 | 其他 | 否 | 2026-08-27 |
-| `nornir_napalm` | 0.6.0 | 其他 | 否 | 2026-08-25 |
-| `nornir_salt` | 0.23.4 | 其他 | 否 | 2026-09-15 |
-| `nose-py3` | 1.9.1 | 其他 | 否 | - |
-| `nose2` | 0.16.0 | 其他 | 否 | 2026-07-04 |
-| `nosp` | 0.9.5b1 | 其他 | 否 | - |
-| `nospoon-integrations` | 0.15.0 | 其他 | 否 | - |
-| `nost_tools` | 3.6.0 | 其他 | 否 | - |
-| `nostos` | 1.7.2 | 其他 | 否 | - |
-| `nostr-profile` | 0.2.2 | 其他 | 否 | - |
-| `nostr-sdk` | 0.45.1 | 其他 | 是 | - |
-| `nostrcalendar` | 0.2.5 | 其他 | 否 | - |
-| `nostrkey` | 0.3.5 | 其他 | 否 | - |
-| `nostrsocial` | 0.1.4 | 其他 | 否 | - |
-| `nostrwalletconnect` | 0.2.1 | 其他 | 否 | - |
-| `notdiamond` | 1.7.0 | 其他 | 否 | 2026-09-16 |
-| `note-python` | 2.4.1 | 其他 | 否 | - |
-| `note-taking-ai-mcp` | 1.0.10 | AI 与机器学习 | 否 | - |
-| `notebook-cell-tester` | 1.6.2 | 数据科学与计算 | 否 | - |
-| `notebook-frontend` | 7.6.2 | 数据科学与计算 | 否 | - |
-| `notebooker` | 0.8.1 | 数据科学与计算 | 否 | - |
-| `NotebookFusion` | 0.0.3 | 数据科学与计算 | 否 | - |
-| `notebooklm-mcp-cli` | - | 数据科学与计算 | 否 | - |
-| `notebooklm-skill` | 1.3.0 | 数据科学与计算 | 否 | - |
-| `notebooklog` | 0.0.3 | 数据科学与计算 | 否 | - |
-| `notebookpkg` | 3.0.0 | 数据科学与计算 | 否 | - |
-| `noteflow` | 0.7.6 | 其他 | 否 | - |
-| `notehub-py` | 6.5.0 | 其他 | 否 | - |
-| `nothing` | 0.0.3 | 其他 | 否 | 2026-07-04 |
-| `notification-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - |
-| `notifications-api-common` | 0.13.0 | Web 与网络 | 否 | - |
-| `notifications-python-client` | 12.2.0 | 其他 | 否 | - |
-| `notifiers` | 1.3.6 | 其他 | 否 | 2026-07-05 |
-| `notify-py` | 0.3.43 | 其他 | 否 | 2026-07-05 |
-| `notify-rs` | 0.6.1 | 其他 | 是 | 2026-07-31 |
-| `notifykit` | 0.3.1 | 其他 | 是 | 2026-07-27 |
-| `notion` | 0.1.0 | 其他 | 否 | 2026-07-05 |
-| `notion-client` | 3.1.0 | 其他 | 否 | - |
-| `notion-to-md-py` | 0.1.5 | 其他 | 否 | 2026-09-10 |
-| `notion2md` | 2.9.0 | 其他 | 否 | - |
-| `notion2pandas` | 3.0.2 | 数据科学与计算 | 否 | - |
-| `notionary` | 0.7.0 | 其他 | 否 | - |
-| `notionhelper` | 0.6.4 | 其他 | 否 | - |
-| `notispf` | 1.4.6 | 其他 | 否 | - |
-| `noto-cjk` | 0.0.1 | 其他 | 否 | - |
-| `notofonttools` | 0.4.1 | 其他 | 否 | - |
-| `notte-core` | 1.8.31 | 其他 | 否 | - |
-| `notte-mcp` | 1.8.28 | AI 与机器学习 | 否 | - |
-| `notte-sdk` | 1.8.31 | 其他 | 否 | 2026-09-15 |
-| `notus-scanner` | 23.0.0 | 其他 | 否 | - |
-| `nous-lang` | 5.78.0 | 其他 | 否 | 2026-08-27 |
-| `nouz-mcp` | 3.2.6 | AI 与机器学习 | 否 | - |
-| `nova-epics` | 0.3.1 | 其他 | 否 | - |
-| `nova-mvvm` | 1.0.0 | 其他 | 否 | - |
-| `nova-pl` | 1.1.0 | 其他 | 否 | - |
-| `nova-trame` | 1.9.2 | 其他 | 否 | - |
-| `novelai-sdk` | 0.10.0 | 其他 | 否 | - |
-| `novem` | 0.6.2 | 其他 | 否 | - |
-| `noverde-serpens` | 2.9.0 | 其他 | 否 | - |
-| `noveum-trace` | 1.5.21 | 其他 | 否 | - |
-| `novita-sandbox` | 1.2.7b1 | 其他 | 是 | - |
-| `novita-sandbox-gs` | 2.0.11 | 其他 | 否 | - |
-| `novu` | 1.14.0 | 其他 | 否 | 2026-07-13 |
-| `novu-py` | 3.18.0 | 其他 | 否 | 2026-07-24 |
-| `novyx` | 3.6.0 | 其他 | 否 | 2026-09-09 |
-| `nowledge-mem-bub` | 0.7.3 | 其他 | 否 | - |
-| `nox` | 2026.8.17 | 开发工具与测试 | 否 | - |
-| `nox-poetry` | 1.2.0 | 开发工具与测试 | 否 | 2026-07-09 |
-| `nox-uv` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-10 |
-| `noxaudit` | 1.2.4 | 开发工具与测试 | 否 | - |
-| `nozle-sdk` | 0.5.1 | 其他 | 否 | - |
-| `np-struct` | 0.1.3 | 其他 | 否 | - |
-| `npdict` | 0.0.12 | 其他 | 否 | - |
-| `npe2` | 0.8.3 | 其他 | 否 | 2026-07-08 |
-| `npf` | 2.1.1 | 其他 | 否 | - |
-| `nplus1` | 1.1.5 | 其他 | 是 | - |
-| `npmai` | 0.1.9 | 其他 | 否 | 2026-07-04 |
-| `npmctl` | 0.4.1 | 其他 | 否 | - |
-| `nptdms` | 1.11.0 | 其他 | 否 | 2026-08-06 |
-| `nptyping` | 2.5.0 | 其他 | 否 | 2026-08-05 |
-| `npx` | 0.1.8 | 其他 | 否 | 2026-07-06 |
-| `npx-skills` | 1.5.20 | 其他 | 是 | 2026-09-09 |
-| `npy-patcher` | 1.3.0 | 其他 | 是 | 2026-07-28 |
-| `npycentral` | 0.4.0 | 其他 | 否 | - |
-| `npyodbc` | 5.3.0.1 | 数据库与存储 | 是 | - |
-| `npyx` | 4.3.1 | 其他 | 否 | 2026-08-30 |
-| `nrcd` | 0.1.5 | 其他 | 否 | - |
-| `nrdax` | 0.4.0 | 其他 | 否 | - |
-| `nrefocus` | 0.7.0 | 其他 | 否 | - |
-| `nrev-lite` | 2.0.2 | 其他 | 否 | - |
-| `nrf-ota` | 0.4.0 | 其他 | 否 | - |
-| `nrtk` | 1.0.4 | 其他 | 否 | - |
-| `ns1-python` | 0.29.0 | 其他 | 否 | 2026-08-25 |
-| `nse-archives` | 1.2.4 | 其他 | 否 | - |
-| `nse-orchestrator` | 0.2.3 | 其他 | 否 | - |
-| `NseKit` | 0.0.43 | 其他 | 否 | 2026-08-31 |
-| `nselib` | 2.5.1 | 其他 | 否 | 2026-08-25 |
-| `nsemine` | 1.5 | 其他 | 否 | - |
-| `nshconfig` | 2.3.0a0 | 其他 | 否 | - |
-| `nshm-toshi-client` | 1.3.2 | 其他 | 否 | - |
-| `nside-wefa` | 0.6.2 | 其他 | 否 | - |
-| `nsj-flask-auth` | 0.11.1 | Web 与网络 | 否 | 2026-07-13 |
-| `nsj-gcf-utils` | 1.1.0 | 其他 | 否 | 2026-07-21 |
-| `nsj-multi-database-lib` | 2.1.0 | 数据库与存储 | 否 | 2026-08-09 |
-| `nsj-rest-lib` | 6.4.1 | 其他 | 否 | 2026-08-06 |
-| `nsj-sql-utils-lib` | 2.1.3 | 数据库与存储 | 否 | 2026-07-21 |
-| `nsj_rest_lib2` | 0.0.41 | 其他 | 否 | 2026-09-09 |
-| `nskit` | 1.5.0 | 其他 | 否 | - |
-| `nslookup` | - | 其他 | 否 | 2026-06-30 |
-| `nsv` | 0.2.4 | 其他 | 是 | - |
-| `nsz` | 5.0.0 | 其他 | 否 | 2026-08-28 |
-| `nta-gtfs` | 0.6.2 | 其他 | 否 | - |
-| `ntasker` | 2.19.2 | 其他 | 否 | - |
-| `ntb-67-client` | 0.1.11 | 其他 | 否 | - |
-| `ntc-templates` | 9.1.0 | 其他 | 否 | 2026-07-04 |
-| `ntc_templates` | 9.2.0 | 其他 | 否 | 2026-09-09 |
-| `nteract` | 2.3.1 | 其他 | 否 | 2026-08-25 |
-| `nteract` | 2.4.7a202605082121 | 其他 | 否 | 2026-09-13 |
-| `nti-i18n` | 1.2.0 | 其他 | 否 | - |
-| `nti-property` | 2.3.0 | 其他 | 否 | - |
-| `nti-schema` | 1.21.0 | 其他 | 否 | - |
-| `nti-testing` | 4.5.1 | 开发工具与测试 | 否 | - |
-| `nti-traversal` | 1.2.0 | 其他 | 否 | - |
-| `nti.externalization` | 3.3.1 | 其他 | 是 | 2026-08-25 |
-| `nti.intid` | 1.2.0 | 其他 | 否 | - |
-| `nti.site` | 3.2.0 | 其他 | 否 | - |
-| `nti.transactions` | 5.2.0 | 其他 | 否 | - |
-| `nti.wref` | 1.2.0 | 其他 | 否 | 2026-08-26 |
-| `nti.zodb` | 4.6.0 | 其他 | 否 | 2026-08-26 |
-| `nti.zope_catalog` | 4.2.0 | 其他 | 否 | - |
-| `ntia_conformance_checker` | 5.0.3 | 其他 | 否 | 2026-08-25 |
-| `ntlm-auth` | 1.5.0 | 其他 | 否 | 2026-07-04 |
-| `ntloss` | 0.3.2 | 其他 | 否 | - |
-| `ntn` | 0.6.2 | 其他 | 否 | - |
-| `ntnlog` | 0.6.0 | 其他 | 否 | - |
-| `ntnx-aiops-py-client` | 4.2.3b1 | 其他 | 否 | - |
-| `ntnx-clustermgmt-py-client` | 4.3.1 | 其他 | 否 | 2026-08-25 |
-| `ntnx-datapolicies-py-client` | 4.3.1 | 其他 | 否 | 2026-08-30 |
-| `ntnx-dataprotection-py-client` | 4.4.1 | 其他 | 否 | 2026-08-27 |
-| `ntnx-iam-py-client` | 4.1.2b3 | 其他 | 否 | 2026-08-29 |
-| `ntnx-licensing-py-client` | 4.4.1 | 其他 | 否 | 2026-08-27 |
-| `ntnx-lifecycle-py-client` | 4.3.1 | 其他 | 否 | 2026-08-30 |
-| `ntnx-microseg-py-client` | 4.3.1 | 其他 | 否 | 2026-08-29 |
-| `ntnx-monitoring-py-client` | 4.3.1 | 其他 | 否 | 2026-08-27 |
-| `ntnx-multidomain-py-client` | 4.4.1b1 | 其他 | 否 | - |
-| `ntnx-networking-py-client` | 4.4.1 | Web 与网络 | 否 | - |
-| `ntnx-objects-py-client` | 4.1.1 | 其他 | 否 | 2026-09-09 |
-| `ntnx-opsmgmt-py-client` | 4.1.1b1 | 其他 | 否 | - |
-| `ntnx-prism-py-client` | 4.4.1 | 其他 | 否 | 2026-08-25 |
-| `ntnx-vmm-py-client` | 4.3.1 | 其他 | 否 | 2026-08-25 |
-| `ntnx-volumes-py-client` | 4.3.1 | 其他 | 否 | 2026-08-26 |
-| `ntplib` | 0.4.0 | 其他 | 否 | 2026-07-04 |
-| `ntqr` | 0.9 | 其他 | 否 | - |
-| `ntropy-sdk` | 5.5.0 | 其他 | 否 | 2026-09-10 |
-| `nts-everdrone` | 1.4.1 | 其他 | 否 | - |
-| `ntscli-client` | 4.0.1 | 其他 | 否 | - |
-| `ntstatus` | - | 其他 | 否 | 2026-06-30 |
-| `ntu-cool-material` | 0.1.23 | 其他 | 否 | - |
-| `nubrain` | 0.1.87 | 其他 | 否 | - |
-| `nuchabal` | 0.1.8 | 其他 | 否 | - |
-| `nucl` | 0.22.0 | 其他 | 否 | - |
-| `nuclear` | 2.10.0 | 其他 | 否 | - |
-| `nucleus-mcp` | 1.16.5 | AI 与机器学习 | 否 | - |
-| `nucleus_driver` | 1.7.7 | 其他 | 是 | - |
-| `nucleusiq` | 0.7.12 | 其他 | 否 | - |
-| `nucleusiq-openai` | 0.7.0 | 其他 | 否 | - |
-| `nuclia` | 4.14.0 | 其他 | 否 | - |
-| `nucliadb-admin-assets` | 1.0.0.post3175 | 其他 | 否 | 2026-09-13 |
-| `nucliadb-models` | 6.15.1.post6869 | 其他 | 否 | 2026-07-23 |
-| `nucliadb-node-binding` | 6.2.1.post1611 | 其他 | 是 | 2026-08-16 |
-| `nucliadb-protos` | 7.1.0.post7219 | 其他 | 是 | - |
-| `nucliadb-utils` | 7.0.0.post6930 | 其他 | 否 | 2026-08-05 |
-| `nucliadb_agentic_api` | 1.0.0.post244 | AI 与机器学习 | 否 | - |
-| `nucliadb_dataset` | 7.1.0.post7044 | 数据科学与计算 | 否 | - |
-| `nuclio_sdk` | 0.6.3 | 其他 | 否 | 2026-09-09 |
-| `nuctools` | 1.14.1 | 其他 | 否 | - |
-| `nudebomb` | 1.6.1 | 其他 | 否 | - |
-| `nudenet` | 3.4.2 | 其他 | 否 | 2026-08-18 |
-| `nuguard` | 0.8.10 | 其他 | 否 | - |
-| `nui-python-shared-utils` | 2.1 | 其他 | 否 | - |
-| `Nuitka` | 4.2.2 | 其他 | 是 | - |
-| `nulapack` | 0.2.5 | 其他 | 是 | - |
-| `nuldc` | 0.12.2 | 其他 | 否 | - |
-| `nullspace-sdk` | 1.0.3 | 其他 | 否 | - |
-| `nulltype` | 2.3.1 | 其他 | 否 | 2026-07-03 |
-| `nulm` | 0.1.10 | 其他 | 否 | - |
-| `num2words` | 0.5.14 | 其他 | 否 | 2026-07-02 |
-| `numba` | 0.62.1 | 其他 | 是 | 2026-08-15 |
-| `numba` | 0.65.0 | 其他 | 是 | - |
-| `numba` | 0.65.1 | 其他 | 是 | 2026-06-10 |
-| `numba` | 0.67.0 | 其他 | 是 | 2026-08-26 |
-| `numba-cfunc-compiler` | 0.2.0 | 其他 | 是 | - |
-| `numba-mwu` | 0.2.0 | 其他 | 否 | - |
-| `numba-progress` | 1.2.0 | 其他 | 否 | 2026-09-14 |
-| `numba-stats` | 1.12.0 | 数据科学与计算 | 否 | 2026-08-26 |
-| `numba-utils` | 0.5.0 | 其他 | 否 | - |
-| `numbalsoda` | 0.3.4 | 其他 | 是 | - |
-| `numbat` | 0.2.7 | 其他 | 否 | - |
-| `number-parser` | 0.3.2 | 其他 | 否 | 2026-07-14 |
-| `numbers-parser` | 4.18.5 | 其他 | 否 | 2026-07-05 |
-| `numcertain` | 0.3.0 | 其他 | 是 | 2026-07-22 |
-| `numclassify` | 0.8.5 | 其他 | 否 | - |
-| `numcodecs` | 0.15.1 | 其他 | 是 | 2026-09-10 |
-| `numcodecs` | 0.16.5 | 其他 | 是 | 2026-07-09 |
-| `numcodecs` | 0.16.6 | 其他 | 是 | - |
-| `numcodecs` | 0.17.1 | 其他 | 是 | - |
-| `numcodecs_wasm` | 0.2.5 | 其他 | 是 | - |
-| `numcodecs_wasm_ebcc` | 0.3.1a0 | 其他 | 否 | - |
-| `numcodecs_wasm_pressio` | 0.1.0b2 | 其他 | 否 | - |
-| `numcodecs_wasm_sperr` | 0.2.3 | 其他 | 否 | - |
-| `numerai-cli` | 1.2.0.dev0 | 其他 | 否 | - |
-| `numerai-tools` | 0.6.1.dev1 | 其他 | 否 | 2026-09-14 |
-| `numerapi` | 2.24.0 | 其他 | 否 | 2026-08-06 |
-| `numeric-rule-finder` | 0.2.0 | 其他 | 否 | - |
-| `numericalunits` | 1.28 | 其他 | 否 | 2026-09-16 |
-| `numerize` | 0.12 | 其他 | 否 | 2026-07-16 |
-| `numerous-html-report-generator` | 1.8.0 | 其他 | 否 | - |
-| `numexpr` | 2.10.2 | 其他 | 是 | 2026-07-27 |
-| `numexpr` | 2.11.0 | 其他 | 是 | - |
-| `numexpr` | 2.14.1 | 其他 | 是 | - |
-| `numexpr` | 2.14.2 | 其他 | 是 | 2026-08-20 |
-| `numflow` | 1.0.0 | 其他 | 是 | 2026-08-19 |
-| `numforge` | 0.6.0 | 其他 | 否 | - |
-| `numgrid` | 2.2.0 | 其他 | 是 | - |
-| `numina` | 0.37.1 | 其他 | 是 | - |
-| `numind` | 0.3.2 | 其他 | 否 | - |
-| `numkong` | 7.7.0 | 其他 | 是 | 2026-08-15 |
-| `numkong` | 7.8.3 | 其他 | 是 | - |
-| `numly` | 0.2.3 | 其他 | 否 | - |
-| `NuMPI` | 0.15.1 | 其他 | 否 | 2026-08-26 |
-| `numpoly` | 1.3.9 | 其他 | 是 | - |
-| `numpy` | 1.10.4 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.16.0 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.19.3 | 数据科学与计算 | 是 | 2026-09-09 |
-| `numpy` | 1.19.5 | 数据科学与计算 | 是 | 2026-09-09 |
-| `numpy` | 1.20.1 | 数据科学与计算 | 是 | 2026-09-09 |
-| `numpy` | 1.22.0 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.22.4 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.23.4 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.23.5 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.24.2 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.24.3 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.24.4 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.25.1 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.25.2 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.26.0 | 数据科学与计算 | 是 | 2026-09-17 |
-| `numpy` | 1.26.1 | 数据科学与计算 | 是 | 2026-09-12 |
-| `numpy` | 1.26.2 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy` | 1.26.3 | 数据科学与计算 | 是 | - |
-| `numpy` | 1.26.4 | 数据科学与计算 | 是 | 2026-09-11 |
-| `numpy` | 2.0.1 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy` | 2.1.0 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.1.3 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.2.0 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy` | 2.2.6 | 数据科学与计算 | 是 | 2026-09-17 |
-| `numpy` | 2.3.1 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.3.2 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.3.5 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.4.4 | 数据科学与计算 | 是 | - |
-| `numpy` | 2.4.5 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy` | 2.4.6 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy` | 2.5.1 | 数据科学与计算 | 是 | 2026-07-28 |
-| `numpy` | 2.5.2 | 数据科学与计算 | 是 | 2026-08-25 |
-| `numpy` | 2.5.3 | 数据科学与计算 | 是 | 2026-09-18 |
-| `numpy` | 2.5.4 | 数据科学与计算 | 是 | - |
-| `numpy-allocator` | 1.2.1 | 数据科学与计算 | 是 | 2026-08-19 |
-| `numpy-audio-limiter` | 0.2.0 | 数据科学与计算 | 是 | 2026-07-27 |
-| `numpy-financial` | 1.0.0 | 数据科学与计算 | 否 | 2026-07-02 |
-| `numpy-groupies` | 0.14.1 | 数据科学与计算 | 否 | - |
-| `numpy-minmax` | 0.6.0 | 数据科学与计算 | 是 | 2026-08-31 |
-| `numpy-rms` | 0.7.0 | 数据科学与计算 | 是 | 2026-08-16 |
-| `numpy-stl` | 4.0.0 | 数据科学与计算 | 否 | 2026-07-05 |
-| `numpy-typing-compat` | 20260602.2.5 | 数据科学与计算 | 否 | 2026-08-27 |
-| `numpy2` | 2.4.4 | 数据科学与计算 | 否 | - |
-| `numpydantic` | 1.10.0 | 数据科学与计算 | 否 | - |
-| `numpydoc` | 1.10.0 | 数据科学与计算 | 否 | 2026-08-29 |
-| `numpydoc` | 1.11.0 | 数据科学与计算 | 否 | - |
-| `numpyencoder` | 0.3.2 | 数据科学与计算 | 否 | 2026-07-08 |
-| `numpyimage` | 3.10.0 | 数据科学与计算 | 否 | - |
-| `numpypy` | 1.255.0 | 数据科学与计算 | 否 | - |
-| `numpyx` | 1.6.0 | 数据科学与计算 | 是 | 2026-09-02 |
-| `nuntius` | 3.0.1 | 其他 | 否 | - |
-| `nurse-andrea` | 1.7.0 | 其他 | 否 | - |
-| `nurtelecom_gras_library` | 2.3.1 | 其他 | 否 | - |
-| `nustack-py` | 0.1.17 | 其他 | 否 | - |
-| `nutanix-aiops` | 0.10.0 | 其他 | 否 | - |
-| `nutils-poly` | 1.0.1 | 其他 | 是 | 2026-07-27 |
-| `nutpie` | 0.16.11 | 其他 | 是 | - |
-| `nutree` | 1.2.0 | 其他 | 否 | 2026-08-29 |
-| `nutria-plugin` | 0.3.2 | 其他 | 否 | - |
-| `nutrient-dws` | 3.1.0 | 其他 | 否 | - |
-| `nutrition-tracker-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
-| `nuvo-serial` | 0.7.1 | 基础设施与云服务 | 否 | - |
-| `nv-air-sdk` | 1.6.1 | 其他 | 否 | 2026-09-13 |
-| `nv-ingest-api` | 2026.5.4.dev20260504 | Web 与网络 | 否 | 2026-09-13 |
-| `nv-one-logger-core` | 2.3.1 | 其他 | 否 | 2026-08-08 |
-| `nv-one-logger-training-telemetry` | 2.3.1 | 其他 | 否 | 2026-08-08 |
-| `nvcl_kit` | 1.3.3 | 其他 | 否 | - |
-| `nvdlfw_inspect` | 0.2.2 | 其他 | 否 | - |
-| `nvdlib` | 0.8.3 | 其他 | 否 | 2026-07-13 |
-| `nvector` | 1.1.0 | 其他 | 否 | 2026-08-26 |
-| `nvenn2` | 2.0.37 | 其他 | 是 | 2026-09-15 |
-| `nvgpu` | 0.10.0 | 其他 | 否 | 2026-08-27 |
-| `nvidia-codec` | 0.0.21 | 其他 | 否 | - |
-| `nvidia-cuda-cccl-cu12` | 12.9.27 | 其他 | 否 | 2026-07-05 |
-| `nvidia-cuda-runtime` | 13.0.96 | 其他 | 否 | 2026-07-25 |
-| `nvidia-haystack` | 1.4.0 | 其他 | 否 | 2026-08-26 |
-| `nvidia-mathdx` | 25.6.0 | 其他 | 否 | 2026-07-08 |
-| `nvidia-ml-py` | 13.610.43 | AI 与机器学习 | 否 | 2026-08-25 |
-| `nvidia-ml-py3` | 7.352.0 | AI 与机器学习 | 否 | 2026-07-05 |
-| `nvidia-nat-atif` | 1.8.0 | 其他 | 否 | 2026-07-09 |
-| `nvidia-sphinx-theme` | 0.0.9.post1 | 开发工具与测试 | 否 | 2026-08-08 |
-| `nvidia_rag` | 2.6.0 | 其他 | 否 | 2026-08-28 |
-| `nvitop` | 1.7.0 | 其他 | 否 | 2026-07-05 |
-| `nvitop` | 1.7.1 | 其他 | 否 | 2026-09-09 |
-| `nvitop-exporter` | 1.7.1 | 其他 | 否 | - |
-| `nvtabular` | 23.8.0 | 其他 | 是 | 2026-07-27 |
-| `nvtx` | 0.2.15 | 其他 | 否 | 2026-07-04 |
-| `nwa-stdlib` | 1.12.2 | 其他 | 否 | - |
-| `nwb-mcp-server` | 0.1.9 | AI 与机器学习 | 否 | - |
-| `nwbinspector` | 0.7.2 | 其他 | 否 | 2026-09-14 |
-| `NWcortex` | 1.4.1 | 其他 | 否 | - |
-| `nwebclient` | 1.0.319 | 其他 | 否 | - |
-| `NWICU-MEDS` | 0.0.13 | 其他 | 否 | - |
-| `nwmurl` | 1.0.8 | 其他 | 否 | - |
-| `nwon_baseline` | 0.3.2 | 其他 | 否 | - |
-| `nwon_django_toolbox` | 0.7.3 | Web 与网络 | 否 | - |
-| `nxdk-pgraph-test-runner` | 0.1.21 | 开发工具与测试 | 是 | - |
-| `nxlib` | 4.3.1057 | 其他 | 否 | - |
-| `nxsblisswriter` | 0.11.0 | 其他 | 否 | - |
-| `nxsrecselector` | 4.11.0 | 其他 | 否 | - |
-| `nxstools` | 4.63.1 | 其他 | 否 | - |
-| `nxva` | 1.4.2 | 其他 | 否 | - |
-| `nxviz` | 0.9.0 | 其他 | 否 | 2026-09-09 |
-| `nya-proxy` | 0.8.2 | 其他 | 否 | - |
-| `nyancad` | 0.18.5 | 其他 | 否 | - |
-| `nyancad-server` | 0.19.5 | 其他 | 否 | - |
-| `nyansqlite` | 1.1.4 | 数据库与存储 | 否 | - |
-| `nylas` | 6.18.0 | 其他 | 否 | - |
-| `nymcard-push-notification` | 0.2.284 | 其他 | 是 | - |
-| `nypl_py_utils` | 1.12.2 | 其他 | 否 | - |
-| `nyraxis-sdk` | 1.3.0 | 其他 | 否 | - |
-| `nys_client` | 0.3.0 | 其他 | 否 | - |
-| `nys_schemas` | 0.3.19 | 其他 | 否 | - |
-| `nyt-games-cli` | 0.0.16 | 其他 | 否 | - |
-| `nytid` | 11.27 | 其他 | 否 | 2026-08-31 |
-| `nyxora` | 3.1.1 | 其他 | 否 | - |
-| `nzilbb-labbcat` | 1.1.4 | 其他 | 否 | - |
-| `nzpy` | 1.17.6 | 其他 | 否 | 2026-09-15 |
-| `nzshm-common` | 0.10.0 | 其他 | 否 | - |
-| `nzshm-model` | 0.15.5 | 其他 | 否 | - |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `n-commit` | 0.5.1 | 其他 | 是 | - | 3.12 |
+| `n-link-simulator` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `n-metrics` | 0.8.4 | 其他 | 是 | - | 3.12 |
+| `n1mm-mcp` | 0.1.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `na-seq` | 0.3.5 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `naas` | 3.0.0a0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `naas-drivers` | 1.0.0a0 | 其他 | 否 | - | 3.12 |
+| `NaaVRE_catalogue_jupyterlab` | 0.2.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `NaaVRE_containerizer_jupyterlab` | 0.5.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `NaaVRE_workflow_jupyterlab` | 0.6.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `nab` | 0.0.14 | 其他 | 否 | - | 3.12 |
+| `nab-index` | 0.0.14 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `nab-provider` | 0.0.14 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nab-python` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `nab-resolver` | 0.0.14 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `nac-validate` | 2.0.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `nac-yaml` | 2.0.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nachos` | 0.1.26 | 其他 | 否 | - | 3.12 |
+| `nacos-sdk-python` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `nacos-sdk-rust-binding-py` | 0.8.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nacwrap` | 1.2 | 其他 | 否 | - | 3.12 |
+| `nadi-py` | 0.8.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nadirclaw` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `nadouf-math` | 0.1.1 | 数据科学与计算 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nadzoring` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `nafas` | 1.5 | 其他 | 否 | - | 3.12 |
+| `nagents` | 0.4.4 | 其他 | 否 | - | 3.12 |
+| `nagisa` | 0.2.11 | 其他 | 是 | - | 3.12 |
+| `nagisa` | 0.3.0 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `nagoya-bus-mcp` | 0.10.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `nai-security` | 1.12.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `naif_eop_high_prec` | 2026.5.9 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nalogovich` | 1.0.11 | 其他 | 否 | - | 3.12 |
+| `naluacq` | 0.4.11 | 其他 | 是 | - | 3.12 |
+| `namecheap-python` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `nameco` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `named` | 1.4.2 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `namedivider-core` | 0.2.3 | 其他 | 是 | - | 3.12 |
+| `namedlist` | 1.8 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `nameparser` | 1.4.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `namer` | 1.19.20 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `names-generator` | 0.2.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `namespaces.py` | 1.0.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `namespaxe` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `namex` | 0.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `nami-surf` | 0.2.23 | 其他 | 否 | - | 3.12 |
+| `namings` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `Nanashi-OpenShock-MCP` | 0.0.1.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `Nanashi-OpenShockPY` | 0.1.0.0 | 其他 | 否 | - | 3.12 |
+| `nanasqlite` | 1.6.0 | 数据库与存储 | 否 | - | 3.12 |
+| `nanite` | 4.2.3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `nanitics` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `nanmesh-memory` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `nano` | 1.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nano-banana-pro-cli` | 2026.8.9.0 | 其他 | 否 | - | 3.12 |
+| `nano-openclaw` | 0.0.57 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `nano-pdf` | 0.2.1 | 通用办公 | 否 | - | 3.12 |
+| `nano-template` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nano-vectordb` | 0.0.4.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `nano-vm-mcp` | 0.4.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `nano-wait` | 7.1.0 | 其他 | 否 | - | 3.12 |
+| `nanoargs` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `nanoarrow` | 0.8.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `nanobanana-mcp-server` | 0.4.5 | AI 与机器学习 | 是 | 2026-09-15 | 3.12 |
+| `nanobind` | 2.13.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `nanobind-backend` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `nanodisort` | 0.2.0 | 开发工具与测试 | 是 | - | 3.12 |
+| `nanodjango` | 0.16.3 | Web 与网络 | 是 | 2026-09-13 | 3.12 |
+| `nanoget` | 1.19.5 | 其他 | 否 | - | 3.12 |
+| `nanograd-bgriebel` | 0.1.4 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `nanograph-sdk` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `nanohub-mcp` | 0.3.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `nanohub-uidl` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `nanoid` | 2.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `nanoimagingpack` | 2.1.5 | 其他 | 否 | - | 3.12 |
+| `nanokvm` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nanolsap` | 0.1.4 | 其他 | 是 | 2026-07-31 | 3.13, 3.14, 3.15 |
+| `nanomanifold` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `nanonis_reader` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `nanopandas` | 0.0.dev1 | 数据科学与计算 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `nanopb` | 0.4.9.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `nanoplot` | 1.47.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `nanopub` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `nanopub-sign` | 0.2.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `nanopy` | 28.0.1.post26 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nanoshot-stamp` | 0.1.0a6 | 其他 | 否 | - | 3.12 |
+| `nanosrv` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `nanotime` | 0.5.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `nanots` | 0.31.0 | 其他 | 是 | - | 3.12 |
+| `nanowakeword` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `napari-metadata` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `napari-plugin-engine` | 0.2.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `napari-spam` | 0.0.12 | 其他 | 是 | - | 3.12 |
+| `napf` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `napistu` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `narada` | 0.2.12 | 其他 | 否 | - | 3.12 |
+| `narada-core` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `nardial` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `narpyn` | 0.2.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `narRaters` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `narumii` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `narwhals` | 2.26.0 | 其他 | 否 | - | 3.12 |
+| `nasap-net` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `nasdaq-data-link` | 1.0.4 | 数据科学与计算 | 否 | 2026-07-09 | 3.12 |
+| `nashopt` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `nassl` | 5.4.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `nateeganmathpackagelinfinnum` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `nativ-mcp` | 0.2.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `nativeblend` | 0.3.3.1 | 其他 | 否 | - | 3.12 |
+| `natizon` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `natnet` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `nats-py` | 2.15.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `nats-server-bin` | 2.12.4 | 其他 | 是 | - | 3.12 |
+| `nats-sinks` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `natsapi` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `nattka` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `nattrs` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `natural-agi-common` | 0.1.56 | 其他 | 否 | - | 3.12 |
+| `naurt-api` | 0.1.4 | Web 与网络 | 否 | - | 3.12 |
+| `nautica` | 3.2.6 | 其他 | 否 | - | 3.12 |
+| `nautilus-open-any-terminal` | 0.8.3 | 其他 | 否 | - | 3.12 |
+| `nautilus_ibapi` | 10.46.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nav_rs` | 0.1.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `navani` | 0.1.21 | 其他 | 否 | - | 3.12 |
+| `navconfig` | 2.4.1 | 其他 | 是 | - | 3.12 |
+| `navconfig` | 2.5.1 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `navegador-automate` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `navi-pro` | 8.6.4 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `navicat_marc` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `navtk` | 2.1.0.post8.dev0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `navv` | 4.2.0 | 其他 | 否 | - | 3.12 |
+| `nazo-image-utils` | 0.1.0 | 基础设施与云服务 | 是 | 2026-07-27 | 3.12 |
+| `nazo_rand` | 0.1.1 | 其他 | 是 | 2026-08-15 | 3.12, 3.13, 3.14, 3.15 |
+| `nb-clean` | 4.0.1 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `nb-cli` | 1.7.4 | 其他 | 否 | - | 3.12 |
+| `nb-cmd` | 0.3 | 其他 | 否 | - | 3.12 |
+| `nba-api` | 1.11.4 | Web 与网络 | 否 | 2026-08-06 | 3.12 |
+| `nbcheck` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `nbclass` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `nbclient` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `nbconvert` | 5.6.1 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `nbdev` | 3.3.24 | 其他 | 否 | - | 3.12 |
+| `nbdev-apl` | 0.0.2383 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `nbdev-django` | 0.0.2399 | Web 与网络 | 否 | 2026-07-24 | 3.12 |
+| `nbdev-numpy` | - | 数据科学与计算 | 否 | 2026-06-30 | 3.12 |
+| `nbdev-pandas` | - | 数据科学与计算 | 否 | 2026-06-30 | 3.12 |
+| `nbdev-pytorch` | 0.0.2385 | AI 与机器学习 | 否 | 2026-07-16 | 3.12 |
+| `nbdev-scipy` | 0.0.2376 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `nbdev-sphinx` | 0.0.2398 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `nbdev-stdlib` | 0.0.2404 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `nbdime` | 4.0.4 | 其他 | 否 | - | 3.12 |
+| `nbdmux` | 0.9.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nber-cli` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `nbformat` | 5.10.4 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `nbimgextract` | 0.3.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nbklu` | 0.3.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nbkp` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `nbmake` | 1.5.5 | 其他 | 否 | - | 3.12 |
+| `nbmath` | 1.4.0 | 其他 | 是 | - | 3.12 |
+| `nbparameterise` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `nbqa` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `nbs-pods` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `nbsite` | 0.10.0a1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `nbsphinx` | 0.9.8 | 开发工具与测试 | 否 | 2026-07-16 | 3.12 |
+| `nbsphinx-link` | 1.4.1 | 开发工具与测试 | 否 | 2026-09-14 | 3.12 |
+| `nbstripout` | 0.9.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nbstripout-fast` | 1.1.2 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `nbt2dict` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nbtoolbelt` | 2026.4.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `nbxsync` | 1.0.5 | 其他 | 是 | - | 3.12 |
+| `nbzip` | 0.1.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `nc` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nc-claw` | 0.8.11 | 其他 | 是 | - | 3.12 |
+| `nc-py-api` | 0.30.3 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `nc-time-axis` | 1.4.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `nc-user-terminator` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `ncae-sdk` | 0.1.17 | 其他 | 否 | - | 3.12 |
+| `ncatbot5` | 5.5.7 | 其他 | 否 | - | 3.12 |
+| `ncbi-datasets-pyclient` | 18.35.0 | 其他 | 否 | - | 3.12 |
+| `ncclient` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `ncdump-rich` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `ncftools` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `nchash-rs` | 0.1.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `ncls` | 0.0.70 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `ncls` | 0.0.71 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `nclutils` | 3.4.4 | 其他 | 否 | - | 3.12 |
+| `ncm` | 0.0.71 | 其他 | 否 | - | 3.12 |
+| `ncnn` | 1.0.20260526 | 其他 | 是 | 2026-09-01 | 3.12 |
+| `ncompress` | 1.0.2 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `Ncore` | 0.9.834 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `ncplot` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `ncrystal-core` | 4.4.6 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `ncut_pytorch` | 3.2.0 | AI 与机器学习 | 否 | 2026-09-17 | 3.12 |
+| `ncw` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `nd2k` | 0.9.4 | 其他 | 否 | - | 3.12 |
+| `nd2py` | 3.4.1 | 其他 | 否 | - | 3.12 |
+| `ndbc-api` | 0.26.7.25.2 | Web 与网络 | 否 | - | 3.12 |
+| `ndcube` | 2.4.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `ndeflib` | 0.3.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `ndex2` | 3.12.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `ndfind` | 0.4.1 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `ndicapi` | 3.7.5 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `ndicts` | 0.3.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `ndimage-enaml` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `ndindex` | 1.10.1 | 其他 | 是 | 2026-08-18 | 3.12, 3.13, 3.14, 3.15 |
+| `ndjson` | 0.3.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `ndlib` | 6.0.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ndnc` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `ndonnx` | 0.21.0 | AI 与机器学习 | 否 | 2026-08-31 | 3.12 |
+| `ndp-ep` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `ndpolator` | 1.3.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `ndpolator` | 1.3.1 | 其他 | 是 | 2026-09-17 | 3.12, 3.15 |
+| `nds-mapviewer` | 2026.3.2.dev142 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `ndsdk-scaffolding` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `ndslive-math` | 1.1.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `ndslive-setup` | 2026.2.0.post2 | 其他 | 否 | - | 3.12 |
+| `ndtkit-api` | 0.0.32 | Web 与网络 | 是 | - | 3.12 |
+| `ndx-ethogram` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `ndx-guppy` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `ndx-pose` | 0.3.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `ndx-sound` | 0.2.3 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `ndx-vame` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `neakasa-litterbox-sdk` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `NearBeach` | 0.31.110 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nearust` | 0.6.1 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `nebelung` | 2.14.4 | 其他 | 否 | - | 3.12 |
+| `nebula-sdk` | 1.6.2 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `nebulaos` | 0.2.0a2.post6 | 其他 | 否 | - | 3.12 |
+| `necstdb` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `nectarallocationclient` | 2.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nedo-vision-worker` | 1.3.17 | 其他 | 否 | - | 3.12 |
+| `needle-python` | 0.6.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `needletail` | 0.7.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `needletail` | 0.7.3 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `neewer` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `negmas` | 0.15.7 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `negmas-llm` | 0.4.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `negogv-log` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `negspacy` | 1.1.0 | AI 与机器学习 | 否 | 2026-09-10 | 3.12 |
+| `negspy` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `nekocli` | 7.2 | 其他 | 是 | - | 3.12 |
+| `nekomata` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `nekova-lang` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `nemo` | 8.0.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `nemo-agent-toolkit-tavily` | 0.2.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `NEMO-allauth` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `NEMO-billing` | 5.0.4 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `NEMO-CE` | 8.1.1 | 其他 | 否 | - | 3.12 |
+| `NEMO-contracts` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `NEMO-custom-forms` | 1.3.14 | 其他 | 否 | - | 3.12 |
+| `nemo-evaluator` | 0.3.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `NEMO-floor-plans` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `NEMO-hydra` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `NEMO-online-training` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `NEMO-osticket` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `NEMO-rs2-access` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `NEMO-user-details` | 1.12.1 | 其他 | 否 | - | 3.12 |
+| `nemoguardrails` | 0.24.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `nemotron-graphic-elements-v1` | 1.0.1.dev20260713042733 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `nemotron-page-elements-v3` | 3.0.2.dev20260720042916 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `nemotron-table-structure-v1` | 1.0.1.dev20260720042916 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `nemreader` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `NEMtropy` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `nemwriter` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `neo3crypto` | 0.4.4 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `neo4j` | 6.3.0 | 数据库与存储 | 否 | 2026-09-09 | 3.12 |
+| `neo4j-agent-memory` | 0.5.0 | 数据库与存储 | 否 | 2026-09-14 | 3.12 |
+| `neo4j-driver` | 4.4.13 | 数据库与存储 | 否 | 2026-08-18 | 3.12 |
+| `neo4j-python-migrations` | 0.1.5 | 数据库与存储 | 否 | - | 3.12 |
+| `neo4j-rust-ext` | 6.2.0.0 | 数据库与存储 | 是 | 2026-07-09 | 3.12 |
+| `neo4j-viz` | 1.8.0 | 数据库与存储 | 否 | - | 3.12 |
+| `NeoBase` | 0.36.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `neofin-toolbox` | 2.2.13 | 其他 | 否 | - | 3.12 |
+| `neofoodclub` | 1.0.20 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `neogram` | 10.1.5 | 其他 | 否 | - | 3.12 |
+| `neograph` | 0.7.7 | 其他 | 否 | - | 3.12 |
+| `neologdn` | 0.5.6 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `neologism` | 1.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `neomodel` | 7.0.0 | 其他 | 否 | - | 3.12 |
+| `neon-data-models` | 0.0.3a5 | 数据科学与计算 | 否 | - | 3.12 |
+| `neon-minerva` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `neon_mq_connector` | 0.10.1a2 | 其他 | 否 | - | 3.12 |
+| `NeonBunny` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `neondroplets` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `neonrp` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `neonutilities` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `neopdf-cli` | 0.4.0 | 通用办公 | 是 | - | 3.12 |
+| `neops_workflow_engine_client` | 0.42.2b3 | 其他 | 否 | - | 3.12 |
+| `neosqlite` | 1.14.15 | 数据库与存储 | 否 | - | 3.12 |
+| `neoteroi-mkdocs` | 1.2.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `neotime` | 1.7.4 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `nep-adapters` | 1.0.3 | 其他 | 是 | - | 3.12 |
+| `nepal-sub-divisions` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `nepali-datetime` | 1.0.8.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nepattern` | 0.7.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nepse-data-api` | 1.0.0.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `neptoon` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `NepTrain` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `neptune-api` | 0.26.0 | Web 与网络 | 否 | 2026-07-03 | 3.12 |
+| `neptune-fetcher` | 0.23.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `neptune-query` | 1.14.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `neqsimapi-connector` | 1.2.0 | Web 与网络 | 否 | - | 3.12 |
+| `nequick` | 1.0.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `nequip-allegro` | 0.8.3 | 其他 | 否 | - | 3.12 |
+| `nercone-fastget` | 9.0.0 | 其他 | 否 | - | 3.12 |
+| `nercone-kaede` | 3.2.1 | 其他 | 否 | - | 3.12 |
+| `nercone-modern` | 6.1.0 | 其他 | 否 | - | 3.12 |
+| `nereids-gui` | 0.3.0 | 基础设施与云服务 | 是 | - | 3.12 |
+| `neris_api_client` | 1.5.5 | Web 与网络 | 否 | 2026-08-30 | 3.12 |
+| `Nerium` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `neruva-control` | 0.10.1 | 其他 | 否 | - | 3.12 |
+| `neruva-mcp` | 0.58.0 | AI 与机器学习 | 否 | 2026-09-17 | 3.12 |
+| `neruva-record` | 0.30.0 | 其他 | 否 | - | 3.12 |
+| `nes-emulator-py` | 9.0.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `nessie-py` | 1.1.1 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `nest-asyncio` | 1.6.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `nestargs` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `nested-lookup` | 0.2.25 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `nested-pandas` | 0.7.0 | 数据科学与计算 | 否 | 2026-08-25 | 3.12 |
+| `nested_ragged_tensors` | 0.3.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `nestedtext` | 3.8 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `nestipy` | 0.10.1 | 其他 | 否 | - | 3.12 |
+| `nestipy-cli` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `netaddr` | 1.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `netaddr-pydantic` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `netapp-lib` | 2021.6.25 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `netapp-ontap` | 9.18.1.0 | 其他 | 否 | 2026-08-01 | 3.12 |
+| `netbox-catalyst-center` | 1.9.0 | 其他 | 是 | - | 3.12 |
+| `netbox-custom-objects-tab` | 2.4.1 | 其他 | 是 | - | 3.12 |
+| `netbox-ipcalculator` | 1.4.11 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `netbox-manager` | 0.20260810.0 | 其他 | 否 | - | 3.12 |
+| `netbox-sqlquery` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `netbox-super-cli` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `netbox-vcloud` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `netCDF4` | 1.7.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `netCDF4` | 1.7.3 | 数据科学与计算 | 是 | - | 3.12 |
+| `netCDF4` | 1.7.4 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `netCDF4` | 1.7.5 | 数据科学与计算 | 是 | - | 3.12 |
+| `netconf-client` | 3.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `netdoc-collector` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `netdoc-sdk` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `NetEase-MusicBox` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `netext` | 0.5.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `netflix-spectator-py` | 1.1.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `nethsm` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `netifaces` | 0.11.0 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `netifaces-binary` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `netifaces-plus` | 0.12.4 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14, 3.15 |
+| `netifaces-plus` | 0.12.5 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `netifaces2` | 0.0.22 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `netifaces2` | 0.1.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `Netio` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `netius` | 1.58.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `netlas` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `netlibpp` | 0.0.11 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `netlify-builds` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `netlist_db` | 0.4.10 | 数据库与存储 | 是 | 2026-09-09 | 3.12, 3.13 |
+| `netpath` | 0.48.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `netpicker-netbox-plugin` | 1.1.2 | 其他 | 是 | - | 3.12 |
+| `netpulse-discovery` | 0.1.8 | 其他 | 是 | - | 3.12 |
+| `netra-profiler` | 0.5.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `netra-sdk` | 0.1.99 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `netrias_client` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `netrise-turbine-sdk` | 0.1.25 | 其他 | 否 | - | 3.12 |
+| `netron` | 9.1.5 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `netscript` | 2.1 | 其他 | 否 | - | 3.12 |
+| `netsmith` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `netsnmp-cffi` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `netsome` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `netsuite` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `netsuitesdk` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `netutils` | 1.18.0 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `netutils` | 1.19.1 | 其他 | 否 | - | 3.12 |
+| `netutils` | 1.19.2 | 其他 | 否 | - | 3.12 |
+| `networkconfparse` | 0.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `networking-baremetal` | 8.0.0 | Web 与网络 | 否 | - | 3.12 |
+| `networking-generic-switch` | 7.6.0 | Web 与网络 | 否 | - | 3.12 |
+| `networking-l2gw` | 22.0.0 | Web 与网络 | 否 | - | 3.12 |
+| `networkit` | 11.2.1 | Web 与网络 | 是 | 2026-08-13 | 3.12 |
+| `networkkit` | 0.1.2 | Web 与网络 | 否 | - | 3.12 |
+| `networklab` | 26.8 | Web 与网络 | 否 | - | 3.12 |
+| `networkx-algo-common-subtree` | 0.2.2 | Web 与网络 | 是 | 2026-09-04 | 3.12 |
+| `networkx-graph` | 0.2.7 | Web 与网络 | 是 | 2026-08-04 | 3.12, 3.13, 3.14, 3.15 |
+| `networkx-stubs` | 0.0.1 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `networkx-temporal` | 1.4.4 | Web 与网络 | 是 | - | 3.12 |
+| `neuprint-python` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `neural-amp-modeler` | 0.13.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `neural-observatory` | 0.5.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `neural_compressor` | 3.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `NeuralCore` | 1.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `NeuralFoil` | 0.3.3 | AI 与机器学习 | 否 | 2026-09-13 | 3.12 |
+| `neuralhive` | 1.1.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `neuralk` | 1.2.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `neuralnode` | 2.2.7 | AI 与机器学习 | 否 | - | 3.12 |
+| `neuralogic` | 0.9.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `neuralspotx` | 0.7.17 | AI 与机器学习 | 否 | - | 3.12 |
+| `neuratelai-mcp` | 0.3.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `neurite` | 0.3.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `neuro-cortex-memory` | 3.24.0 | 其他 | 否 | - | 3.12 |
+| `Neuro-fPCA-fMRI` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `neuro-san` | 0.7.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `neuro_api` | 4.0.0 | Web 与网络 | 否 | - | 3.12 |
+| `neurobench` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `neurocaps` | 0.37.5 | 其他 | 否 | - | 3.12 |
+| `neuroglancer` | 2.41.2 | 其他 | 是 | - | 3.12 |
+| `neuroHarmonize` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `neurokit2` | 0.2.13 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `neurolinker-sdk` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `neuromem` | 0.23.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `neuromorphic-drivers` | 0.17.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14 |
+| `neuroncli` | 4.0.1 | 其他 | 否 | - | 3.12 |
+| `neuronpedia` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `NeuronsMemoryTestPipeline` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `neuronum` | 2026.8.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `neurora` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `neuroshard-ai` | 0.2.114 | AI 与机器学习 | 否 | - | 3.12 |
+| `neurosleepnet` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `neurostore_sdk` | 1.2 | 其他 | 否 | - | 3.12 |
+| `neurotcs` | 1.85.1 | 其他 | 否 | - | 3.12 |
+| `neuroviz` | 0.4.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `neutraltemplate` | 0.1.3 | 其他 | 是 | - | 3.12 |
+| `neutron-fwaas` | 22.0.1 | 其他 | 否 | - | 3.12 |
+| `neutron-lib` | 5.0.1 | 其他 | 否 | - | 3.12 |
+| `neutron-os` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `neutron-vpnaas` | 29.0.0.0b1 | 其他 | 否 | - | 3.12 |
+| `neutronapi` | 0.6.10 | 其他 | 否 | - | 3.12 |
+| `neverland-core` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `nevu-ui` | 0.8.2.post1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `new-destiny` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `new-pykube` | 26.7.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `NewareNDA` | 2026.6.11 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `newb` | 0.26.7 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `newick` | 1.11.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `newnewtulipy` | 0.4.6.5 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `newrelic` | 13.5.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `newrelic-api` | 1.0.6 | Web 与网络 | 否 | 2026-07-17 | 3.12 |
+| `newrelic-as-code` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `newrelic-lambda-cli` | 0.9.18 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `newrelic-telemetry-sdk` | 0.9.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `news-fetch` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `news-recap` | 1.9.5 | 其他 | 否 | - | 3.12 |
+| `newspaper4k` | 0.9.6 | 其他 | 否 | - | 3.12 |
+| `newspy` | 2.2.23 | 其他 | 否 | - | 3.12 |
+| `newsworthycharts` | 1.93.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `newtools` | 2.2.489 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `newtulipy` | 0.4.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `nexenv` | 1.5.2 | 其他 | 否 | - | 3.12 |
+| `nexia` | 2.13.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `nexios` | 3.12.3 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `nexios_contrib` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `nexium_exchanger` | 0.1.19 | 其他 | 否 | - | 3.12 |
+| `nexium_exchanger_bot` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `nexla-sdk` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `nexocyber-networks-operator-surface` | 0.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `nexotype-mcp` | 0.8.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `nexrag` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `next-plaid-client` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `nextcord` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `nextfempy` | 0.4.6 | 其他 | 否 | - | 3.12 |
+| `nextion` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `nextlayer-sdk-python` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `nextmv` | 1.10.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nextnanopy` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nextrngbook` | 0.2.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nexttoken` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `nexu` | 0.5.47 | 其他 | 否 | - | 3.12 |
+| `nexus-agentos` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `nexus-dev-toolkit` | 3.1.7 | 其他 | 否 | - | 3.12 |
+| `nexus-fleet` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `nexus-kit` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `nexus-kit-fastapi` | 0.3.1 | Web 与网络 | 否 | - | 3.12 |
+| `nexus-legal` | 0.27.0 | 其他 | 否 | - | 3.12 |
+| `nexus-rpc` | 1.4.0 | Web 与网络 | 否 | 2026-07-12 | 3.12 |
+| `nexus_api_client` | 3.95.3 | Web 与网络 | 否 | - | 3.12 |
+| `nexuscalc` | 3.2.0b2 | 其他 | 否 | - | 3.12 |
+| `NexusFine` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `nexusformat` | 2.0.3 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nexuslog` | 0.4.4 | 其他 | 是 | - | 3.12 |
+| `nexusmemo` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `nexustoken-sdk` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `NexusView714` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `NexusViewNew` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `nexusx` | 6.1.2 | 其他 | 否 | - | 3.12 |
+| `nf-meta` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `nf_robot` | 5.4.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nfinitmonkeys-cortex-sdk` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `nfixplanet` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `nflx-genie-client` | 3.6.19 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `nfo` | 0.2.23 | 其他 | 否 | - | 3.12 |
+| `nfoursid` | 1.0.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `nfpm` | 2.48.0 | 其他 | 是 | - | 3.12 |
+| `nfstream` | 6.6.0 | 其他 | 是 | - | 3.12 |
+| `ngawari` | 0.1.21 | 其他 | 否 | - | 3.12 |
+| `ngboost` | 0.5.11 | 其他 | 否 | - | 3.12 |
+| `ngclearn` | 3.2.0 | 其他 | 是 | - | 3.12 |
+| `ngcolombia` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `ngcsimlib` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `ngilive` | 0.5.16 | 其他 | 否 | - | 3.12 |
+| `nginx-lens` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `nginx-set-conf` | 1.18.0 | 其他 | 否 | - | 3.12 |
+| `ngio` | 1.0.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `ngits-iot-db` | 0.16.2 | 数据库与存储 | 否 | - | 3.12 |
+| `nglpy` | 1.1.7 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `nglstrike` | 7.0.0 | 其他 | 否 | - | 3.12 |
+| `nglui` | 4.7.4 | 其他 | 否 | - | 3.12 |
+| `ngram` | 4.0.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `ngrok` | 1.7.0 | 其他 | 是 | - | 3.12 |
+| `ngsidekick` | 0.0.19 | 其他 | 否 | - | 3.12 |
+| `ngtaxkit` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `nh-lib` | 0.1.8 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.2.15 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `nh3` | 0.2.18 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.2.19 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.2.21 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.2.22 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nh3` | 0.3.2 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `nh3` | 0.3.3 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.3.4 | 其他 | 是 | - | 3.12 |
+| `nh3` | 0.3.5 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `nh3` | 0.3.6 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `nh3` | 0.3.7 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nhc` | 0.8.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nheri_simcenter` | 0.9.49 | 其他 | 否 | - | 3.12 |
+| `nhge` | 0.1.8.post1.dev0 | 其他 | 否 | - | 3.12 |
+| `nhl-api-py` | 3.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `nhl-scrabble` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `nhs-number` | 2.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nhsuk-frontend-jinja` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `ni-python-styleguide` | 0.5.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ni.agentkit` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `ni.datastore` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `ni.measurements.data.v1.client` | 1.2.0.dev0 | 数据科学与计算 | 否 | - | 3.12 |
+| `ni.measurements.data.v1.proto` | 1.2.0.dev0 | 数据科学与计算 | 是 | - | 3.12 |
+| `ni.protobuf.types` | 1.3.0.dev0 | 开发工具与测试 | 否 | - | 3.12 |
+| `NiaAML` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `niaarm` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `niapy` | 2.7.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nibble-cli` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `nibe` | 2.24.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nice-go` | 1.0.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `niceforms` | 3.7.1 | 其他 | 否 | - | 3.12 |
+| `nicegui` | 3.16.0 | 其他 | 否 | - | 3.12 |
+| `nicegui-highcharts` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `nicemail` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `nicemoe` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `nichenetpy` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `nicknames` | 1.0.1 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `nicole` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `niconico.py-ma` | 2.1.0.post3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nicopal` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `nidcpower` | 1.6.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `nide` | 2026.8.16 | 其他 | 否 | - | 3.12 |
+| `nidigital` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `nielit-raspberrypi-practicals` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `niemafs` | 0.0.21 | 其他 | 否 | - | 3.12 |
+| `niet` | 3.2.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `nifti-zarr` | 1.0.0rc7 | 其他 | 否 | - | 3.12 |
+| `nifti_mrs` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `nihtest` | 1.11.1 | 其他 | 否 | - | 3.12 |
+| `niimath` | 1.0.20260720 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `niitaka-sdk` | 0.1.18 | 其他 | 否 | - | 3.12 |
+| `nikamap` | 1.3 | 其他 | 否 | - | 3.12 |
+| `NikGapps` | 3.98 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `nikki_python` | 2.2.3 | 其他 | 否 | - | 3.12 |
+| `niklibrary` | 0.56 | 其他 | 否 | - | 3.12 |
+| `nikodym` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `Nikola` | 8.3.3 | 其他 | 否 | - | 3.12 |
+| `niltype` | 1.0.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `nilvec` | 0.1.8 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nimodinst` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `nineth` | 0.13.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nineth-bridge` | 0.5.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `ninja` | 1.10.2.3 | 其他 | 是 | - | 3.12 |
+| `ninja` | 1.11.1.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `ninja` | 1.11.1.4 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `ninja` | 1.13.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `ninja-kafka-sdk` | 0.7.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `ninja_syntax` | 1.7.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ninjapear` | 1.6.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `ninmeni` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `ninpol` | 1.0.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `niondata` | 15.10.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nionswift` | 16.18.1 | 其他 | 否 | - | 3.12 |
+| `nionswift-eels-analysis` | 0.6.17 | 其他 | 否 | - | 3.12 |
+| `nionswift-io` | 15.6.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nionui` | 11.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nionutils` | 4.14.3 | 其他 | 是 | - | 3.12 |
+| `nip-config` | 0.12.4 | 其他 | 否 | - | 3.12 |
+| `nipy` | 0.6.1 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `nipy-gradunwarp` | 1.2.2 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `nipyapi` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `nipype` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `niquests` | 3.21.0 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `niquests` | 3.21.1 | 其他 | 否 | - | 3.12 |
+| `niquests` | 3.21.2 | 其他 | 否 | - | 3.12 |
+| `niquests-cache` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `niquests-mock` | 0.5.0 | 开发工具与测试 | 否 | 2026-08-30 | 3.12 |
+| `nir` | 1.0.8 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `nira-video-mcp` | 1.0.3 | 基础设施与云服务 | 否 | - | 3.12 |
+| `nirium` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `nirixa` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `nirs4all-datasets` | 0.3.8 | 其他 | 是 | - | 3.12 |
+| `nirs4all-formats` | 0.2.7 | 其他 | 是 | - | 3.12 |
+| `nis2-compliance-mcp` | 1.3.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `niscope` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `nist-rmf-ai-mcp` | 1.0.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `nistchempy` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `nitime` | 0.12.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nitor-vault` | 2.8.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nitro-cli` | 1.0.17 | 其他 | 否 | - | 3.12 |
+| `nitro-dispatch` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `nitro-image` | 1.1.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `nitro-pandas` | 0.2.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `nitro-ui` | 1.0.11 | 其他 | 否 | - | 3.12 |
+| `nitypes` | 1.1.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `NiveshPy` | 1.0.0a9 | 其他 | 否 | - | 3.12 |
+| `nixeval` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nixtla` | 0.8.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `NJUlogin` | 5.1.1 | 其他 | 否 | - | 3.12 |
+| `nkeys` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `nkit-agents` | 0.3.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `nkunyim_iam` | 2.0.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `nl2cad-core` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `nl2cad-nlp` | 0.2.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `nlbone` | 0.14.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `nldcsc` | 0.3.90 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `nlip-server` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `nlip_sdk` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `nllgrid` | 1.7 | 其他 | 否 | - | 3.12 |
+| `nlopt` | 2.11.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `nlp-shap` | 0.1.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `nlp2cmd` | 1.1.27 | 其他 | 否 | - | 3.12 |
+| `nlp2uri` | 0.4.19 | 其他 | 否 | - | 3.12 |
+| `nlp_text_preprocessing` | 0.2.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `nlpearl` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `nlpo3` | 1.4.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nlpql` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `nlptoolkit_annotatedtree` | 1.0.24 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_deasciifier` | 1.0.20 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_framenet` | 1.0.11 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_morphologicaldisambiguation` | 1.0.18 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_namedentityrecognition` | 1.0.12 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_parsetree` | 1.0.15 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_sampling` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `nlptoolkit_spellchecker` | 1.0.28 | 其他 | 否 | - | 3.12 |
+| `nlptutti` | 0.0.0.19 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nltbuild` | 1.6.59 | 其他 | 否 | - | 3.12 |
+| `nltcache` | 1.0.15 | 其他 | 否 | - | 3.12 |
+| `nltfile` | 1.0.38 | 其他 | 否 | - | 3.12 |
+| `nltk` | 3.10.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `nltlog` | 1.1.6 | 其他 | 否 | - | 3.12 |
+| `nltsecret` | 1.4.83 | 其他 | 否 | - | 3.12 |
+| `nlup` | 0.8 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `nmcli` | 1.8.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `nmdc_schema` | 11.23.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `nmdc_submission_schema` | 11.23.1 | 其他 | 否 | - | 3.12 |
+| `nml` | 0.9.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nmrglue` | 0.12 | 其他 | 否 | - | 3.12 |
+| `nmrkit` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `nmrsim` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `nmslib` | 2.1.2 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `nmslib-metabrainz` | 2.1.3 | 其他 | 是 | - | 3.12 |
+| `nmtc-mapper` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `nnaudio` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `nncg` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `nnef` | 1.0.10 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `nnef_tools` | 1.0.11 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nnetsauce` | 0.53.2 | 其他 | 否 | - | 3.12 |
+| `nninteractive-client` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `nnote` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `no-api-sdk` | 0.1.22 | Web 与网络 | 是 | - | 3.12 |
+| `no_vtf` | 5.1.2 | 其他 | 否 | - | 3.12 |
+| `nob.py` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `nobody-pentest-mcp` | 2.0.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `nocasedict` | 2.2.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `nocodb-simple-client` | 1.3.6 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nocturne_py` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `node-semver` | 0.9.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `node2vec` | 0.5.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `nodeenv` | 1.10.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `nodejs-wheel` | 24.16.0 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `nodejs-wheel-binaries` | 24.16.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `nodeloom-sdk` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `nodespecs` | 0.4.6 | 其他 | 否 | - | 3.12 |
+| `nodetool-core` | 0.7.8 | 其他 | 否 | - | 3.12 |
+| `nodii-approval` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `nodii-audit-chain` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `nodii-auth-sdk` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `nodii-db-rls` | 0.11.0 | 数据库与存储 | 否 | - | 3.12 |
+| `nodii-grpc-auth` | 0.14.0 | Web 与网络 | 否 | - | 3.12 |
+| `nodii-grpc-interceptors` | 0.6.1 | Web 与网络 | 否 | - | 3.12 |
+| `nodii-idempotency` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `nodii-replica-consumer` | 0.34.2 | 其他 | 否 | - | 3.12 |
+| `nodii-role-catalog` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `nodii-saga` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `nodii-telemetry` | 0.26.0 | 其他 | 否 | - | 3.12 |
+| `nodpy` | 0.4.9 | 其他 | 否 | - | 3.12 |
+| `nodriver` | 0.50.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `nodus-mcp-server` | 0.1.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `noidea` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `noise` | 1.2.2 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `noisereduce` | 3.0.3 | 其他 | 否 | - | 3.12 |
+| `nokap` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `nolag` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `nomad-hpc` | 1.6.5 | 其他 | 否 | - | 3.12 |
+| `nomad-utility-workflows` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `nomadicml` | 0.1.53 | 其他 | 否 | - | 3.12 |
+| `nomadlad` | 1.1.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `nomadnet` | 1.2.8 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nominal-api` | 0.1328.0 | Web 与网络 | 否 | 2026-07-27 | 3.12 |
+| `nominal-api` | 0.1347.0 | Web 与网络 | 否 | 2026-07-27 | 3.12 |
+| `nominal-streaming` | 0.9.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nomnomdata-engine` | 2.0.43 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `nomyo` | 0.2.9 | 其他 | 否 | - | 3.12 |
+| `nonconform` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `none` | 0.1.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `none-shall-parse` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `nonebot-adapter-bilibili-live` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `nonebot-adapter-discord` | 1.1.9 | 其他 | 否 | - | 3.12 |
+| `nonebot-adapter-minecraft` | 1.8.2 | 其他 | 否 | - | 3.12 |
+| `nonebot-adapter-qq` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `nonebot-plugin-alconna` | 0.62.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nonebot-plugin-apex-api-query` | 26.6.22 | Web 与网络 | 是 | - | 3.12 |
+| `nonebot-plugin-apod` | 1.3.1 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-chikari-yinpa-fix` | 1.5.0.2 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-deer-pipe` | 0.6.3 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-genshinuid` | 6.0.0 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-htmlkit` | 0.1.0rc5 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-jx3` | 1.0.6 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-mail` | 0.7.7 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-quotation` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-railwaytools` | 2.2.8 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-ret2shell` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `nonebot-plugin-roblox-search` | 1.3.6 | 其他 | 否 | - | 3.12 |
+| `nonebot-plugin-shiro-web-console` | 0.2.2 | Web 与网络 | 是 | - | 3.12 |
+| `nonebot-plugin-uninfo` | 0.11.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nonebot2` | 2.5.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `nonlinear` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `nonone` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `nonslop` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `noobase` | 0.0.8 | 其他 | 是 | - | 3.12 |
+| `noosphere-mcp` | 0.10.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `nooverlap` | 0.2.1 | 其他 | 是 | 2026-07-28 | 3.13, 3.14, 3.15 |
+| `nopaque` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `noqa-runner` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `noraxy` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `nord-config-generator` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `nordea-analytics` | 1.22.10 | 数据科学与计算 | 否 | - | 3.12 |
+| `NorenRestApiOAuth` | 0.0.39 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `NorenRestApiPy` | 0.0.22 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `norfab` | 0.20.6 | 其他 | 否 | - | 3.12 |
+| `norfair` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `norfair-enough` | 2.4.3 | 其他 | 否 | - | 3.12 |
+| `norgatedata` | 1.0.77 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `normal_grain_merge` | 0.1.3 | 其他 | 是 | 2026-08-15 | 3.12, 3.13 |
+| `normality` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `normalize` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `norman-ai-cli` | 0.1.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `normattiva2md` | 2.1.15 | 其他 | 否 | - | 3.12 |
+| `nornir-nautobot` | 4.4.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nornir-pyntc` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `nornir-rich` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `nornir-srl` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `nornir-utils` | 0.2.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `nornir_jinja2` | 1.0.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nornir_napalm` | 0.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nornir_salt` | 0.23.4 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nose-py3` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `nose2` | 0.16.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `nosp` | 0.9.5b1 | 其他 | 否 | - | 3.12 |
+| `nospoon-integrations` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `nost_tools` | 3.6.0 | 其他 | 否 | - | 3.12 |
+| `nostos` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `nostr-profile` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `nostr-sdk` | 0.45.1 | 其他 | 是 | - | 3.12 |
+| `nostrcalendar` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `nostrkey` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `nostrsocial` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `nostrwalletconnect` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `notdiamond` | 1.7.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `note-python` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `note-taking-ai-mcp` | 1.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `notebook-cell-tester` | 1.6.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebook-frontend` | 7.6.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebooker` | 0.8.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `NotebookFusion` | 0.0.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebookllm` | 2.1.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebooklm-mcp-cli` | - | 数据科学与计算 | 否 | - | 3.12 |
+| `notebooklm-skill` | 1.3.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebooklog` | 0.0.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `notebookpkg` | 3.0.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `noteflow` | 0.7.6 | 其他 | 否 | - | 3.12 |
+| `notehub-py` | 6.5.0 | 其他 | 否 | - | 3.12 |
+| `nothing` | 0.0.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `notification-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - | 3.12 |
+| `notifications-api-common` | 0.13.0 | Web 与网络 | 否 | - | 3.12 |
+| `notifications-python-client` | 12.2.0 | 其他 | 否 | - | 3.12 |
+| `notifiers` | 1.3.6 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `notify-py` | 0.3.43 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `notify-rs` | 0.6.1 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `notifykit` | 0.3.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `notion` | 0.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `notion-client` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `notion-to-md-py` | 0.1.5 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `notion2md` | 2.9.0 | 其他 | 否 | - | 3.12 |
+| `notion2pandas` | 3.0.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `notionary` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `notionhelper` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `notispf` | 1.4.6 | 其他 | 否 | - | 3.12 |
+| `noto-cjk` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `notofonttools` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `notte-core` | 1.8.31 | 其他 | 否 | - | 3.12 |
+| `notte-mcp` | 1.8.28 | AI 与机器学习 | 否 | - | 3.12 |
+| `notte-sdk` | 1.8.31 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `notus-scanner` | 23.0.0 | 其他 | 否 | - | 3.12 |
+| `nous-lang` | 5.78.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nouz-mcp` | 3.2.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `nova-epics` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `nova-mvvm` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `nova-pl` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `nova-trame` | 1.9.2 | 其他 | 否 | - | 3.12 |
+| `novastack-utils` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `novelai-sdk` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `novem` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `noverde-serpens` | 2.9.0 | 其他 | 否 | - | 3.12 |
+| `noveum-trace` | 1.5.21 | 其他 | 否 | - | 3.12 |
+| `novita-sandbox` | 1.2.7b1 | 其他 | 是 | - | 3.12 |
+| `novita-sandbox-gs` | 2.0.11 | 其他 | 否 | - | 3.12 |
+| `novu` | 1.14.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `novu-py` | 3.18.0 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `novyx` | 3.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nowledge-mem-bub` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `nox` | 2026.8.17 | 开发工具与测试 | 否 | - | 3.12 |
+| `nox-poetry` | 1.2.0 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `nox-uv` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `noxaudit` | 1.2.4 | 开发工具与测试 | 否 | - | 3.12 |
+| `nozle-sdk` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `np-struct` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `np3` | 0.2 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `npdatetime` | 0.2.11 | 其他 | 是 | - | 3.12 |
+| `npdict` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `npe2` | 0.8.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `npf` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `nplus1` | 1.1.5 | 其他 | 是 | - | 3.12 |
+| `npmai` | 0.1.9 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `npmctl` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `nptdms` | 1.11.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `nptyping` | 2.5.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `npx` | 0.1.8 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `npx-skills` | 1.5.20 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `npy-patcher` | 1.3.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `npycentral` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `npyodbc` | 5.3.0.1 | 数据库与存储 | 是 | - | 3.12 |
+| `npyx` | 4.3.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `nrcd` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `nrdax` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `nrefocus` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `nrev-lite` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `nrf-ota` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `nrtk` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `ns1-python` | 0.29.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nse-archives` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `nse-orchestrator` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `NseKit` | 0.0.43 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `nselib` | 2.5.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nsemine` | 1.5 | 其他 | 否 | - | 3.12 |
+| `nshconfig` | 2.3.0a0 | 其他 | 否 | - | 3.12 |
+| `nshm-toshi-client` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `nside-wefa` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `nsj-flask-auth` | 0.11.1 | Web 与网络 | 否 | 2026-07-13 | 3.12 |
+| `nsj-gcf-utils` | 1.1.0 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `nsj-multi-database-lib` | 2.1.0 | 数据库与存储 | 否 | 2026-08-09 | 3.12 |
+| `nsj-rest-lib` | 6.4.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `nsj-sql-utils-lib` | 2.1.3 | 数据库与存储 | 否 | 2026-07-21 | 3.12 |
+| `nsj_rest_lib2` | 0.0.41 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nskit` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `nslookup` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `nsv` | 0.2.4 | 其他 | 是 | - | 3.12 |
+| `nsz` | 5.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `nta-gtfs` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `ntasker` | 2.19.2 | 其他 | 否 | - | 3.12 |
+| `ntb-67-client` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `ntc-dev-kit` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `ntc-templates` | 9.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `ntc_templates` | 9.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nteract` | 2.3.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `nteract` | 2.4.7a202605082121 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `nti-i18n` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nti-property` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `nti-schema` | 1.21.0 | 其他 | 否 | - | 3.12 |
+| `nti-testing` | 4.5.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `nti-traversal` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nti.externalization` | 3.3.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `nti.intid` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `nti.site` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `nti.transactions` | 5.2.0 | 其他 | 否 | - | 3.12 |
+| `nti.wref` | 1.2.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nti.zodb` | 4.6.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nti.zope_catalog` | 4.2.0 | 其他 | 否 | - | 3.12 |
+| `ntia_conformance_checker` | 5.0.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ntlm-auth` | 1.5.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `ntloss` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `ntn` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `ntnlog` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `ntnx-aiops-py-client` | 4.2.3b1 | 其他 | 否 | - | 3.12 |
+| `ntnx-clustermgmt-py-client` | 4.3.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ntnx-datapolicies-py-client` | 4.3.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `ntnx-dataprotection-py-client` | 4.4.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `ntnx-iam-py-client` | 4.1.2b3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ntnx-licensing-py-client` | 4.4.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `ntnx-lifecycle-py-client` | 4.3.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `ntnx-microseg-py-client` | 4.3.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ntnx-monitoring-py-client` | 4.3.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `ntnx-multidomain-py-client` | 4.4.1b1 | 其他 | 否 | - | 3.12 |
+| `ntnx-networking-py-client` | 4.4.1 | Web 与网络 | 否 | - | 3.12 |
+| `ntnx-objects-py-client` | 4.1.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `ntnx-opsmgmt-py-client` | 4.1.1b1 | 其他 | 否 | - | 3.12 |
+| `ntnx-prism-py-client` | 4.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ntnx-vmm-py-client` | 4.3.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ntnx-volumes-py-client` | 4.3.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `ntplib` | 0.4.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `ntqr` | 0.9 | 其他 | 否 | - | 3.12 |
+| `ntropy-sdk` | 5.5.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `nts-everdrone` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `ntscli-client` | 4.0.1 | 其他 | 否 | - | 3.12 |
+| `ntstatus` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `ntu-cool-material` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `nubrain` | 0.1.87 | 其他 | 否 | - | 3.12 |
+| `nuchabal` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `nucl` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `nuclear` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `nucleus-mcp` | 1.16.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `nucleus_driver` | 1.7.7 | 其他 | 是 | - | 3.12 |
+| `nucleusiq` | 0.7.12 | 其他 | 否 | - | 3.12 |
+| `nucleusiq-openai` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `nuclia` | 4.14.0 | 其他 | 否 | - | 3.12 |
+| `nucliadb-admin-assets` | 1.0.0.post3175 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `nucliadb-models` | 6.15.1.post6869 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `nucliadb-node-binding` | 6.2.1.post1611 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `nucliadb-protos` | 7.1.0.post7219 | 其他 | 是 | - | 3.12 |
+| `nucliadb-utils` | 7.0.0.post6930 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `nucliadb_agentic_api` | 1.0.0.post244 | AI 与机器学习 | 否 | - | 3.12 |
+| `nucliadb_dataset` | 7.1.0.post7044 | 数据科学与计算 | 否 | - | 3.12 |
+| `nuclio_sdk` | 0.6.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nuctools` | 1.14.1 | 其他 | 否 | - | 3.12 |
+| `nudebomb` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `nudenet` | 3.4.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `nuguard` | 0.8.10 | 其他 | 否 | - | 3.12 |
+| `nui-python-shared-utils` | 2.1 | 其他 | 否 | - | 3.12 |
+| `Nuitka` | 4.2.2 | 其他 | 是 | - | 3.12 |
+| `nulapack` | 0.2.5 | 其他 | 是 | - | 3.12 |
+| `nuldc` | 0.12.2 | 其他 | 否 | - | 3.12 |
+| `nullspace-sdk` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `nulltype` | 2.3.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `nulm` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `num2words` | 0.5.14 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `numanlib` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `numba` | 0.62.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `numba` | 0.65.0 | 其他 | 是 | - | 3.12 |
+| `numba` | 0.65.1 | 其他 | 是 | 2026-06-10 | 3.12 |
+| `numba` | 0.67.0 | 其他 | 是 | 2026-08-26 | 3.12, 3.13, 3.14 |
+| `numba-cfunc-compiler` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `numba-mwu` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `numba-progress` | 1.2.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `numba-stats` | 1.12.0 | 数据科学与计算 | 否 | 2026-08-26 | 3.12 |
+| `numba-utils` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `numbalsoda` | 0.3.4 | 其他 | 是 | - | 3.12 |
+| `numbat` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `number-parser` | 0.3.2 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `numbers-parser` | 4.18.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `numcertain` | 0.3.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `numclassify` | 0.8.5 | 其他 | 否 | - | 3.12 |
+| `numcodecs` | 0.15.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `numcodecs` | 0.16.5 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `numcodecs` | 0.16.6 | 其他 | 是 | - | 3.12 |
+| `numcodecs` | 0.17.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `numcodecs_wasm` | 0.2.5 | 其他 | 是 | - | 3.12 |
+| `numcodecs_wasm_bit_round` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `numcodecs_wasm_ebcc` | 0.3.1a0 | 其他 | 否 | - | 3.12 |
+| `numcodecs_wasm_pco` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `numcodecs_wasm_pressio` | 0.1.0b2 | 其他 | 否 | - | 3.12 |
+| `numcodecs_wasm_sperr` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `numerai-cli` | 1.2.0.dev0 | 其他 | 否 | - | 3.12 |
+| `numerai-tools` | 0.6.1.dev1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `numerapi` | 2.24.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `numeric-rule-finder` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `numericalunits` | 1.28 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `numerize` | 0.12 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `numerous-html-report-generator` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `numexpr` | 2.10.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `numexpr` | 2.11.0 | 其他 | 是 | - | 3.12 |
+| `numexpr` | 2.14.1 | 其他 | 是 | - | 3.12 |
+| `numexpr` | 2.14.2 | 其他 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `numflow` | 1.0.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `numforge` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `numgrid` | 2.2.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `numina` | 0.37.1 | 其他 | 是 | - | 3.12 |
+| `numind` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `numkong` | 7.7.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `numkong` | 7.8.3 | 其他 | 是 | - | 3.12 |
+| `numly` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `NuMPI` | 0.15.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `numpoly` | 1.3.9 | 其他 | 是 | - | 3.12 |
+| `numpy` | 1.10.4 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.15.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.16.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.19.3 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `numpy` | 1.19.5 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `numpy` | 1.20.1 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `numpy` | 1.22.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.22.4 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.23.4 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.23.5 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.24.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.24.3 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.24.4 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.25.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.25.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.26.0 | 数据科学与计算 | 是 | 2026-09-17 | 3.12 |
+| `numpy` | 1.26.1 | 数据科学与计算 | 是 | 2026-09-12 | 3.12 |
+| `numpy` | 1.26.2 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy` | 1.26.3 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 1.26.4 | 数据科学与计算 | 是 | 2026-09-11 | 3.12 |
+| `numpy` | 2.0.1 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy` | 2.1.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.1.3 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.2.0 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy` | 2.2.6 | 数据科学与计算 | 是 | 2026-09-17 | 3.12 |
+| `numpy` | 2.3.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.3.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.3.3 | 数据科学与计算 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `numpy` | 2.3.5 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.4.4 | 数据科学与计算 | 是 | - | 3.12 |
+| `numpy` | 2.4.5 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy` | 2.4.6 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy` | 2.5.1 | 数据科学与计算 | 是 | 2026-07-28 | 3.12 |
+| `numpy` | 2.5.2 | 数据科学与计算 | 是 | 2026-08-25 | 3.12 |
+| `numpy` | 2.5.3 | 数据科学与计算 | 是 | 2026-09-18 | 3.12 |
+| `numpy` | 2.5.4 | 数据科学与计算 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `numpy` | 2.5.5 | 数据科学与计算 | 是 | - | 3.13, 3.14, 3.15 |
+| `numpy-allocator` | 1.2.1 | 数据科学与计算 | 是 | 2026-08-19 | 3.12, 3.13, 3.14, 3.15 |
+| `numpy-audio-limiter` | 0.2.0 | 数据科学与计算 | 是 | 2026-07-27 | 3.12 |
+| `numpy-financial` | 1.0.0 | 数据科学与计算 | 否 | 2026-07-02 | 3.12 |
+| `numpy-groupies` | 0.14.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpy-minmax` | 0.6.0 | 数据科学与计算 | 是 | 2026-08-31 | 3.12, 3.13, 3.15 |
+| `numpy-quaternion` | 2024.0.13 | 数据科学与计算 | 是 | - | 3.13, 3.14 |
+| `numpy-rms` | 0.7.0 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `numpy-stl` | 4.0.0 | 数据科学与计算 | 否 | 2026-07-05 | 3.12 |
+| `numpy-typing-compat` | 20260602.2.5 | 数据科学与计算 | 否 | 2026-08-27 | 3.12 |
+| `numpy2` | 2.4.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpydantic` | 1.10.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpydoc` | 1.10.0 | 数据科学与计算 | 否 | 2026-08-29 | 3.12 |
+| `numpydoc` | 1.11.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpyencoder` | 0.3.2 | 数据科学与计算 | 否 | 2026-07-08 | 3.12 |
+| `numpyimage` | 3.10.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpypy` | 1.255.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `numpyx` | 1.6.0 | 数据科学与计算 | 是 | 2026-09-02 | 3.12 |
+| `nuntius` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `nurse-andrea` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `nurtelecom_gras_library` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `nusantarascan` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `nustack-py` | 0.1.17 | 其他 | 否 | - | 3.12 |
+| `nutanix-aiops` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `nutils-poly` | 1.0.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nutpie` | 0.16.11 | 其他 | 是 | - | 3.12 |
+| `nutree` | 1.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `nutria-plugin` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `nutrient-dws` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `nutrition-tracker-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `nuvo-serial` | 0.7.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `nv-air-sdk` | 1.6.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `nv-ingest-api` | 2026.5.4.dev20260504 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `nv-one-logger-core` | 2.3.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `nv-one-logger-training-telemetry` | 2.3.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `nvcl_kit` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `nvdlfw_inspect` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `nvdlib` | 0.8.3 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `nvector` | 1.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nvenn2` | 2.0.37 | 其他 | 是 | 2026-09-15 | 3.12, 3.13, 3.14, 3.15 |
+| `nvgpu` | 0.10.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `nvidia-codec` | 0.0.21 | 其他 | 否 | - | 3.12 |
+| `nvidia-cuda-cccl-cu12` | 12.9.27 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `nvidia-cuda-runtime` | 13.0.96 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `nvidia-haystack` | 1.4.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `nvidia-mathdx` | 25.6.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `nvidia-ml-py` | 13.610.43 | AI 与机器学习 | 否 | 2026-08-25 | 3.12 |
+| `nvidia-ml-py3` | 7.352.0 | AI 与机器学习 | 否 | 2026-07-05 | 3.12 |
+| `nvidia-nat-atif` | 1.8.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `nvidia-sphinx-theme` | 0.0.9.post1 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `nvidia_rag` | 2.6.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `nvitop` | 1.7.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `nvitop` | 1.7.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nvitop-exporter` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `nvtabular` | 23.8.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `nvtx` | 0.2.15 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `nwa-stdlib` | 1.12.2 | 其他 | 否 | - | 3.12 |
+| `nwb-mcp-server` | 0.1.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `nwbinspector` | 0.7.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `NWcortex` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `nwebclient` | 1.0.319 | 其他 | 否 | - | 3.12 |
+| `NWICU-MEDS` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `nwmurl` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `nwon_baseline` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `nwon_django_toolbox` | 0.7.3 | Web 与网络 | 否 | - | 3.12 |
+| `nxdk-pgraph-test-runner` | 0.1.21 | 开发工具与测试 | 是 | - | 3.12 |
+| `nxlib` | 4.3.1057 | 其他 | 否 | - | 3.12 |
+| `nxsblisswriter` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `nxsrecselector` | 4.11.0 | 其他 | 否 | - | 3.12 |
+| `nxstools` | 4.63.1 | 其他 | 否 | - | 3.12 |
+| `nxtg-atlas` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `nxva` | 1.4.2 | 其他 | 否 | - | 3.12 |
+| `nxviz` | 0.9.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `nya-proxy` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `nyancad` | 0.18.5 | 其他 | 否 | - | 3.12 |
+| `nyancad-server` | 0.19.5 | 其他 | 否 | - | 3.12 |
+| `nyansqlite` | 1.1.4 | 数据库与存储 | 否 | - | 3.12 |
+| `nylas` | 6.18.0 | 其他 | 否 | - | 3.12 |
+| `nymcard-push-notification` | 0.2.284 | 其他 | 是 | - | 3.12 |
+| `nypl_py_utils` | 1.12.2 | 其他 | 否 | - | 3.12 |
+| `nyraxis-sdk` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `nys_client` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `nys_schemas` | 0.3.19 | 其他 | 否 | - | 3.12 |
+| `nyt-games-cli` | 0.0.16 | 其他 | 否 | - | 3.12 |
+| `nytid` | 11.27 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `nyxora` | 3.1.1 | 其他 | 否 | - | 3.12 |
+| `nzilbb-labbcat` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `nzpy` | 1.17.6 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `nzshm-common` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `nzshm-model` | 0.15.5 | 其他 | 否 | - | 3.12 |

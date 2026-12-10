@@ -9,6 +9,7 @@ from pathlib import Path
 
 
 EXPECTED_PACKAGE_KEYS = {
+    "python_versions",
     "id", "name", "version", "adapted", "completed_at", "category"
 }
 

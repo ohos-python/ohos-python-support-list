@@ -1,1375 +1,1411 @@
-# B 开头的 Python 包（1,369 个）
+# B 开头的 Python 包（1,405 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `b24pysdk` | 1.2.1 | 其他 | 否 | - |
-| `b2d` | 0.7.2 | 其他 | 是 | 2026-07-29 |
-| `b2luigi` | 1.2.9 | 其他 | 否 | 2026-08-28 |
-| `b4` | 0.16.0 | 其他 | 否 | 2026-09-15 |
-| `b4n1-web` | 0.12.3 | Web 与网络 | 否 | - |
-| `b5` | 1.5.3 | 其他 | 否 | - |
-| `baai-flagdataset-ks3util` | 0.2.1 | 其他 | 否 | - |
-| `baased-cli` | 0.4.1 | 其他 | 否 | - |
-| `babel` | 2.18.0 | 其他 | 否 | - |
-| `babel-edtf` | 1.2.2 | 其他 | 否 | - |
-| `babelfish` | 0.6.1 | 其他 | 否 | 2026-08-18 |
-| `babelqueue` | 1.13.0 | 其他 | 否 | - |
-| `babelwidget` | 2026.2 | 其他 | 否 | - |
-| `babi` | 1.7.0 | 其他 | 否 | - |
-| `babi_grammars` | 0.0.74 | 其他 | 否 | - |
-| `babon` | 1.2.0 | 其他 | 否 | - |
-| `babyapi` | 0.3.3 | 其他 | 否 | - |
-| `babylab` | 0.9.6 | 其他 | 否 | - |
-| `babyros` | 0.1.6 | 其他 | 否 | - |
-| `BAC0` | 2026.7.25 | 其他 | 否 | 2026-09-14 |
-| `bach-cli` | 2026.6.3.5 | 其他 | 否 | - |
-| `backboard-sdk` | 1.5.16 | 其他 | 否 | - |
-| `backcall` | 0.2.0 | 其他 | 否 | 2026-07-05 |
-| `backchannel-classifier` | 0.5.8 | 其他 | 否 | - |
-| `backend.ai-krunner-alpine` | 5.4.0 | AI 与机器学习 | 是 | - |
-| `backendbrain` | 1.0.6 | 其他 | 否 | - |
-| `backends` | 1.9.0 | 其他 | 否 | 2026-09-11 |
-| `backlash` | 0.5.0 | 其他 | 否 | 2026-08-31 |
-| `backlogops` | 1 | 其他 | 否 | - |
-| `backlogops` | 1.0 | 其他 | 否 | - |
-| `backon` | 4.4.5 | 其他 | 否 | - |
-| `backpack` | 0.1 | 其他 | 是 | 2026-09-09 |
-| `backports-abc` | 0.5 | 其他 | 否 | 2026-07-05 |
-| `backports-datetime-fromisoformat` | 2.0.0 | 其他 | 是 | - |
-| `backports-datetime-fromisoformat` | 2.0.3 | 其他 | 是 | 2026-07-16 |
-| `backports-httpmethod` | 0.2.2 | 其他 | 否 | - |
-| `backports-ssl-match-hostname` | 3.7.0.1 | 其他 | 否 | 2026-08-19 |
-| `backports-tarfile` | 1.2.0 | 其他 | 否 | 2026-07-11 |
-| `backports-tempfile` | 5.1.1 | 其他 | 否 | 2026-08-12 |
-| `backports-zoneinfo` | 0.2.1 | 其他 | 是 | 2026-08-15 |
-| `backports-zstd` | 1.6.0 | 其他 | 是 | 2026-08-15 |
-| `backports.entry-points-selectable` | 1.3.0 | 其他 | 否 | 2026-08-28 |
-| `backports.functools-lru-cache` | 2.0.0 | 其他 | 否 | 2026-08-19 |
-| `backports.ssl` | 0.0.9 | 其他 | 否 | 2026-08-19 |
-| `backports.zstd` | 1.3.0 | 其他 | 是 | - |
-| `backports.zstd` | 1.7.0 | 其他 | 是 | 2026-09-09 |
-| `backrefs` | 8.0 | 其他 | 否 | 2026-09-09 |
-| `backtester` | 0.7 | 其他 | 是 | 2026-06-22 |
-| `backtesting` | 0.6.6 | 其他 | 否 | - |
-| `backup-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
-| `backupchan-cli` | 0.14.2 | 其他 | 否 | - |
-| `backuper-nq` | 0.8.0 | 其他 | 否 | - |
-| `bacore` | 0.4.1 | 其他 | 是 | - |
-| `bactopia` | 2.4.2 | 其他 | 否 | - |
-| `bacy` | 1.3.2 | 其他 | 是 | 2026-07-25 |
-| `badabump` | 26.1.0 | 其他 | 否 | - |
-| `bader-chainsaddiction` | 0.2.5 | 其他 | 是 | - |
-| `badfish` | 1.6.0 | 其他 | 否 | - |
-| `badgers` | 0.0.13 | 其他 | 否 | - |
-| `badges-gitlab` | 2.0.1 | 其他 | 否 | 2026-08-31 |
-| `badgeshield` | 0.2.3 | 其他 | 否 | - |
-| `badldap` | 0.7.6 | 其他 | 否 | 2026-09-14 |
-| `bagit` | 1.9.0 | 其他 | 否 | 2026-08-18 |
-| `bagit-profile` | 1.3.1 | 其他 | 否 | 2026-07-09 |
-| `bagit-utils` | 1.2.5 | 其他 | 否 | - |
-| `bagofholding` | 0.1.12 | 其他 | 否 | 2026-09-09 |
-| `bagofstuff` | 2.0.0 | 其他 | 否 | - |
-| `bahamut_ani_stat` | 0.10.4 | 其他 | 否 | - |
-| `bai2` | 0.15.0 | 其他 | 否 | 2026-07-14 |
-| `bailii-mcp` | 1.0.2 | AI 与机器学习 | 否 | - |
-| `baize` | 0.23.1 | 其他 | 是 | - |
-| `baker-cli` | 1.2.0 | 其他 | 否 | - |
-| `bakom-mcp` | 3.0.0 | AI 与机器学习 | 否 | - |
-| `bakong-khqr` | 0.6.0 | 其他 | 否 | 2026-09-17 |
-| `bakong-v2` | 1.1.7 | 其他 | 否 | - |
-| `BalancerPy` | 1.1.0 | 其他 | 否 | - |
-| `balena-cloud` | 1.3.0 | 基础设施与云服务 | 否 | - |
-| `balena-sdk` | 17.3.0 | 其他 | 否 | 2026-08-25 |
-| `BalethonFix` | 1.1.0.post11 | 其他 | 否 | - |
-| `balltree` | 1.1.1 | 其他 | 是 | 2026-07-25 |
-| `baltech-sdk` | 5.2026.8 | 其他 | 否 | - |
-| `bam-masterdata` | 0.11.4 | 其他 | 否 | - |
-| `bam-solver` | 0.0.0 | 其他 | 否 | - |
-| `bam-tool` | 0.9.1 | 其他 | 否 | - |
-| `bam2tensor` | 2.8 | 其他 | 否 | - |
-| `bambon` | 2.0.3b6 | 其他 | 否 | - |
-| `bamboost` | 0.14.0 | 其他 | 否 | - |
-| `bambu_poop_sorter` | 0.0.5 | 其他 | 否 | - |
-| `bamengine` | 0.10.2 | 其他 | 否 | - |
-| `baml-py` | 0.225.0 | 其他 | 是 | 2026-08-18 |
-| `bamnado` | 0.6.1 | 其他 | 是 | - |
-| `bamnado` | 0.9.0 | 其他 | 是 | - |
-| `bamread` | 0.0.20 | 其他 | 是 | 2026-08-19 |
-| `banal` | 1.1.2 | 其他 | 否 | 2026-07-05 |
-| `banax` | 0.1.5 | 其他 | 否 | - |
-| `bandcamp-async-api` | 0.2.2 | Web 与网络 | 否 | 2026-09-17 |
-| `bandcamp-explorer` | 0.6.0 | 其他 | 否 | - |
-| `bandcamp-lib` | 0.3.4 | 其他 | 是 | 2026-07-29 |
-| `bandcamp_extract` | 0.4.7 | 其他 | 否 | - |
-| `bandcampsync` | 0.8.0 | 其他 | 否 | - |
-| `bandersnatch` | 8.0.0 | 其他 | 否 | 2026-08-26 |
-| `bandersnatch-vrfs` | 0.6.1 | 其他 | 是 | 2026-07-29 |
-| `bandiradar` | 0.20.0 | 其他 | 否 | - |
-| `banditdb-python` | 0.2.0 | 其他 | 否 | - |
-| `BanditLab` | 0.2.1 | 其他 | 否 | - |
-| `banditpam` | 6.0.2 | 其他 | 是 | - |
-| `bandlimit` | 1.2.4 | 其他 | 是 | - |
-| `bandsox` | 3.5 | 其他 | 否 | - |
-| `banduppy` | 1.0.0 | 其他 | 否 | - |
-| `bandwidth-sdk` | 23.2.0 | 其他 | 否 | 2026-09-10 |
-| `bangla` | 0.0.6 | 其他 | 否 | 2026-07-08 |
-| `bankai-md` | 1.2.2 | 其他 | 否 | - |
-| `bankofai-x402` | 0.6.1 | 其他 | 否 | - |
-| `bankofai-x402-cli` | 0.6.1 | 其他 | 否 | - |
-| `bankr` | 0.0.8 | 其他 | 否 | - |
-| `banks` | 2.4.5 | 其他 | 否 | 2026-09-09 |
-| `bankstatementparser-mcp` | 0.0.15 | AI 与机器学习 | 否 | - |
-| `bantam` | 2.4.45 | 其他 | 否 | 2026-09-16 |
-| `banterbotapi` | 1.0.43 | 其他 | 否 | 2026-08-30 |
-| `baobaxia-publica` | 0.1.22 | 其他 | 否 | - |
-| `baobzi` | 0.9.6 | 其他 | 是 | 2026-08-20 |
-| `baostock` | 0.9.3 | 其他 | 否 | 2026-08-05 |
-| `baponi` | 0.5.1 | 其他 | 否 | - |
-| `bar-raiser` | 0.0.20 | 其他 | 否 | 2026-08-25 |
-| `barb-phish` | 1.6.0 | 其他 | 否 | - |
-| `barbara` | 2.4.0 | 其他 | 否 | - |
-| `barc4beams` | 2026.7.22 | 其他 | 否 | - |
-| `bard-cli` | 0.14.0 | 其他 | 否 | - |
-| `bardic` | 0.10.2 | 其他 | 否 | - |
-| `bare-script` | 5.1.13 | 其他 | 是 | - |
-| `barectf` | 3.1.2 | 其他 | 否 | 2026-07-09 |
-| `barefootjs` | 0.31.9 | 其他 | 否 | - |
-| `baresipy` | 1.2.2a1 | 其他 | 否 | - |
-| `bareunpy` | 2.1.0 | 其他 | 否 | - |
-| `bargain` | 0.1.3 | 其他 | 否 | - |
-| `barie-google-docs-mcp` | 0.1.4 | 开发工具与测试 | 否 | - |
-| `barie-google-drive-mcp` | 0.1.5 | AI 与机器学习 | 是 | - |
-| `barie-slack-mcp` | 0.1.3 | AI 与机器学习 | 否 | - |
-| `barkd_client` | 0.6.1 | 其他 | 否 | - |
-| `barkeep` | 0.1.3 | 其他 | 是 | - |
-| `barkeep` | 0.1.6 | 其他 | 是 | 2026-07-25 |
-| `barkr` | 0.15.0 | 其他 | 否 | - |
-| `barman` | 3.19.1 | 其他 | 否 | 2026-08-25 |
-| `baron` | 0.10.1 | 其他 | 否 | 2026-07-04 |
-| `bartab` | 0.0.10.post1 | 其他 | 否 | - |
-| `barte-python-sdk` | 0.15.0 | 其他 | 否 | - |
-| `bas-metadata-library` | 0.18.1 | 其他 | 否 | - |
-| `basa` | 0.1.0 | 其他 | 否 | - |
-| `basalam-sdk` | 1.2.0 | 其他 | 否 | - |
-| `basalam.backbone-api` | 0.2.9 | Web 与网络 | 否 | - |
-| `basalam.backbone-redis-cache` | 0.0.14 | 数据库与存储 | 否 | - |
-| `basalam.hermes-messaging-sdk` | 0.0.7 | 其他 | 否 | - |
-| `basana` | 1.11 | 其他 | 否 | - |
-| `basanos` | 0.7.3 | 其他 | 否 | - |
-| `bascom` | 0.2.0 | 其他 | 否 | 2026-08-26 |
-| `base-api-utils` | 1.1.119 | Web 与网络 | 否 | 2026-09-15 |
-| `base-attentive` | 2.3.0 | 其他 | 否 | - |
-| `base-tools` | 0.1.10 | 其他 | 否 | - |
-| `base2048` | 0.1.3 | 其他 | 是 | 2026-08-05 |
-| `base32-crockford` | 0.3.0 | 其他 | 否 | 2026-07-05 |
-| `base32-lib` | 1.1.1 | 其他 | 否 | 2026-08-25 |
-| `base36` | 0.1.1 | 其他 | 否 | 2026-07-09 |
-| `base58` | 2.1.1 | 其他 | 否 | 2026-07-03 |
-| `base64_utils` | 0.3.0 | 其他 | 是 | 2026-08-15 |
-| `base64io` | 1.0.3 | 其他 | 否 | 2026-07-07 |
-| `base_loom_server` | 1.2.5 | 其他 | 否 | 2026-08-31 |
-| `baseball` | 17.64 | 其他 | 否 | 2026-09-14 |
-| `baseball-stats-python` | 0.3.0 | 数据科学与计算 | 否 | - |
-| `based58` | 0.1.1 | 其他 | 是 | 2026-07-10 |
-| `basedpyright` | 1.39.9 | 开发工具与测试 | 否 | 2026-09-09 |
-| `basefwx` | 3.7.0 | 其他 | 否 | - |
-| `basemap` | 1.4.1 | 其他 | 是 | - |
-| `basemap` | 2.0.0 | 其他 | 是 | 2026-06-09 |
-| `basemind-hermes-plugin` | 0.21.1 | 其他 | 否 | - |
-| `basen-skll` | 0.3.2 | 其他 | 否 | - |
-| `basepair` | 3.3.2 | 其他 | 否 | 2026-09-16 |
-| `bases` | 0.3.0 | 其他 | 否 | 2026-07-09 |
-| `baseten-inference-client` | 0.0.1 | 其他 | 是 | - |
-| `baseten_performance_client` | 0.1.13 | 其他 | 是 | 2026-08-15 |
-| `bash` | - | 其他 | 否 | 2026-06-30 |
-| `bash-classify` | 0.9.1 | 其他 | 否 | - |
-| `bash-vet-mcp` | 1.0.6 | AI 与机器学习 | 否 | - |
-| `bash_kernel` | 0.10.0 | 其他 | 否 | - |
-| `bashate` | 2.1.1 | 其他 | 否 | 2026-08-25 |
-| `bashkit` | 0.16.0 | 其他 | 是 | 2026-08-25 |
-| `bashlex` | 0.18 | 其他 | 否 | 2026-07-02 |
-| `basic-colormath` | 1.1.2 | 其他 | 否 | - |
-| `basic-report` | 0.4.4 | 其他 | 否 | - |
-| `basic-socket-rpc` | 0.6.1 | Web 与网络 | 否 | - |
-| `basic_app_frame_xethhung12` | 0.0.25 | 其他 | 否 | - |
-| `basicauth` | 1.0.0 | 其他 | 否 | 2026-07-09 |
-| `basicnn` | 2026.5.15.10.32 | 其他 | 否 | - |
-| `basicsr` | 1.4.2 | 其他 | 是 | - |
-| `basil-core` | 1.3.1 | 其他 | 是 | - |
-| `basilisk-ai` | 2.0.2 | AI 与机器学习 | 否 | - |
-| `basis-splines` | 1.0.5 | 其他 | 是 | 2026-07-25 |
-| `basketball-reference-webscrapper` | 0.8.4 | 其他 | 否 | - |
-| `basketball_reference_web_scraper` | 4.22.1 | Web 与网络 | 否 | - |
-| `basketcase` | 8.0.3 | 其他 | 是 | - |
-| `basswood-av` | 15.2.1 | 其他 | 是 | 2026-08-29 |
-| `basx-bread` | 0.8.40 | 其他 | 否 | 2026-09-14 |
-| `basyx-python-sdk` | 2.1.0 | 其他 | 否 | 2026-09-16 |
-| `bat-adk` | 2026.8.12a0 | 其他 | 否 | - |
-| `batbot` | 0.1.5 | 其他 | 否 | - |
-| `batch-http-request` | 0.1.4 | Web 与网络 | 是 | 2026-07-25 |
-| `batch-renderer` | 1.12.0 | 其他 | 否 | - |
-| `batch24-28` | 1.2.6 | 其他 | 是 | - |
-| `batchcorder` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `batched-queue` | 0.1.3 | 基础设施与云服务 | 是 | 2026-07-25 |
-| `batchgeneratorsv2` | 0.3.6 | 其他 | 否 | - |
-| `batchling` | 0.1.0a3 | 其他 | 否 | - |
-| `batchtensor` | 0.1.1 | 其他 | 否 | 2026-09-16 |
-| `batconf` | 0.4.0 | 其他 | 否 | 2026-08-31 |
-| `batoid` | 0.8.1 | 其他 | 是 | - |
-| `baton-sdk` | 0.0.0 | 其他 | 否 | - |
-| `batou` | 2.7.1 | 其他 | 否 | - |
-| `batou_ext` | 2.5.3 | 其他 | 否 | - |
-| `batplot` | 1.8.52 | 其他 | 否 | - |
-| `batss` | 1.0.4 | 其他 | 是 | 2026-09-16 |
-| `battinfoconverter-backend` | 3.2.0 | 其他 | 否 | - |
-| `battlemetrics` | 2.1.0 | 其他 | 否 | - |
-| `baucli` | 1.0.77 | 其他 | 否 | 2026-09-17 |
-| `baumbelt` | 1.8.4 | 其他 | 否 | - |
-| `baw` | 1.87.1 | 其他 | 否 | - |
-| `bawbel-mcp` | 1.1.0 | AI 与机器学习 | 否 | - |
-| `bawbel-scanner` | 1.3.0 | 其他 | 否 | - |
-| `baycomp_plotting` | 1.2.1 | 其他 | 否 | - |
-| `bayes_traj` | 1.1.7 | 其他 | 否 | - |
-| `bayesian-eruption-arar-ages` | 0.1.4 | 其他 | 否 | - |
-| `bayesian-optimization` | 3.3.0 | 其他 | 否 | 2026-09-09 |
-| `bayesian-sparse-gmm` | 0.4.2 | 其他 | 否 | - |
-| `bayesianbandits` | 1.4.0 | 其他 | 是 | 2026-08-31 |
-| `BayesicFitting` | 3.3.0 | 其他 | 否 | 2026-09-15 |
-| `bayesloop` | 2.0.0 | 其他 | 否 | - |
-| `bayesml` | 0.5.0 | 其他 | 否 | - |
-| `bayesmsd` | 0.2.2 | 其他 | 是 | - |
-| `bayex` | 0.3.0 | 其他 | 否 | - |
-| `bayspec` | 0.3.14 | 其他 | 否 | - |
-| `bazel-runfiles` | 2.1.0 | 其他 | 否 | 2026-07-05 |
-| `bb-integrations-library` | 4.9.4a1 | 其他 | 否 | - |
-| `bb-mcp-server` | 1.8.0 | AI 与机器学习 | 否 | - |
-| `bb_clients` | 0.1.40 | 其他 | 否 | 2026-08-26 |
-| `bbbctl` | 0.5.1 | 其他 | 否 | - |
-| `bbbok` | 0.4.0 | 其他 | 否 | 2026-07-17 |
-| `bbfreport` | 2.5.0 | 其他 | 否 | - |
-| `bbg-fetch` | 3.0.0 | 其他 | 是 | - |
-| `bblocks-projects` | 1.1.1 | 其他 | 否 | - |
-| `bbo-bbo` | 0.5.2 | 其他 | 否 | - |
-| `bbo-calibcamlib` | 0.5.2 | 其他 | 是 | - |
-| `bbo-ccvtools` | 1.2.10 | 其他 | 否 | - |
-| `bbob-jax` | 2.0.0 | 其他 | 否 | - |
-| `bbox_visualizer` | 1.0.1 | 其他 | 否 | 2026-09-13 |
-| `bbpb` | 1.4.2 | 其他 | 否 | 2026-07-06 |
-| `bbperf` | 0.0.34 | 其他 | 否 | - |
-| `bbstrader` | 2.3.0 | 其他 | 是 | 2026-08-25 |
-| `bbup` | 1.2.0 | 其他 | 否 | - |
-| `bbva2pandas` | 1.2.0 | 数据科学与计算 | 否 | - |
-| `bc-detect-secrets` | - | 其他 | 否 | - |
-| `bc-jsonpath-ng` | 1.6.1 | 其他 | 否 | 2026-07-03 |
-| `bc-python-hcl2` | 0.4.3 | 其他 | 否 | 2026-08-08 |
-| `bcblib` | 0.7.1 | 其他 | 否 | - |
-| `bcchapi` | 1.3.0 | 其他 | 否 | 2026-08-27 |
-| `bce-python-sdk` | 0.9.76 | 其他 | 否 | 2026-08-05 |
-| `bchlib` | 2.1.3 | 其他 | 是 | 2026-07-25 |
-| `bcitoolbox` | 0.2.0.2 | 其他 | 是 | - |
-| `bck-nd-hlpr` | 2.4.1 | 其他 | 否 | - |
-| `bcl` | 2.3.1 | 其他 | 是 | - |
-| `bcl` | 3.0.0 | 其他 | 是 | 2026-09-09 |
-| `bclearer-core` | 0.6.1 | 其他 | 否 | - |
-| `bclearer-orchestration-services` | 0.5.5 | 其他 | 否 | - |
-| `bcolz-zipline` | 1.13.0 | 其他 | 是 | 2026-08-20 |
-| `bcp47` | 0.1.0 | 其他 | 否 | 2026-08-18 |
-| `bcql_py` | 0.3.2 | 其他 | 否 | - |
-| `bcraapi` | 4.0.0 | 其他 | 否 | - |
-| `bcrypt` | 3.1.4 | 基础设施与云服务 | 是 | 2026-09-18 |
-| `bcrypt` | 3.1.5 | 基础设施与云服务 | 是 | - |
-| `bcrypt` | 3.2.0 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `bcrypt` | 3.2.2 | 基础设施与云服务 | 是 | 2026-08-15 |
-| `bcrypt` | 4.0.1 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `bcrypt` | 4.1.3 | 基础设施与云服务 | 是 | 2026-08-29 |
-| `bcrypt` | 4.2.0 | 基础设施与云服务 | 是 | 2026-09-09 |
-| `bcrypt` | 4.2.1 | 基础设施与云服务 | 是 | 2026-06-06 |
-| `bcrypt` | 4.3.0 | 基础设施与云服务 | 是 | 2026-09-09 |
-| `bcrypt` | 5.0.0 | 基础设施与云服务 | 是 | 2026-06-06 |
-| `bcsfe-wrapper-python` | 0.2.0 | 其他 | 是 | - |
-| `bddcli` | 2.10.3 | 其他 | 否 | - |
-| `bdns-fetch` | 1.3.0 | Web 与网络 | 否 | - |
-| `bdomarket` | 0.3.2 | 其他 | 否 | - |
-| `bdrc-db-models` | 2.0.6 | 数据库与存储 | 否 | - |
-| `bdsh` | 0.6.0 | 其他 | 否 | - |
-| `bdshare` | 1.2.3 | 其他 | 否 | - |
-| `be_great` | 0.0.14 | 其他 | 否 | 2026-09-17 |
-| `beaapi` | 0.2.0 | 其他 | 否 | 2026-07-08 |
-| `beachdayapi` | 0.1.5 | 其他 | 否 | - |
-| `beacon-api` | 1.3.4 | Web 与网络 | 否 | - |
-| `beacon-binary-format` | 3.0.0a0 | 其他 | 是 | 2026-08-27 |
-| `Beaker` | 1.14.1 | 其他 | 否 | - |
-| `beaker-client` | 29.3 | 其他 | 否 | - |
-| `beaker-common` | 29.3 | 其他 | 否 | - |
-| `beaker-notebook` | 2.1.0 | 数据科学与计算 | 否 | - |
-| `beaker-py` | 2.7.2 | 其他 | 否 | 2026-08-25 |
-| `beam-client` | 0.2.207 | 其他 | 否 | 2026-08-25 |
-| `beam-corset` | 0.5.0 | 其他 | 否 | - |
-| `beamngpy` | 1.36 | 其他 | 否 | - |
-| `beancode` | 0.7.7 | 其他 | 否 | - |
-| `beancount` | 3.2.3 | 其他 | 是 | 2026-09-12 |
-| `beancount-cli` | 0.2.16 | 其他 | 否 | - |
-| `beancount-dkb` | 1.10.0 | 其他 | 否 | - |
-| `beancount-n26` | 1.6.0 | 其他 | 否 | - |
-| `beancount-staging-py` | 0.1.0 | 其他 | 是 | 2026-07-29 |
-| `beanhub-import` | 1.4.1 | 其他 | 否 | - |
-| `beanie` | 2.1.0 | 其他 | 否 | 2026-08-27 |
-| `beanllm` | 0.4.0 | 其他 | 否 | - |
-| `beanqueue` | 2.0.0rc0 | 其他 | 否 | - |
-| `beans-logging` | 12.0.5 | 其他 | 是 | - |
-| `bear-config` | 1.0.10 | 其他 | 是 | - |
-| `bear-epoch-time` | 1.4.1 | 其他 | 否 | - |
-| `bear-tools` | 0.2.5 | 其他 | 否 | 2026-08-28 |
-| `beast-logger` | 0.1.8 | 其他 | 否 | - |
-| `beastcrypt` | 1.2.4 | 其他 | 否 | - |
-| `beastiary` | 1.9.3 | 其他 | 否 | - |
-| `beautiful-date` | 2.3.0 | 其他 | 否 | 2026-08-19 |
-| `beautifulsoup4` | 4.15.0 | Web 与网络 | 否 | 2026-07-10 |
-| `beautifultable` | 1.1.0 | 其他 | 否 | 2026-09-09 |
-| `beautysh` | 6.4.3 | 其他 | 否 | 2026-07-09 |
-| `beava` | 0.0.6 | 其他 | 是 | - |
-| `bebi103` | 0.2.0 | 其他 | 否 | - |
-| `because-py` | 0.2.16 | 其他 | 否 | - |
-| `bech32` | 1.2.0 | 其他 | 否 | 2026-07-05 |
-| `bech32m` | 1.0.0 | 其他 | 否 | 2026-07-13 |
-| `bed-reader` | 1.1.0 | 其他 | 是 | 2026-09-11 |
-| `bed2idt` | 1.4.0 | 其他 | 否 | - |
-| `bedrock-agentcore` | 1.18.0 | 其他 | 否 | - |
-| `bedrock-keys-security` | 1.3.1 | 基础设施与云服务 | 否 | - |
-| `bedrock-models` | 0.1.127 | 其他 | 否 | 2026-09-16 |
-| `bedrock-server-manager` | 3.10.5 | 其他 | 否 | - |
-| `bedspec` | 0.7.0 | 其他 | 否 | 2026-09-09 |
-| `bee-sdk` | 0.6.10 | 其他 | 否 | - |
-| `beeai-framework` | 0.1.83 | 其他 | 否 | 2026-09-09 |
-| `beeflow-websocket` | 0.3.0 | Web 与网络 | 否 | - |
-| `beemo` | 0.7.0 | 其他 | 否 | - |
-| `beer_garden` | 3.34.3 | 其他 | 否 | 2026-09-09 |
-| `beets` | 2.12.0 | 其他 | 否 | 2026-08-13 |
-| `beets` | 2.13.1 | 其他 | 否 | 2026-08-13 |
-| `beets-alternatives` | 0.14.3 | 其他 | 是 | - |
-| `beets-audible` | 1.6.0 | 其他 | 是 | 2026-09-13 |
-| `beets-beatport4` | 1.2.0 | 其他 | 否 | - |
-| `beets-copyartifacts3` | 0.1.7 | 其他 | 是 | - |
-| `beets-filetote` | 1.3.7 | 其他 | 否 | - |
-| `beets-gdplaylists` | 0.2.20 | 其他 | 否 | - |
-| `befordata` | 0.4.8 | 其他 | 否 | - |
-| `befordata-cli` | 0.1.5 | 其他 | 否 | - |
-| `behave` | 1.3.3 | 开发工具与测试 | 否 | - |
-| `behave-data` | 1.0.2 | 开发工具与测试 | 否 | - |
-| `behave-django` | 2.0.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `behave-html-formatter` | 0.9.10 | 开发工具与测试 | 否 | 2026-08-25 |
-| `behave-modern-html-report` | 2.3.0 | 开发工具与测试 | 否 | - |
-| `behave-reportportal` | 5.1.4 | 开发工具与测试 | 否 | 2026-08-25 |
-| `behave-restful` | 0.4.7 | 开发工具与测试 | 否 | 2026-08-31 |
-| `behave-retry` | 1.8.4 | 开发工具与测试 | 否 | - |
-| `behave-steplib` | 1.5.1 | 开发工具与测试 | 否 | - |
-| `behavex` | 4.6.5 | 开发工具与测试 | 否 | - |
-| `behavex-images` | 3.3.1 | 开发工具与测试 | 否 | - |
-| `behaving` | 3.3.0 | 其他 | 否 | 2026-08-26 |
-| `behaviz` | 0.6.2 | 其他 | 否 | - |
-| `behemot_framework` | 0.6.29 | 其他 | 否 | - |
-| `behringer_mixer` | 0.4.13 | 其他 | 否 | - |
-| `beiker` | 0.0.16 | 其他 | 否 | - |
-| `belgian-deduce` | 4.3.0 | 其他 | 否 | - |
-| `belgie` | 0.42.0 | 其他 | 是 | - |
-| `belief-engine` | 3.2.0 | 其他 | 否 | - |
-| `belinda` | 0.0.1 | 其他 | 是 | 2026-09-09 |
-| `bella-companion` | 0.1.51 | 其他 | 是 | - |
-| `bellows` | 1.1.0 | 其他 | 否 | - |
-| `belote-cli` | 4.9.6 | 其他 | 否 | - |
-| `beman-local-ci` | 0.3.2 | 其他 | 否 | - |
-| `beman-tidy` | 0.5.4 | 其他 | 否 | - |
-| `bemserver-core` | 0.22.0 | 其他 | 否 | - |
-| `bemserver-ui` | 0.10.0 | 其他 | 否 | - |
-| `ben42code.myitertools` | 0.0.7 | 其他 | 否 | - |
-| `benchling-api-client` | 2.0.441 | Web 与网络 | 否 | 2026-09-09 |
-| `benchling-sdk` | 1.25.0 | 其他 | 否 | - |
-| `benchmark-qed` | 0.3.0.post16.dev0 | 开发工具与测试 | 否 | - |
-| `benchmark-reliability` | 0.2.1 | 开发工具与测试 | 否 | - |
-| `benchmark-runner` | 1.0.1053 | 开发工具与测试 | 否 | - |
-| `benchmarkfcns` | 4.1.0 | 开发工具与测试 | 是 | 2026-08-15 |
-| `benchspan` | 0.3.0 | 其他 | 否 | - |
-| `benchstats` | 3.5.1 | 其他 | 否 | - |
-| `benchstone` | 0.3.1 | 其他 | 否 | - |
-| `bencode-c` | 0.0.14 | 其他 | 是 | 2026-08-25 |
-| `bencode-cpp` | 0.0.4a1 | 其他 | 是 | 2026-08-19 |
-| `bencode-rs` | 0.0.9 | 其他 | 是 | 2026-09-09 |
-| `bencode.py` | 4.1.0 | 其他 | 否 | 2026-09-09 |
-| `bencode2` | 0.3.33 | 其他 | 是 | 2026-07-25 |
-| `bencoder.pyx` | 1.2.1 | 其他 | 是 | 2026-08-15 |
-| `bencoder.pyx` | 3.0.2 | 其他 | 是 | 2026-08-15 |
-| `benderslib` | 0.5.1 | 其他 | 否 | - |
-| `benhw` | 0.9.0 | 其他 | 否 | - |
-| `beniget` | 0.5.0 | 其他 | 否 | 2026-08-08 |
-| `benimang` | 1.0.1 | 其他 | 否 | - |
-| `bento-lib` | 17.2.0 | 其他 | 否 | 2026-09-16 |
-| `bento-mdf` | 0.13.3 | 其他 | 否 | - |
-| `bento-meta` | 0.3.2 | 其他 | 否 | 2026-08-29 |
-| `bentoml` | 1.4.39 | 其他 | 否 | 2026-09-10 |
-| `bepusdt` | 0.3.15 | 其他 | 否 | - |
-| `ber-tlv-decoder` | 0.1.1 | 其他 | 是 | 2026-07-29 |
-| `bermuda` | 0.1.7 | 其他 | 是 | 2026-07-23 |
-| `berryworld` | 1.0.0.209623 | 其他 | 否 | 2026-09-16 |
-| `bertagent` | 1.1.3 | 其他 | 否 | - |
-| `bertrend` | 0.4.13 | 其他 | 否 | - |
-| `besapi` | 4.1.5 | 其他 | 否 | - |
-| `best-simple-caching` | 1.0.5 | 其他 | 否 | - |
-| `besta-tools` | 1.3.1 | 其他 | 否 | - |
-| `bestconfig` | 1.3.6 | 其他 | 否 | 2026-08-19 |
-| `beta9` | 0.1.265 | 其他 | 否 | 2026-09-15 |
-| `betaflight-chirp-core` | 0.4.0 | 其他 | 否 | - |
-| `betamax` | 0.9.0 | 其他 | 否 | 2026-08-18 |
-| `betanin` | 0.6.3 | 其他 | 否 | - |
-| `betfair_parser` | 0.19.3 | 其他 | 否 | 2026-08-25 |
-| `betfairdatabase` | 1.4.1 | 数据库与存储 | 否 | - |
-| `betfairlightweight` | 2.23.2 | 其他 | 否 | 2026-07-13 |
-| `better-abc` | 0.0.3 | 其他 | 否 | 2026-07-13 |
-| `better-auth` | 0.0.1b13 | 其他 | 否 | - |
-| `better-bing-image-downloader` | 3.8.0 | 基础设施与云服务 | 否 | - |
-| `better-confluence-mcp` | 0.2.3 | AI 与机器学习 | 否 | - |
-| `better-ffmpeg-progress` | 5.2.0 | 基础设施与云服务 | 否 | 2026-08-30 |
-| `better-fnmatch` | 0.1.1 | 其他 | 是 | 2026-07-25 |
-| `better-git-of-theseus` | 0.8.0 | 其他 | 否 | - |
-| `better-profanity` | 0.7.0 | 其他 | 否 | 2026-07-04 |
-| `better-rtplot` | 0.4.11 | 其他 | 是 | - |
-| `better-semantic-release` | 1.3.0 | 其他 | 否 | - |
-| `better_exchook` | 1.20260812.120953 | 其他 | 否 | 2026-09-15 |
-| `betterhtmlchunking` | 0.13.3 | 其他 | 否 | - |
-| `bettermoments` | 1.11.0 | 其他 | 否 | - |
-| `betterosi` | 0.8.5 | 其他 | 否 | - |
-| `betterproto` | 1.2.5 | 其他 | 否 | 2026-08-20 |
-| `betterproto-fw` | 2.0.3 | 其他 | 否 | 2026-08-08 |
-| `betterproto-rust-codec` | 0.1.1 | 其他 | 是 | 2026-07-23 |
-| `betterproto2` | 0.10.0 | 其他 | 否 | 2026-07-04 |
-| `betterproto2-compiler` | 0.10.1 | 其他 | 否 | 2026-08-06 |
-| `betterproto2-rust-codec` | 0.1.3 | 其他 | 是 | 2026-07-25 |
-| `betterspread` | 1.1.0 | 其他 | 否 | - |
-| `bewer` | 0.1.0a17 | 其他 | 否 | - |
-| `BeyondCV` | 1.0.2 | 其他 | 否 | - |
-| `beyondtrust-bips-library` | 3.0.0 | 其他 | 否 | 2026-08-26 |
-| `bfabric` | 1.21.0 | 其他 | 否 | - |
-| `bfabric_app_runner` | 0.8.0 | 其他 | 否 | - |
-| `bfabric_scripts` | 1.17.0 | 其他 | 否 | - |
-| `bfflearn` | 0.3.0 | 其他 | 否 | - |
-| `bfgcardplay` | 1.2.10 | 其他 | 否 | - |
-| `bfi` | 1.1.1 | 其他 | 否 | 2026-07-09 |
-| `bfjira` | 0.7.12 | 其他 | 否 | - |
-| `bg-coolify-migrate` | 2.8.0 | 其他 | 否 | - |
-| `bg-mcpcore` | 1.6.1 | 其他 | 否 | - |
-| `bg-mpl-stylesheets` | 0.6.1 | 其他 | 否 | - |
-| `bg4h` | 1.0.70 | 其他 | 是 | - |
-| `bg_mc_sdk` | 3.9.0.79920 | 其他 | 否 | - |
-| `bgaurded` | 2.0.0 | 其他 | 否 | - |
-| `bgdbloomfilter` | 0.0.7 | 其他 | 是 | 2026-09-09 |
-| `bgen` | 1.9.10 | 其他 | 是 | 2026-07-25 |
-| `bgg-api` | 1.1.19 | Web 与网络 | 否 | - |
-| `BGlib` | 0.0.6 | 其他 | 否 | - |
-| `bgm-tv-wiki` | 0.0.40 | 其他 | 否 | 2026-09-11 |
-| `bgo-scheduler` | 1.9.18 | 基础设施与云服务 | 是 | - |
-| `BgoKit` | 0.1.1 | 其他 | 否 | - |
-| `Bgolearn` | 3.1.0 | 其他 | 否 | - |
-| `bgpstuff` | 3.0.0 | 其他 | 否 | - |
-| `bground` | 1.3.3 | 其他 | 否 | - |
-| `bgutil-ytdlp-pot-provider` | 1.3.1 | 其他 | 否 | 2026-07-25 |
-| `bgzip` | 0.5.1 | 其他 | 是 | 2026-09-18 |
-| `bh-audit-logger` | 2.0.0 | 其他 | 否 | - |
-| `bhai-cli` | 0.2.12 | 其他 | 否 | - |
-| `BharatFinTrack` | 0.4.5 | 其他 | 否 | - |
-| `bhh` | 0.5.1 | 其他 | 否 | - |
-| `bhoonidhi-downloader` | 0.5.3 | 其他 | 否 | - |
-| `BHResist` | 0.4.0 | 其他 | 否 | - |
-| `bia-bob` | 0.36.1 | 其他 | 否 | - |
-| `bias-correction` | 0.5.1 | 其他 | 否 | - |
-| `bias-detection-mcp` | 1.2.8 | AI 与机器学习 | 否 | - |
-| `biatoolkit` | 2.3.3 | 其他 | 否 | - |
-| `bibdeskparser` | 0.8.0 | 其他 | 否 | - |
-| `biblealignlib` | 0.4.1 | 其他 | 否 | - |
-| `bibliocommons` | 2026 | 其他 | 否 | - |
-| `bibliocommons` | 2026.0 | 其他 | 否 | - |
-| `bibliocommons-mcp-mosyle` | 1.3.6 | AI 与机器学习 | 否 | - |
-| `bibliocommons-mcp-package-version-check` | 1.3.6 | AI 与机器学习 | 否 | - |
-| `bibliocommons-mcp-pritunl` | 1.3.6 | AI 与机器学习 | 否 | - |
-| `bibliodash` | 4.0.8 | 其他 | 否 | - |
-| `bibliofabric` | 0.4.2 | 其他 | 否 | - |
-| `biblioteca_qw` | 3.5.6 | 其他 | 否 | - |
-| `bibmanager` | 1.4.14 | 其他 | 否 | - |
-| `bibtexparser` | 1.4.4 | 其他 | 否 | 2026-08-14 |
-| `bibtheque` | 1.0.15 | 其他 | 否 | - |
-| `bibtui` | 0.17.0 | 其他 | 否 | - |
-| `bidict` | 0.23.1 | 其他 | 否 | 2026-07-12 |
-| `bids-validator` | 1.14.7.post0 | 其他 | 否 | - |
-| `bids2table` | 2.3.0 | 其他 | 否 | - |
-| `bidsaid` | 0.27.0 | 其他 | 是 | - |
-| `bidskit` | 2026.5.29 | 其他 | 否 | - |
-| `bidsschematools` | 1.2.7 | 其他 | 否 | 2026-08-06 |
-| `bielsort` | 0.2.0 | 其他 | 是 | - |
-| `bier` | 0.0.3 | 其他 | 是 | 2026-08-06 |
-| `bifacialvf` | 0.2.0 | 其他 | 否 | - |
-| `bifonia` | 0.2.0a4 | 其他 | 否 | - |
-| `bifrost` | 19.2.2 | 其他 | 否 | - |
-| `bifrostlib` | 2.1.21 | 其他 | 否 | - |
-| `BiFuncLib` | 1.1.8 | 其他 | 否 | - |
-| `big` | 0.14 | 其他 | 否 | 2026-09-15 |
-| `big-data-normality` | 0.2.0 | 数据科学与计算 | 否 | - |
-| `big-query-kusto-client` | 0.4.1 | 其他 | 否 | - |
-| `bigbrother` | 0.1.5 | 其他 | 否 | - |
-| `bigc` | 1.1.0 | 其他 | 否 | - |
-| `bigdata-client` | 2.21.0 | 其他 | 否 | 2026-08-26 |
-| `bigdata-research-tools` | 1.1.2 | 其他 | 否 | 2026-09-09 |
-| `bigdata-smart-batching` | 1.4.1 | 其他 | 否 | - |
-| `bigeye-cli` | 0.8.6 | 其他 | 否 | - |
-| `bigO` | 0.2 | 其他 | 否 | 2026-08-28 |
-| `bigquery` | 0.0.45 | 其他 | 否 | 2026-07-23 |
-| `bigquery-magics` | 0.15.1 | 其他 | 否 | 2026-09-11 |
-| `bigquery-mcp` | 0.1.6 | AI 与机器学习 | 否 | - |
-| `bigquery-migrations` | 0.5.4 | 其他 | 否 | - |
-| `bigquery-schema-generator` | 1.6.1 | 其他 | 否 | 2026-07-05 |
-| `bigrandomgraphs` | 0.1.1 | 其他 | 是 | - |
-| `bigraph-viz` | 2.0.3 | 其他 | 否 | - |
-| `bigsdb-downloader` | 1.0.6 | 其他 | 否 | - |
-| `bigsmall` | 4.0.0 | 其他 | 否 | - |
-| `bigsort` | 0.2.3 | 其他 | 否 | - |
-| `bigtalk` | 12 | 其他 | 否 | - |
-| `bigtools` | 1.4.6 | 其他 | 否 | - |
-| `bigtree` | 1.5.3 | 其他 | 否 | 2026-09-09 |
-| `bih` | 1.0.3 | 其他 | 是 | 2026-07-22 |
-| `bihc` | 0.1.3 | 其他 | 否 | - |
-| `biip` | 5.0.0 | 其他 | 否 | - |
-| `bijux-agent` | 0.3.9 | AI 与机器学习 | 否 | - |
-| `bijux-canon-agent` | 0.3.9 | AI 与机器学习 | 否 | - |
-| `bijux-canon-index` | 0.3.9 | 其他 | 否 | - |
-| `bijux-canon-ingest` | 0.3.9 | 其他 | 否 | - |
-| `bijux-canon-reason` | 0.3.9 | 其他 | 否 | - |
-| `bijux-proteomics-core` | 0.3.8 | 其他 | 否 | - |
-| `bijux-proteomics-foundation` | 0.3.8 | 其他 | 否 | - |
-| `bijux-proteomics-intelligence` | 0.3.8 | 其他 | 否 | - |
-| `bijux-proteomics-knowledge` | 0.3.8 | 其他 | 否 | - |
-| `bijux-rag` | 0.3.9 | 其他 | 否 | - |
-| `bijux-rar` | 0.3.9 | 其他 | 否 | - |
-| `bijux-vex` | 0.3.9 | 其他 | 否 | - |
-| `bikram-sambat` | 0.2.0 | 其他 | 否 | - |
-| `bilby.cython` | 0.5.4 | 其他 | 是 | - |
-| `bilbystats` | 0.2.21 | 其他 | 否 | - |
-| `bild` | 0.1.0 | 其他 | 是 | - |
-| `bili-dl` | 0.3.0 | 其他 | 否 | - |
-| `bili-scraper` | 0.2.2 | 其他 | 否 | - |
-| `bili_stalker_mcp` | 3.1.0 | AI 与机器学习 | 否 | - |
-| `bili_stalker_mcp` | 3.4.0 | AI 与机器学习 | 否 | - |
-| `biliass` | 2.4.0 | 其他 | 是 | 2026-07-29 |
-| `bilibili-api-dev` | 18.0.0a2 | Web 与网络 | 否 | - |
-| `bilichat-request` | 0.5.12 | 其他 | 否 | - |
-| `bilifm` | 0.2.10 | 其他 | 否 | - |
-| `biliup` | 1.2.2 | 其他 | 是 | 2026-08-18 |
-| `billiard` | 4.2.4 | 其他 | 否 | 2026-07-11 |
-| `billionverify` | 1.2.1 | 其他 | 否 | - |
-| `binance` | 0.3.135 | 其他 | 否 | 2026-09-14 |
-| `binance-and-crypto-payment` | 0.1.26 | 其他 | 否 | - |
-| `binance-connector` | 3.13.0 | 其他 | 否 | - |
-| `binance-futures-connector` | 4.2.0 | 其他 | 否 | 2026-07-16 |
-| `binapy` | 0.8.0 | 其他 | 否 | 2026-07-04 |
-| `binary` | 1.0.2 | 其他 | 否 | - |
-| `binary-file-parser` | 0.2.2 | 其他 | 否 | 2026-07-25 |
-| `binary-gentoo` | 7.0.2 | 其他 | 否 | - |
-| `binary-inspector` | 0.2.1 | 其他 | 否 | - |
-| `binary-semantic-cache` | 1.0.1 | 其他 | 是 | - |
-| `binaryen.py` | 117.1.1 | 其他 | 是 | 2026-09-09 |
-| `binarylane-cli` | 0.21.0 | 其他 | 否 | - |
-| `BinaryOptionsToolsV2` | 0.2.13 | 其他 | 是 | 2026-07-25 |
-| `binaryornot` | 0.6.0 | 其他 | 否 | 2026-09-09 |
-| `binaryornot-rs` | 0.6.1 | 其他 | 是 | - |
-| `bincopy` | 20.1.1 | 其他 | 否 | 2026-07-05 |
-| `bind-shell` | 1.0.1 | 其他 | 否 | - |
-| `bind9-records` | 1.0.0 | 其他 | 否 | - |
-| `bindensity` | 0.1.4 | 其他 | 是 | - |
-| `bindtool` | 1.7.2 | 其他 | 否 | - |
-| `binex` | 0.7.5 | 其他 | 否 | - |
-| `bing_image_downloader` | 1.1.3 | 基础设施与云服务 | 否 | 2026-09-14 |
-| `bingads` | 13.0.29 | 其他 | 否 | 2026-08-11 |
-| `bingo-ai` | 7.4.7 | AI 与机器学习 | 否 | 2026-09-13 |
-| `BiNgoViewer` | 2.13.0 | 其他 | 否 | 2026-08-25 |
-| `bingqilin` | 0.6.7 | 其他 | 否 | - |
-| `bingx` | 0.0.154 | 其他 | 否 | 2026-09-16 |
-| `bingx-python` | 2.1.7 | 其他 | 否 | - |
-| `binho-host-adapter` | 0.1.6 | 其他 | 否 | 2026-07-16 |
-| `binjamin` | 0.2.2 | 其他 | 否 | - |
-| `binmod1d` | 1.0.10 | 其他 | 否 | - |
-| `binpacking` | 2.0.1 | 其他 | 否 | - |
-| `binsize` | 0.1.4 | 其他 | 否 | 2026-07-08 |
-| `binsreg` | 3.2.0 | 其他 | 否 | - |
-| `binx-og-image-generator` | 1.3.6 | 基础设施与云服务 | 否 | - |
-| `bio` | 1.8.4 | 其他 | 否 | - |
-| `bio-grumpy` | 1.1.4 | 其他 | 是 | 2026-08-15 |
-| `bio2zarr` | 0.2.1 | 其他 | 否 | - |
-| `bio_pype` | 2.0.99rc10 | 其他 | 否 | - |
-| `bioat` | 0.17.5.post1 | 其他 | 否 | 2026-08-29 |
-| `biobabel` | 1.1.0 | 其他 | 否 | - |
-| `biobase` | 0.9.1 | 其他 | 否 | - |
-| `biobb-amber` | 5.3.1 | 其他 | 否 | - |
-| `biobb-analysis` | 5.3.0 | 其他 | 否 | - |
-| `biobb-common` | 5.3.1 | 其他 | 否 | - |
-| `biobb-cp2k` | 5.3.0 | 其他 | 否 | - |
-| `biobb-dna` | 5.3.0 | 其他 | 否 | - |
-| `biobb-godmd` | 5.3.0 | 其他 | 否 | - |
-| `biobb-io` | 5.3.0 | 其他 | 否 | - |
-| `biobb-model` | 5.3.0 | 其他 | 否 | - |
-| `biobb-structure-utils` | 5.3.0 | 其他 | 否 | - |
-| `biobb-vs` | 5.3.0 | 其他 | 否 | - |
-| `biobb_pdb_tools` | 5.3.1 | 其他 | 否 | - |
-| `biobb_structure_checking` | 3.16.2 | 其他 | 否 | - |
-| `bioblend` | 1.9.0 | 其他 | 否 | 2026-07-09 |
-| `bioblueprint` | 1.2.5 | 其他 | 否 | - |
-| `biocentral_api` | 1.2.1 | Web 与网络 | 否 | - |
-| `BiocFrame` | 0.7.3 | 其他 | 否 | - |
-| `biocommons-seqrepo` | 0.6.11 | 其他 | 否 | 2026-08-13 |
-| `biocpd` | 1.3.0 | 其他 | 否 | - |
-| `biocutils` | 0.4.1 | 其他 | 否 | - |
-| `biocypher` | 0.17.0 | 其他 | 否 | 2026-09-15 |
-| `biodivine_aeon` | 1.4.2 | 其他 | 是 | 2026-08-27 |
-| `bioexperiment-lab-devices` | 1.5.4 | 其他 | 否 | - |
-| `bioexperiment-suite` | 0.7.0 | 其他 | 否 | - |
-| `BioFF` | 1.1.0 | 其他 | 否 | - |
-| `biogeme` | 3.3.4 | 其他 | 否 | 2026-09-17 |
-| `bioguider` | 0.2.57 | 其他 | 否 | - |
-| `bioiain` | 0.2.5 | 其他 | 否 | - |
-| `bioimageio.spec` | 0.5.13.0 | 基础设施与云服务 | 否 | - |
-| `bioino` | 0.0.3 | 其他 | 否 | - |
-| `bioio` | 3.5.0 | 其他 | 否 | 2026-08-25 |
-| `bioio-base` | 3.5.0 | 其他 | 否 | - |
-| `bioio-conversion` | 2.4.0 | 其他 | 否 | - |
-| `bioio-lif` | 1.5.0 | 其他 | 否 | 2026-09-16 |
-| `bioio-nd2` | 2.4.0 | 其他 | 否 | 2026-09-15 |
-| `bioleptic` | 0.3.1 | 其他 | 是 | 2026-07-29 |
-| `biolevate_client` | 1.5.0 | 其他 | 否 | - |
-| `biolink-model` | 4.4.4 | 其他 | 否 | 2026-08-31 |
-| `biolit` | 0.1.41 | 其他 | 否 | - |
-| `BioLizardStylePython` | 3.0.2 | 其他 | 是 | - |
-| `biolm-sdk` | 1.7.0 | 其他 | 否 | - |
-| `biology-files` | 0.3.4 | 其他 | 是 | 2026-07-30 |
-| `biom_format` | 2.1.17 | 其他 | 是 | 2026-09-16 |
-| `bioma-modelling` | 0.0.5 | 其他 | 否 | - |
-| `biomapper` | 1.3.0 | 其他 | 否 | - |
-| `biomdp` | 0.11.0 | 其他 | 否 | - |
-| `biomedisa` | 26.7.3 | 其他 | 否 | - |
-| `biomero` | 2.8.2 | 其他 | 否 | - |
-| `biomero-schema` | 0.1 | 其他 | 否 | - |
-| `biopaithon` | 1.88.dev1 | 其他 | 是 | - |
-| `biopb` | 0.9.1 | 其他 | 否 | - |
-| `biopipen` | 1.4.0a11 | 其他 | 否 | 2026-09-15 |
-| `biopygeon` | 1.0.52 | 其他 | 否 | - |
-| `biopython` | 1.81 | 其他 | 是 | 2026-09-16 |
-| `biopython` | 1.84 | 其他 | 是 | 2026-08-15 |
-| `biopython` | 1.88 | 其他 | 是 | 2026-08-15 |
-| `biopytools` | 1.39.1 | 其他 | 否 | - |
-| `bioregistry` | 0.14.4 | 其他 | 否 | - |
-| `bios` | 0.1.2 | 其他 | 否 | 2026-08-25 |
-| `biosak` | 1.130.3 | 其他 | 否 | 2026-09-09 |
-| `biosak` | 1.131.0 | 其他 | 否 | 2026-08-28 |
-| `biosaur2` | 0.2.213 | 其他 | 是 | 2026-07-25 |
-| `biosim` | 0.0.12 | 其他 | 否 | - |
-| `biosimulant` | 0.0.25 | 其他 | 否 | - |
-| `biostarPython` | 0.6.5.0 | 其他 | 否 | - |
-| `biostrings` | 0.0.2 | 其他 | 是 | 2026-07-29 |
-| `biothings_client` | 0.5.1 | 其他 | 否 | - |
-| `biotite` | 1.7.1 | 其他 | 是 | 2026-08-14 |
-| `biotraj` | 1.2.2 | 其他 | 是 | 2026-08-18 |
-| `bioutils` | 0.6.1 | 其他 | 否 | 2026-07-13 |
-| `bioversions` | 0.11.22 | 其他 | 否 | 2026-09-09 |
-| `bioviz-kit` | 0.4.2 | 其他 | 否 | - |
-| `bip32` | 5.0.0 | 其他 | 否 | 2026-08-08 |
-| `bip322` | 0.2.0 | 其他 | 是 | 2026-07-25 |
-| `bip39-generator` | 0.1.5 | 其他 | 否 | - |
-| `bip_utils` | 2.12.2 | 其他 | 否 | - |
-| `biplanum.etl` | 1.0.9 | 数据科学与计算 | 否 | - |
-| `birdie-agent` | 0.7.0 | AI 与机器学习 | 否 | - |
-| `birdnames` | 0.1.3 | 其他 | 否 | - |
-| `bis512` | 1.1.0 | 其他 | 否 | - |
-| `biscuit-python` | 0.4.0 | 其他 | 是 | 2026-07-25 |
-| `biscuits` | 0.3.2 | 其他 | 是 | 2026-08-20 |
-| `bisocket` | 0.0.6 | 其他 | 否 | - |
-| `bison-bin` | 3.8.2.3 | 其他 | 是 | 2026-07-29 |
-| `bison-db` | 0.1.2 | 数据库与存储 | 是 | 2026-07-25 |
-| `bisos.b` | 0.93 | 其他 | 否 | - |
-| `bisos.facter` | 1.34 | 其他 | 否 | - |
-| `biston` | 0.5.4 | 其他 | 是 | - |
-| `bit-by-mail` | 2.6.2 | 其他 | 否 | - |
-| `bit-counter` | 0.3.2 | 其他 | 是 | 2026-07-25 |
-| `bit-ds` | 0.1.2 | 其他 | 是 | 2026-07-25 |
-| `bitags` | 0.1.7 | 其他 | 是 | - |
-| `bitalign` | 0.4.0 | 其他 | 是 | 2026-07-28 |
-| `bitarray` | 2.8.2 | 数据科学与计算 | 是 | - |
-| `bitarray` | 2.9.3 | 数据科学与计算 | 是 | 2026-09-09 |
-| `bitarray` | 3.1.0 | 数据科学与计算 | 是 | - |
-| `bitarray` | 3.6.1 | 数据科学与计算 | 是 | 2026-08-15 |
-| `bitarray` | 3.7.2 | 数据科学与计算 | 是 | 2026-09-09 |
-| `bitarray` | 3.8.0 | 数据科学与计算 | 是 | 2026-09-18 |
-| `bitarray` | 3.8.1 | 数据科学与计算 | 是 | 2026-06-06 |
-| `bitarray` | 3.8.2 | 数据科学与计算 | 是 | 2026-09-09 |
-| `bitarray-hardbyte` | 2.3.8 | 数据科学与计算 | 是 | 2026-07-22 |
-| `bitbake-language-server` | 0.0.15 | 其他 | 否 | 2026-09-09 |
-| `bitbazaar_rs` | 0.0.3 | 其他 | 是 | 2026-08-19 |
-| `bitbucket-pipeline-runner` | 0.6.2 | 其他 | 否 | - |
-| `bitbully` | 0.0.79 | 其他 | 是 | 2026-07-28 |
-| `BitCash` | 1.2.0 | 其他 | 否 | - |
-| `bitchat-cli` | 0.2.3 | 其他 | 否 | - |
-| `bitcoin-core-rpc` | 2026.8.20 | Web 与网络 | 否 | - |
-| `bitcoin-utils` | 0.8.2 | 其他 | 否 | 2026-07-09 |
-| `bitcoincash-oauth-django` | 0.2.11 | Web 与网络 | 否 | - |
-| `bitermplus` | 0.11.0 | 其他 | 是 | - |
-| `bitformat` | 0.9.0 | 其他 | 是 | 2026-08-25 |
-| `bitgauss` | 0.4.3 | 其他 | 是 | 2026-07-25 |
-| `bitget` | 0.0.154 | 其他 | 否 | 2026-08-26 |
-| `bitmart` | 0.0.141 | 其他 | 否 | 2026-09-17 |
-| `bitmath` | 2.1.1 | 其他 | 否 | 2026-07-05 |
-| `bitmex-api` | 0.0.154 | Web 与网络 | 否 | 2026-09-17 |
-| `bitmovin-api-sdk` | 1.277.0 | Web 与网络 | 否 | - |
-| `bitp` | 1.5.4 | 其他 | 否 | - |
-| `bitpay` | 8.0.2 | 其他 | 否 | 2026-09-15 |
-| `bitproto` | 1.3.2 | 其他 | 否 | - |
-| `bitquery-pb2-kafka-package` | 0.2.33 | 基础设施与云服务 | 否 | - |
-| `bitranox_template_py_cli` | 1.7.1 | 开发工具与测试 | 否 | - |
-| `bitranox_template_py_lib` | 2.0.1 | 开发工具与测试 | 否 | - |
-| `bitrep` | 0.5.1 | 其他 | 是 | - |
-| `bits-slack` | 2.0.0 | 其他 | 否 | - |
-| `bitsandbytes` | 0.50.2 | 其他 | 是 | 2026-09-16 |
-| `bitssh` | 3.7.1 | Web 与网络 | 否 | - |
-| `bitstring` | 4.4.0 | 其他 | 否 | 2026-09-09 |
-| `bitstruct` | 8.11.1 | 其他 | 是 | - |
-| `bitstruct` | 8.22.1 | 其他 | 是 | 2026-07-08 |
-| `bittensor` | 11.1.0 | 其他 | 否 | 2026-09-10 |
-| `bittensor-auth` | 0.1.1 | 其他 | 否 | - |
-| `bittensor-core` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `bittensor-drand` | 1.0.1 | 其他 | 是 | - |
-| `bittensor-drand` | 2.0.0 | 其他 | 是 | 2026-07-25 |
-| `bittensor-pylon-client` | 2.3.0 | 其他 | 否 | - |
-| `bittensor-sentinel` | 0.2.6 | 其他 | 否 | - |
-| `bittensor-wallet` | 4.1.1 | 其他 | 是 | 2026-08-02 |
-| `bittty` | 0.1.4 | 其他 | 否 | - |
-| `bitwarden-py` | 0.4.1 | 其他 | 否 | - |
-| `bizdays` | 1.0.19 | 其他 | 否 | 2026-09-09 |
-| `bizdurr` | 2.0.1 | 其他 | 否 | - |
-| `bizlens` | 2.3.8 | 其他 | 否 | - |
-| `bizsupply-sdk` | 0.8.0 | 其他 | 否 | 2026-08-29 |
-| `bizy-deploy` | 0.5.2 | 其他 | 否 | - |
-| `bizyair-cloudberry` | 0.3.0 | 其他 | 否 | - |
-| `bizyui` | 1.3.23 | 其他 | 否 | - |
-| `bjdata` | 0.6.6 | 其他 | 是 | 2026-09-17 |
-| `bjoern` | 3.2.2 | 其他 | 是 | 2026-08-27 |
-| `bk-audit` | 1.3.0b0 | 其他 | 否 | 2026-09-16 |
-| `bkflow-django-webhook` | 2.0.2 | Web 与网络 | 否 | - |
-| `bkh_pytorch_utils` | 0.11.1 | AI 与机器学习 | 否 | - |
-| `bkmrks` | 0.5.6 | 其他 | 否 | - |
-| `bkpaas-auth` | 4.4.0 | 其他 | 否 | - |
-| `bkstorages` | 3.1.0 | 其他 | 否 | 2026-08-26 |
-| `bl-odoo` | 0.4.6 | 其他 | 否 | - |
-| `black` | 26.5.1 | 开发工具与测试 | 否 | 2026-07-05 |
-| `blackbear_media_scoring` | 0.1.7 | 开发工具与测试 | 否 | - |
-| `blackbox-cli` | 3.0.2 | 开发工具与测试 | 否 | - |
-| `blackboxml` | 0.5.2 | 开发工具与测试 | 否 | - |
-| `blackdome-mcp` | 0.3.1 | 开发工具与测试 | 否 | - |
-| `blackduck` | 1.1.3 | 开发工具与测试 | 否 | 2026-09-09 |
-| `blackdynamite` | 1.3.9 | 开发工具与测试 | 否 | - |
-| `blacken-docs` | 1.20.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `blackfish` | 1.0.0 | 开发工具与测试 | 否 | - |
-| `blackgeorge` | 1.3.0 | 开发工具与测试 | 否 | - |
-| `blackrenderer` | 0.8.2 | 开发工具与测试 | 否 | 2026-08-29 |
-| `blackscholes` | 0.2.2 | 开发工具与测试 | 否 | 2026-08-31 |
-| `blacksheep` | 2.6.3 | 开发工具与测试 | 是 | 2026-08-19 |
-| `blade-auth-client` | 0.4.16 | 其他 | 否 | 2026-08-31 |
-| `blake3` | 0.3.4 | 其他 | 是 | 2026-08-01 |
-| `blake3` | 1.0.4 | 其他 | 是 | 2026-08-25 |
-| `blake3` | 1.0.5 | 其他 | 是 | - |
-| `blake3` | 1.0.7 | 其他 | 是 | 2026-08-03 |
-| `blake3` | 1.0.8 | 其他 | 是 | 2026-08-03 |
-| `blake3` | 1.0.9 | 其他 | 是 | 2026-07-07 |
-| `blandify` | 0.1.0 | 其他 | 是 | 2026-07-25 |
-| `blast-scope` | 0.6.1 | 其他 | 否 | - |
-| `blastdns` | 1.9.1 | Web 与网络 | 是 | 2026-08-25 |
-| `blasttools` | 0.2.1 | 其他 | 否 | - |
-| `blathers` | 1.0.0a11 | 其他 | 否 | - |
-| `blayers` | 0.3.4 | 其他 | 否 | - |
-| `blazen` | 0.6.74 | 其他 | 是 | 2026-09-09 |
-| `blazerpc` | 2.2.1 | 其他 | 否 | - |
-| `bleach` | 6.4.0 | 其他 | 否 | 2026-07-04 |
-| `bleach-allowlist` | 1.0.3 | 其他 | 否 | 2026-07-05 |
-| `bleak-esphome` | 4.1.0 | 其他 | 是 | - |
-| `bleak-retry-connector` | 4.7.0 | 其他 | 否 | 2026-09-09 |
-| `blebox_uniapi` | 2.5.7 | 其他 | 否 | 2026-09-13 |
-| `blend-modes` | 2.2.0 | 其他 | 否 | 2026-07-07 |
-| `blender-mcp` | 1.9.1 | AI 与机器学习 | 否 | 2026-09-09 |
-| `blender-pyutils` | 2026.6 | 其他 | 否 | - |
-| `blendmodes` | 2025 | 其他 | 否 | 2026-07-06 |
-| `blessed` | 1.49.0 | 其他 | 否 | - |
-| `bleu-js` | 1.5.42 | 其他 | 否 | - |
-| `bleuscore` | 0.2.0 | 其他 | 是 | - |
-| `blib-py` | 1.7.5 | 其他 | 否 | - |
-| `blickfeld_qb2` | 2.17.9 | 其他 | 否 | - |
-| `BlickUtils` | 26.6.2 | 其他 | 否 | - |
-| `blindoracle-sdk` | 0.9.0 | 数据库与存储 | 否 | - |
-| `blindpay` | 3.4.0 | 其他 | 否 | - |
-| `blinker` | 1.9.0 | 其他 | 否 | 2026-07-10 |
-| `blinkpy` | 0.25.9 | 其他 | 否 | 2026-08-25 |
-| `Blinter` | 1.1.17 | 其他 | 否 | 2026-09-15 |
-| `blis` | 0.2.4 | 其他 | 是 | - |
-| `blis` | 0.7.11 | 其他 | 是 | 2026-09-16 |
-| `blis` | 1.3.3 | 其他 | 是 | 2026-06-12 |
-| `bliss-bind` | 0.3.0 | 其他 | 是 | 2026-07-25 |
-| `blissoda` | 1.11.0 | 其他 | 否 | - |
-| `blisswebui` | 2026.7.0 | 其他 | 否 | - |
-| `blitz-api-py` | 2.2.0 | Web 与网络 | 否 | - |
-| `blitztext` | 0.1.6 | 其他 | 是 | 2026-07-25 |
-| `blizzardapi2` | 5.0.0 | 其他 | 否 | - |
-| `blizzardapi3` | 4.2.0 | 其他 | 否 | - |
-| `blkinfo` | 0.2.0 | 其他 | 否 | 2026-07-08 |
-| `blobfile` | 3.3.0 | 其他 | 否 | - |
-| `blobmodel` | 2.0.0 | 其他 | 否 | - |
-| `blockapily` | 0.3.3 | 其他 | 否 | - |
-| `blockbax-sdk` | 1.7.0 | 其他 | 否 | - |
-| `blockbuster` | 1.5.26 | 其他 | 否 | 2026-07-03 |
-| `blockchain-verification-mcp` | 1.0.11 | AI 与机器学习 | 是 | - |
-| `blockchyp` | 2.30.7.post1 | 其他 | 否 | 2026-09-14 |
-| `blockconvey-monitor` | 0.3.0 | 其他 | 否 | - |
-| `blocket_api` | 0.5.2 | Web 与网络 | 否 | - |
-| `blockintql` | 1.5.4 | 其他 | 否 | - |
-| `blockkit` | 2.1.3 | 其他 | 否 | 2026-07-07 |
-| `blocklink` | 0.1.7 | 其他 | 否 | - |
-| `blocklist_aggregator` | 1.6.1 | 其他 | 否 | 2026-09-13 |
-| `blockrun-litellm` | 0.9.1 | 其他 | 否 | - |
-| `blockrun-llm` | 1.12.0 | AI 与机器学习 | 否 | 2026-09-16 |
-| `blocksat-cli` | 2.5.2 | 其他 | 否 | - |
-| `blogmore` | 2.44.1 | 其他 | 否 | - |
-| `blokus-engine` | 0.3.6 | 其他 | 是 | 2026-07-25 |
-| `blondie-types` | 0.3.2 | 开发工具与测试 | 否 | - |
-| `bloock` | 2.9.8 | 其他 | 是 | - |
-| `bloom` | 0.14.3 | 其他 | 否 | 2026-08-26 |
-| `bloom-filter2` | 2.0.0 | 其他 | 否 | 2026-07-05 |
-| `bloqade-tsim` | 0.1.5 | 其他 | 否 | 2026-09-16 |
-| `blosc` | 1.11.4 | 其他 | 是 | 2026-07-25 |
-| `blosc2` | 4.11.0 | 其他 | 是 | 2026-08-20 |
-| `blosc2_grok` | 0.3.5 | 其他 | 是 | 2026-09-16 |
-| `blue` | 0.9.1 | 其他 | 否 | 2026-08-25 |
-| `blue-krill` | 3.1.1 | 其他 | 否 | - |
-| `blueair_api` | 1.56.1 | Web 与网络 | 否 | 2026-08-25 |
-| `bluebell-akn` | 5.0.0 | 其他 | 否 | - |
-| `bluecrack` | 4.2.1 | 其他 | 是 | - |
-| `bluehive` | 0.1.0a40 | 其他 | 否 | - |
-| `blueice` | 1.2.2 | 其他 | 否 | - |
-| `blueink-client-python` | 1.3.0 | 其他 | 否 | - |
-| `bluemap` | 0.2.0a1 | 其他 | 是 | 2026-07-30 |
-| `blueprint-modular` | 0.1.54 | 其他 | 否 | - |
-| `bluepy` | 1.3.0 | 其他 | 是 | - |
-| `bluepyefe` | 2.3.59 | 其他 | 否 | 2026-08-27 |
-| `bluequbit` | 0.18.11b1 | 其他 | 否 | 2026-08-30 |
-| `blueretro-ble` | 0.7.0 | 其他 | 否 | - |
-| `bluerobotics-navigator` | 0.1.2 | 其他 | 是 | - |
-| `bluerobotics-ping` | 0.2.5 | 其他 | 否 | - |
-| `bluerock-oss` | 0.2.0 | 其他 | 是 | - |
-| `bluesky` | 1.15.1 | 其他 | 否 | 2026-09-11 |
-| `bluesky-simulator` | 1.1.1 | 其他 | 是 | - |
-| `BlueSkySight` | 1.2.0 | 其他 | 是 | - |
-| `blueticks` | 4.0.0 | 其他 | 否 | - |
-| `bluetooth-adapters` | 2.4.0 | 其他 | 否 | 2026-07-05 |
-| `bluetooth-auto-recovery` | 1.6.4 | 其他 | 否 | 2026-07-05 |
-| `bluetooth-data-tools` | 1.29.18 | 数据科学与计算 | 是 | - |
-| `bluetooth-data-tools` | 1.29.21 | 数据科学与计算 | 是 | 2026-08-15 |
-| `bluetooth-sensor-state-data` | 1.9.0 | 数据科学与计算 | 否 | - |
-| `bluetti-bt-lib` | 0.1.7 | 其他 | 否 | - |
-| `bluetti-modbus-lib` | 0.0.11 | 其他 | 否 | - |
-| `blueye.protocol` | 3.3.0 | 其他 | 否 | - |
-| `blueye.sdk` | 2.7.0 | 其他 | 否 | - |
-| `blurb` | 2.0.0 | 其他 | 否 | 2026-07-08 |
-| `blurhash` | 1.1.5 | 其他 | 否 | 2026-07-07 |
-| `blurhash-py` | 0.2.3 | 其他 | 是 | 2026-07-25 |
-| `blurhash-rs` | 1.1.0 | 其他 | 是 | 2026-07-25 |
-| `bm-calculator` | 0.1.0 | 其他 | 否 | 2026-09-09 |
-| `BM25` | 0.3.10 | 其他 | 否 | - |
-| `bm25-search` | 0.2.0 | 其他 | 是 | 2026-07-25 |
-| `bm25s` | 0.3.10 | 其他 | 否 | 2026-08-05 |
-| `bmctools` | 0.2.0 | 其他 | 否 | - |
-| `bml-connect-python` | 2.1.50 | 其他 | 否 | 2026-08-29 |
-| `bmlab` | 0.12.3 | 其他 | 否 | - |
-| `bmlib` | 0.10.0 | 其他 | 否 | - |
-| `bmll` | 1.24.7 | 其他 | 否 | 2026-08-29 |
-| `bmsdna-mailing` | 0.9.0 | 其他 | 否 | - |
-| `bmsspy` | 2.2.2 | 其他 | 否 | - |
-| `bmt` | 1.5.0 | 其他 | 否 | 2026-08-25 |
-| `bmw-lobster-core` | 1.0.6 | 其他 | 否 | - |
-| `bmw-lobster-tool-cpp` | 1.0.6 | 其他 | 否 | - |
-| `bmw-lobster-tool-cpptest` | 1.0.6 | 其他 | 否 | - |
-| `bmxp` | 0.5.3 | 其他 | 否 | - |
-| `bn-byneuron` | 0.0.139 | 其他 | 否 | 2026-08-27 |
-| `bn-connector` | 0.0.16 | 其他 | 否 | - |
-| `bnbagent` | 0.4.3 | 其他 | 否 | - |
-| `bnetza_bk6_scraper` | 0.1.1 | 其他 | 否 | - |
-| `bnnumerizer` | 0.0.2 | 其他 | 否 | 2026-08-18 |
-| `bnop` | 0.2.9 | 其他 | 否 | - |
-| `bnunicodenormalizer` | 0.1.7 | 其他 | 否 | 2026-07-08 |
-| `BnuuyPlayer` | 1.0.9 | 其他 | 否 | - |
-| `bo4e` | 202607.1.0 | 其他 | 否 | 2026-08-26 |
-| `boa-restrictor` | 1.16.2 | 其他 | 否 | - |
-| `boa-str` | 1.1.0 | 其他 | 否 | 2026-07-03 |
-| `boabem` | 0.3.2 | 其他 | 是 | 2026-07-25 |
-| `bob-build` | 0.1.8 | 开发工具与测试 | 否 | - |
-| `bobbie` | 0.2.0 | 其他 | 否 | - |
-| `bobi` | 0.57.0 | 其他 | 否 | - |
-| `bobtail` | 0.2.4 | 其他 | 否 | - |
-| `bocpy` | 0.14.0 | 其他 | 是 | 2026-07-28 |
-| `body-models` | 0.24.1 | 其他 | 否 | 2026-09-16 |
-| `bodyguard-of-bits` | 0.13.2 | 其他 | 否 | - |
-| `bog-agents` | 0.9.12 | AI 与机器学习 | 否 | - |
-| `bog-agents-daemon` | 0.9.12 | AI 与机器学习 | 否 | - |
-| `bogo-llm-tools` | 0.1.6 | AI 与机器学习 | 否 | - |
-| `bogons` | - | 其他 | 否 | 2026-06-30 |
-| `bohra` | 3.8.0 | 其他 | 否 | 2026-08-29 |
-| `boilerplate-remover` | 0.0.15 | 其他 | 否 | - |
-| `boilerplates` | 1.2.5 | 其他 | 是 | 2026-09-17 |
-| `boilerpy3` | 1.0.7 | 其他 | 否 | 2026-07-08 |
-| `boilersync` | 1.2.21 | 其他 | 否 | - |
-| `bojtools` | 0.7.1 | 其他 | 否 | - |
-| `bokeh` | 3.10.0 | 数据科学与计算 | 否 | - |
-| `bokehheat` | 0.0.11 | 数据科学与计算 | 否 | - |
-| `bolder-ai` | 0.1.1 | AI 与机器学习 | 否 | - |
-| `boldsign` | 3.3.3 | 其他 | 否 | 2026-08-25 |
-| `bolib` | 0.22.0 | 其他 | 否 | - |
-| `bolides` | 0.6.1 | 其他 | 是 | - |
-| `bolivar` | 1.8.0 | 其他 | 是 | 2026-07-25 |
-| `bollhav` | 3.0.17 | 其他 | 否 | 2026-09-15 |
-| `boltons` | 26.1.0 | 其他 | 否 | 2026-08-25 |
-| `boltwork-mcp` | 0.1.22 | AI 与机器学习 | 否 | - |
-| `boltz-api` | 0.49.0 | Web 与网络 | 否 | 2026-09-15 |
-| `boltz-compute` | 0.24.2 | 其他 | 否 | 2026-09-17 |
-| `boltz2-python-client` | 0.5.2.post1 | 其他 | 否 | - |
-| `BoltzTraP2` | 26.3.1 | 其他 | 是 | - |
-| `boltzyml` | 1.0.1 | 其他 | 否 | - |
-| `bomcheck` | 2.7 | 其他 | 否 | - |
-| `bomf` | 0.11.4 | 其他 | 否 | - |
-| `bona` | 0.1.1 | 其他 | 是 | - |
-| `bond_pricing` | 0.7.3 | 其他 | 否 | 2026-08-18 |
-| `bonesis` | 0.7.0 | 其他 | 否 | - |
-| `bonicbot_bridge` | 0.3.0 | 其他 | 否 | - |
-| `bonito-cli` | 0.9.2 | 其他 | 否 | - |
-| `bonsai` | 1.5.2 | 其他 | 是 | - |
-| `bonsai` | 1.5.5 | 其他 | 是 | - |
-| `booboo-sdk` | 0.16.0 | 其他 | 否 | - |
-| `book-to-audiobook` | 0.2.0 | 其他 | 否 | - |
-| `bookchain` | 0.4.5 | 其他 | 否 | - |
-| `booklet` | 0.12.9 | 其他 | 是 | - |
-| `bookmarks-curses` | 0.14.1 | 其他 | 否 | - |
-| `books-com-tw-dl` | 1.1.2.0 | 其他 | 是 | 2026-07-29 |
-| `bookwright-cli` | 0.5.13 | 其他 | 否 | - |
-| `boolean-algebra-engine` | 0.3.21 | 其他 | 否 | - |
-| `boolean-py` | 5 | 其他 | 否 | - |
-| `boolean-py` | 5.0 | 其他 | 否 | 2026-07-12 |
-| `booleanOperations` | 0.10.0 | 其他 | 否 | 2026-09-09 |
-| `boost-histogram` | 1.7.2 | 其他 | 是 | 2026-09-16 |
-| `boostaroota` | 2.0.0 | 其他 | 否 | - |
-| `boostedblob` | 1.0.0 | 其他 | 否 | 2026-08-08 |
-| `boostedblob` | 1.1.0 | 其他 | 否 | 2026-08-08 |
-| `booster-rpc` | 0.0.10 | Web 与网络 | 否 | - |
-| `BoostMut` | 1.0.9 | 其他 | 否 | - |
-| `boostrsa` | 0.0.1.dev10 | 其他 | 否 | - |
-| `bootgraph` | 1.21.0 | 其他 | 否 | 2026-08-31 |
-| `Bootstrap-Flask` | 2.6.0 | Web 与网络 | 否 | - |
-| `bootstrapping_tools` | 3.3.0 | 其他 | 否 | - |
-| `bootty-bin-darwin-arm64` | 0.1.1 | 其他 | 否 | - |
-| `bootty-bin-linux-x64-gnu` | 0.1.1 | 基础设施与云服务 | 否 | - |
-| `bootty-bin-win32-x64-msvc` | 0.1.1 | 其他 | 否 | - |
-| `bootwrap` | 1.2.10 | 其他 | 否 | - |
-| `borb` | 3.0.8 | 其他 | 否 | 2026-08-27 |
-| `boreal-python` | 1.2.0 | 其他 | 是 | 2026-09-09 |
-| `borealhost-sdk` | 0.4.0 | 其他 | 否 | - |
-| `boreddocs` | 0.1.4 | 其他 | 否 | - |
-| `boreholeai` | 0.9.7 | 其他 | 否 | 2026-09-09 |
-| `borescope` | 1.1.0 | 其他 | 否 | - |
-| `borg.localrole` | 5.0.0 | 其他 | 是 | 2026-09-13 |
-| `borgbackup` | 1.4.5 | 其他 | 是 | - |
-| `borgmatic` | 2.1.7 | 其他 | 否 | - |
-| `boring-swarm` | 0.1.2 | 其他 | 是 | - |
-| `borneo` | 5.4.3 | 其他 | 否 | 2026-08-08 |
-| `boron-assembler` | 0.2.1 | 其他 | 否 | - |
-| `borsh-construct` | 0.1.0 | 其他 | 否 | 2026-07-15 |
-| `Boruta` | 0.4.3 | 其他 | 否 | - |
-| `boschshcpy` | 0.6.4 | 其他 | 否 | 2026-07-28 |
-| `bosdyn-api` | 5.1.9 | Web 与网络 | 否 | - |
-| `bosdyn-choreography-client` | 5.1.9 | 其他 | 否 | 2026-09-17 |
-| `bosdyn-choreography-protos` | 5.1.9 | 其他 | 否 | - |
-| `bosdyn-client` | 5.1.9 | 其他 | 否 | 2026-09-15 |
-| `bosdyn-core` | 5.1.9 | 其他 | 否 | - |
-| `bosdyn-mission` | 5.1.9 | 其他 | 否 | 2026-08-28 |
-| `bosdyn-orbit` | 5.1.9 | 其他 | 否 | - |
-| `bosesoundtouchapi` | 1.0.87 | 其他 | 否 | 2026-09-15 |
-| `bosos-dev-tools` | 1.2.2 | 其他 | 否 | - |
-| `bosperrus` | 0.3.0 | 其他 | 否 | - |
-| `botapp` | 0.6.18 | 其他 | 否 | - |
-| `botbuilder-schema` | 4.17.1 | 其他 | 否 | 2026-07-04 |
-| `botcha` | 0.21.1 | 其他 | 否 | - |
-| `botframework-connector` | 4.17.1 | 其他 | 否 | 2026-09-14 |
-| `botframework-streaming` | 4.17.1 | 其他 | 否 | - |
-| `botiksdk` | 0.5.0 | 其他 | 否 | - |
-| `boto-orm` | 0.0.6 | 数据库与存储 | 是 | - |
-| `boto-session-manager` | 2.0.1 | 基础设施与云服务 | 否 | 2026-09-10 |
-| `boto3` | 1.43.47 | 基础设施与云服务 | 否 | - |
-| `boto3-assume` | 0.2.1 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `boto3-client-cache` | 2.1.19 | 基础设施与云服务 | 否 | 2026-09-16 |
-| `boto3-errors` | 0.34.0 | 基础设施与云服务 | 否 | - |
-| `boto3-extensions` | 0.23.0 | 基础设施与云服务 | 否 | - |
-| `boto3-refresh-session` | 10.0.7 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `boto3-s3` | 0.3.0 | 基础设施与云服务 | 否 | - |
-| `boto3-s3-cli` | 0.2.0 | 基础设施与云服务 | 否 | - |
-| `boto3-stubs` | 1.43.47 | 开发工具与测试 | 否 | 2026-07-15 |
-| `boto3-stubs-full` | 1.43.105 | 开发工具与测试 | 是 | - |
-| `boto3-stubs-lite` | 1.43.64 | 开发工具与测试 | 否 | 2026-08-05 |
-| `boto3-type-annotations` | 0.3.1 | 基础设施与云服务 | 否 | 2026-07-14 |
-| `boto3_assist` | 0.65.0 | 基础设施与云服务 | 否 | 2026-09-17 |
-| `botobuddy` | 0.9.0 | 基础设施与云服务 | 否 | - |
-| `botocore-a-la-carte-marketplace-deployment` | 1.34.144 | 基础设施与云服务 | 否 | 2026-08-18 |
-| `botocore-stubs` | 1.43.14 | 开发工具与测试 | 否 | 2026-07-11 |
-| `botocraft` | 0.31.0 | 基础设施与云服务 | 否 | - |
-| `botoinator` | 0.0.6 | 基础设施与云服务 | 否 | 2026-07-07 |
-| `botok` | 1.1.6 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `botostubs` | 0.15.1.23.10 | 基础设施与云服务 | 否 | 2026-06-30 |
-| `botris-interface` | 0.1.21 | 其他 | 否 | 2026-09-09 |
-| `botrun-default-mcp` | 0.5.0 | AI 与机器学习 | 否 | - |
-| `botrun_litellm` | 0.2.10 | 其他 | 否 | - |
-| `botstash` | 0.6.0 | 其他 | 否 | - |
-| `bottensor-fleet` | 0.3.0 | 其他 | 否 | - |
-| `bottle` | 0.13.4 | Web 与网络 | 否 | 2026-07-02 |
-| `Bottleneck` | 1.3.6 | Web 与网络 | 是 | 2026-08-26 |
-| `Bottleneck` | 1.4.0 | Web 与网络 | 是 | - |
-| `Bottleneck` | 1.4.2 | Web 与网络 | 是 | 2026-09-18 |
-| `bottleneck` | 1.6.0 | Web 与网络 | 是 | 2026-08-04 |
-| `bough` | 0.3.3 | 其他 | 否 | - |
-| `boulder-opal-scale-up-sdk` | 1.0.27 | 其他 | 否 | - |
-| `bound-policy` | 0.9.2 | 其他 | 否 | - |
-| `bound_propagation` | 0.4.7 | 其他 | 否 | - |
-| `boundary-analyzer` | 0.9.4 | 其他 | 否 | - |
-| `boundaryai` | 0.7.21 | 其他 | 否 | - |
-| `bounded-loops` | 0.0.0 | 其他 | 否 | - |
-| `bounded-pool-executor` | 0.0.3 | 其他 | 否 | 2026-07-05 |
-| `bourdon` | 0.18.0 | 其他 | 否 | - |
-| `bournemouth-forced-aligner` | 1.1.5 | 其他 | 否 | - |
-| `boursobank` | 0.9 | 其他 | 否 | - |
-| `bowerbot` | 1.13.0 | 其他 | 否 | - |
-| `bowerbot-skill-sketchfab` | 0.1.4 | 其他 | 否 | - |
-| `bowmark-mcp` | 2.1.0 | AI 与机器学习 | 否 | - |
-| `box-sdk-gen` | 1.17.0 | 其他 | 否 | 2026-07-04 |
-| `Box2D` | 2.3.10 | 其他 | 是 | 2026-06-06 |
-| `box2d-python` | 0.1.2 | 其他 | 是 | 2026-07-29 |
-| `boxsdk` | 10.13.0 | 其他 | 否 | 2026-07-15 |
-| `bpeasy` | 0.1.6 | 其他 | 是 | - |
-| `bpemb` | 0.3.6 | 其他 | 否 | - |
-| `bpf4` | 1.14.0 | 其他 | 是 | - |
-| `bpkio-python-sdk` | 3.3.0 | 其他 | 否 | - |
-| `bpm4b` | 13.0.0 | 其他 | 否 | - |
-| `bps_restpy` | 26.1.42 | 其他 | 否 | 2026-08-27 |
-| `bpsai-agent-enforce` | 0.1.3 | AI 与机器学习 | 否 | - |
-| `bpsai-pair` | 2.45.0 | 其他 | 否 | 2026-09-16 |
-| `bpx` | 1.1.1 | 其他 | 否 | 2026-08-25 |
-| `bpylist2` | 4.1.1 | 其他 | 否 | 2026-07-15 |
-| `bpython` | 0.26 | 其他 | 否 | 2026-08-08 |
-| `bqa` | 0.2.0 | 其他 | 否 | - |
-| `bqplot` | 0.13.1 | 其他 | 否 | 2026-08-05 |
-| `bqplot-linlog` | 0.2.1 | 其他 | 否 | 2026-09-17 |
-| `bqs` | 0.2.0 | 其他 | 否 | - |
-| `bqscales` | 0.3.7 | 其他 | 否 | 2026-07-07 |
-| `bqseine` | 4.30.0 | 其他 | 否 | 2026-08-28 |
-| `bqskitrs` | 0.4.1 | 其他 | 是 | - |
-| `br-market-calendar` | 0.2.3 | 其他 | 否 | - |
-| `br_rapp_sdk` | 2026.6 | 其他 | 否 | - |
-| `braceexpand` | 0.1.7 | 其他 | 否 | 2026-07-14 |
-| `bracex` | 3 | 其他 | 否 | - |
-| `bracex` | 3.0 | 其他 | 否 | 2026-07-11 |
-| `bracex` | 3.0.1 | 其他 | 否 | 2026-08-25 |
-| `brachinus` | 1.4.0 | 其他 | 否 | - |
-| `bracio` | 0.0.1 | 其他 | 是 | 2026-07-25 |
-| `bradford_white_connect_client` | 0.0.23 | 其他 | 否 | - |
-| `braillify` | 2.1.0 | 其他 | 是 | 2026-07-25 |
-| `brain-login-and-sim` | 0.1.5 | 其他 | 否 | - |
-| `brainchop` | 0.2.5 | 其他 | 否 | - |
-| `braindecode` | 1.8.0.dev183188958 | 其他 | 否 | - |
-| `braindrop` | 1.1.1 | 其他 | 否 | - |
-| `brainevent` | 0.2.1 | 其他 | 否 | - |
-| `brainframe-onvif-tools` | 0.5.6 | 其他 | 否 | - |
-| `brainglobe-atlasapi` | 3.0.1 | 其他 | 否 | - |
-| `brainglobe-utils` | 0.11.2 | 其他 | 否 | 2026-09-15 |
-| `brainkeeper` | 0.4.0 | 其他 | 否 | - |
-| `brainlessdb` | 0.17.1 | 其他 | 否 | - |
-| `brainpy` | 2.8.2 | 其他 | 否 | 2026-09-17 |
-| `brainstate` | 0.5.4 | 其他 | 否 | 2026-09-16 |
-| `braintools` | 0.3.0 | 其他 | 否 | 2026-09-17 |
-| `braintrace` | 0.2.6 | 其他 | 否 | - |
-| `braintree` | 4.45.0 | 其他 | 否 | 2026-07-03 |
-| `braintrust` | 0.26.0 | 其他 | 否 | 2026-08-28 |
-| `braintrust-api` | 0.6.0 | Web 与网络 | 否 | 2026-09-09 |
-| `braintrust-core` | 0.0.59 | 其他 | 否 | 2026-07-03 |
-| `braintrust-langchain` | 0.3.0 | AI 与机器学习 | 否 | 2026-09-09 |
-| `brainunit` | 0.5.2 | 其他 | 否 | 2026-09-16 |
-| `brainvault` | 0.2.3 | 其他 | 否 | - |
-| `brainweb` | 1.7.0 | 其他 | 否 | - |
-| `BrainX` | 2026.8.18 | 其他 | 否 | - |
-| `branching-xblock` | 0.3.2 | 其他 | 否 | - |
-| `branchkey` | 2.9.2 | 其他 | 否 | - |
-| `brand_yml` | 0.2.0 | 其他 | 否 | 2026-08-25 |
-| `branthebuilder` | 5.1.0 | 其他 | 否 | - |
-| `brapi` | 1.6.0 | 其他 | 否 | - |
-| `braq` | 0.0.12 | 其他 | 否 | 2026-08-18 |
-| `brasil-data` | 4.0.0 | 数据科学与计算 | 否 | - |
-| `brassy` | 0.5.1 | 其他 | 否 | - |
-| `brats` | 0.1.9 | 其他 | 否 | - |
-| `bravado` | 12.0.1 | 其他 | 否 | 2026-08-08 |
-| `bravado-core` | 6.4.1 | 其他 | 否 | 2026-09-09 |
-| `bravaorm` | 0.0.39 | 其他 | 否 | - |
-| `brave-releases-checker` | 0.3.8 | 其他 | 否 | - |
-| `brave-search` | 0.1.8 | 其他 | 否 | - |
-| `braze-mcp-server` | 1.2.0 | AI 与机器学习 | 否 | 2026-09-14 |
-| `brazilnum` | 0.10.0 | 其他 | 否 | - |
-| `brazilnum` | 0.8.8 | 其他 | 否 | 2026-07-15 |
-| `brdr` | 0.17.3 | 其他 | 否 | - |
-| `breadability` | 0.1.21 | 其他 | 否 | - |
-| `breakerbox` | 1.0.0 | 其他 | 否 | - |
-| `breeze-langdetect` | 0.2.0 | 其他 | 是 | 2026-08-15 |
-| `breezy` | 3.3.22 | 其他 | 是 | 2026-08-15 |
-| `breos` | 0.5.2 | 其他 | 否 | - |
-| `brevettiai` | 0.10.0 | 其他 | 否 | - |
-| `brevo-python` | 5.0.1 | 其他 | 否 | 2026-07-08 |
-| `brewbar` | 2.0.1 | 其他 | 否 | - |
-| `briar-pentest` | 0.4.57 | 其他 | 否 | - |
-| `brickschema` | 0.7.10a1 | 其他 | 否 | - |
-| `bride-of-frankensystem` | 2.0.0.11 | 其他 | 否 | - |
-| `bride-of-frankensystem-dev` | 2.0.0.64 | 其他 | 否 | - |
-| `bridgecrew` | 3.2.511 | 其他 | 否 | 2026-09-09 |
-| `BridgeEvaluator` | 3.1.0 | 其他 | 否 | - |
-| `bridgellm` | 0.4.2 | 其他 | 否 | - |
-| `bridgenode-llm` | 0.2.15 | AI 与机器学习 | 否 | - |
-| `bridgeql` | 0.4.0 | 其他 | 否 | - |
-| `bridges` | 3.5.1 | 其他 | 否 | - |
-| `bridgescaler` | 0.8.6 | 其他 | 否 | - |
-| `bridgestan` | 2.9.0 | 其他 | 否 | - |
-| `bridget-academic` | 1.4.3 | 其他 | 否 | - |
-| `brightdata-sdk` | 2.5.2 | 其他 | 否 | 2026-08-25 |
-| `brightsky` | 2.2.9 | 其他 | 否 | - |
-| `brightwind` | 2.7.0 | 其他 | 否 | - |
-| `brik64` | 0.1.0b18.post2 | 其他 | 否 | - |
-| `brill_postagger` | 0.1.3a3 | 其他 | 否 | - |
-| `brille` | 0.8.3 | 其他 | 是 | 2026-09-16 |
-| `brim-ag-ui-langgraph` | 0.0.61 | 其他 | 否 | - |
-| `brimfile` | 1.7.0 | 其他 | 否 | - |
-| `bring-api` | 1.1.2 | Web 与网络 | 否 | 2026-09-14 |
-| `brinicle` | 0.1.1 | 其他 | 否 | 2026-08-04 |
-| `brinjal` | 0.10.0 | 其他 | 否 | - |
-| `bristlenose` | 0.25.3 | 其他 | 否 | - |
-| `britive` | 4.6.1 | 其他 | 否 | - |
-| `brittainscript` | 0.6.0 | 其他 | 否 | - |
-| `brizz` | 0.1.36 | 其他 | 否 | 2026-09-14 |
-| `broadbean` | 0.15.0 | 其他 | 否 | 2026-07-27 |
-| `broadcaster` | 0.3.1 | 其他 | 否 | - |
-| `BroadSword` | 0.2.10 | 其他 | 否 | - |
-| `BROKENXAPI` | 2.0.12 | 其他 | 否 | - |
-| `brokk` | 0.20.6 | 其他 | 否 | - |
-| `bronkhorst_propar` | 1.3.0 | 其他 | 否 | - |
-| `brother-label` | 2.0a10 | 其他 | 否 | - |
-| `brother-ql` | 0.9.4 | 其他 | 否 | 2026-07-06 |
-| `brother_ql_next` | 0.12.0 | 其他 | 否 | - |
-| `brotli` | 1.1.0 | 其他 | 是 | 2026-07-14 |
-| `brotli` | 1.2.0 | 其他 | 是 | 2026-07-25 |
-| `brotli` | 1.2.1 | 其他 | 是 | - |
-| `brotli-asgi` | 1.6.0 | 其他 | 否 | 2026-07-04 |
-| `brotlicffi` | 1.1.0.0 | 其他 | 是 | 2026-06-06 |
-| `brotlicffi` | 1.2.0.1 | 其他 | 是 | 2026-07-22 |
-| `brotlicffi` | 1.2.0.2 | 其他 | 是 | 2026-09-12 |
-| `brotlipy` | 0.7.0 | 其他 | 是 | 2026-09-09 |
-| `brow-cli` | 1.3.0 | 其他 | 否 | - |
-| `browniebroke-utils` | 1.6.0 | 其他 | 否 | - |
-| `brownllama` | 0.1.50 | 其他 | 否 | - |
-| `browser-cookie3` | 0.20.1 | 通用办公 | 否 | - |
-| `browser-handoff` | 0.7.0 | 通用办公 | 否 | - |
-| `browser-use` | 0.13.10 | 通用办公 | 是 | - |
-| `browser-use-sdk` | 3.11.3 | 通用办公 | 否 | - |
-| `browserbeam` | 0.5.0 | 通用办公 | 否 | - |
-| `browserforge` | 1.2.4 | 通用办公 | 否 | 2026-08-05 |
-| `browserist` | 1.7.21 | 通用办公 | 否 | - |
-| `browsr` | 1.24.0 | 其他 | 否 | - |
-| `brp_lib` | 4.2.0 | 其他 | 否 | - |
-| `brreg` | 1.5.0 | 其他 | 否 | - |
-| `brsx` | 1.0.2 | 其他 | 否 | - |
-| `bruce-models` | 0.3.2 | 其他 | 否 | - |
-| `brukerapi` | 0.4.5 | 其他 | 否 | - |
-| `brunns-matchers` | 3.3.0 | 其他 | 否 | 2026-09-15 |
-| `brunns-row` | 2.2.0 | 其他 | 否 | 2026-08-25 |
-| `bruvtab` | 2.0.14 | 其他 | 否 | - |
-| `brylic` | 0.1.0 | 其他 | 是 | 2026-08-19 |
-| `brython` | 3.14.3 | 其他 | 否 | 2026-08-31 |
-| `bs-notion-export-prettify` | 1.4.5 | 其他 | 否 | - |
-| `BS-RoFormer` | 1.2.4 | 其他 | 否 | 2026-08-28 |
-| `bs-roformer-infer` | 0.1.5 | 其他 | 否 | - |
-| `bs4` | 0.0.2 | 其他 | 否 | 2026-07-12 |
-| `bsb-native` | 8.0.0 | 其他 | 是 | - |
-| `bscli` | 0.3.12 | 其他 | 否 | - |
-| `bsdiff4` | 1.2.6 | 其他 | 是 | 2026-07-06 |
-| `bsdiffhs` | 0.3.0 | 其他 | 是 | 2026-07-25 |
-| `bse-index-data` | 1.1.1 | 数据科学与计算 | 否 | - |
-| `bseindia` | 1.1 | 其他 | 否 | - |
-| `bserpy` | 0.2.4 | 其他 | 否 | - |
-| `bsm-api-client` | 1.6.0 | Web 与网络 | 否 | - |
-| `bsm-frontend` | 1.2.3 | 其他 | 否 | - |
-| `bson` | 0.5.10 | 其他 | 否 | 2026-08-14 |
-| `bsonsearch` | 2.2.1 | 其他 | 是 | 2026-09-09 |
-| `bsp-registry-tools` | 2.1.1 | 其他 | 否 | - |
-| `bsp_tool` | 0.7.0 | 其他 | 否 | - |
-| `bsplinex` | 0.1.0 | 其他 | 是 | 2026-07-25 |
-| `bssclient` | 0.3.2 | 其他 | 否 | - |
-| `bssl` | 1.0.0a0 | 其他 | 是 | 2026-07-25 |
-| `bst-docs` | 0.0.9 | 开发工具与测试 | 否 | - |
-| `bstk_notitia` | 0.6.9 | 其他 | 否 | - |
-| `bsutils` | 0.0.6 | 其他 | 否 | - |
-| `bsv-middleware` | 2.0.4 | 其他 | 否 | - |
-| `bswitch-python` | 0.30.0 | 其他 | 是 | 2026-08-18 |
-| `bt-cli` | 0.4.73 | 其他 | 否 | 2026-08-31 |
-| `bt-decode` | 0.8.0 | 其他 | 是 | 2026-07-10 |
-| `bt_api_base` | 0.15.3 | Web 与网络 | 否 | - |
-| `bTagScript` | 5.0.0 | 其他 | 否 | - |
-| `btc_embedded` | 26.1.3 | 其他 | 否 | 2026-08-30 |
-| `btch-downloader` | 6.0.38 | 其他 | 否 | - |
-| `btclib` | 2026.8.9 | 其他 | 否 | - |
-| `btclib_libsecp256k1` | 0.7.1.3 | 其他 | 是 | 2026-08-15 |
-| `bteng-ros2` | 0.2.4 | 其他 | 否 | - |
-| `bthome-ble` | 3.24.0 | 其他 | 否 | 2026-08-25 |
-| `bthome-logger` | 0.7.0 | 其他 | 否 | - |
-| `BTrees` | 5.2 | 其他 | 是 | - |
-| `BTrees` | 6.4 | 其他 | 是 | 2026-08-15 |
-| `btrfs-auto-balancer` | 1.0.0 | 其他 | 否 | - |
-| `btrfs-backup-ng` | 0.9.4 | 其他 | 否 | - |
-| `btsocket` | 0.3.0 | 其他 | 否 | 2026-08-28 |
-| `bttmb` | 3.1.6 | 其他 | 否 | - |
-| `btx_lib_mail` | 1.5.2 | 其他 | 否 | 2026-08-26 |
-| `bty-lab` | 0.77.2 | 其他 | 否 | 2026-09-09 |
-| `buaalogin-cli` | 0.4.1 | 其他 | 否 | - |
-| `buaiir_spectra` | 1.3.12 | 其他 | 否 | - |
-| `bub` | 0.4.3 | 其他 | 否 | - |
-| `bubble-sandbox` | 0.11.0 | 其他 | 否 | - |
-| `bubbleconf` | 0.3.2 | 其他 | 否 | - |
-| `bubbletools` | 0.6.13 | 其他 | 否 | - |
-| `bubot_webserver` | 4.1.4 | 其他 | 否 | - |
-| `bubus` | 1.6.0 | 其他 | 否 | 2026-09-09 |
-| `bubus-py310x` | 1.3.0 | 其他 | 否 | 2026-08-08 |
-| `buckaroo-sdk` | 1.1.0 | 其他 | 否 | - |
-| `bucket-helper` | 1.1.2 | 其他 | 否 | - |
-| `BUCToolkit` | 1.0b3 | 其他 | 否 | - |
-| `bud-runner` | 1.0.3 | 其他 | 否 | - |
-| `buddhi-ai` | 1.0.0b5 | AI 与机器学习 | 否 | - |
-| `buddy-ai` | 2.2.3 | AI 与机器学习 | 否 | - |
-| `budget-planner-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
-| `budilnik1919` | 0.1.6 | 其他 | 否 | - |
-| `budoux` | 0.9.0 | 其他 | 否 | 2026-09-13 |
-| `budy` | 0.12.2 | 其他 | 是 | - |
-| `budy-api` | 0.5.1 | Web 与网络 | 否 | - |
-| `buelon` | 1.0.78a1 | 其他 | 否 | 2026-08-27 |
-| `buf-bin` | 1.58.0 | 其他 | 是 | - |
-| `buf-bin` | 1.73.0 | 其他 | 是 | - |
-| `buffalo-ipsum` | 0.1.4 | 其他 | 否 | - |
-| `bugcam` | 0.8.3 | 其他 | 否 | - |
-| `bugdantic` | 0.4.3 | 其他 | 否 | - |
-| `bugsink` | 2.5.0 | 其他 | 否 | 2026-09-17 |
-| `bugspot` | 0.5.0 | 其他 | 否 | - |
-| `build` | 1.5.0 | 开发工具与测试 | 否 | - |
-| `build` | <2,>=1.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `build-cub` | 0.0.45 | 开发工具与测试 | 否 | - |
-| `buildah-wrapper` | 2.0.2.6 | 其他 | 否 | 2026-09-09 |
-| `buildathena-sdk` | 0.4.3 | 其他 | 否 | 2026-08-28 |
-| `buildbot-worker` | 4.3.0 | 其他 | 是 | 2026-06-24 |
-| `builder2ibek` | 2.3.0b1 | 其他 | 否 | - |
-| `builderer` | 3.0.0 | 其他 | 否 | - |
-| `buildgen` | 0.1.12 | 其他 | 否 | - |
-| `buildingregulariser` | 0.2.5 | 其他 | 否 | 2026-08-28 |
-| `buildkite-sdk` | 0.11.0 | 其他 | 否 | 2026-07-06 |
-| `buildkite-test-collector` | 1.9.0 | 开发工具与测试 | 否 | - |
-| `buildlackey` | 2.1.0 | 其他 | 否 | - |
-| `buildlog-consultant` | 0.0.39 | 其他 | 是 | 2026-07-25 |
-| `buildozer` | 1.6.0 | 其他 | 否 | 2026-08-06 |
-| `buildrunner` | 3.26.1252 | 其他 | 否 | 2026-09-16 |
-| `buildthings` | 1.2 | 其他 | 否 | - |
-| `buildvision-construction-calculators` | 1.0.1 | 其他 | 否 | - |
-| `buisciii-tools` | 2.3.3 | 其他 | 是 | - |
-| `bulgogi` | 0.1.5 | 其他 | 是 | 2026-07-30 |
-| `bulkman` | 2.0.3 | 其他 | 否 | - |
-| `bulkpublish` | 0.11.0 | 其他 | 否 | - |
-| `bulla` | 0.47.1 | 其他 | 否 | - |
-| `bullet` | 2.2.0 | 其他 | 否 | 2026-07-16 |
-| `bullet-trade` | 0.9.2 | 其他 | 否 | - |
-| `bulletchess` | 0.4.0 | 其他 | 否 | 2026-07-28 |
-| `bulletin-board-client` | 0.3.5 | 其他 | 是 | 2026-07-28 |
-| `bulletin-fetcher` | 0.5.9 | 其他 | 否 | - |
-| `bulletjournal-editor` | 2.2.4 | 其他 | 否 | - |
-| `bullmq` | 3.2.1 | 其他 | 否 | 2026-09-09 |
-| `bumblebee-scan` | 0.1.6 | 其他 | 否 | - |
-| `bumerang` | 1.13.0 | 其他 | 否 | - |
-| `bump` | - | 其他 | 否 | 2026-06-30 |
-| `bump-my-version` | 1.5.1 | 其他 | 否 | 2026-09-09 |
-| `bump-pydantic` | 0.8.0 | 其他 | 否 | - |
-| `bumpcalver` | 2026.7.25.1 | 其他 | 否 | - |
-| `bumps` | 1.0.5 | 其他 | 否 | 2026-08-25 |
-| `bumpuv` | 0.0.9 | 其他 | 否 | - |
-| `bumpver` | 2026.1132 | 其他 | 否 | 2026-09-09 |
-| `bundle-analyser` | 0.5.0 | 其他 | 否 | - |
-| `bundlewrap` | 5.1.0 | 其他 | 否 | - |
-| `bunker-stats-rs` | 0.3.1 | 数据科学与计算 | 是 | - |
-| `bunnynet` | 0.5.0 | 其他 | 否 | - |
-| `buptmw` | 0.3.1 | 其他 | 否 | - |
-| `buquet` | 0.1.0 | 其他 | 是 | 2026-08-19 |
-| `buridan-create` | 0.1.21 | 其他 | 否 | - |
-| `burner-redis` | 0.1.7 | 数据库与存储 | 是 | 2026-07-15 |
-| `burnlens` | 1.24.0 | 其他 | 否 | 2026-08-31 |
-| `burnysc2` | 7.3.0 | 其他 | 否 | 2026-08-25 |
-| `burq` | 0.2.1 | 其他 | 否 | - |
-| `burst-link-protocol` | 1.1.5 | 其他 | 是 | 2026-08-19 |
-| `business-duration` | 0.68 | 其他 | 否 | 2026-08-31 |
-| `business-rule-engine` | 1.0.0 | 其他 | 否 | 2026-08-29 |
-| `business-rules` | 1.1.1 | 其他 | 否 | 2026-07-07 |
-| `busker` | 0.30.0 | 其他 | 否 | - |
-| `bussdcc` | 0.42.0 | 其他 | 否 | - |
-| `bussdcc-framework` | 0.46.0 | 其他 | 否 | 2026-09-17 |
-| `bussdcc-hardware` | 0.31.0 | 基础设施与云服务 | 否 | 2026-08-31 |
-| `bussdcc-plants` | 0.7.0 | 其他 | 否 | - |
-| `bussdcc-system` | 0.44.0 | 其他 | 否 | - |
-| `bussilab` | 0.0.51 | 其他 | 否 | - |
-| `busylib` | 1.4.0 | 其他 | 否 | - |
-| `busypie` | 0.6.1 | 其他 | 否 | 2026-08-06 |
-| `butt-dial-sdk` | 0.9.0 | 其他 | 否 | - |
-| `buvar` | 0.44.18 | 其他 | 是 | 2026-08-27 |
-| `bvalcalc` | 1.4.5 | 其他 | 否 | - |
-| `bw-essentials-core` | 0.1.84 | 其他 | 否 | 2026-09-17 |
-| `bw-mcp` | 1.9.2 | AI 与机器学习 | 否 | - |
-| `bw2calc` | 2.5.0 | 其他 | 否 | 2026-08-25 |
-| `bw2data` | 4.7 | 其他 | 否 | - |
-| `bw2scaffold` | 0.0.11.post1.dev4 | 其他 | 否 | - |
-| `bw2speedups` | 3.1 | 其他 | 是 | 2026-07-25 |
-| `bw_processing` | 1.6 | 其他 | 否 | 2026-09-15 |
-| `bwai-workshop-tools` | 0.1.4 | 其他 | 否 | - |
-| `bwt_api` | 1.0.4 | Web 与网络 | 否 | 2026-09-17 |
-| `bx-python` | 0.15.1 | 其他 | 是 | - |
-| `bx_django_utils` | 101 | Web 与网络 | 否 | 2026-09-10 |
-| `ByakuganVisualizer` | 0.2.2 | 其他 | 否 | - |
-| `bybit-api` | 0.0.154 | Web 与网络 | 否 | 2026-09-17 |
-| `bybit_p2p` | 1.3.1 | 其他 | 否 | - |
-| `bygul` | 4.0.1 | 其他 | 否 | - |
-| `byoconfig` | 2.0.1 | 其他 | 否 | - |
-| `byor` | 0.4.0 | 其他 | 否 | - |
-| `byotrack` | 2.0.5 | 其他 | 否 | - |
-| `bypy` | 1.8.9 | 其他 | 否 | - |
-| `byron` | 0.8a1.dev67 | 其他 | 否 | - |
-| `byspec` | 0.7 | 其他 | 否 | - |
-| `bytecode` | 0.18.1 | 其他 | 否 | 2026-07-15 |
-| `byteforge` | 0.0.6 | 其他 | 是 | - |
-| `byteit` | 1.2.0 | 其他 | 否 | - |
-| `bytemaker` | 0.12.0 | 其他 | 否 | - |
-| `byteplus-python-sdk-v2` | 3.0.57 | 其他 | 否 | 2026-08-06 |
-| `byteprints` | 1.3.0rc10 | 其他 | 否 | - |
-| `bytesparse` | 1.1.0 | 其他 | 否 | 2026-07-15 |
-| `bytinho` | 0.12.6 | 其他 | 否 | - |
-| `byu-recan` | 0.2.14 | 其他 | 否 | - |
-| `bz2file` | 0.98 | 其他 | 否 | 2026-07-05 |
-| `bzapper` | 0.6.0 | 其他 | 否 | - |
-| `bzip2` | 1.0.8 | 其他 | 否 | 2026-08-14 |
-| `bzip2` | 1.1.0 | 其他 | 否 | 2026-08-14 |
-| `bzip3` | 0.1.10 | 其他 | 是 | 2026-09-11 |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `b24pysdk` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `b2d` | 0.7.2 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.15 |
+| `b2luigi` | 1.2.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `b4` | 0.16.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `b4n1-web` | 0.12.3 | Web 与网络 | 否 | - | 3.12 |
+| `b5` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `baai-flagdataset-ks3util` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `baased-cli` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `babel` | 2.18.0 | 其他 | 否 | - | 3.12 |
+| `babel-edtf` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `babelfish` | 0.6.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `babelqueue` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `babelwidget` | 2026.2 | 其他 | 否 | - | 3.12 |
+| `babi` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `babi_grammars` | 0.0.74 | 其他 | 否 | - | 3.12 |
+| `babon` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `babyapi` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `babylab` | 0.9.6 | 其他 | 否 | - | 3.12 |
+| `babyros` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `BAC0` | 2026.7.25 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `bach-cli` | 2026.6.3.5 | 其他 | 否 | - | 3.12 |
+| `backboard-sdk` | 1.5.16 | 其他 | 否 | - | 3.12 |
+| `backcall` | 0.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `backchannel-classifier` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `backend.ai-krunner-alpine` | 5.4.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `backendbrain` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `backends` | 1.9.0 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `backlash` | 0.5.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `backlogops` | 1 | 其他 | 否 | - | 3.12 |
+| `backlogops` | 1.0 | 其他 | 否 | - | 3.12 |
+| `backon` | 4.4.5 | 其他 | 否 | - | 3.12 |
+| `backpack` | 0.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `backports-abc` | 0.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `backports-datetime-fromisoformat` | 2.0.0 | 其他 | 是 | - | 3.12 |
+| `backports-datetime-fromisoformat` | 2.0.3 | 其他 | 是 | 2026-07-16 | 3.12 |
+| `backports-httpmethod` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `backports-ssl-match-hostname` | 3.7.0.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `backports-tarfile` | 1.2.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `backports-tempfile` | 5.1.1 | 其他 | 否 | 2026-08-12 | 3.12 |
+| `backports-zoneinfo` | 0.2.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `backports-zstd` | 1.6.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `backports.entry-points-selectable` | 1.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `backports.functools-lru-cache` | 2.0.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `backports.ssl` | 0.0.9 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `backports.zstd` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `backports.zstd` | 1.7.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13 |
+| `backrefs` | 8.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `backtester` | 0.7 | 其他 | 是 | 2026-06-22 | 3.12 |
+| `backtesting` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `backup-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `backupchan-cli` | 0.14.2 | 其他 | 否 | - | 3.12 |
+| `backuper-nq` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `bacore` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `bactopia` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `bacy` | 1.3.2 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `badabump` | 26.1.0 | 其他 | 否 | - | 3.12 |
+| `bader-chainsaddiction` | 0.2.5 | 其他 | 是 | - | 3.12 |
+| `badfish` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `badgers` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `badges-gitlab` | 2.0.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `badgeshield` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `badldap` | 0.7.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `bagit` | 1.9.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `bagit-profile` | 1.3.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `bagit-utils` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `bagofholding` | 0.1.12 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bagofstuff` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bahamut_ani_stat` | 0.10.4 | 其他 | 否 | - | 3.12 |
+| `bai2` | 0.15.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `baihu-discord-logger` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `bailii-mcp` | 1.0.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `baize` | 0.23.1 | 其他 | 是 | - | 3.12 |
+| `baker-cli` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `bakom-mcp` | 3.0.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `bakong-khqr` | 0.6.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bakong-v2` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `BalancerPy` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `balena-cloud` | 1.3.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `balena-sdk` | 17.3.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `BalethonFix` | 1.1.0.post11 | 其他 | 否 | - | 3.12 |
+| `balltree` | 1.1.1 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `baltech-sdk` | 5.2026.8 | 其他 | 否 | - | 3.12 |
+| `bam-masterdata` | 0.11.4 | 其他 | 否 | - | 3.12 |
+| `bam-solver` | 0.0.0 | 其他 | 否 | - | 3.12 |
+| `bam-tool` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `bam2tensor` | 2.8 | 其他 | 否 | - | 3.12 |
+| `bambon` | 2.0.3b6 | 其他 | 否 | - | 3.12 |
+| `bamboost` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `bambu_poop_sorter` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `bamengine` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `baml-py` | 0.225.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `bamnado` | 0.6.1 | 其他 | 是 | - | 3.12 |
+| `bamnado` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `bamread` | 0.0.20 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `bamrefine` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `banal` | 1.1.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `banax` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `bandcamp-async-api` | 0.2.2 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `bandcamp-explorer` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `bandcamp-lib` | 0.3.4 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14 |
+| `bandcamp_extract` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `bandcampsync` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `bandersnatch` | 8.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bandersnatch-vrfs` | 0.6.1 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `bandiradar` | 0.20.0 | 其他 | 否 | - | 3.12 |
+| `banditdb-python` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `BanditLab` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `banditpam` | 6.0.2 | 其他 | 是 | - | 3.12 |
+| `bandlimit` | 1.2.4 | 其他 | 是 | - | 3.12 |
+| `bandsox` | 3.5 | 其他 | 否 | - | 3.12 |
+| `banduppy` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `bandwidth-sdk` | 23.2.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `bangla` | 0.0.6 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `bankai-md` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `bankofai-x402` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `bankofai-x402-cli` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `bankr` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `banks` | 2.4.5 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bankstatementparser-loader-bai2` | 0.0.14 | 其他 | 否 | - | 3.12 |
+| `bankstatementparser-loader-mt942` | 0.0.14 | 其他 | 否 | - | 3.12 |
+| `bankstatementparser-mcp` | 0.0.15 | AI 与机器学习 | 否 | - | 3.12 |
+| `bantam` | 2.4.45 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `banterbotapi` | 1.0.43 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `baobaxia-publica` | 0.1.22 | 其他 | 否 | - | 3.12 |
+| `baobzi` | 0.9.6 | 其他 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `baostock` | 0.9.3 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `baponi` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `bar-raiser` | 0.0.20 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `barb-phish` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `barbara` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `barbara-api-sdk` | 0.5.0 | Web 与网络 | 否 | - | 3.12 |
+| `barc4beams` | 2026.7.22 | 其他 | 否 | - | 3.12 |
+| `bard-cli` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `bardic` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `bare-script` | 5.1.13 | 其他 | 是 | - | 3.12 |
+| `barectf` | 3.1.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `barefootjs` | 0.31.9 | 其他 | 否 | - | 3.12 |
+| `baresipy` | 1.2.2a1 | 其他 | 否 | - | 3.12 |
+| `bareunpy` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `bargain` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `barie-google-docs-mcp` | 0.1.4 | 开发工具与测试 | 否 | - | 3.12 |
+| `barie-google-drive-mcp` | 0.1.5 | AI 与机器学习 | 是 | - | 3.12 |
+| `barie-slack-mcp` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `barkd_client` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `barkeep` | 0.1.3 | 其他 | 是 | - | 3.12 |
+| `barkeep` | 0.1.6 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `barkr` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `barman` | 3.19.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `baron` | 0.10.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `bartab` | 0.0.10.post1 | 其他 | 否 | - | 3.12 |
+| `barte-python-sdk` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `bas-metadata-library` | 0.18.1 | 其他 | 否 | - | 3.12 |
+| `basa` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `basalam-sdk` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `basalam.backbone-api` | 0.2.9 | Web 与网络 | 否 | - | 3.12 |
+| `basalam.backbone-redis-cache` | 0.0.14 | 数据库与存储 | 否 | - | 3.12 |
+| `basalam.hermes-messaging-sdk` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `basana` | 1.11 | 其他 | 否 | - | 3.12 |
+| `basanos` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `bascom` | 0.2.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `base-api-utils` | 1.1.119 | Web 与网络 | 否 | 2026-09-15 | 3.12 |
+| `base-attentive` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `base-tools` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `base2048` | 0.1.3 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `base32-crockford` | 0.3.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `base32-lib` | 1.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `base36` | 0.1.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `base58` | 2.1.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `base62-py` | 1.3.16 | 其他 | 否 | - | 3.12 |
+| `base64_utils` | 0.3.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `base64io` | 1.0.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `base_loom_server` | 1.2.5 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `baseball` | 17.64 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `baseball-stats-python` | 0.3.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `based58` | 0.1.1 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `basedpyright` | 1.39.9 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `basefwx` | 3.7.0 | 其他 | 否 | - | 3.12 |
+| `basemap` | 1.4.1 | 其他 | 是 | - | 3.12 |
+| `basemap` | 2.0.0 | 其他 | 是 | 2026-06-09 | 3.12 |
+| `basemind-hermes-plugin` | 0.21.1 | 其他 | 否 | - | 3.12 |
+| `basen-skll` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `basepair` | 3.3.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bases` | 0.3.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `baseten-inference-client` | 0.0.1 | 其他 | 是 | - | 3.12 |
+| `baseten_performance_client` | 0.1.13 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `bash` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `bash-classify` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `bash-vet-mcp` | 1.0.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bash_kernel` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `bashate` | 2.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bashkit` | 0.16.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `bashlex` | 0.18 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `basic-colormath` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `basic-report` | 0.4.4 | 其他 | 否 | - | 3.12 |
+| `basic-socket-rpc` | 0.6.1 | Web 与网络 | 否 | - | 3.12 |
+| `basic_app_frame_xethhung12` | 0.0.25 | 其他 | 否 | - | 3.12 |
+| `basicauth` | 1.0.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `basicnn` | 2026.5.15.10.32 | 其他 | 否 | - | 3.12 |
+| `basicsr` | 1.4.2 | 其他 | 是 | - | 3.12 |
+| `basil-core` | 1.3.1 | 其他 | 是 | - | 3.12 |
+| `basilisk-ai` | 2.0.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `basis-splines` | 1.0.5 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `basketball-reference-webscrapper` | 0.8.4 | 其他 | 否 | - | 3.12 |
+| `basketball_reference_web_scraper` | 4.22.1 | Web 与网络 | 否 | - | 3.12 |
+| `basketcase` | 8.0.3 | 其他 | 是 | - | 3.12 |
+| `basswood-av` | 15.2.1 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `bastion-red` | 0.4.14 | 其他 | 否 | - | 3.12 |
+| `basx-bread` | 0.8.40 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `basyx-python-sdk` | 2.1.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bat-adk` | 2026.8.12a0 | 其他 | 否 | - | 3.12 |
+| `batbot` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `batch-http-request` | 0.1.4 | Web 与网络 | 是 | 2026-07-25 | 3.12 |
+| `batch-renderer` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `batch24-28` | 1.2.6 | 其他 | 是 | - | 3.12 |
+| `batchcorder` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `batched-queue` | 0.1.3 | 基础设施与云服务 | 是 | 2026-07-25 | 3.12 |
+| `batchgeneratorsv2` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `batchling` | 0.1.0a3 | 其他 | 否 | - | 3.12 |
+| `batchtensor` | 0.1.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `batconf` | 0.4.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `batoid` | 0.8.1 | 其他 | 是 | - | 3.12 |
+| `baton-sdk` | 0.0.0 | 其他 | 否 | - | 3.12 |
+| `batou` | 2.7.1 | 其他 | 否 | - | 3.12 |
+| `batou_ext` | 2.5.3 | 其他 | 否 | - | 3.12 |
+| `batplot` | 1.8.52 | 其他 | 否 | - | 3.12 |
+| `batss` | 1.0.4 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `BattCompiler` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `battinfoconverter-backend` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `battlemetrics` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `batts_measurable_objects` | 1.0.8.17 | 其他 | 否 | - | 3.12 |
+| `baucli` | 1.0.77 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `baumbelt` | 1.8.4 | 其他 | 否 | - | 3.12 |
+| `baw` | 1.87.1 | 其他 | 否 | - | 3.12 |
+| `bawbel-mcp` | 1.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `bawbel-scanner` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `baxter-ts` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `baycomp_plotting` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `bayes_traj` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `bayesian-eruption-arar-ages` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `bayesian-optimization` | 3.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bayesian-sparse-gmm` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `bayesianbandits` | 1.4.0 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `BayesicFitting` | 3.3.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bayesloop` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bayesml` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `bayesmsd` | 0.2.2 | 其他 | 是 | - | 3.12 |
+| `bayex` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bayspec` | 0.3.14 | 其他 | 否 | - | 3.12 |
+| `bazel-runfiles` | 2.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bb-integrations-library` | 4.9.4a1 | 其他 | 否 | - | 3.12 |
+| `bb-mcp-server` | 1.8.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `bb_clients` | 0.1.40 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bbbctl` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `bbbok` | 0.4.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `bbfreport` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `bbg-fetch` | 3.0.0 | 其他 | 是 | - | 3.12 |
+| `bblocks-projects` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `bbo-bbo` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `bbo-calibcamlib` | 0.5.2 | 其他 | 是 | - | 3.12 |
+| `bbo-ccvtools` | 1.2.10 | 其他 | 否 | - | 3.12 |
+| `bbob-jax` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bbox_visualizer` | 1.0.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `bbpb` | 1.4.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `bbperf` | 0.0.34 | 其他 | 否 | - | 3.12 |
+| `bbstrader` | 2.3.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `bbup` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `bbva2pandas` | 1.2.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `bc-detect-secrets` | - | 其他 | 否 | - | 3.12 |
+| `bc-jsonpath-ng` | 1.6.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `bc-python-hcl2` | 0.4.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `bcblib` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `bcchapi` | 1.3.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `bce-python-sdk` | 0.9.76 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `bchlib` | 2.1.3 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bcitoolbox` | 0.2.0.2 | 其他 | 是 | - | 3.12 |
+| `bck-nd-hlpr` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `bcl` | 2.3.1 | 其他 | 是 | - | 3.12 |
+| `bcl` | 3.0.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `bclearer-core` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `bclearer-orchestration-services` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `bcolz-zipline` | 1.13.0 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `bcp47` | 0.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `bcql_py` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `bcraapi` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `bcrypt` | 3.1.4 | 基础设施与云服务 | 是 | 2026-09-18 | 3.12 |
+| `bcrypt` | 3.1.5 | 基础设施与云服务 | 是 | - | 3.12 |
+| `bcrypt` | 3.2.0 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `bcrypt` | 3.2.2 | 基础设施与云服务 | 是 | 2026-08-15 | 3.12 |
+| `bcrypt` | 4.0.1 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12 |
+| `bcrypt` | 4.1.3 | 基础设施与云服务 | 是 | 2026-08-29 | 3.12 |
+| `bcrypt` | 4.2.0 | 基础设施与云服务 | 是 | 2026-09-09 | 3.12 |
+| `bcrypt` | 4.2.1 | 基础设施与云服务 | 是 | 2026-06-06 | 3.12 |
+| `bcrypt` | 4.3.0 | 基础设施与云服务 | 是 | 2026-09-09 | 3.12 |
+| `bcrypt` | 5.0.0 | 基础设施与云服务 | 是 | 2026-06-06 | 3.12, 3.13, 3.14, 3.15 |
+| `bcsfe-wrapper-python` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `bddcli` | 2.10.3 | 其他 | 否 | - | 3.12 |
+| `bdns-fetch` | 1.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `bdomarket` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `bdrc-db-models` | 2.0.6 | 数据库与存储 | 否 | - | 3.12 |
+| `bdsh` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `bdshare` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `be_great` | 0.0.14 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `beaapi` | 0.2.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `beachdayapi` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `beacon-api` | 1.3.4 | Web 与网络 | 否 | - | 3.12 |
+| `beacon-binary-format` | 3.0.0a0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `Beaker` | 1.14.1 | 其他 | 否 | - | 3.12 |
+| `beaker-client` | 29.3 | 其他 | 否 | - | 3.12 |
+| `beaker-common` | 29.3 | 其他 | 否 | - | 3.12 |
+| `beaker-notebook` | 2.1.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `beaker-py` | 2.7.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `beam-client` | 0.2.207 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `beam-corset` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `beamngpy` | 1.36 | 其他 | 否 | - | 3.12 |
+| `beancode` | 0.7.7 | 其他 | 否 | - | 3.12 |
+| `beancount` | 3.2.3 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `beancount-cli` | 0.2.16 | 其他 | 否 | - | 3.12 |
+| `beancount-dkb` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `beancount-n26` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `beancount-staging-py` | 0.1.0 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `beanhub-import` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `beanie` | 2.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `beanllm` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `beanqueue` | 2.0.0rc0 | 其他 | 否 | - | 3.12 |
+| `beans-logging` | 12.0.5 | 其他 | 是 | - | 3.12 |
+| `bear-config` | 1.0.10 | 其他 | 是 | - | 3.12 |
+| `bear-epoch-time` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `bear-tools` | 0.2.5 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `beast-logger` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `beastcrypt` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `beastiary` | 1.9.3 | 其他 | 否 | - | 3.12 |
+| `beautiful-date` | 2.3.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `beautifulsoup4` | 4.15.0 | Web 与网络 | 否 | 2026-07-10 | 3.12 |
+| `beautifultable` | 1.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `beautysh` | 6.4.3 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `beava` | 0.0.6 | 其他 | 是 | - | 3.12 |
+| `bebi103` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `because-py` | 0.2.16 | 其他 | 否 | - | 3.12 |
+| `bech32` | 1.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bech32m` | 1.0.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `bed-reader` | 1.1.0 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `bed2idt` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `bedrock-agentcore` | 1.18.0 | 其他 | 否 | - | 3.12 |
+| `bedrock-keys-security` | 1.3.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `bedrock-models` | 0.1.127 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bedrock-server-manager` | 3.10.5 | 其他 | 否 | - | 3.12 |
+| `bedspec` | 0.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bee-sdk` | 0.6.10 | 其他 | 否 | - | 3.12 |
+| `beeai-framework` | 0.1.83 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `beeflow-websocket` | 0.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `beemo` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `beer_garden` | 3.34.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `beets` | 2.12.0 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `beets` | 2.13.1 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `beets-alternatives` | 0.14.3 | 其他 | 是 | - | 3.12 |
+| `beets-audible` | 1.6.0 | 其他 | 是 | 2026-09-13 | 3.12 |
+| `beets-beatport4` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `beets-copyartifacts3` | 0.1.7 | 其他 | 是 | - | 3.12 |
+| `beets-filetote` | 1.3.7 | 其他 | 否 | - | 3.12 |
+| `beets-gdplaylists` | 0.2.20 | 其他 | 否 | - | 3.12 |
+| `befordata` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `befordata-cli` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `behave` | 1.3.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `behave-data` | 1.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `behave-django` | 2.0.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `behave-html-formatter` | 0.9.10 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `behave-modern-html-report` | 2.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `behave-reportportal` | 5.1.4 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `behave-restful` | 0.4.7 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `behave-retry` | 1.8.4 | 开发工具与测试 | 否 | - | 3.12 |
+| `behave-steplib` | 1.5.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `behavex` | 4.6.5 | 开发工具与测试 | 否 | - | 3.12 |
+| `behavex-images` | 3.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `behaving` | 3.3.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `behaviz` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `behemot_framework` | 0.6.29 | 其他 | 否 | - | 3.12 |
+| `behringer_mixer` | 0.4.13 | 其他 | 否 | - | 3.12 |
+| `beiker` | 0.0.16 | 其他 | 否 | - | 3.12 |
+| `belgian-deduce` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `belgie` | 0.42.0 | 其他 | 是 | - | 3.12 |
+| `belief-engine` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `belinda` | 0.0.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `bella-companion` | 0.1.51 | 其他 | 是 | - | 3.12 |
+| `bellows` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `belote-cli` | 4.9.6 | 其他 | 否 | - | 3.12 |
+| `beman-local-ci` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `beman-tidy` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `bemserver-core` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `bemserver-ui` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `ben42code.myitertools` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `benchling-api-client` | 2.0.441 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `benchling-sdk` | 1.25.0 | 其他 | 否 | - | 3.12 |
+| `benchmark-qed` | 0.3.0.post16.dev0 | 开发工具与测试 | 否 | - | 3.12 |
+| `benchmark-reliability` | 0.2.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `benchmark-runner` | 1.0.1053 | 开发工具与测试 | 否 | - | 3.12 |
+| `benchmarkfcns` | 4.1.0 | 开发工具与测试 | 是 | 2026-08-15 | 3.12 |
+| `benchspan` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `benchstats` | 3.5.1 | 其他 | 否 | - | 3.12 |
+| `benchstone` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `bencode-c` | 0.0.14 | 其他 | 是 | 2026-08-25 | 3.13, 3.14, 3.15 |
+| `bencode-cpp` | 0.0.4a1 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `bencode-rs` | 0.0.9 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `bencode.py` | 4.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bencode2` | 0.3.33 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bencoder.pyx` | 1.2.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `bencoder.pyx` | 3.0.2 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `benderslib` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `benhw` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `beniget` | 0.5.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `benimang` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `bento-lib` | 17.2.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bento-mdf` | 0.13.3 | 其他 | 否 | - | 3.12 |
+| `bento-meta` | 0.3.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `bentoml` | 1.4.39 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `bepusdt` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `ber-tlv-decoder` | 0.1.1 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14, 3.15 |
+| `bermuda` | 0.1.7 | 其他 | 是 | 2026-07-23 | 3.12, 3.13, 3.14, 3.15 |
+| `berryworld` | 1.0.0.209623 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bertagent` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `bertrend` | 0.4.13 | 其他 | 否 | - | 3.12 |
+| `bertuner` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `besapi` | 4.1.5 | 其他 | 否 | - | 3.12 |
+| `best-simple-caching` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `besta-tools` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `bestconfig` | 1.3.6 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `beta9` | 0.1.265 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `betaflight-chirp-core` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `betamax` | 0.9.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `betanin` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `betfair_parser` | 0.19.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `betfairdatabase` | 1.4.1 | 数据库与存储 | 否 | - | 3.12 |
+| `betfairlightweight` | 2.23.2 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `better-abc` | 0.0.3 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `better-auth` | 0.0.1b13 | 其他 | 否 | - | 3.12 |
+| `better-bing-image-downloader` | 3.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `better-confluence-mcp` | 0.2.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `better-ffmpeg-progress` | 5.2.0 | 基础设施与云服务 | 否 | 2026-08-30 | 3.12 |
+| `better-fnmatch` | 0.1.1 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `better-git-of-theseus` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `better-profanity` | 0.7.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `better-rtplot` | 0.4.11 | 其他 | 是 | - | 3.12 |
+| `better-semantic-release` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `better_exchook` | 1.20260812.120953 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `betterhtmlchunking` | 0.13.3 | 其他 | 否 | - | 3.12 |
+| `bettermoments` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `betterosi` | 0.8.5 | 其他 | 否 | - | 3.12 |
+| `betterproto` | 1.2.5 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `betterproto-fw` | 2.0.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `betterproto-rust-codec` | 0.1.1 | 其他 | 是 | 2026-07-23 | 3.12 |
+| `betterproto2` | 0.10.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `betterproto2-compiler` | 0.10.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `betterproto2-rust-codec` | 0.1.3 | 其他 | 是 | 2026-07-25 | 3.13, 3.14, 3.15 |
+| `betterspread` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `bewer` | 0.1.0a17 | 其他 | 否 | - | 3.12 |
+| `BeyondCV` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `beyondtrust-bips-library` | 3.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bezierv` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `bfabric` | 1.21.0 | 其他 | 否 | - | 3.12 |
+| `bfabric_app_runner` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `bfabric_scripts` | 1.17.0 | 其他 | 否 | - | 3.12 |
+| `bfflearn` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bfgcardplay` | 1.2.10 | 其他 | 否 | - | 3.12 |
+| `bfi` | 1.1.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `bfjira` | 0.7.12 | 其他 | 否 | - | 3.12 |
+| `bg-coolify-migrate` | 2.8.0 | 其他 | 否 | - | 3.12 |
+| `bg-mcpcore` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `bg-mpl-stylesheets` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `bg4h` | 1.0.70 | 其他 | 是 | - | 3.12 |
+| `bg_mc_sdk` | 3.9.0.79920 | 其他 | 否 | - | 3.12 |
+| `bgaurded` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bgdbloomfilter` | 0.0.7 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `bgen` | 1.9.10 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bgg-api` | 1.1.19 | Web 与网络 | 否 | - | 3.12 |
+| `BGlib` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `bgm-tv-wiki` | 0.0.40 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `bgo-scheduler` | 1.9.18 | 基础设施与云服务 | 是 | - | 3.12 |
+| `BgoKit` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `Bgolearn` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `bgpstuff` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `bground` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `bgutil-ytdlp-pot-provider` | 1.3.1 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `bgzip` | 0.5.1 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `bh-audit-logger` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bhai-cli` | 0.2.12 | 其他 | 否 | - | 3.12 |
+| `BharatFinTrack` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `bhh` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `bhoonidhi-downloader` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `BHResist` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `bia-bob` | 0.36.1 | 其他 | 否 | - | 3.12 |
+| `bias-correction` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `bias-detection-mcp` | 1.2.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `biatoolkit` | 2.3.3 | 其他 | 否 | - | 3.12 |
+| `bibdeskparser` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `biblealignlib` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `bibliocommons` | 2026 | 其他 | 否 | - | 3.12 |
+| `bibliocommons` | 2026.0 | 其他 | 否 | - | 3.12 |
+| `bibliocommons-mcp-mosyle` | 1.3.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bibliocommons-mcp-package-version-check` | 1.3.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bibliocommons-mcp-pritunl` | 1.3.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bibliodash` | 4.0.8 | 其他 | 否 | - | 3.12 |
+| `bibliofabric` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `biblioteca_qw` | 3.5.6 | 其他 | 否 | - | 3.12 |
+| `bibmanager` | 1.4.14 | 其他 | 否 | - | 3.12 |
+| `bibtexparser` | 1.4.4 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `bibtheque` | 1.0.15 | 其他 | 否 | - | 3.12 |
+| `bibtui` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `bidict` | 0.23.1 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `bidreader` | 0.9.5 | 其他 | 否 | - | 3.12 |
+| `bids-validator` | 1.14.7.post0 | 其他 | 否 | - | 3.12 |
+| `bids2table` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `bidsaid` | 0.27.0 | 其他 | 是 | - | 3.12 |
+| `bidskit` | 2026.5.29 | 其他 | 否 | - | 3.12 |
+| `bidsschematools` | 1.2.7 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `bielsort` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `bier` | 0.0.3 | 其他 | 是 | 2026-08-06 | 3.12, 3.13, 3.14, 3.15 |
+| `bifacialvf` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bifonia` | 0.2.0a4 | 其他 | 否 | - | 3.12 |
+| `bifrost` | 19.2.2 | 其他 | 否 | - | 3.12 |
+| `bifrostlib` | 2.1.21 | 其他 | 否 | - | 3.12 |
+| `BiFuncLib` | 1.1.8 | 其他 | 否 | - | 3.12 |
+| `big` | 0.14 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `big-data-normality` | 0.2.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `big-query-kusto-client` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `bigbrother` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `bigc` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `bigdata-client` | 2.21.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bigdata-research-tools` | 1.1.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bigdata-smart-batching` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `bigeye-cli` | 0.8.6 | 其他 | 否 | - | 3.12 |
+| `bigO` | 0.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `bigquery` | 0.0.45 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `bigquery-magics` | 0.15.1 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `bigquery-mcp` | 0.1.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bigquery-migrations` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `bigquery-schema-generator` | 1.6.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bigrag` | 2026.5.22 | 其他 | 否 | - | 3.12 |
+| `bigrandomgraphs` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `bigraph-viz` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `bigsdb-downloader` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `bigsmall` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `bigsort` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `bigtalk` | 12 | 其他 | 否 | - | 3.12 |
+| `bigtools` | 1.4.6 | 其他 | 否 | - | 3.12 |
+| `bigtree` | 1.5.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bih` | 1.0.3 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `bihc` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `biip` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `bijux-agent` | 0.3.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `bijux-canon-agent` | 0.3.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `bijux-canon-index` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bijux-canon-ingest` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bijux-canon-reason` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bijux-proteomics-core` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `bijux-proteomics-foundation` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `bijux-proteomics-intelligence` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `bijux-proteomics-knowledge` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `bijux-rag` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bijux-rar` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bijux-vex` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `bikram-sambat` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bilby.cython` | 0.5.4 | 其他 | 是 | - | 3.12 |
+| `bilbystats` | 0.2.21 | 其他 | 否 | - | 3.12 |
+| `bild` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `bili-dl` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bili-scraper` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `bili_stalker_mcp` | 3.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `bili_stalker_mcp` | 3.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `biliass` | 2.4.0 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `bilibili-api-dev` | 18.0.0a2 | Web 与网络 | 否 | - | 3.12 |
+| `bilichat-request` | 0.5.12 | 其他 | 否 | - | 3.12 |
+| `bilifm` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `biliup` | 1.2.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `billiard` | 4.2.4 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `billionverify` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `bima-mcp` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `binance` | 0.3.135 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `binance-and-crypto-payment` | 0.1.26 | 其他 | 否 | - | 3.12 |
+| `binance-connector` | 3.13.0 | 其他 | 否 | - | 3.12 |
+| `binance-futures-connector` | 4.2.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `binapy` | 0.8.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `binary` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `binary-file-parser` | 0.2.2 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `binary-gentoo` | 7.0.2 | 其他 | 否 | - | 3.12 |
+| `binary-inspector` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `binary-semantic-cache` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `binaryen.py` | 117.1.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `binarylane-cli` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `BinaryOptionsToolsV2` | 0.2.13 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `binaryornot` | 0.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `binaryornot-rs` | 0.6.1 | 其他 | 是 | - | 3.12 |
+| `bincopy` | 20.1.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bind-shell` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `bind9-records` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `bindensity` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `bindtool` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `binex` | 0.7.5 | 其他 | 否 | - | 3.12 |
+| `bing_image_downloader` | 1.1.3 | 基础设施与云服务 | 否 | 2026-09-14 | 3.12 |
+| `bingads` | 13.0.29 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `bingo-ai` | 7.4.7 | AI 与机器学习 | 否 | 2026-09-13 | 3.12 |
+| `BiNgoViewer` | 2.13.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bingqilin` | 0.6.7 | 其他 | 否 | - | 3.12 |
+| `bingx` | 0.0.154 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bingx-python` | 2.1.7 | 其他 | 否 | - | 3.12 |
+| `binho-host-adapter` | 0.1.6 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `binjamin` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `binmod1d` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `binpacking` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `binsize` | 0.1.4 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `binsreg` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `bintensors` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `binx-og-image-generator` | 1.3.6 | 基础设施与云服务 | 否 | - | 3.12 |
+| `bio` | 1.8.4 | 其他 | 否 | - | 3.12 |
+| `bio-grumpy` | 1.1.4 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `bio2zarr` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `bio_pype` | 2.0.99rc10 | 其他 | 否 | - | 3.12 |
+| `bioat` | 0.17.5.post1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `biobabel` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `biobase` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `biobb-amber` | 5.3.1 | 其他 | 否 | - | 3.12 |
+| `biobb-analysis` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-common` | 5.3.1 | 其他 | 否 | - | 3.12 |
+| `biobb-cp2k` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-dna` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-godmd` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-io` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-model` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-structure-utils` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb-vs` | 5.3.0 | 其他 | 否 | - | 3.12 |
+| `biobb_pdb_tools` | 5.3.1 | 其他 | 否 | - | 3.12 |
+| `biobb_structure_checking` | 3.16.2 | 其他 | 否 | - | 3.12 |
+| `bioblend` | 1.9.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `bioblueprint` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `biocentral_api` | 1.2.1 | Web 与网络 | 否 | - | 3.12 |
+| `BiocFrame` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `bioclaim` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `biocommons-seqrepo` | 0.6.11 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `biocpd` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `biocutils` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `biocypher` | 0.17.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `biodivine_aeon` | 1.4.2 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `bioexperiment-lab-devices` | 1.5.4 | 其他 | 否 | - | 3.12 |
+| `bioexperiment-suite` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `BioFF` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `biogeme` | 3.3.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bioguider` | 0.2.57 | 其他 | 否 | - | 3.12 |
+| `bioiain` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `bioimageio.spec` | 0.5.13.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `bioino` | 0.0.3 | 其他 | 否 | - | 3.12 |
+| `bioio` | 3.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bioio-base` | 3.5.0 | 其他 | 否 | - | 3.12 |
+| `bioio-conversion` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `bioio-lif` | 1.5.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bioio-nd2` | 2.4.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bioleptic` | 0.3.1 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `biolevate_client` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `biolink-model` | 4.4.4 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `biolit` | 0.1.41 | 其他 | 否 | - | 3.12 |
+| `BioLizardStylePython` | 3.0.2 | 其他 | 是 | - | 3.12 |
+| `biolm-sdk` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `biology-files` | 0.3.4 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `biom_format` | 2.1.17 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `bioma-modelling` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `biomapper` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `biomdp` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `biomedisa` | 26.7.3 | 其他 | 否 | - | 3.12 |
+| `biomero` | 2.8.2 | 其他 | 否 | - | 3.12 |
+| `biomero-schema` | 0.1 | 其他 | 否 | - | 3.12 |
+| `biopaithon` | 1.88.dev1 | 其他 | 是 | - | 3.12 |
+| `biopb` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `biopipen` | 1.4.0a11 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `biopygeon` | 1.0.52 | 其他 | 否 | - | 3.12 |
+| `biopython` | 1.81 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `biopython` | 1.84 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `biopython` | 1.88 | 其他 | 是 | 2026-08-15 | 3.12, 3.13, 3.14, 3.15 |
+| `biopytools` | 1.39.1 | 其他 | 否 | - | 3.12 |
+| `bioregistry` | 0.14.4 | 其他 | 否 | - | 3.12 |
+| `bios` | 0.1.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `biosak` | 1.130.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `biosak` | 1.131.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `biosaur2` | 0.2.213 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `biosim` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `biosimulant` | 0.0.25 | 其他 | 否 | - | 3.12 |
+| `biostarPython` | 0.6.5.0 | 其他 | 否 | - | 3.12 |
+| `biostrings` | 0.0.2 | 其他 | 是 | 2026-07-29 | 3.12, 3.13 |
+| `biothings_client` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `biotite` | 1.7.1 | 其他 | 是 | 2026-08-14 | 3.12 |
+| `biotraj` | 1.2.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `bioutils` | 0.6.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `bioversions` | 0.11.22 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bioviz-kit` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `bip32` | 5.0.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `bip322` | 0.2.0 | 其他 | 是 | 2026-07-25 | 3.13, 3.14, 3.15 |
+| `bip39-generator` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `bip_utils` | 2.12.2 | 其他 | 否 | - | 3.12 |
+| `biplanum.etl` | 1.0.9 | 数据科学与计算 | 否 | - | 3.12 |
+| `birdie-agent` | 0.7.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `birdnames` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `bis512` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `biscuit-python` | 0.4.0 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `biscuits` | 0.3.2 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `bisocket` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `bison-bin` | 3.8.2.3 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `bison-db` | 0.1.2 | 数据库与存储 | 是 | 2026-07-25 | 3.12 |
+| `bisos.b` | 0.93 | 其他 | 否 | - | 3.12 |
+| `bisos.facter` | 1.34 | 其他 | 否 | - | 3.12 |
+| `biston` | 0.5.4 | 其他 | 是 | - | 3.12 |
+| `bit-by-mail` | 2.6.2 | 其他 | 否 | - | 3.12 |
+| `bit-counter` | 0.3.2 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bit-ds` | 0.1.2 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bitags` | 0.1.7 | 其他 | 是 | - | 3.12 |
+| `bitalign` | 0.4.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `bitarray` | 2.8.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `bitarray` | 2.9.3 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `bitarray` | 3.1.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `bitarray` | 3.12.4 | 数据科学与计算 | 是 | - | 3.13, 3.14, 3.15 |
+| `bitarray` | 3.6.1 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `bitarray` | 3.7.2 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `bitarray` | 3.8.0 | 数据科学与计算 | 是 | 2026-09-18 | 3.12, 3.13, 3.14, 3.15 |
+| `bitarray` | 3.8.1 | 数据科学与计算 | 是 | 2026-06-06 | 3.12 |
+| `bitarray` | 3.8.2 | 数据科学与计算 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `bitarray-hardbyte` | 2.3.8 | 数据科学与计算 | 是 | 2026-07-22 | 3.12 |
+| `bitaware` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `bitbake-language-server` | 0.0.15 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bitbazaar_rs` | 0.0.3 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `bitbucket-manager` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `bitbucket-pipeline-runner` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `bitbully` | 0.0.79 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `BitCash` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `bitchat-cli` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `bitcoin-core-rpc` | 2026.8.20 | Web 与网络 | 否 | - | 3.12 |
+| `bitcoin-utils` | 0.8.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `bitcoincash-oauth-django` | 0.2.11 | Web 与网络 | 否 | - | 3.12 |
+| `bitermplus` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `bitformat` | 0.9.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `bitgauss` | 0.4.3 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bitget` | 0.0.154 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bitmart` | 0.0.141 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bitmath` | 2.1.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bitmex-api` | 0.0.154 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `bitmovin-api-sdk` | 1.277.0 | Web 与网络 | 否 | - | 3.12 |
+| `bitp` | 1.5.4 | 其他 | 否 | - | 3.12 |
+| `bitpay` | 8.0.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bitproto` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `bitquery-pb2-kafka-package` | 0.2.33 | 基础设施与云服务 | 否 | - | 3.12 |
+| `bitranox_template_py_cli` | 1.7.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `bitranox_template_py_lib` | 2.0.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `bitrep` | 0.5.1 | 其他 | 是 | - | 3.12 |
+| `bits-slack` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `bitsandbytes` | 0.50.2 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `bitssh` | 3.7.1 | Web 与网络 | 否 | - | 3.12 |
+| `bitstring` | 4.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bitstruct` | 8.11.1 | 其他 | 是 | - | 3.12 |
+| `bitstruct` | 8.22.1 | 其他 | 是 | 2026-07-08 | 3.12 |
+| `bittensor` | 11.1.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `bittensor-auth` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `bittensor-core` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `bittensor-drand` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `bittensor-drand` | 2.0.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bittensor-pylon-client` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `bittensor-sentinel` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `bittensor-wallet` | 4.1.1 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `bittty` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `bitwarden-py` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `bizdays` | 1.0.19 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bizdurr` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `bizlens` | 2.3.8 | 其他 | 否 | - | 3.12 |
+| `bizsupply-sdk` | 0.8.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `bizverify-agents` | 0.2.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `bizy-deploy` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `bizyair-cloudberry` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bizyui` | 1.3.23 | 其他 | 否 | - | 3.12 |
+| `bjdata` | 0.6.6 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `bjoern` | 3.2.2 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `bk-audit` | 1.3.0b0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bkflow-django-webhook` | 2.0.2 | Web 与网络 | 否 | - | 3.12 |
+| `bkh_pytorch_utils` | 0.11.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `bkmrks` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `bkpaas-auth` | 4.4.0 | 其他 | 否 | - | 3.12 |
+| `bkstorages` | 3.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bl-odoo` | 0.4.6 | 其他 | 否 | - | 3.12 |
+| `black` | 26.5.1 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `blackbear_media_scoring` | 0.1.7 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackbox-cli` | 3.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackboxml` | 0.5.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackdome-mcp` | 0.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackduck` | 1.1.3 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `blackdynamite` | 1.3.9 | 开发工具与测试 | 否 | - | 3.12 |
+| `blacken-docs` | 1.20.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `blackfish` | 1.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackgeorge` | 1.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `blackrenderer` | 0.8.2 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `blackscholes` | 0.2.2 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `blacksheep` | 2.6.3 | 开发工具与测试 | 是 | 2026-08-19 | 3.12 |
+| `blackvuesync` | 2.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `blade-auth-client` | 0.4.16 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `blake3` | 0.3.4 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `blake3` | 1.0.4 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `blake3` | 1.0.5 | 其他 | 是 | - | 3.12 |
+| `blake3` | 1.0.7 | 其他 | 是 | 2026-08-03 | 3.12 |
+| `blake3` | 1.0.8 | 其他 | 是 | 2026-08-03 | 3.12 |
+| `blake3` | 1.0.9 | 其他 | 是 | 2026-07-07 | 3.12 |
+| `blandify` | 0.1.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `blast-scope` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `blastdns` | 1.9.1 | Web 与网络 | 是 | 2026-08-25 | 3.12 |
+| `blasttools` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `blathers` | 1.0.0a11 | 其他 | 否 | - | 3.12 |
+| `blayers` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `blazen` | 0.6.74 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `blazerpc` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `bleach` | 6.4.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `bleach-allowlist` | 1.0.3 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bleak-esphome` | 4.1.0 | 其他 | 是 | - | 3.12 |
+| `bleak-retry-connector` | 4.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `blebox_uniapi` | 2.5.7 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `blend-modes` | 2.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `blender-mcp` | 1.9.1 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `blender-pyutils` | 2026.6 | 其他 | 否 | - | 3.12 |
+| `blendmodes` | 2025 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `blessed` | 1.49.0 | 其他 | 否 | - | 3.12 |
+| `bleu-js` | 1.5.42 | 其他 | 否 | - | 3.12 |
+| `bleuscore` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `blib-py` | 1.7.5 | 其他 | 否 | - | 3.12 |
+| `blickfeld_qb2` | 2.17.9 | 其他 | 否 | - | 3.12 |
+| `BlickUtils` | 26.6.2 | 其他 | 否 | - | 3.12 |
+| `blindoracle-sdk` | 0.9.0 | 数据库与存储 | 否 | - | 3.12 |
+| `blindpay` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `blinker` | 1.9.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `blinkpy` | 0.25.9 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `Blinter` | 1.1.17 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `blis` | 0.2.4 | 其他 | 是 | - | 3.12 |
+| `blis` | 0.7.11 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `blis` | 1.3.3 | 其他 | 是 | 2026-06-12 | 3.12, 3.13, 3.14 |
+| `bliss-bind` | 0.3.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `blissoda` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `blisswebui` | 2026.7.0 | 其他 | 否 | - | 3.12 |
+| `blitz-api-py` | 2.2.0 | Web 与网络 | 否 | - | 3.12 |
+| `blitztext` | 0.1.6 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `blizzardapi2` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `blizzardapi3` | 4.2.0 | 其他 | 否 | - | 3.12 |
+| `blkinfo` | 0.2.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `blobfile` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `blobmodel` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `blockapily` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `blockbax-sdk` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `blockbuster` | 1.5.26 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `blockchain-verification-mcp` | 1.0.11 | AI 与机器学习 | 是 | - | 3.12 |
+| `blockchyp` | 2.30.7.post1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `blockconvey-monitor` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `blocket_api` | 0.5.2 | Web 与网络 | 否 | - | 3.12 |
+| `blockgen` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `blockintql` | 1.5.4 | 其他 | 否 | - | 3.12 |
+| `blockkit` | 2.1.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `blocklink` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `blocklist_aggregator` | 1.6.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `blockrun-litellm` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `blockrun-llm` | 1.12.0 | AI 与机器学习 | 否 | 2026-09-16 | 3.12 |
+| `blocksat-cli` | 2.5.2 | 其他 | 否 | - | 3.12 |
+| `blogmore` | 2.44.1 | 其他 | 否 | - | 3.12 |
+| `blokus-engine` | 0.3.6 | 其他 | 是 | 2026-07-25 | 3.12, 3.13 |
+| `blondie-types` | 0.3.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `bloock` | 2.9.8 | 其他 | 是 | - | 3.12 |
+| `bloom` | 0.14.3 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bloom-filter2` | 2.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bloqade-tsim` | 0.1.5 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `blosc` | 1.11.4 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `blosc2` | 4.11.0 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `blosc2_grok` | 0.3.5 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `blue` | 0.9.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `blue-krill` | 3.1.1 | 其他 | 否 | - | 3.12 |
+| `blueair_api` | 1.56.1 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `bluebell-akn` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `bluecrack` | 4.2.1 | 其他 | 是 | - | 3.12 |
+| `bluehive` | 0.1.0a40 | 其他 | 否 | - | 3.12 |
+| `blueice` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `blueink-client-python` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `bluemap` | 0.2.0a1 | 其他 | 是 | 2026-07-30 | 3.12, 3.14, 3.15 |
+| `blueprint-modular` | 0.1.54 | 其他 | 否 | - | 3.12 |
+| `bluepy` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `bluepyefe` | 2.3.59 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `bluequbit` | 0.18.11b1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `blueretro-ble` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `bluerobotics-navigator` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `bluerobotics-ping` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `bluerock-oss` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `bluesky` | 1.15.1 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `bluesky-simulator` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `BlueSkySight` | 1.2.0 | 其他 | 是 | - | 3.12 |
+| `blueticks` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `bluetooth-adapters` | 2.4.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bluetooth-auto-recovery` | 1.6.4 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bluetooth-data-tools` | 1.29.18 | 数据科学与计算 | 是 | - | 3.12 |
+| `bluetooth-data-tools` | 1.29.21 | 数据科学与计算 | 是 | 2026-08-15 | 3.12, 3.13, 3.15 |
+| `bluetooth-sensor-state-data` | 1.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `bluetti-bt-lib` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `bluetti-modbus-lib` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `blueye.protocol` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `blueye.sdk` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `blurb` | 2.0.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `blurhash` | 1.1.5 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `blurhash-py` | 0.2.3 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `blurhash-rs` | 1.1.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bm-calculator` | 0.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `BM25` | 0.3.10 | 其他 | 否 | - | 3.12 |
+| `bm25-search` | 0.2.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bm25s` | 0.3.10 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `bmctools` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bml-connect-python` | 2.1.50 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `bmlab` | 0.12.3 | 其他 | 否 | - | 3.12 |
+| `bmlib` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `bmll` | 1.24.7 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `bmsdna-mailing` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `bmsspy` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `bmt` | 1.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bmw-lobster-core` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `bmw-lobster-tool-cpp` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `bmw-lobster-tool-cpptest` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `bmxp` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `bn-byneuron` | 0.0.139 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `bn-connector` | 0.0.16 | 其他 | 否 | - | 3.12 |
+| `bnbagent` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `bnetza_bk6_scraper` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `bnnumerizer` | 0.0.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `bnop` | 0.2.9 | 其他 | 否 | - | 3.12 |
+| `bnunicodenormalizer` | 0.1.7 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `BnuuyPlayer` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `bo4e` | 202607.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `boa-restrictor` | 1.16.2 | 其他 | 否 | - | 3.12 |
+| `boa-str` | 1.1.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `boabem` | 0.3.2 | 其他 | 是 | 2026-07-25 | 3.13, 3.14, 3.15 |
+| `bob-build` | 0.1.8 | 开发工具与测试 | 否 | - | 3.12 |
+| `bobbie` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bobi` | 0.57.0 | 其他 | 否 | - | 3.12 |
+| `bobtail` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `bocpy` | 0.14.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `body-models` | 0.24.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bodyguard-of-bits` | 0.13.2 | 其他 | 否 | - | 3.12 |
+| `bog-agents` | 0.9.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `bog-agents-daemon` | 0.9.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `bogo-llm-tools` | 0.1.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `bogons` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `bohra` | 3.8.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `boilerplate-remover` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `boilerplates` | 1.2.5 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `boilerpy3` | 1.0.7 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `boilersync` | 1.2.21 | 其他 | 否 | - | 3.12 |
+| `bojtools` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `bokeh` | 3.10.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `bokehheat` | 0.0.11 | 数据科学与计算 | 否 | - | 3.12 |
+| `bolder-ai` | 0.1.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `boldqc` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `boldsign` | 3.3.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bolib` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `bolides` | 0.6.1 | 其他 | 是 | - | 3.12 |
+| `bolivar` | 1.8.0 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `bollhav` | 3.0.17 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `boltons` | 26.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `boltwork-mcp` | 0.1.22 | AI 与机器学习 | 否 | - | 3.12 |
+| `boltz-api` | 0.49.0 | Web 与网络 | 否 | 2026-09-15 | 3.12 |
+| `boltz-compute` | 0.24.2 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `boltz2-python-client` | 0.5.2.post1 | 其他 | 否 | - | 3.12 |
+| `BoltzTraP2` | 26.3.1 | 其他 | 是 | - | 3.12 |
+| `boltzyml` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `bomcheck` | 2.7 | 其他 | 否 | - | 3.12 |
+| `bomf` | 0.11.4 | 其他 | 否 | - | 3.12 |
+| `bona` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `bond_pricing` | 0.7.3 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `bonesis` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `bonicbot_bridge` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bonito-cli` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `bonsai` | 1.5.2 | 其他 | 是 | - | 3.12 |
+| `bonsai` | 1.5.5 | 其他 | 是 | - | 3.12 |
+| `booboo-sdk` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `book-to-audiobook` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bookchain` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `booklet` | 0.12.9 | 其他 | 是 | - | 3.12 |
+| `bookmarks-curses` | 0.14.1 | 其他 | 否 | - | 3.12 |
+| `books-com-tw-dl` | 1.1.2.0 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `bookwright-cli` | 0.5.13 | 其他 | 否 | - | 3.12 |
+| `boolean-algebra-engine` | 0.3.21 | 其他 | 否 | - | 3.12 |
+| `boolean-py` | 5 | 其他 | 否 | - | 3.12 |
+| `boolean-py` | 5.0 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `booleanOperations` | 0.10.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `boost-histogram` | 1.7.2 | 其他 | 是 | 2026-09-16 | 3.12, 3.13, 3.14, 3.15 |
+| `boostaroota` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `boostedblob` | 1.0.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `boostedblob` | 1.1.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `booster-rpc` | 0.0.10 | Web 与网络 | 否 | - | 3.12 |
+| `BoostMut` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `boostrsa` | 0.0.1.dev10 | 其他 | 否 | - | 3.12 |
+| `bootgraph` | 1.21.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `Bootstrap-Flask` | 2.6.0 | Web 与网络 | 否 | - | 3.12 |
+| `bootstrapping_tools` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `bootty-bin-darwin-arm64` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `bootty-bin-linux-x64-gnu` | 0.1.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `bootty-bin-win32-x64-msvc` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `bootwrap` | 1.2.10 | 其他 | 否 | - | 3.12 |
+| `borb` | 3.0.8 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `boreal-python` | 1.2.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `borealhost` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `borealhost-sdk` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `boreddocs` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `boreholeai` | 0.9.7 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `borescope` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `borg.localrole` | 5.0.0 | 其他 | 是 | 2026-09-13 | 3.12 |
+| `borgbackup` | 1.4.5 | 其他 | 是 | - | 3.12 |
+| `borgmatic` | 2.1.7 | 其他 | 否 | - | 3.12 |
+| `boring-swarm` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `borneo` | 5.4.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `boron-assembler` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `borsh-construct` | 0.1.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `Boruta` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `bosbase` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `boschshcpy` | 0.6.4 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `bosdyn-api` | 5.1.9 | Web 与网络 | 否 | - | 3.12 |
+| `bosdyn-choreography-client` | 5.1.9 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bosdyn-choreography-protos` | 5.1.9 | 其他 | 否 | - | 3.12 |
+| `bosdyn-client` | 5.1.9 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bosdyn-core` | 5.1.9 | 其他 | 否 | - | 3.12 |
+| `bosdyn-mission` | 5.1.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `bosdyn-orbit` | 5.1.9 | 其他 | 否 | - | 3.12 |
+| `bosesoundtouchapi` | 1.0.87 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bosos-dev-tools` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `bosperrus` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `botapp` | 0.6.18 | 其他 | 否 | - | 3.12 |
+| `botbuilder-schema` | 4.17.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `botcha` | 0.21.1 | 其他 | 否 | - | 3.12 |
+| `botframework-connector` | 4.17.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `botframework-streaming` | 4.17.1 | 其他 | 否 | - | 3.12 |
+| `botiksdk` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `boto-orm` | 0.0.6 | 数据库与存储 | 是 | - | 3.12 |
+| `boto-session-manager` | 2.0.1 | 基础设施与云服务 | 否 | 2026-09-10 | 3.12 |
+| `boto3` | 1.43.47 | 基础设施与云服务 | 否 | - | 3.12 |
+| `boto3-assume` | 0.2.1 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `boto3-client-cache` | 2.1.19 | 基础设施与云服务 | 否 | 2026-09-16 | 3.12 |
+| `boto3-errors` | 0.34.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `boto3-extensions` | 0.23.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `boto3-refresh-session` | 10.0.7 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `boto3-s3` | 0.3.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `boto3-s3-cli` | 0.2.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `boto3-stubs` | 1.43.47 | 开发工具与测试 | 否 | 2026-07-15 | 3.12 |
+| `boto3-stubs-full` | 1.43.105 | 开发工具与测试 | 是 | - | 3.12 |
+| `boto3-stubs-lite` | 1.43.64 | 开发工具与测试 | 否 | 2026-08-05 | 3.12 |
+| `boto3-type-annotations` | 0.3.1 | 基础设施与云服务 | 否 | 2026-07-14 | 3.12 |
+| `boto3_assist` | 0.65.0 | 基础设施与云服务 | 否 | 2026-09-17 | 3.12 |
+| `botobuddy` | 0.9.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `botocore-a-la-carte-marketplace-deployment` | 1.34.144 | 基础设施与云服务 | 否 | 2026-08-18 | 3.12 |
+| `botocore-stubs` | 1.43.14 | 开发工具与测试 | 否 | 2026-07-11 | 3.12 |
+| `botocraft` | 0.31.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `botoinator` | 0.0.6 | 基础设施与云服务 | 否 | 2026-07-07 | 3.12 |
+| `botok` | 1.1.6 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `botostubs` | 0.15.1.23.10 | 基础设施与云服务 | 否 | 2026-06-30 | 3.12 |
+| `botris-interface` | 0.1.21 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `botrun-default-mcp` | 0.5.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `botrun_litellm` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `botstash` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `bottensor-fleet` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `bottle` | 0.13.4 | Web 与网络 | 否 | 2026-07-02 | 3.12 |
+| `Bottleneck` | 1.3.6 | Web 与网络 | 是 | 2026-08-26 | 3.12 |
+| `Bottleneck` | 1.4.0 | Web 与网络 | 是 | - | 3.12 |
+| `Bottleneck` | 1.4.2 | Web 与网络 | 是 | 2026-09-18 | 3.12 |
+| `bottleneck` | 1.6.0 | Web 与网络 | 是 | 2026-08-04 | 3.12 |
+| `bough` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `boulder-opal-scale-up-sdk` | 1.0.27 | 其他 | 否 | - | 3.12 |
+| `bound-policy` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `bound_propagation` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `boundary-analyzer` | 0.9.4 | 其他 | 否 | - | 3.12 |
+| `boundaryai` | 0.7.21 | 其他 | 否 | - | 3.12 |
+| `bounded-loops` | 0.0.0 | 其他 | 否 | - | 3.12 |
+| `bounded-pool-executor` | 0.0.3 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bourdon` | 0.18.0 | 其他 | 否 | - | 3.12 |
+| `bournemouth-forced-aligner` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `boursobank` | 0.9 | 其他 | 否 | - | 3.12 |
+| `bowerbot` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `bowerbot-skill-sketchfab` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `bowmark-mcp` | 2.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `box-sdk-gen` | 1.17.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `Box2D` | 2.3.10 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `box2d-python` | 0.1.2 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `boxsdk` | 10.13.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `bpeasy` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `bpemb` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `bpf4` | 1.14.0 | 其他 | 是 | - | 3.12 |
+| `bpkio-python-sdk` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `bpm4b` | 13.0.0 | 其他 | 否 | - | 3.12 |
+| `bps_restpy` | 26.1.42 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `bpsai-agent-enforce` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `bpsai-pair` | 2.45.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `bpx` | 1.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bpylist2` | 4.1.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `bpython` | 0.26 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `bqa` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bqplot` | 0.13.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `bqplot-linlog` | 0.2.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bqs` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `bqscales` | 0.3.7 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `bqseine` | 4.30.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `bqskitrs` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `br-market-calendar` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `br_rapp_sdk` | 2026.6 | 其他 | 否 | - | 3.12 |
+| `braceexpand` | 0.1.7 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `bracex` | 3 | 其他 | 否 | - | 3.12 |
+| `bracex` | 3.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `bracex` | 3.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `brachinus` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `bracio` | 0.0.1 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bradford_white_connect_client` | 0.0.23 | 其他 | 否 | - | 3.12 |
+| `braillify` | 2.1.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `brain-login-and-sim` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `brainchop` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `braindecode` | 1.8.0.dev183188958 | 其他 | 否 | - | 3.12 |
+| `braindrop` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `brainevent` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `brainframe-onvif-tools` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `brainglobe-atlasapi` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `brainglobe-utils` | 0.11.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `brainkeeper` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `brainlessdb` | 0.17.1 | 其他 | 否 | - | 3.12 |
+| `brainpy` | 2.8.2 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `brainseg-utils` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `brainstate` | 0.5.4 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `braintools` | 0.3.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `braintrace` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `braintree` | 4.45.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `braintrust` | 0.26.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `braintrust-api` | 0.6.0 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `braintrust-core` | 0.0.59 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `braintrust-langchain` | 0.3.0 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `brainunit` | 0.5.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `brainvault` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `brainweb` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `BrainX` | 2026.8.18 | 其他 | 否 | - | 3.12 |
+| `branching-xblock` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `branchkey` | 2.9.2 | 其他 | 否 | - | 3.12 |
+| `brand_yml` | 0.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `branthebuilder` | 5.1.0 | 其他 | 否 | - | 3.12 |
+| `brapi` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `braq` | 0.0.12 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `brasil-data` | 4.0.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `brassy` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `brats` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `bravado` | 12.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `bravado-core` | 6.4.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bravaorm` | 0.0.39 | 其他 | 否 | - | 3.12 |
+| `brave-releases-checker` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `brave-search` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `braze-mcp-server` | 1.2.0 | AI 与机器学习 | 否 | 2026-09-14 | 3.12 |
+| `brazilnum` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `brazilnum` | 0.8.8 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `brdr` | 0.17.3 | 其他 | 否 | - | 3.12 |
+| `breadability` | 0.1.21 | 其他 | 否 | - | 3.12 |
+| `breakerbox` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `breeze-langdetect` | 0.2.0 | 其他 | 是 | 2026-08-15 | 3.12, 3.13, 3.14 |
+| `breezy` | 3.3.22 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `breos` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `brevettiai` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `brevo-python` | 5.0.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `brewbar` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `briar-pentest` | 0.4.57 | 其他 | 否 | - | 3.12 |
+| `brickschema` | 0.7.10a1 | 其他 | 否 | - | 3.12 |
+| `bride-of-frankensystem` | 2.0.0.11 | 其他 | 否 | - | 3.12 |
+| `bride-of-frankensystem-dev` | 2.0.0.64 | 其他 | 否 | - | 3.12 |
+| `bridgecrew` | 3.2.511 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `BridgeEvaluator` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `bridgellm` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `bridgenode-llm` | 0.2.15 | AI 与机器学习 | 否 | - | 3.12 |
+| `bridgeql` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `bridges` | 3.5.1 | 其他 | 否 | - | 3.12 |
+| `bridgescaler` | 0.8.6 | 其他 | 否 | - | 3.12 |
+| `bridgestan` | 2.9.0 | 其他 | 否 | - | 3.12 |
+| `bridget-academic` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `brightdata-sdk` | 2.5.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `brightsky` | 2.2.9 | 其他 | 否 | - | 3.12 |
+| `brightspace-api` | 2.1.2 | Web 与网络 | 否 | - | 3.12 |
+| `brightwind` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `brik64` | 0.1.0b18.post2 | 其他 | 否 | - | 3.12 |
+| `brill_postagger` | 0.1.3a3 | 其他 | 否 | - | 3.12 |
+| `brille` | 0.8.3 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `brim-ag-ui-langgraph` | 0.0.61 | 其他 | 否 | - | 3.12 |
+| `brimfile` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `bring-api` | 1.1.2 | Web 与网络 | 否 | 2026-09-14 | 3.12 |
+| `brinicle` | 0.1.1 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `brinjal` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `bristlenose` | 0.25.3 | 其他 | 否 | - | 3.12 |
+| `british-cycling-utils` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `britive` | 4.6.1 | 其他 | 否 | - | 3.12 |
+| `brittainscript` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `brizz` | 0.1.36 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `broadbean` | 0.15.0 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `broadcaster` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `BroadSword` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `BROKENXAPI` | 2.0.12 | 其他 | 否 | - | 3.12 |
+| `brokk` | 0.20.6 | 其他 | 否 | - | 3.12 |
+| `bronkhorst_propar` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `brother-label` | 2.0a10 | 其他 | 否 | - | 3.12 |
+| `brother-ql` | 0.9.4 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `brother_ql_next` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `brotli` | 1.1.0 | 其他 | 是 | 2026-07-14 | 3.12 |
+| `brotli` | 1.2.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `brotli` | 1.2.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `brotli-asgi` | 1.6.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `brotlicffi` | 1.1.0.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `brotlicffi` | 1.2.0.1 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `brotlicffi` | 1.2.0.2 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `brotlipy` | 0.7.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `brow-cli` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `browniebroke-utils` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `brownllama` | 0.1.50 | 其他 | 否 | - | 3.12 |
+| `browser-cookie3` | 0.20.1 | 通用办公 | 否 | - | 3.12 |
+| `browser-handoff` | 0.7.0 | 通用办公 | 否 | - | 3.12 |
+| `browser-use` | 0.13.10 | 通用办公 | 是 | - | 3.12 |
+| `browser-use-sdk` | 3.11.3 | 通用办公 | 否 | - | 3.12 |
+| `browserbeam` | 0.5.0 | 通用办公 | 否 | - | 3.12 |
+| `browserforge` | 1.2.4 | 通用办公 | 否 | 2026-08-05 | 3.12 |
+| `browserist` | 1.7.21 | 通用办公 | 否 | - | 3.12 |
+| `browsr` | 1.24.0 | 其他 | 否 | - | 3.12 |
+| `broz-cli` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `brp_lib` | 4.2.0 | 其他 | 否 | - | 3.12 |
+| `brreg` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `brsx` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `bruce-models` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `brukerapi` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `brunns-matchers` | 3.3.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `brunns-row` | 2.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bruvtab` | 2.0.14 | 其他 | 否 | - | 3.12 |
+| `brylic` | 0.1.0 | 其他 | 是 | 2026-08-19 | 3.13, 3.14, 3.15 |
+| `brython` | 3.14.3 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `bs-notion-export-prettify` | 1.4.5 | 其他 | 否 | - | 3.12 |
+| `BS-RoFormer` | 1.2.4 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `bs-roformer-infer` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `bs4` | 0.0.2 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `bsb-native` | 8.0.0 | 其他 | 是 | - | 3.12 |
+| `bsb-otel` | 7.6.0 | 其他 | 否 | - | 3.12 |
+| `bscli` | 0.3.12 | 其他 | 否 | - | 3.12 |
+| `bsdiff4` | 1.2.6 | 其他 | 是 | 2026-07-06 | 3.12, 3.13, 3.14, 3.15 |
+| `bsdiffhs` | 0.3.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bsdkrun` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `bse-index-data` | 1.1.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `bseindia` | 1.1 | 其他 | 否 | - | 3.12 |
+| `bserpy` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `bsm-api-client` | 1.6.0 | Web 与网络 | 否 | - | 3.12 |
+| `bsm-frontend` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `bson` | 0.5.10 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `bsonsearch` | 2.2.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `bsp-registry-tools` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `bsp_tool` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `bsplinex` | 0.1.0 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bspmap` | 1.0.3 | 其他 | 是 | - | 3.12 |
+| `bssclient` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `bssl` | 1.0.0a0 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14 |
+| `bst-docs` | 0.0.9 | 开发工具与测试 | 否 | - | 3.12 |
+| `bstk_notitia` | 0.6.9 | 其他 | 否 | - | 3.12 |
+| `bsutils` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `bsv-middleware` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `bswitch-python` | 0.30.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `bt-cli` | 0.4.73 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `bt-decode` | 0.8.0 | 其他 | 是 | 2026-07-10 | 3.12, 3.13, 3.14 |
+| `bt_api_base` | 0.15.3 | Web 与网络 | 否 | - | 3.12 |
+| `bTagScript` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `btc_embedded` | 26.1.3 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `btch-downloader` | 6.0.38 | 其他 | 否 | - | 3.12 |
+| `btclib` | 2026.8.9 | 其他 | 否 | - | 3.12 |
+| `btclib_libsecp256k1` | 0.7.1.3 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `bteng-ros2` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `bthome-ble` | 3.24.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bthome-logger` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `BTrees` | 5.2 | 其他 | 是 | - | 3.12 |
+| `BTrees` | 6.4 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `btrfs-auto-balancer` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `btrfs-backup-ng` | 0.9.4 | 其他 | 否 | - | 3.12 |
+| `btsocket` | 0.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `bttmb` | 3.1.6 | 其他 | 否 | - | 3.12 |
+| `btx_lib_mail` | 1.5.2 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `bty-lab` | 0.77.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `buaalogin-cli` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `buaiir_spectra` | 1.3.12 | 其他 | 否 | - | 3.12 |
+| `bub` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `bubble-sandbox` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `bubbleconf` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `bubbletools` | 0.6.13 | 其他 | 否 | - | 3.12 |
+| `bubot_webserver` | 4.1.4 | 其他 | 否 | - | 3.12 |
+| `bubus` | 1.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bubus-py310x` | 1.3.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `buckaroo-sdk` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `bucket-helper` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `buct-pdf` | 0.6.0 | 通用办公 | 否 | - | 3.12 |
+| `BUCToolkit` | 1.0b3 | 其他 | 否 | - | 3.12 |
+| `bud-runner` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `buddhi-ai` | 1.0.0b5 | AI 与机器学习 | 否 | - | 3.12 |
+| `buddy-ai` | 2.2.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `budget-planner-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `budilnik1919` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `budoux` | 0.9.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `budy` | 0.12.2 | 其他 | 是 | - | 3.12 |
+| `budy-api` | 0.5.1 | Web 与网络 | 否 | - | 3.12 |
+| `buelon` | 1.0.78a1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `buf-bin` | 1.58.0 | 其他 | 是 | - | 3.12 |
+| `buf-bin` | 1.73.0 | 其他 | 是 | - | 3.12 |
+| `buffalo-ipsum` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `bugcam` | 0.8.3 | 其他 | 否 | - | 3.12 |
+| `bugdantic` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `bugsink` | 2.5.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bugspot` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `build` | 1.5.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `build` | <2,>=1.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `build-cub` | 0.0.45 | 开发工具与测试 | 否 | - | 3.12 |
+| `buildah-wrapper` | 2.0.2.6 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `buildathena-sdk` | 0.4.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `buildbot-worker` | 4.3.0 | 其他 | 是 | 2026-06-24 | 3.12 |
+| `builder2ibek` | 2.3.0b1 | 其他 | 否 | - | 3.12 |
+| `builderer` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `buildgen` | 0.1.12 | 其他 | 否 | - | 3.12 |
+| `buildingregulariser` | 0.2.5 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `buildkite-sdk` | 0.11.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `buildkite-test-collector` | 1.9.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `buildlackey` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `buildlog-consultant` | 0.0.39 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `buildozer` | 1.6.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `buildrunner` | 3.26.1252 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `buildthings` | 1.2 | 其他 | 否 | - | 3.12 |
+| `buildvision-construction-calculators` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `buisciii-tools` | 2.3.3 | 其他 | 是 | - | 3.12 |
+| `bulgogi` | 0.1.5 | 其他 | 是 | 2026-07-30 | 3.12, 3.13, 3.14, 3.15 |
+| `bulkman` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `bulkpublish` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `bulla` | 0.47.1 | 其他 | 否 | - | 3.12 |
+| `bullet` | 2.2.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `bullet-trade` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `bulletchess` | 0.4.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `bulletin-board-client` | 0.3.5 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `bulletin-fetcher` | 0.5.9 | 其他 | 否 | - | 3.12 |
+| `bulletjournal-editor` | 2.2.4 | 其他 | 否 | - | 3.12 |
+| `bullmq` | 3.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bumblebee-scan` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `bumerang` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `bump` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `bump-my-version` | 1.5.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bump-pydantic` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `bumpcalver` | 2026.7.25.1 | 其他 | 否 | - | 3.12 |
+| `bumps` | 1.0.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bumpuv` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `bumpver` | 2026.1132 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `bundle-analyser` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `bundlewrap` | 5.1.0 | 其他 | 否 | - | 3.12 |
+| `bunker-stats-rs` | 0.3.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `bunnynet` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `buptmw` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `buquet` | 0.1.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `buridan-create` | 0.1.21 | 其他 | 否 | - | 3.12 |
+| `burner-redis` | 0.1.7 | 数据库与存储 | 是 | 2026-07-15 | 3.12 |
+| `burnlens` | 1.24.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `burnysc2` | 7.3.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `burq` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `burst-link-protocol` | 1.1.5 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `business-duration` | 0.68 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `business-rule-engine` | 1.0.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `business-rules` | 1.1.1 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `busker` | 0.30.0 | 其他 | 否 | - | 3.12 |
+| `bussdcc` | 0.42.0 | 其他 | 否 | - | 3.12 |
+| `bussdcc-framework` | 0.46.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bussdcc-hardware` | 0.31.0 | 基础设施与云服务 | 否 | 2026-08-31 | 3.12 |
+| `bussdcc-plants` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `bussdcc-system` | 0.44.0 | 其他 | 否 | - | 3.12 |
+| `bussilab` | 0.0.51 | 其他 | 否 | - | 3.12 |
+| `busylib` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `busypie` | 0.6.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `butt-dial-sdk` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `buvar` | 0.44.18 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `bvalcalc` | 1.4.5 | 其他 | 否 | - | 3.12 |
+| `bw-essentials-core` | 0.1.84 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `bw-mcp` | 1.9.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `bw2calc` | 2.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `bw2data` | 4.7 | 其他 | 否 | - | 3.12 |
+| `bw2scaffold` | 0.0.11.post1.dev4 | 其他 | 否 | - | 3.12 |
+| `bw2speedups` | 3.1 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `bw_processing` | 1.6 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `bwai-workshop-tools` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `bwt_api` | 1.0.4 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `bx-python` | 0.14.0 | 其他 | 是 | - | 3.12 |
+| `bx-python` | 0.15.1 | 其他 | 是 | - | 3.12 |
+| `bx_django_utils` | 101 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `ByakuganVisualizer` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `bybit-api` | 0.0.154 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `bybit_p2p` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `bygul` | 4.0.1 | 其他 | 否 | - | 3.12 |
+| `byoconfig` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `byor` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `byotrack` | 2.0.5 | 其他 | 否 | - | 3.12 |
+| `bypy` | 1.8.9 | 其他 | 否 | - | 3.12 |
+| `byron` | 0.8a1.dev67 | 其他 | 否 | - | 3.12 |
+| `byspec` | 0.7 | 其他 | 否 | - | 3.12 |
+| `bytecode` | 0.18.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `byteforge` | 0.0.6 | 其他 | 是 | - | 3.12 |
+| `byteit` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `bytemaker` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `byteplus-python-sdk-v2` | 3.0.57 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `byteprints` | 1.3.0rc10 | 其他 | 否 | - | 3.12 |
+| `bytesparse` | 1.1.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `bytewise` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `bytinho` | 0.12.6 | 其他 | 否 | - | 3.12 |
+| `byu-recan` | 0.2.14 | 其他 | 否 | - | 3.12 |
+| `bz2file` | 0.98 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `bzapper` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `bzip2` | 1.0.8 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `bzip2` | 1.1.0 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `bzip3` | 0.1.10 | 其他 | 是 | 2026-09-11 | 3.12 |

@@ -28,6 +28,19 @@ def make_book(path, sheets):
 
 
 class ImportTests(unittest.TestCase):
+    def test_runtime_evidence_survives_reimport_per_release(self):
+        source = "| 1 | demo_pkg | 1.0 | 否 | - |\n| 2 | demo_pkg | 2.0 | 否 | - |\n".encode()
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "runtime.csv"
+            path.write_text("包名,版本,Python版本\nDemo-Pkg,1.0,3.13\nDemo-Pkg,1.0,3.15\n", encoding="utf-8")
+            rows, errors, _ = app.read_excel([path])
+            self.assertFalse(errors)
+            merged, _ = app.merge_source(source, rows, {})
+            again, _ = app.merge_source(merged, rows, {})
+            self.assertEqual(merged.splitlines()[-2:], again.splitlines()[-2:])
+            self.assertIn("| demo_pkg | 1.0 | 否 | - | 3.13, 3.15 |", again.decode())
+            self.assertIn("| demo_pkg | 2.0 | 否 | - | 3.12 |", again.decode())
+
     def test_empty_cnb_package_requires_confirmed_zero_versions(self):
         client = app.CnbClient()
         package = {"name": "mediapipe", "version_count": 0, "latest_version": ""}

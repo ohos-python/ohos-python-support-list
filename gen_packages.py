@@ -172,11 +172,11 @@ def parse_source():
             continue
 
         columns = [value.strip() for value in raw_line.strip().strip("|").split("|")]
-        if len(columns) != 5:
-            errors.append(f"line {line_number}: expected 5 columns, got {len(columns)}")
+        if len(columns) not in (5, 6):
+            errors.append(f"line {line_number}: expected 5 or 6 columns, got {len(columns)}")
             continue
 
-        number, name, version, migration, completed_at = columns
+        number, name, version, migration, completed_at = columns[:5]
         if not name:
             errors.append(f"line {line_number}: package name is empty")
             continue
@@ -192,6 +192,7 @@ def parse_source():
                 "adapted": migration == "是",
                 "completed_at": completed_at,
                 "category": classify_package(name),
+                "python_versions": columns[5].split(", ") if len(columns) == 6 and columns[5] not in {"未核验","3.12（默认）"} else [],
             }
         )
 
@@ -236,14 +237,14 @@ def write_group(group, packages):
     with md_path.open("w", encoding="utf-8") as output:
         output.write(f"# {label} 开头的 Python 包（{len(packages):,} 个）\n\n")
         output.write("> [返回项目首页](../README.md)\n\n")
-        output.write("| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |\n")
-        output.write("| --- | --- | --- | --- | --- |\n")
+        output.write("| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |\n")
+        output.write("| --- | --- | --- | --- | --- | --- |\n")
         for package in packages:
             status = "是" if package["adapted"] else "否"
             output.write(
                 f"| `{package['name']}` | {package['version']} | "
                 f"{CATEGORY_LABELS[package['category']]} | {status} | "
-                f"{package['completed_at']} |\n"
+                f"{package['completed_at']} | {', '.join(package['python_versions']) or '未核验'} |\n"
             )
 
 

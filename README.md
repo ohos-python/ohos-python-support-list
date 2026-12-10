@@ -55,6 +55,8 @@ You can also pass a CSV, several files, or a quoted absolute path. By default th
 
 ### Input format
 
+The optional Python版本 (python_version) column records one supported Python major.minor version per input row. Imports combine runtime evidence for the same package release. For CNB releases, audit_cnb_wheels.py requires the exact interpreter tag (cp312, cp313, cp314 or cp315) for each reported version and checks the wheel interpreter, ABI and platform tags and any Python requirement published in the index. A release absent from CNB with no recorded Python version, or a CNB release with no matching wheel for any of the four target versions, is assigned 3.12 by convention. These results describe wheel compatibility, without runtime testing.
+
 For XLSX and XLSM files, the importer scans the first 30 rows of each data sheet for name and version headers. The successful build date is optional. **Store versions as text** so Excel preserves values such as `1.10`. By default, numeric Excel versions, formulas and incomplete rows cause an error with the source file, sheet and row number.
 
 Comma-separated CSV files support UTF-8 (with or without BOM) and GB18030/GBK. This example uses recognized headers:

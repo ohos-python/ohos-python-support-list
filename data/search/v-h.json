@@ -1,1 +1,1 @@
-[{"id":3525,"name":"vhacdx","version":"0.0.10","adapted":true,"completed_at":"2026-07-09","category":"other"},{"id":32285,"name":"vhs-decode","version":"0.3.8.1","adapted":true,"completed_at":"2026-09-03","category":"other"}]
+[{"id":3525,"name":"vhacdx","version":"0.0.10","adapted":true,"completed_at":"2026-07-09","category":"other","python_versions":["3.12","3.13","3.14","3.15"]},{"id":32285,"name":"vhs-decode","version":"0.3.8.1","adapted":true,"completed_at":"2026-09-03","category":"other","python_versions":["3.12"]}]

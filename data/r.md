@@ -1,1493 +1,1526 @@
-# R 开头的 Python 包（1,487 个）
+# R 开头的 Python 包（1,520 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `R-AScan` | 0.0.17 | 其他 | 否 | - |
-| `r2d1` | 0.1.3 | 其他 | 否 | - |
-| `r2h2` | 1.2.36 | 其他 | 否 | - |
-| `r2pipe` | 1.9.8 | 其他 | 否 | 2026-09-10 |
-| `r2py-rpart` | 0.2.0 | 其他 | 是 | - |
-| `r2py_kernsmooth` | 0.1.1 | 其他 | 是 | - |
-| `r2x-core` | 0.8.0 | 其他 | 否 | 2026-08-31 |
-| `r2x-reeds` | 0.7.0 | 其他 | 否 | - |
-| `r2x-sienna` | 0.4.2 | 其他 | 否 | - |
-| `r7-surcom-api` | 0.10.12 | Web 与网络 | 否 | - |
-| `r7insight-python` | 1.0.1 | 其他 | 否 | 2026-07-06 |
-| `rabbit-bq-job-optimizer` | 0.1.19 | 其他 | 否 | 2026-08-26 |
-| `rabbit-client` | 4.0.0 | 其他 | 否 | - |
-| `rabbitizer` | 1.16.2 | 其他 | 是 | 2026-07-22 |
-| `rabbitmq-utils` | 1.6.0 | 基础设施与云服务 | 否 | - |
-| `rabbitpy` | 3.0.2 | 其他 | 否 | 2026-09-15 |
-| `rabo-dev-kit` | 1.2 | 其他 | 否 | 2026-07-28 |
-| `rac-schema-validator` | 1.1.4 | 其他 | 否 | - |
-| `rac_es` | 1.1.4 | 其他 | 否 | - |
-| `raccoon` | 4.0 | 其他 | 否 | 2026-08-27 |
-| `raccoontools` | 3.6.0 | 其他 | 否 | - |
-| `racdev-textcase` | 0.9.1 | 其他 | 否 | - |
-| `racplusplus` | 0.1.1 | 其他 | 是 | 2026-08-16 |
-| `rad-tui-ide` | 0.1.23 | 其他 | 否 | - |
-| `radardef` | 0.5.0 | 其他 | 否 | - |
-| `radboy` | 0.0.1258 | 其他 | 否 | - |
-| `RadFiled3D` | 1.3.5 | 其他 | 是 | 2026-08-16 |
-| `RadFiled3D` | 1.3.6 | 其他 | 是 | 2026-09-08 |
-| `radiate` | 0.0.14 | 其他 | 是 | 2026-08-02 |
-| `radical.asyncflow` | 0.5.1 | 其他 | 否 | - |
-| `radiens-core` | 0.0.9b4 | 其他 | 否 | - |
-| `radio-curses` | 0.20.1 | 其他 | 否 | 2026-08-27 |
-| `radish-bdd` | 0.18.4 | 其他 | 否 | 2026-08-06 |
-| `radix-heap` | 0.1.0 | 其他 | 是 | 2026-08-19 |
-| `radix-mlp` | 0.0.2 | 其他 | 是 | 2026-07-28 |
-| `radixtarget` | 4.2.0 | 其他 | 是 | 2026-08-28 |
-| `rafay_workflow_sdk` | 0.0.35 | 其他 | 否 | - |
-| `rafinat` | 1.0.0 | 其他 | 否 | - |
-| `rafmudaf-floris` | 4.6.4.post1.dev24 | 其他 | 否 | - |
-| `rafnixg` | 1.9.2 | 其他 | 否 | - |
-| `rafter-cli` | 0.10.0 | 其他 | 否 | - |
-| `rag-integration` | 0.4.2 | 其他 | 否 | - |
-| `ragbandit-core` | 0.5.1 | 其他 | 否 | - |
-| `ragcheck-cli` | 0.2.10 | 其他 | 否 | - |
-| `rageval-ai` | 0.2.4 | AI 与机器学习 | 否 | - |
-| `ragger` | 1.47.3 | 其他 | 否 | 2026-09-15 |
-| `ragie` | 2.0.0 | 其他 | 否 | 2026-09-09 |
-| `ragleap-rag` | 0.12.2 | 其他 | 否 | - |
-| `ragpill` | 0.5.0 | 其他 | 否 | - |
-| `ragwire` | 1.6.1 | 其他 | 否 | - |
-| `rahavard` | 0.0.80 | 其他 | 否 | - |
-| `rail-engine` | 0.2.2 | 其他 | 否 | - |
-| `rail-score-sdk` | 2.6.1 | 其他 | 否 | - |
-| `railmux` | 0.4.1.dev6 | 其他 | 否 | 2026-09-16 |
-| `railtownai` | 2.1.0 | 其他 | 否 | - |
-| `raily-ai` | 0.5.0 | AI 与机器学习 | 否 | - |
-| `rainbow-rb-flat-buffers` | 0.0.79 | 其他 | 否 | 2026-08-30 |
-| `rainbow-tensor` | 1.0.1 | 其他 | 否 | - |
-| `raincell` | 0.2.10 | 其他 | 否 | - |
-| `raindrop-agno` | 0.0.9 | 其他 | 否 | - |
-| `raindrop-ai` | 0.0.66 | AI 与机器学习 | 否 | 2026-08-06 |
-| `raindrop-azure-openai` | 0.0.10 | 基础设施与云服务 | 否 | - |
-| `raindrop-bedrock` | 0.0.9 | 其他 | 否 | - |
-| `raindrop-crewai` | 0.0.8 | 其他 | 否 | - |
-| `raindrop-deep-agents` | 0.0.8 | AI 与机器学习 | 否 | - |
-| `raindrop-dspy` | 0.0.9 | 其他 | 否 | - |
-| `raindrop-google-adk` | 0.0.15 | 其他 | 否 | - |
-| `raindrop-langchain` | 0.0.11 | AI 与机器学习 | 否 | - |
-| `raindrop-openai-agents` | 0.0.10 | AI 与机器学习 | 否 | - |
-| `raindrop-pydantic-ai` | 0.0.10 | AI 与机器学习 | 否 | - |
-| `raindrop-query` | 0.1.12 | 其他 | 否 | - |
-| `raindrop-strands` | 0.0.11 | 其他 | 否 | - |
-| `raindrop-vertex-ai` | 0.0.10 | AI 与机器学习 | 否 | - |
-| `rainfallqc` | 1.0.2 | 其他 | 否 | - |
-| `rainflow` | 3.2.0 | 其他 | 否 | 2026-06-30 |
-| `raito` | 1.5.1 | 其他 | 否 | - |
-| `raiutils` | 0.4.2 | 其他 | 否 | 2026-08-18 |
-| `rajan_nse` | 1.3.3 | 其他 | 否 | - |
-| `rakam-frugal-ai` | 2026.7.28 | AI 与机器学习 | 否 | - |
-| `rakam-systems-core` | 0.1.5 | 其他 | 否 | - |
-| `rake-nltk` | 1.0.6 | 其他 | 否 | 2026-07-06 |
-| `RAKEkeywords` | 0.3.2a1 | 其他 | 否 | - |
-| `raksha` | 0.2.2 | 其他 | 是 | 2026-08-25 |
-| `rally-openstack` | 4.1.0 | 基础设施与云服务 | 否 | - |
-| `ramachandraw` | 1.2.0 | 其他 | 否 | - |
-| `ramanujantools` | 0.0.8 | 其他 | 否 | - |
-| `ramifice` | 2.0.2 | 其他 | 否 | - |
-| `ramjetio` | 0.13.0 | 其他 | 否 | - |
-| `rammappy` | 0.1.3 | 其他 | 是 | - |
-| `ramodels` | 65.1.1 | 其他 | 否 | 2026-08-25 |
-| `ramodels` | 66.0.1 | 其他 | 否 | - |
-| `ramose` | 2.8.3 | 其他 | 否 | - |
-| `ramp-packer` | 2.5.19 | 其他 | 否 | 2026-07-09 |
-| `ramp-tool-openapi` | 0.3.0 | 其他 | 否 | - |
-| `ramses_rf` | 0.59.8 | 其他 | 否 | 2026-09-17 |
-| `RamTorch` | 1.8.0 | AI 与机器学习 | 是 | - |
-| `rancher-mcp` | 1.26.4 | AI 与机器学习 | 否 | - |
-| `randcrack` | 0.3.0 | 其他 | 否 | 2026-08-29 |
-| `randmac` | 0.1 | 其他 | 否 | 2026-07-16 |
-| `random-address` | 2.1.1 | 其他 | 否 | 2026-09-09 |
-| `random-allocation` | 1.0.5 | 其他 | 否 | 2026-08-27 |
-| `random-number-mcp` | 0.1.3 | AI 与机器学习 | 否 | - |
-| `random-password-generator` | 2.2.0 | 其他 | 否 | 2026-07-07 |
-| `random-slugs` | 1.0.4 | 其他 | 否 | 2026-07-08 |
-| `random-user-agent` | 1.0.1 | AI 与机器学习 | 否 | 2026-07-05 |
-| `random2` | 1.0.2 | 其他 | 否 | 2026-07-08 |
-| `random_color_hex` | 3.0.5 | 其他 | 否 | - |
-| `random_word` | 1.0.13 | 其他 | 否 | 2026-08-18 |
-| `RandomDataGenerators` | 0.3.1 | 其他 | 否 | - |
-| `randomgen` | 2.3.0 | 其他 | 是 | 2026-09-04 |
-| `randomname` | 0.1.5 | 其他 | 否 | 2026-08-25 |
-| `randomname` | 0.2.1 | 其他 | 否 | - |
-| `randstadenterprise_edao_libraries` | 0.1.66 | 其他 | 否 | - |
-| `range-coding-cython` | 0.1.0 | 其他 | 是 | 2026-07-31 |
-| `rangehttpserver` | 1.4.0 | 其他 | 否 | 2026-08-18 |
-| `rango-basic-sdk` | 0.0.7 | 其他 | 否 | - |
-| `rank-bm25` | 0.2.2 | 其他 | 否 | 2026-07-02 |
-| `ranobelib-python-sdk` | 0.9.0 | 其他 | 否 | - |
-| `ransacklib` | 2.0.0a1 | 其他 | 否 | - |
-| `rao` | 0.2.5 | 其他 | 是 | 2026-07-28 |
-| `rapid-lambda` | 1.1.3 | 其他 | 否 | - |
-| `rapid_table` | 3.0.2 | 其他 | 否 | 2026-09-16 |
-| `rapida-python` | 0.1.29 | 其他 | 否 | - |
-| `rapidata` | 3.26.1 | 其他 | 否 | - |
-| `RapidBalancer` | 0.0.9 | 其他 | 是 | - |
-| `rapidcube` | 0.2.1 | 其他 | 是 | 2026-09-09 |
-| `rapidfuzz` | 2.15.2 | 其他 | 是 | 2026-08-27 |
-| `RapidFuzz` | 3.11.0 | 其他 | 是 | - |
-| `RapidFuzz` | 3.14.3 | 其他 | 是 | 2026-09-12 |
-| `RapidFuzz` | 3.14.5 | 其他 | 否 | 2026-06-06 |
-| `RapidFuzz` | 3.14.6 | 其他 | 是 | - |
-| `rapidfuzz` | 3.4.0 | 其他 | 是 | - |
-| `rapidgzip` | 0.15.2 | 其他 | 是 | - |
-| `rapidgzip` | 0.16.0 | 其他 | 是 | 2026-07-28 |
-| `rapidhash` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `rapidpro-dash` | 1.21.1 | 其他 | 否 | - |
-| `rapidquery` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rapids-dask-dependency` | 26.6.0 | 数据科学与计算 | 否 | 2026-07-08 |
-| `rapids-dependency-file-generator` | 1.22.0 | 其他 | 否 | 2026-08-28 |
-| `rapids-logger` | 0.2.3 | 其他 | 是 | 2026-09-10 |
-| `rapidspeech-cuda` | 1.3.0 | 其他 | 是 | - |
-| `rapidstats` | 0.4.1 | 其他 | 是 | 2026-08-29 |
-| `rapidtest` | 0.9.1 | 其他 | 否 | - |
-| `rapidxmltojson` | 0.2.5 | 其他 | 是 | 2026-08-01 |
-| `rapidyaml` | 0.15.2 | 其他 | 是 | 2026-09-09 |
-| `raplan` | 0.11.0 | 其他 | 否 | - |
-| `rapsqlite` | 0.3.3 | 数据库与存储 | 是 | 2026-08-02 |
-| `raptorq-wheel` | 2.0.1 | 其他 | 是 | - |
-| `rapyer` | 1.3.6 | 其他 | 否 | - |
-| `rapyuta-io-cli` | 10.8.0 | 其他 | 否 | 2026-09-16 |
-| `raqa` | 3.0.1 | 其他 | 否 | - |
-| `rarfile` | 4.5 | 其他 | 否 | - |
-| `rarg-python-patterns` | 0.0.4 | 其他 | 否 | - |
-| `raritan` | 4.3.14.52917 | 其他 | 否 | 2026-08-25 |
-| `ras-commander` | 0.99.1 | 其他 | 否 | - |
-| `rasa-sdk` | 3.20.1 | 其他 | 否 | - |
-| `raschii` | 2.0.0 | 其他 | 否 | - |
-| `raschpy` | 1.2.1 | 其他 | 否 | - |
-| `rassumfrassum` | 0.3.4 | 其他 | 否 | - |
-| `rastafari` | 0.2.3 | 其他 | 是 | 2026-08-01 |
-| `rastafari2` | 0.4.1.2 | 其他 | 是 | - |
-| `rasterio` | 1.3.3 | 其他 | 是 | - |
-| `rasterio` | 1.5.1.dev0 | 其他 | 是 | 2026-08-16 |
-| `rastro.ai` | 0.3.15 | AI 与机器学习 | 否 | - |
-| `rat-king-parser` | 4.2.4 | 其他 | 否 | - |
-| `ratarmountcore` | 0.11.1 | 其他 | 否 | - |
-| `ratelim` | 0.1.6 | 其他 | 否 | 2026-07-03 |
-| `ratelimit` | 2.2.1 | 其他 | 否 | 2026-08-14 |
-| `ratelimiter` | 1.2.0.post0 | 其他 | 否 | 2026-07-17 |
-| `rateslib` | 2.7.1 | 其他 | 是 | 2026-09-11 |
-| `rath` | 3.12.0 | 其他 | 否 | 2026-08-29 |
-| `ratify-protocol` | 1.0.0a16 | 其他 | 否 | - |
-| `ratio` | 0.4.0 | 其他 | 否 | 2026-07-09 |
-| `ratio-genetic-py` | 0.4.0 | 其他 | 是 | - |
-| `ratio1` | 3.5.52 | 其他 | 否 | 2026-09-16 |
-| `rationalbloks-mcp` | 0.11.0 | AI 与机器学习 | 否 | - |
-| `rats-apps` | 0.16.0.dev20260612203649 | 其他 | 否 | - |
-| `rattr` | 0.2.5 | 其他 | 否 | - |
-| `rave-python` | 1.5.0 | 其他 | 否 | - |
-| `ravelpy` | 0.3.1 | 其他 | 否 | - |
-| `raven-logger` | 1.0.10 | 其他 | 否 | - |
-| `ravendb` | 7.2.3.post1 | 其他 | 否 | 2026-08-29 |
-| `ravendb-test-driver` | 7.2.5.post2 | 开发工具与测试 | 否 | - |
-| `ravyn` | 0.4.0 | 其他 | 否 | - |
-| `raw-agents` | 0.2.5 | AI 与机器学习 | 否 | - |
-| `raw-bcrypt` | 0.1.0 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `raw-llm` | 1.1.1 | AI 与机器学习 | 否 | - |
-| `rawpy` | 0.26.1 | 其他 | 是 | - |
-| `rawpy` | 0.27.0 | 其他 | 是 | - |
-| `raxxla` | 0.3.1 | 其他 | 是 | 2026-09-09 |
-| `ray` | 2.58.0 | 数据科学与计算 | 是 | - |
-| `ray-decorator` | 0.1.18 | 数据科学与计算 | 否 | - |
-| `ray-haproxy` | 2.8.25 | 数据科学与计算 | 是 | - |
-| `raygun4py` | 8.0.0 | 数据科学与计算 | 否 | - |
-| `raypyng` | 2.0.0a1 | 数据科学与计算 | 否 | - |
-| `raysect` | 0.9.1 | 数据科学与计算 | 是 | 2026-08-16 |
-| `rayvision-sync` | 3.1.8 | 数据科学与计算 | 否 | - |
-| `rayyan-sdk` | 1.0rc17 | 数据科学与计算 | 否 | - |
-| `razdel` | 0.5.0 | 其他 | 否 | 2026-07-13 |
-| `razer-cli` | 2.3.1 | 其他 | 否 | - |
-| `razorpay` | 2.0.1 | 其他 | 否 | 2026-09-09 |
-| `raztint` | 0.6.0 | 其他 | 否 | - |
-| `raztodo` | 0.4.1 | 其他 | 是 | - |
-| `rb-commons` | 0.7.31 | 其他 | 否 | - |
-| `rb-resume-parser` | 0.1.6 | 其他 | 否 | 2026-09-14 |
-| `rbc-project` | 0.13.0 | 其他 | 否 | - |
-| `rbcl` | 1.1.2 | 其他 | 是 | 2026-09-15 |
-| `rbfly` | 0.11.1 | 其他 | 是 | - |
-| `rbintegrations` | 5.0.1 | 其他 | 否 | - |
-| `rbloom` | 1.5.4 | 其他 | 是 | 2026-07-23 |
-| `rbx` | 3.31.0 | 其他 | 否 | 2026-09-15 |
-| `rby1-sdk` | 0.10.0 | 其他 | 是 | - |
-| `rcabench` | 1.3.3 | 其他 | 否 | - |
-| `rcabench-platform` | 0.4.46 | 其他 | 否 | - |
-| `rcan` | 3.4.1 | 其他 | 否 | - |
-| `rcf-cli` | 2.1.8 | 其他 | 否 | - |
-| `rchitect` | 0.4.10 | 其他 | 是 | - |
-| `rclone` | 2.0.0 | 其他 | 否 | 2026-09-16 |
-| `rclone-bin` | 1.75.1 | 其他 | 是 | - |
-| `rclone-python` | 0.1.24 | 其他 | 否 | 2026-07-05 |
-| `rcol` | 0.0.8 | 其他 | 否 | - |
-| `rcpchgrowth` | 4.5.1 | 其他 | 否 | - |
-| `rcpilot` | 1.10.2 | 其他 | 否 | - |
-| `rcplus_alloy_common` | 8.12.0 | 其他 | 否 | - |
-| `rcsb-api` | 1.7.3 | Web 与网络 | 否 | 2026-09-09 |
-| `rcsb.utils.dictionary` | 1.4 | 其他 | 否 | - |
-| `rcsb.utils.insilico3d` | 0.44 | 其他 | 否 | - |
-| `rcslice` | 1.1.0 | 其他 | 否 | 2026-07-08 |
-| `rcssmin` | 1.1.1 | 其他 | 是 | - |
-| `rcssmin` | 1.2.1 | 其他 | 是 | 2026-08-31 |
-| `rcssmin` | 1.2.2 | 其他 | 是 | 2026-07-06 |
-| `rctclient` | 0.0.6 | 其他 | 否 | 2026-08-27 |
-| `rcx-tk` | 0.3.1 | 其他 | 否 | - |
-| `rda_python_dbms` | 2.0.9 | 其他 | 否 | - |
-| `rda_python_dsrqst` | 2.0.4 | 其他 | 否 | - |
-| `rda_python_setuid` | 3.0.0 | 其他 | 否 | - |
-| `rdat_kit` | 1.8.1 | 其他 | 否 | - |
-| `rdata` | 1.1.0 | 其他 | 否 | 2026-09-09 |
-| `rddensity` | 3.0 | 其他 | 否 | - |
-| `rdeploy` | 0.4.0 | 其他 | 是 | - |
-| `rdetoolkit` | 2.0.0 | 其他 | 是 | - |
-| `rdf-construct` | 0.4.7 | 其他 | 否 | - |
-| `rdf-engine` | 236 | 其他 | 否 | - |
-| `rdfizer` | 4.7.5.15.1.dev1785505243 | 其他 | 否 | - |
-| `rdflib` | 7.6.0 | 其他 | 否 | 2026-09-09 |
-| `rdflib-endpoint` | 0.6.3 | 其他 | 否 | - |
-| `rdflib-jsonld` | 0.6.2 | 其他 | 否 | 2026-07-07 |
-| `rdflib-shim` | 1.0.3 | 其他 | 否 | 2026-07-15 |
-| `rdiff` | 0.2.3 | 其他 | 否 | 2026-07-09 |
-| `rdiffweb` | 7.1.0 | 其他 | 否 | - |
-| `rdk` | 1.0.0 | 其他 | 否 | 2026-08-26 |
-| `rdkit` | 2026.3.3 | 其他 | 是 | 2026-06-17 |
-| `rdkit` | 2026.3.3.post1 | 其他 | 是 | 2026-08-03 |
-| `rdp` | - | 其他 | 否 | 2026-06-30 |
-| `rdp` | 0.8 | 其他 | 否 | 2026-08-05 |
-| `rdp2` | 1.1.2 | 其他 | 是 | - |
-| `rdp2` | 1.2.1 | 其他 | 是 | 2026-07-22 |
-| `rds-snap` | 0.1.4 | 其他 | 否 | - |
-| `rds2py` | 0.10.6 | 其他 | 是 | 2026-09-08 |
-| `rdt` | 2.0.0 | 其他 | 否 | - |
-| `rdxz2-utill` | 0.3.0 | 其他 | 否 | - |
-| `re-assert` | 1.1.0 | 其他 | 否 | 2026-07-16 |
-| `re-mcp-core` | 3.0.3 | AI 与机器学习 | 否 | - |
-| `re-mcp-ghidra` | 3.0.3 | AI 与机器学习 | 否 | - |
-| `re-mcp-ida` | 3.0.3 | AI 与机器学习 | 否 | - |
-| `re1sid-lib` | 0.4.0 | 其他 | 否 | - |
-| `re2c` | 4.0 | 其他 | 是 | 2026-08-28 |
-| `rea-dev` | 0.7.3 | 其他 | 否 | - |
-| `reach-mcp` | 0.3.1 | AI 与机器学习 | 否 | - |
-| `reach_commons` | 0.18.71 | 其他 | 否 | 2026-09-16 |
-| `reachcollective-utils` | 0.1.36 | 其他 | 否 | - |
-| `reachflow` | 0.3.1 | 其他 | 否 | - |
-| `reachy-mini-motor-controller` | 1.5.6 | 其他 | 是 | 2026-08-01 |
-| `reachy-mini-rust-kinematics` | 1.0.3 | 其他 | 是 | 2026-07-28 |
-| `reacthass` | 0.1.4 | 其他 | 否 | 2026-08-30 |
-| `reaction-kinematics` | 2.0.0 | 其他 | 否 | - |
-| `reactivex` | 4.1.0 | 其他 | 否 | 2026-07-05 |
-| `reacton` | 1.10.3 | 其他 | 否 | 2026-09-11 |
-| `reactpy` | 2.0.0b13 | 其他 | 否 | 2026-08-25 |
-| `read-aconity-layers` | 0.5.0 | 其他 | 是 | 2026-08-01 |
-| `read-qrcode` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `readabilipy` | 0.3.0 | 其他 | 否 | 2026-08-29 |
-| `readability-lxml` | 0.8.4.1 | 其他 | 否 | 2026-07-03 |
-| `readchar` | 4.2.2 | 其他 | 是 | - |
-| `readerwriterlock` | 1.0.9 | 其他 | 否 | 2026-07-03 |
-| `readmanager` | 2.0.0 | 其他 | 否 | - |
-| `readme-coverage-badger` | 1.1.0 | 开发工具与测试 | 否 | 2026-08-28 |
-| `readme-generator-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
-| `readme_renderer` | 45.0 | 其他 | 否 | - |
-| `readonlydict` | 2.0.0 | 其他 | 否 | - |
-| `readsight` | 1.0.5 | 其他 | 否 | - |
-| `readthedocs-sphinx-ext` | 2.2.5 | 开发工具与测试 | 否 | - |
-| `ReadTheYAML` | 3.0.0 | 其他 | 否 | - |
-| `readyview` | 1.16.0 | 其他 | 否 | - |
-| `reahl-swordfish` | 0.17.0 | 其他 | 否 | - |
-| `reaktiv` | 0.24.2 | 其他 | 否 | 2026-08-30 |
-| `real-estate-listing-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
-| `real-time-monitor` | 0.4.1 | 其他 | 是 | - |
-| `real_ladybug` | 0.15.3 | 其他 | 是 | 2026-09-11 |
-| `real_useragent` | 1.1.2 | 其他 | 否 | - |
-| `realitydefender` | 0.1.12 | 其他 | 否 | - |
-| `reallift` | 0.9.0 | 其他 | 否 | - |
-| `realms-gos` | 0.4.0 | 其他 | 否 | - |
-| `realtime` | 2.31.0 | 其他 | 否 | - |
-| `realtime-trains-py` | 2027.1.0b2 | 其他 | 否 | - |
-| `realtimex-sdk` | 1.7.28 | 其他 | 否 | - |
-| `rear-momiji` | 3.4.7 | 其他 | 否 | - |
-| `reasonable` | 0.4.4 | 其他 | 是 | 2026-08-01 |
-| `reasoner-validator` | 6.0.2 | 其他 | 否 | - |
-| `reasoning-gym` | 0.1.25 | 其他 | 否 | 2026-08-06 |
-| `reasoning_layer_python_sdk` | 1.6.0 | 其他 | 否 | - |
-| `rebake` | 0.2.0 | 其他 | 否 | 2026-08-29 |
-| `rebop` | 0.10.0 | 其他 | 是 | 2026-08-27 |
-| `rebop` | 0.9.7 | 其他 | 是 | 2026-08-27 |
-| `rebound` | 4.6.0 | 其他 | 是 | 2026-08-04 |
-| `rebrandly_otel` | 0.5.4 | 其他 | 否 | - |
-| `rebuild` | 0.1.36 | 其他 | 否 | - |
-| `rebulk` | 6.0.1 | 其他 | 否 | 2026-08-11 |
-| `recanvas` | 1.3 | 其他 | 是 | - |
-| `recce` | 1.61.0 | 其他 | 否 | 2026-09-14 |
-| `recce-cloud` | 1.61.0 | 基础设施与云服务 | 否 | - |
-| `recent-state-summarizer` | 0.0.16 | 其他 | 否 | - |
-| `recent_items_list` | 1.2.2 | 其他 | 否 | - |
-| `recentrifuge` | 2.1.2 | 其他 | 否 | - |
-| `receptor_utils` | 0.0.67 | 其他 | 否 | - |
-| `receptorctl` | 1.6.7 | 其他 | 否 | - |
-| `recete-python-sdk` | 1.0.8 | 其他 | 否 | - |
-| `recharge-api` | 2.0.8 | Web 与网络 | 否 | - |
-| `rechtspraak_extractor` | 1.7.2 | 其他 | 否 | - |
-| `rechunkit` | 0.6.0 | 其他 | 否 | - |
-| `recipe-scrapers` | 15.11.0 | 其他 | 否 | 2026-07-23 |
-| `reclaim-sdk` | 0.9.0 | 其他 | 否 | - |
-| `reclass-rs` | 0.11.0 | 其他 | 是 | 2026-08-28 |
-| `reclaude` | 0.6.0 | 其他 | 否 | - |
-| `recline` | 2026.5 | 其他 | 否 | - |
-| `recognizers-text` | 1.0.2a2 | 其他 | 否 | 2026-07-24 |
-| `recognizers-text-date-time` | 1.0.2a2 | 其他 | 否 | 2026-07-24 |
-| `recognizers-text-number` | 1.0.2a2 | 其他 | 否 | 2026-07-24 |
-| `recognizers-text-number-with-unit` | 1.0.2a2 | 其他 | 否 | 2026-07-24 |
-| `recombee-api-client` | 6.3.1 | Web 与网络 | 否 | - |
-| `recommender-xblock` | 5.1.0 | 其他 | 否 | 2026-08-06 |
-| `record` | 4.2 | 其他 | 否 | 2026-07-06 |
-| `recordclass` | 0.24 | 其他 | 是 | 2026-08-16 |
-| `recordtype` | 1.4 | 其他 | 否 | 2026-07-06 |
-| `RecruitmentCurveFitting` | 1.2.8 | 其他 | 否 | - |
-| `rectangle-packer` | 2.1.0 | 其他 | 是 | 2026-08-19 |
-| `RecTools` | 0.19.0 | 其他 | 否 | 2026-09-14 |
-| `rectpack` | 0.2.2 | 其他 | 否 | 2026-07-08 |
-| `recurly` | 4.75.0 | 其他 | 否 | 2026-08-06 |
-| `recurrent` | - | 其他 | 否 | 2026-06-30 |
-| `recurrent` | 0.4.1 | 其他 | 否 | 2026-08-01 |
-| `recurring-ical-events` | 3.8.2 | 其他 | 否 | 2026-08-05 |
-| `recursive-diff` | - | 其他 | 否 | 2026-07-08 |
-| `recursive_diff` | 2.1.0 | 其他 | 否 | - |
-| `recursivist` | 2.1.0 | 其他 | 否 | - |
-| `recusal` | 0.8.0 | 其他 | 否 | - |
-| `red-black-tree-mod` | 1.22 | 开发工具与测试 | 否 | 2026-08-18 |
-| `red-eye-browser` | 1.0.5 | 通用办公 | 否 | - |
-| `Red-Lavalink` | 0.11.1 | 其他 | 否 | - |
-| `red-molsim` | 0.2.0 | 其他 | 否 | - |
-| `redatlas` | 0.1.6 | 其他 | 否 | - |
-| `redbacktechpy` | 2026.5.0 | 其他 | 否 | - |
-| `redbaron` | 0.9.2 | 其他 | 否 | 2026-08-28 |
-| `redbear` | 0.1.3 | 其他 | 是 | 2026-08-01 |
-| `redbirdpy` | 0.4.1 | 其他 | 否 | - |
-| `redbot` | 2.6.1 | 其他 | 否 | 2026-08-27 |
-| `redcap_toolbox` | 2026.6.19 | 其他 | 否 | - |
-| `redfetch` | 1.6.0 | 其他 | 否 | - |
-| `redfish` | 3.3.5 | 其他 | 否 | 2026-07-05 |
-| `redfish` | 3.4.1 | 其他 | 否 | - |
-| `redflagbpm` | 2.0.0a4 | 其他 | 否 | - |
-| `redis` | 8.0.1 | 数据库与存储 | 否 | 2026-07-02 |
-| `redis` | 8.1.0 | 数据库与存储 | 否 | - |
-| `redis-agent-kit` | 0.5.0 | 数据库与存储 | 否 | - |
-| `redis-benchmarks-specification` | 0.3.35 | 开发工具与测试 | 否 | - |
-| `redis-dump-load` | 1.1 | 数据库与存储 | 否 | 2026-07-06 |
-| `redis-enterprise` | 0.10.0 | 数据库与存储 | 是 | - |
-| `redis-mcp-server` | 0.5.1 | 数据库与存储 | 否 | - |
-| `redis-message-queue` | 10.0.1 | 数据库与存储 | 否 | - |
-| `redis-py-cluster` | 2.1.3 | 数据库与存储 | 否 | 2026-07-03 |
-| `redis-rs` | 0.15.0 | 数据库与存储 | 是 | - |
-| `redis-sentinel-url` | 1.0.1 | 数据库与存储 | 否 | 2026-07-05 |
-| `redis-simple-mq` | 2.0.1 | 数据库与存储 | 否 | 2026-07-07 |
-| `redis-simplify` | 4.1.0 | 数据库与存储 | 否 | - |
-| `redis_command_generator` | 0.7.10 | 数据库与存储 | 否 | 2026-09-13 |
-| `redis_command_generator` | 0.7.9 | 数据库与存储 | 否 | 2026-08-25 |
-| `redis_memory` | 0.4.3 | 数据库与存储 | 否 | - |
-| `redisbench-admin` | 0.12.34 | 数据库与存储 | 否 | 2026-09-13 |
-| `rediskit` | 0.0.44 | 数据库与存储 | 否 | - |
-| `redisvl` | 0.27.2 | 数据库与存储 | 否 | - |
-| `REDItools3` | 3.7 | 其他 | 否 | - |
-| `redlines` | 0.6.1 | 其他 | 否 | 2026-08-27 |
-| `redlock` | 1.2.0 | 其他 | 否 | 2026-07-07 |
-| `redmine-mcp-server` | 2.11.0 | AI 与机器学习 | 否 | - |
-| `redmtz` | 1.7.0 | 其他 | 否 | - |
-| `rednblue` | 3.3.0 | 其他 | 否 | - |
-| `redo` | 3.0.0 | 其他 | 否 | 2026-07-04 |
-| `redshift-comment-mcp` | 0.10.0 | AI 与机器学习 | 否 | - |
-| `redshift-connector` | 2.1.15 | 其他 | 否 | 2026-07-11 |
-| `redsl` | 1.2.64 | 其他 | 否 | - |
-| `redstone` | 0.6.2 | 其他 | 否 | - |
-| `redsync` | 2.0.0 | 其他 | 否 | - |
-| `redsys` | 0.4.0 | 其他 | 否 | 2026-09-16 |
-| `redteam-arena` | 0.0.6 | 其他 | 否 | - |
-| `reduct-py` | 1.20.0 | 其他 | 否 | - |
-| `reductable-params` | 1.0.4 | 其他 | 是 | 2026-08-16 |
-| `reducto-graph` | 0.3.2 | 其他 | 否 | - |
-| `reductoai` | 0.22.0 | 其他 | 否 | 2026-08-28 |
-| `redup` | 0.4.46 | 其他 | 否 | - |
-| `redux-token` | 0.3.1 | 其他 | 是 | - |
-| `redzone-lib` | 1.0.17 | 其他 | 否 | - |
-| `reed-solomon-leopard` | 0.2.1 | 其他 | 是 | 2026-09-17 |
-| `reedsolo` | 2.0.13 | 其他 | 是 | 2026-09-09 |
-| `reeln-native` | 0.3.0 | 其他 | 是 | - |
-| `reena-meval` | 1.2.1 | 其他 | 否 | - |
-| `ref-management` | 1.1.3 | 其他 | 是 | - |
-| `refactron` | 0.4.3 | 其他 | 否 | - |
-| `refast` | 0.12.1 | 其他 | 否 | - |
-| `refcheck` | 0.6.2 | 其他 | 否 | - |
-| `refcuckoo` | 1.0 | 其他 | 是 | 2026-08-19 |
-| `referencing` | 0.37.0 | 其他 | 是 | 2026-06-30 |
-| `refgenie` | 0.13.0 | 其他 | 否 | 2026-09-09 |
-| `refget` | 0.12.0 | 其他 | 否 | - |
-| `refine` | 0.14.1 | 其他 | 否 | - |
-| `refkit` | 0.0.4rc5 | 其他 | 否 | - |
-| `refkit-core` | 0.0.4rc5 | 其他 | 是 | - |
-| `reflex` | 0.9.5.post2 | 其他 | 是 | 2026-06-15 |
-| `reflex-base` | 0.9.6.post2 | 其他 | 否 | 2026-07-16 |
-| `reflex-calendar` | 0.0.6 | 其他 | 否 | 2026-08-09 |
-| `reflex-chakra` | 0.8.2.post1 | 其他 | 否 | 2026-08-08 |
-| `reflex-components-code` | 0.9.2 | 其他 | 否 | 2026-07-10 |
-| `reflex-components-core` | 0.9.6 | 其他 | 否 | 2026-07-09 |
-| `reflex-components-dataeditor` | 0.9.1 | 其他 | 否 | 2026-08-11 |
-| `reflex-components-gridjs` | 0.9.1 | 其他 | 否 | 2026-08-11 |
-| `reflex-components-internal` | 0.0.26 | 其他 | 否 | 2026-09-13 |
-| `reflex-components-lucide` | 1.0.2 | 其他 | 否 | 2026-07-16 |
-| `reflex-components-markdown` | 0.9.3 | 其他 | 否 | 2026-07-10 |
-| `reflex-components-moment` | 0.9.3 | 其他 | 否 | 2026-08-11 |
-| `reflex-components-plotly` | 0.9.3 | 数据科学与计算 | 否 | 2026-07-09 |
-| `reflex-components-radix` | 0.9.5 | 其他 | 否 | 2026-07-09 |
-| `reflex-components-react-player` | 0.9.1 | 其他 | 否 | 2026-08-11 |
-| `reflex-components-recharts` | 0.9.2 | 其他 | 否 | 2026-08-11 |
-| `reflex-components-sonner` | 0.9.1 | 其他 | 否 | 2026-07-09 |
-| `reflex-docgen` | 0.9.4 | 其他 | 否 | 2026-08-25 |
-| `reflex-hosting-cli` | 0.1.67 | 其他 | 否 | 2026-07-05 |
-| `reflex-local-auth` | 0.5.0 | 其他 | 否 | - |
-| `reflex-monaco` | 0.0.3 | 其他 | 否 | - |
-| `reflink-copy` | 0.3.3 | 其他 | 是 | - |
-| `refnx` | 0.1.67 | 其他 | 是 | - |
-| `ReForma` | 0.30 | 其他 | 否 | - |
-| `reformat-gherkin` | 3.0.1 | 其他 | 否 | 2026-08-25 |
-| `refractiveindex` | 1.0.4 | 其他 | 否 | - |
-| `refrax` | 0.0.6 | 其他 | 否 | - |
-| `refspy` | 0.11.9 | 其他 | 否 | - |
-| `refua-clinical` | 0.8.1 | 其他 | 否 | - |
-| `refua-preclinical` | 0.7.2 | 其他 | 否 | - |
-| `refurb` | 2.3.1 | 其他 | 否 | 2026-07-23 |
-| `reg_normalizer` | 1.7.0 | 其他 | 否 | - |
-| `regain` | 0.4.1 | 其他 | 否 | - |
-| `regaudit-fhe` | 0.0.8 | 其他 | 否 | - |
-| `regdiffusion` | 0.2.3 | 其他 | 否 | - |
-| `regelum` | 0.3.15 | 其他 | 否 | - |
-| `regex` | 2016.3.2 | 其他 | 是 | - |
-| `regex` | 2021.8.28 | 其他 | 是 | - |
-| `regex` | 2022.10.31 | 其他 | 是 | 2026-09-11 |
-| `regex` | 2022.9.13 | 其他 | 是 | - |
-| `regex` | 2023.10.3 | 其他 | 是 | - |
-| `regex` | 2023.12.25 | 其他 | 是 | - |
-| `regex` | 2024.11.6 | 其他 | 是 | 2026-09-09 |
-| `regex` | 2024.9.11 | 其他 | 是 | 2026-08-16 |
-| `regex` | 2025.11.3 | 其他 | 是 | - |
-| `regex` | 2025.7.34 | 其他 | 是 | - |
-| `regex` | 2026.1.15 | 其他 | 是 | 2026-09-09 |
-| `regex` | 2026.11.15 | 其他 | 是 | - |
-| `regex` | 2026.11.9 | 其他 | 是 | - |
-| `regex` | 2026.2.28 | 其他 | 是 | - |
-| `regex` | 2026.4.4 | 其他 | 是 | 2026-06-06 |
-| `regex` | 2026.5.9 | 其他 | 是 | 2026-06-06 |
-| `regex` | 2026.7.19 | 其他 | 是 | 2026-08-16 |
-| `regex` | 2026.9.10 | 其他 | 是 | - |
-| `regex` | 2026.9.29 | 其他 | 是 | - |
-| `regex-rust` | 0.4.0 | 其他 | 是 | 2026-07-28 |
-| `regex-sampler` | 0.1.4 | 其他 | 是 | 2026-09-08 |
-| `reghelp-client` | 1.7.1 | 其他 | 否 | - |
-| `regimeflow` | 1.0.12 | 其他 | 是 | - |
-| `regintel-mcp` | 0.6.1 | AI 与机器学习 | 是 | - |
-| `regionmask` | 0.13.0 | 其他 | 否 | - |
-| `regions` | 0.12 | 其他 | 是 | 2026-09-02 |
-| `regis` | 0.1.92 | 其他 | 否 | - |
-| `registerMap` | 1.0.0 | 其他 | 否 | - |
-| `regix` | 0.1.33 | 其他 | 否 | - |
-| `regolo` | 1.12.0 | 其他 | 否 | - |
-| `regopy` | 1.5.2 | 其他 | 是 | - |
-| `regot` | 0.0.3 | 其他 | 是 | 2026-07-28 |
-| `regres` | 0.1.58 | 其他 | 否 | - |
-| `regress` | 2025.10.1 | 其他 | 是 | 2026-07-09 |
-| `regressionpack` | 1.2.0 | 其他 | 否 | - |
-| `regressout` | 0.0.2 | 其他 | 否 | - |
-| `regridding` | 3.3.0 | 其他 | 否 | - |
-| `regrun` | 0.9.1 | 其他 | 否 | - |
-| `regula-documentreader-webclient` | 9.6.923 | 其他 | 否 | 2026-07-24 |
-| `regula_facesdk_webclient` | 8.3.783 | 其他 | 否 | - |
-| `regula_facesdk_webclient` | 8.4.806.dev0 | 其他 | 否 | 2026-09-13 |
-| `regulatory-webhook-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
-| `rehive` | 1.3.13 | 其他 | 否 | - |
-| `rehline` | 0.1.2 | 其他 | 是 | 2026-08-19 |
-| `reignite` | 0.14.7 | 其他 | 否 | 2026-08-26 |
-| `rejected` | 4.0.0b1 | 其他 | 否 | - |
-| `rejson` | 0.5.6 | 其他 | 否 | 2026-07-08 |
-| `reka-api` | 3.2.0 | Web 与网络 | 否 | 2026-08-18 |
-| `rekordbox-edit` | 0.8.0.dev14 | 其他 | 否 | 2026-09-16 |
-| `rekuest-next` | 2.1.2 | 其他 | 否 | 2026-08-28 |
-| `rel` | 0.4.9.27 | 其他 | 否 | 2026-08-11 |
-| `relata-sdk` | 2.0.1 | 其他 | 否 | - |
-| `relationalai-gnns` | 0.3.0 | 其他 | 否 | 2026-08-25 |
-| `relativetimebuilder` | 3.0.3 | 其他 | 否 | 2026-08-26 |
-| `relatorio` | 1.0.0 | 其他 | 否 | 2026-08-25 |
-| `relattrs` | 2.0.0 | 其他 | 否 | - |
-| `relaxai` | 0.10.0 | 其他 | 否 | - |
-| `relayshield-mcp` | 0.2.9 | AI 与机器学习 | 否 | - |
-| `release-gate` | 0.10.1 | 其他 | 否 | - |
-| `releng-tool` | 4.1.0 | 其他 | 否 | - |
-| `reliabot` | 0.6.2 | 其他 | 否 | - |
-| `relife` | 3.0.0 | 其他 | 否 | - |
-| `relint` | 3.5.0 | 其他 | 否 | 2026-08-27 |
-| `reliquary` | 0.1.0a2 | 其他 | 否 | - |
-| `relm` | 13.0.0 | 其他 | 否 | - |
-| `reloader.py` | 0.19.0 | 其他 | 否 | - |
-| `relprim` | 0.10.0 | 其他 | 否 | - |
-| `RelStorage` | 4.3.0 | 其他 | 是 | - |
-| `remarkable-mouse` | 7.2.0 | 其他 | 否 | - |
-| `remarkable-update-image` | 1.4.1 | 基础设施与云服务 | 否 | 2026-08-01 |
-| `rembg` | 2.0.78 | 其他 | 否 | 2026-08-10~08-11 |
-| `rembus` | 0.8.13 | 其他 | 否 | - |
-| `remedy-ai` | 0.26.2 | AI 与机器学习 | 否 | - |
-| `remembra` | 0.13.2 | 其他 | 否 | - |
-| `remembrane` | 0.5.1 | 其他 | 否 | - |
-| `rememhq` | 0.1.15 | 其他 | 否 | - |
-| `remfile` | 0.1.14 | 其他 | 否 | 2026-09-14 |
-| `remindmail` | 1!3.5.0 | 其他 | 否 | - |
-| `reminis` | 0.34.0 | 其他 | 否 | - |
-| `remnawave` | 2.8.0 | 其他 | 否 | 2026-09-13 |
-| `remnawave-api` | 3.2.2 | Web 与网络 | 否 | - |
-| `remora-fin` | 1.0.9 | 其他 | 否 | - |
-| `remote-pdb` | 2.1.0 | 其他 | 否 | 2026-07-14 |
-| `remoterf` | 2.0.11 | 其他 | 否 | 2026-09-09 |
-| `remotezip` | 0.12.5 | 其他 | 否 | 2026-08-25 |
-| `remotezip2` | 0.0.2 | 其他 | 否 | 2026-07-05 |
-| `remotion-lambda` | 4.0.513 | 其他 | 否 | 2026-08-25 |
-| `remotion-lambda` | 4.0.514 | 其他 | 否 | 2026-09-13 |
-| `remotior-sensus` | 0.7.7 | 其他 | 是 | 2026-09-15 |
-| `remoulade` | 7.1.0rc1 | 其他 | 否 | - |
-| `remove-json-keys` | 1.10.2 | 其他 | 否 | - |
-| `removedup` | 1.1.0 | 其他 | 是 | 2026-08-01 |
-| `remsol` | 0.2.4 | 其他 | 是 | 2026-08-01 |
-| `rencode` | 1.0.8 | 其他 | 是 | 2026-08-20 |
-| `render_sdk` | 1.1.0 | 其他 | 否 | - |
-| `rendercanvas` | 2.7.2 | 其他 | 否 | 2026-08-06 |
-| `rendercv` | 2.8 | 其他 | 否 | 2026-09-09 |
-| `rendercv-fonts` | 0.5.1 | 其他 | 否 | 2026-07-09 |
-| `rendex` | 1.8.0 | 其他 | 否 | - |
-| `rene` | 0.2.0 | 其他 | 是 | 2026-09-10 |
-| `renelick` | 1.0.0rc1.post1 | 其他 | 否 | - |
-| `renfe-cli` | 5.2.0 | 其他 | 是 | 2026-08-01 |
-| `renfield` | 26.5.28 | 其他 | 否 | - |
-| `renju` | 0.1.0 | 其他 | 否 | - |
-| `reno` | 4.1.0 | 其他 | 否 | 2026-07-06 |
-| `reno-sd` | 0.14.0 | 其他 | 否 | - |
-| `renoir-wikiart` | 3.8.0 | 其他 | 否 | - |
-| `renpho-escs20m` | 0.5.2 | 其他 | 否 | - |
-| `rensa` | 0.4.0 | 其他 | 否 | 2026-07-10 |
-| `rensa` | 0.4.1 | 其他 | 是 | 2026-08-06 |
-| `rentcast-client` | 2.5.0 | 其他 | 否 | - |
-| `rentdynamics` | 1.1.3 | 其他 | 否 | 2026-08-06 |
-| `renumerate` | 2.4.3 | 其他 | 否 | - |
-| `renus` | 2.7.4 | 其他 | 否 | - |
-| `renux` | 0.4.1 | 其他 | 否 | - |
-| `reny` | 1.0.6 | 其他 | 否 | - |
-| `renzo` | 0.1.5 | 其他 | 否 | - |
-| `reo-census` | 0.1.3 | 其他 | 否 | - |
-| `reorder-python-imports` | 3.17.0 | 其他 | 否 | 2026-07-15 |
-| `reorder_python_imports` | 3.18.0 | 其他 | 否 | - |
-| `repairwheel` | 0.6.2 | 其他 | 否 | 2026-08-06 |
-| `repak` | 0.2.3.post1 | 其他 | 是 | - |
-| `repartipy` | 0.1.8 | 其他 | 否 | 2026-08-27 |
-| `repath` | 0.9.0 | 其他 | 否 | 2026-07-06 |
-| `repeaterbook` | 0.7.0 | 其他 | 否 | - |
-| `repid` | 2.1.4 | 其他 | 否 | 2026-08-28 |
-| `replayai-sdk` | 0.7.4 | 其他 | 否 | - |
-| `replayx` | 0.4.3 | 其他 | 否 | - |
-| `replbase` | 0.0.77 | 其他 | 否 | - |
-| `repld-tool` | 0.3.4 | 其他 | 否 | - |
-| `repleafgbm` | 1.11.0 | 其他 | 否 | - |
-| `replicat` | 1.5.0 | 其他 | 是 | 2026-09-10 |
-| `replicate` | 1.0.7 | 其他 | 否 | - |
-| `replication` | 0.10.2 | 其他 | 否 | - |
-| `replimap` | 0.5.8 | Web 与网络 | 否 | - |
-| `replit` | 4.1.2 | 其他 | 否 | 2026-07-09 |
-| `replus` | 1.0.0 | 其他 | 否 | - |
-| `replyowl` | 0.2.3 | 其他 | 否 | - |
-| `repo-on-fire` | 0.4.3 | 其他 | 否 | - |
-| `repo-parser` | 0.0.6 | 其他 | 否 | - |
-| `repo-people` | 1.1.0 | 其他 | 否 | - |
-| `repo-rag` | 0.3.1 | 其他 | 否 | - |
-| `repo-scaffold` | 0.25.0 | 其他 | 否 | - |
-| `repo-structure` | 0.11.0 | 其他 | 否 | - |
-| `repo-to-text` | 2.0.3 | 其他 | 否 | - |
-| `repo2rlenv` | 0.8.8 | 其他 | 否 | - |
-| `repo_review` | 1.2.1 | 其他 | 否 | 2026-08-25 |
-| `repoguess` | 0.0.6 | 其他 | 是 | 2026-08-16 |
-| `repoindex` | 2.2.1 | 其他 | 否 | - |
-| `repolens-cli` | 0.3.2 | 其他 | 否 | - |
-| `repomatic` | 7.13.0 | 其他 | 否 | 2026-09-15 |
-| `repomix` | 0.5.0 | 其他 | 否 | 2026-08-06 |
-| `report-workflow` | 4.39.0 | 其他 | 否 | - |
-| `report_core` | 0.12.3 | 其他 | 是 | 2026-08-16 |
-| `report_creator` | 1.2.6 | 其他 | 否 | - |
-| `reportbro-lib` | 3.12.2 | 其他 | 否 | - |
-| `reporters-db` | 3.2.43 | 数据库与存储 | 否 | 2026-07-15 |
-| `reportify-cli` | 0.1.60 | 其他 | 否 | - |
-| `reportify-sdk` | 0.3.59 | 其他 | 否 | 2026-08-31 |
-| `reportlab` | 3.6.13 | 其他 | 否 | 2026-09-09 |
-| `reportmailer` | 1.4.5 | 其他 | 否 | - |
-| `reportportal-client` | 5.7.7 | 其他 | 否 | 2026-07-04 |
-| `repoze-lru` | 0.8 | 其他 | 否 | 2026-07-03 |
-| `repoze-retry` | 2.2 | 其他 | 否 | - |
-| `repoze-sendmail` | 4.5 | 其他 | 否 | 2026-08-06 |
-| `repoze-tm2` | 2.3 | 其他 | 否 | 2026-09-14 |
-| `repoze-who` | 3.1.0 | 其他 | 否 | 2026-08-10~08-11 |
-| `repoze.who` | 3.2.0 | 其他 | 否 | - |
-| `repoze.xmliter` | 2.0 | 其他 | 否 | 2026-08-25 |
-| `repp-tapping` | 1.4.0 | 其他 | 否 | 2026-08-26 |
-| `Represent` | 2.2.0 | 其他 | 否 | 2026-09-13 |
-| `reprint` | 0.6.0 | 其他 | 否 | 2026-07-09 |
-| `repro-lambda` | 0.7.2 | 其他 | 否 | - |
-| `reproject` | 0.21.0 | 其他 | 是 | 2026-08-19 |
-| `reprostim` | 0.7.34 | 其他 | 是 | - |
-| `reps` | 0.5.11 | 其他 | 否 | - |
-| `reptor` | 0.37 | 其他 | 否 | - |
-| `republic` | 0.5.8 | 其他 | 否 | 2026-08-29 |
-| `repull-sdk` | 0.2.8 | 其他 | 否 | - |
-| `req-compile` | 1.1.3 | 其他 | 否 | - |
-| `reqif` | 0.1.0 | 其他 | 否 | 2026-08-25 |
-| `request-id-helper` | 1.0.0 | 其他 | 否 | 2026-08-25 |
-| `request_session` | 0.16.6 | 其他 | 否 | 2026-08-29 |
-| `requestium` | 0.5.1 | 其他 | 否 | 2026-09-10 |
-| `requests` | 2.34.2 | Web 与网络 | 否 | 2026-07-02 |
-| `requests-aws-sign` | 0.1.6 | 基础设施与云服务 | 否 | 2026-07-03 |
-| `requests-aws4auth` | 1.3.2 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `requests-file` | 3.0.1 | Web 与网络 | 否 | - |
-| `requests-futures` | 1.0.2 | Web 与网络 | 否 | 2026-07-03 |
-| `requests-gssapi` | 1.4.0 | Web 与网络 | 否 | - |
-| `requests-hardened` | 1.3.0 | Web 与网络 | 否 | 2026-09-09 |
-| `requests-ip-rotator` | 1.0.18 | Web 与网络 | 否 | 2026-09-14 |
-| `requests-mock-flask` | 2026.8.16 | 开发工具与测试 | 否 | 2026-09-15 |
-| `requests-ntlm2` | 6.6.0 | Web 与网络 | 否 | 2026-07-17 |
-| `requests-ntlm3` | 6.1.3b1 | Web 与网络 | 否 | 2026-07-17 |
-| `requests-oauthlib` | 2.0.0 | Web 与网络 | 否 | 2026-07-10 |
-| `requests-ratelimiter` | 0.10.0 | Web 与网络 | 否 | 2026-07-04 |
-| `requests-sse` | 0.5.3 | Web 与网络 | 否 | 2026-07-08 |
-| `requests-toolbelt` | 1.0.0 | Web 与网络 | 否 | 2026-07-05 |
-| `requests-tracker` | 0.3.3 | Web 与网络 | 否 | 2026-08-19 |
-| `requests-unixsocket` | 0.4.1 | Web 与网络 | 否 | 2026-07-03 |
-| `requests_auth` | 8.0.0 | Web 与网络 | 否 | 2026-08-18 |
-| `requests_ntlm` | 1.3.0 | Web 与网络 | 否 | 2026-08-27 |
-| `requests_oauth2client` | 1.8.0 | Web 与网络 | 否 | - |
-| `requests_pkcs12` | 1.27 | Web 与网络 | 否 | - |
-| `requestsexceptions` | 1.4.0 | Web 与网络 | 否 | 2026-07-04 |
-| `requireit` | 0.11.0 | 其他 | 否 | 2026-09-15 |
-| `requirements-detector` | 1.5.0 | 其他 | 否 | 2026-07-05 |
-| `requirements-language-server` | 0.1.4 | 其他 | 否 | - |
-| `requirements-parser` | 0.13.1 | 其他 | 否 | 2026-07-02 |
-| `rerankers` | 0.10.0 | 其他 | 否 | - |
-| `reretry` | 0.11.8 | 其他 | 否 | 2026-07-07 |
-| `rero-invenio-files` | 2.0.1 | 其他 | 否 | - |
-| `rero-invenio-thumbnails` | 2.0.1 | 其他 | 否 | - |
-| `reru` | 0.3.3 | 其他 | 是 | - |
-| `rerun-notebook` | 0.34.1 | 数据科学与计算 | 否 | 2026-07-27 |
-| `rerun-notebook` | 0.35.0 | 数据科学与计算 | 否 | 2026-07-27 |
-| `res-wind-up` | 0.5.0 | 其他 | 否 | - |
-| `resaid` | 0.2.21 | 其他 | 否 | - |
-| `resampler` | 1.1.0 | 其他 | 否 | - |
-| `resampy` | 0.4.3 | 其他 | 否 | - |
-| `research-buddy` | 2.2.0 | 其他 | 否 | - |
-| `research-companion` | 0.5.14 | 其他 | 否 | - |
-| `research-md` | 0.5.1 | 其他 | 否 | - |
-| `research-os` | 5.0.0 | 其他 | 否 | - |
-| `research-pipeline` | 0.32.0 | 其他 | 否 | 2026-09-15 |
-| `research-vault` | 0.3.7 | 其他 | 否 | - |
-| `Researcher` | 0.4.3 | 其他 | 是 | 2026-06-22 |
-| `Resemblyzer` | 0.1.4 | 其他 | 否 | - |
-| `resend` | 2.34.0 | 其他 | 否 | 2026-07-25 |
-| `reservoirpy` | 0.4.2 | 其他 | 否 | - |
-| `reset-bio` | 1.3.1 | 其他 | 否 | - |
-| `resfo` | 5.0.1 | 其他 | 否 | 2026-08-08 |
-| `resfo-utilities` | 1.1.1 | 其他 | 是 | - |
-| `resgen-python` | 0.17.0 | 其他 | 否 | - |
-| `reshut` | 2.0.7 | 其他 | 否 | - |
-| `resilient-circuit` | 0.7.0 | 其他 | 否 | - |
-| `resize-right` | 0.0.2 | 其他 | 否 | 2026-07-07 |
-| `reslock` | 0.12.1 | 其他 | 是 | - |
-| `resolve-robotics-uri-py` | 0.5.1 | 其他 | 否 | 2026-08-25 |
-| `resolvekit` | 0.1.12 | 其他 | 否 | - |
-| `resolvelib` | 1.2.1 | 其他 | 否 | 2026-09-09 |
-| `resolver_athena_client` | 1.4.0 | 其他 | 否 | - |
-| `resonate-sdk` | 0.7.4 | 其他 | 否 | - |
-| `resonators` | 0.1.2 | 其他 | 是 | - |
-| `resource-id` | 1.6.0 | 其他 | 否 | - |
-| `resourcebundle` | 2.2.0 | 其他 | 否 | 2026-07-23 |
-| `resp-benchmark` | 0.2.4 | 开发工具与测试 | 是 | 2026-08-01 |
-| `respan-ai` | 4.2.3 | AI 与机器学习 | 否 | - |
-| `respan-exporter-openai-agents` | 1.3.0 | AI 与机器学习 | 是 | - |
-| `respan-instrumentation-openinference` | 1.2.4 | 其他 | 否 | - |
-| `respan-sdk` | 2.7.5 | 其他 | 否 | 2026-08-25 |
-| `respan-tracing` | 2.19.2 | 其他 | 否 | 2026-08-25 |
-| `responder` | 9.2.0 | 其他 | 否 | - |
-| `respondpy` | 0.3.2 | 其他 | 是 | 2026-08-31 |
-| `responses` | 0.26.2 | 其他 | 否 | 2026-07-14 |
-| `respx` | 0.23.1 | 其他 | 否 | 2026-07-01 |
-| `rest-condition` | 1.0.3 | 其他 | 否 | 2026-07-13 |
-| `rest-framework-generic-relations` | 2.2.0 | 其他 | 否 | 2026-08-18 |
-| `rest-framework-simplejwt` | - | 其他 | 否 | 2026-06-30 |
-| `rest_framework_roles` | 1.2.0 | 其他 | 否 | 2026-09-09 |
-| `rest_mysql` | 1.3.4 | 数据库与存储 | 否 | - |
-| `restage` | 0.13.0 | 其他 | 否 | - |
-| `restalker` | 2.2.5 | 其他 | 否 | - |
-| `restate-sdk` | 1.0.4 | 其他 | 是 | 2026-09-11 |
-| `restfly` | 1.5.1 | 其他 | 否 | 2026-08-08 |
-| `RESTFly` | 2.0.3 | 其他 | 否 | - |
-| `restful-checker` | 3.1.1 | Web 与网络 | 否 | - |
-| `restmcp` | 0.6.0 | 其他 | 否 | - |
-| `restrictedpython` | 8.4 | 其他 | 否 | 2026-08-10~08-11 |
-| `RestrictedPython` | 8.5 | 其他 | 否 | - |
-| `restructuredpython` | 2.6.0 | 其他 | 是 | 2026-08-01 |
-| `restructuredtext-lint` | 2.0.2 | 开发工具与测试 | 否 | 2026-07-01 |
-| `result` | 0.17.0 | 其他 | 否 | 2026-07-03 |
-| `resumablesha256` | 1 | 其他 | 否 | - |
-| `resumablesha256` | 1.0 | 其他 | 是 | 2026-08-01 |
-| `resumecraft` | 0.6.0 | 其他 | 否 | - |
-| `resvg` | 0.2.0 | 其他 | 是 | 2026-08-01 |
-| `resvg-cli` | 0.44.0 | 其他 | 是 | 2026-08-25 |
-| `resvg-py` | 0.3.3 | 其他 | 是 | 2026-08-13 |
-| `resvg-py` | 0.5.0 | 其他 | 是 | - |
-| `resvg_python` | 0.1.0 | 其他 | 是 | 2026-09-09 |
-| `retab` | 0.0.157 | 其他 | 否 | - |
-| `retell-sdk` | 6.2.8 | 其他 | 否 | - |
-| `retinawhitenoise` | 1.0.1 | 其他 | 是 | 2026-08-01 |
-| `retracesoftware` | 0.2.13 | 其他 | 是 | - |
-| `retrack` | 3.7.0 | 其他 | 否 | - |
-| `retrieval-observatory` | 0.5.6 | 其他 | 否 | - |
-| `retro-games` | 2.5.0 | 其他 | 否 | - |
-| `RetroFont` | 1.0.0 | 其他 | 否 | - |
-| `retry` | 0.9.2 | 其他 | 否 | 2026-07-08 |
-| `retry-async` | 0.1.4 | 其他 | 否 | 2026-08-18 |
-| `retry-decorator` | 1.1.1 | 其他 | 否 | 2026-07-05 |
-| `retry-requests` | 2.0.0 | Web 与网络 | 否 | 2026-07-05 |
-| `retry2` | 0.9.5 | 其他 | 否 | 2026-07-03 |
-| `retryhttp` | 1.5.0 | 其他 | 否 | 2026-09-09 |
-| `retrying` | 1.3.3 | 其他 | 否 | 2026-08-25 |
-| `retrying` | 1.4.2 | 其他 | 否 | 2026-07-15 |
-| `returns` | 0.29.0 | 其他 | 否 | 2026-08-05 |
-| `retworkx` | 0.17.1 | 其他 | 否 | - |
-| `reuse` | 6.2.0 | 其他 | 否 | 2026-07-05 |
-| `reuters-style` | 0.0.5 | 其他 | 否 | 2026-07-14 |
-| `rev_ai` | 2.21.0 | AI 与机器学习 | 否 | 2026-08-18 |
-| `revefi-llm-sdk` | 0.2.0 | AI 与机器学习 | 否 | 2026-09-14 |
-| `reveille` | 0.7.0 | 其他 | 否 | - |
-| `revenium-mcp` | 0.4.0 | AI 与机器学习 | 否 | - |
-| `revenium-python-sdk` | 0.6.0 | 其他 | 否 | 2026-09-15 |
-| `revenium_metering` | 6.8.3 | 其他 | 否 | - |
-| `reverberator` | 0.25 | 其他 | 否 | - |
-| `reverse-geocoder-whl` | 1.6 | 其他 | 是 | - |
-| `reverse_argparse` | 2.0.11 | 其他 | 否 | 2026-08-25 |
-| `reverse_geocode` | 1.6.6 | 其他 | 否 | - |
-| `reversinglabs-sdk-py3` | 2.14.0 | 其他 | 否 | - |
-| `review-classification` | 0.1.1 | 其他 | 否 | - |
-| `review-tally` | 0.5.9 | 其他 | 否 | - |
-| `reviewcerberus` | 1.5.2 | 其他 | 否 | - |
-| `reviewd` | 0.7.2 | 其他 | 否 | 2026-08-31 |
-| `revolutionhtl` | 2.0.1 | 其他 | 否 | - |
-| `rewardguard` | 1.0.5 | 其他 | 否 | - |
-| `rewardguard-premium` | 2.0.11 | 其他 | 否 | - |
-| `rewire-sqlmodel` | 0.7.3 | 数据库与存储 | 否 | - |
-| `rextio` | 0.1.8 | 其他 | 否 | - |
-| `reykit` | 1.2.81 | 其他 | 否 | 2026-08-30 |
-| `rf-agentskills` | 0.6.0 | 其他 | 否 | - |
-| `rf-groundingdino` | 0.3.0 | 其他 | 否 | 2026-08-08 |
-| `rf-leafar` | 0.2.13 | 其他 | 否 | - |
-| `rf100vl` | 1.1.2 | 其他 | 否 | - |
-| `rfc-http-validate` | 0.3.6 | Web 与网络 | 否 | - |
-| `rfc2html` | 2.1.0 | 其他 | 否 | - |
-| `rfc3161-client` | 1.0.7 | 其他 | 是 | 2026-07-22 |
-| `rfc3986` | 2.0.0 | 其他 | 否 | 2026-07-11 |
-| `rfc3986-validator` | 0.1.1 | 其他 | 否 | 2026-07-11 |
-| `rfc3987` | 1.3.8 | 其他 | 否 | 2026-07-03 |
-| `rfc3987-syntax` | 1.1.0 | 其他 | 否 | 2026-07-11 |
-| `rfc3987-syntax2` | 1.3.2 | 其他 | 否 | - |
-| `rfc5424-logging-handler` | 1.4.3 | 其他 | 否 | 2026-07-06 |
-| `rfc8785` | 0.1.4 | 其他 | 否 | 2026-07-04 |
-| `rfcman` | 0.2.0 | 其他 | 否 | - |
-| `rfcvoip` | 2.8.8 | 其他 | 否 | - |
-| `rfgboost` | 0.2.3 | 其他 | 是 | - |
-| `rfgen` | 0.2.2 | 其他 | 否 | - |
-| `rfiletype` | 0.2.2 | 其他 | 是 | 2026-08-01 |
-| `RFL.authentication` | 1.9.0 | 其他 | 否 | - |
-| `RFL.build` | 1.9.0 | 开发工具与测试 | 否 | - |
-| `RFL.core` | 1.9.0 | 其他 | 否 | - |
-| `RFL.log` | 1.9.0 | 其他 | 否 | - |
-| `RFL.permissions` | 1.9.0 | 其他 | 否 | - |
-| `RFL.settings` | 1.9.0 | 其他 | 否 | - |
-| `RFL.web` | 1.9.0 | Web 与网络 | 否 | - |
-| `rfproto` | 0.0.21 | 其他 | 否 | - |
-| `rfscorer` | 0.6.0 | 其他 | 否 | - |
-| `rfswarm-agent` | 1.5.3 | AI 与机器学习 | 否 | 2026-07-23 |
-| `rfswarm-manager` | 2.0.0.dev20260812085829 | 其他 | 否 | 2026-08-25 |
-| `rfswarm-reporter` | 2.0.0.dev20260812085829 | 其他 | 否 | - |
-| `rgapi` | 0.1.22 | 其他 | 是 | - |
-| `RGBMatrixEmulator` | 0.19.0 | 其他 | 否 | - |
-| `rgf-python` | 3.12.0 | 其他 | 是 | - |
-| `rgwadmin` | 2.4.6 | 其他 | 否 | - |
-| `rgxx` | 0.1.22 | 其他 | 是 | 2026-08-01 |
-| `rh-aws-saml-login` | 0.15.1 | 基础设施与云服务 | 否 | - |
-| `rh-model-signing` | 1.0.3 | 其他 | 否 | 2026-08-25 |
-| `rhdl` | 0.5.0.post1781017049 | 其他 | 否 | - |
-| `rhdllib` | 0.1.0.post1776948036 | 其他 | 否 | - |
-| `rHEALPixDGGS` | 0.6.0 | 其他 | 否 | - |
-| `rheedium` | 2026.6.16 | 其他 | 否 | - |
-| `Rheel-Data-Management` | 2.5 | 数据科学与计算 | 否 | - |
-| `rhesis` | 0.13.0 | 其他 | 否 | - |
-| `rhino_health` | 2.2.1 | 其他 | 否 | 2026-09-09 |
-| `rhiza-tools` | 0.8.1 | 其他 | 否 | - |
-| `rhjira` | 4.1.0 | 其他 | 否 | - |
-| `rhoban-cmeel-jsoncpp` | 1.9.4.9 | 其他 | 是 | 2026-08-01 |
-| `rhodecode-mcp-server` | 1.2.4 | AI 与机器学习 | 否 | - |
-| `rhosocial-activerecord-mysql` | 1.0.0.dev19 | 数据库与存储 | 否 | - |
-| `rhosocial-activerecord-testsuite` | 1.0.0.dev16 | 其他 | 否 | - |
-| `rhubarbe` | 9.2.3 | 其他 | 否 | - |
-| `ribasim` | 2026.1.2 | 其他 | 否 | - |
-| `ribasim_api` | 2026.1.2 | Web 与网络 | 否 | - |
-| `RiboMetric` | 1.4.3 | 其他 | 否 | - |
-| `RiboParser` | 0.3.15 | 其他 | 否 | - |
-| `ribs` | 0.12.0 | 其他 | 否 | - |
-| `rich` | 15.0.0 | 其他 | 否 | 2026-08-19 |
-| `rich` | >=11.0.0 | 其他 | 否 | 2026-07-05 |
-| `rich-argparse` | 1.8.0 | 其他 | 否 | 2026-07-05 |
-| `rich-cli` | - | 其他 | 否 | 2026-07-01 |
-| `rich-click` | 1.9.8 | 其他 | 否 | 2026-07-14 |
-| `rich-codex` | 1.3.1 | 其他 | 否 | 2026-08-26 |
-| `rich-color-ext` | 2.0.0 | 其他 | 否 | 2026-08-28 |
-| `rich-gradient` | 0.3.13 | 其他 | 否 | 2026-08-27 |
-| `rich-inquirer` | 0.1.10 | 其他 | 否 | - |
-| `rich-metadata` | 0.1.9 | 其他 | 否 | - |
-| `rich-pyfiglet` | 2.0.1 | 其他 | 否 | 2026-08-25 |
-| `rich-rst` | 2.1.0 | 其他 | 否 | 2026-07-25 |
-| `rich-tables` | 0.10.0 | 其他 | 否 | - |
-| `rich-text-renderer` | 0.2.8 | 其他 | 否 | 2026-07-07 |
-| `rich-toolkit` | 0.20.3 | 其他 | 否 | 2026-07-25 |
-| `richterm` | 0.3.0 | 其他 | 否 | - |
-| `ricibrowser` | 0.2.19 | 通用办公 | 否 | - |
-| `rics` | 6.2.1 | 其他 | 否 | - |
-| `rid-lib` | 3.3.0 | 其他 | 否 | - |
-| `ridge-detector` | 0.1.4 | 其他 | 否 | - |
-| `ridgeplot` | 0.6.0 | 其他 | 否 | 2026-09-09 |
-| `riff` | 0.2 | 其他 | 否 | - |
-| `riffsdk` | 0.16.1 | 其他 | 否 | - |
-| `riffy` | 0.3.1 | 其他 | 否 | - |
-| `rigetti-quax` | 0.7.2 | 其他 | 否 | - |
-| `rigidformer` | 0.2.0 | 其他 | 否 | - |
-| `rignore` | 0.7.6 | 其他 | 是 | 2026-07-22 |
-| `rigor` | 1.0.1 | 其他 | 否 | - |
-| `rigour` | 2.1.2 | 其他 | 是 | - |
-| `rigour` | 2.3.1 | 其他 | 是 | - |
-| `rigour` | 2.4.1 | 其他 | 是 | 2026-09-08 |
-| `rigour` | 2.5.0 | 其他 | 是 | 2026-09-17 |
-| `rigour` | 2.6.1 | 其他 | 是 | - |
-| `rigour` | 2.6.2 | 其他 | 是 | - |
-| `riichienv` | 0.4.8 | 其他 | 是 | 2026-09-15 |
-| `ril` | 0.4.0 | 其他 | 是 | 2026-08-01 |
-| `RIN-pytorch` | 0.8.0 | AI 与机器学习 | 否 | - |
-| `rina-pp-pyb` | 1.0.4 | 其他 | 是 | 2026-08-01 |
-| `rindex` | 1.2.1 | 其他 | 是 | 2026-08-16 |
-| `rindle` | 1.0.1 | 其他 | 是 | 2026-08-16 |
-| `RinexParser` | 1.2.7rc2 | 其他 | 否 | - |
-| `ringcentral` | 0.9.2 | 其他 | 否 | 2026-07-04 |
-| `ringdownanalysis` | 1.1.0 | 其他 | 否 | - |
-| `rink` | 0.2.9 | 其他 | 否 | - |
-| `rinohtype` | 0.5.6 | 其他 | 否 | 2026-09-15 |
-| `rinzler` | 3.2.0 | 其他 | 否 | - |
-| `riotmanifest` | 2.10.0 | 其他 | 否 | - |
-| `ripe.atlas.cousteau` | 2.3.0 | 其他 | 否 | 2026-09-15 |
-| `ripe.atlas.sagan` | 2.0.1 | 其他 | 否 | - |
-| `ripemd-hash` | 1.0.1 | 其他 | 是 | - |
-| `riper` | 0.2.9 | 其他 | 否 | - |
-| `ripgrep` | 14.1.0 | 其他 | 是 | 2026-09-09 |
-| `ripgrep` | 15.1.0 | 其他 | 是 | 2026-07-17 |
-| `ripgrep-bin` | 15.2.0 | 其他 | 是 | - |
-| `ripgrepy` | 2.2.0 | 其他 | 否 | 2026-07-07 |
-| `ripplegw` | 0.2.0 | 其他 | 否 | - |
-| `rippleGW` | 0.3.1 | 其他 | 否 | - |
-| `ripples` | 0.1.9 | 其他 | 否 | - |
-| `ripser` | 0.6.15 | 其他 | 是 | 2026-07-29 |
-| `riptide-watergraph` | 0.21.0 | 其他 | 否 | - |
-| `risansym` | 1.0.0 | 其他 | 否 | - |
-| `risclog.batou` | 3.12.1 | 其他 | 否 | - |
-| `rishi` | 0.1.24 | 其他 | 否 | - |
-| `risicare` | 0.2.0 | 其他 | 否 | - |
-| `risicare-core` | 0.1.6 | 其他 | 否 | - |
-| `rising-sse` | 0.12.dev0 | 其他 | 否 | - |
-| `risk_adjustment_model` | 0.7.0 | 其他 | 否 | - |
-| `risk_distributions` | 2.3.5 | 其他 | 否 | - |
-| `RiskLabAI` | 2.0.1 | 其他 | 否 | - |
-| `riskoptima` | 2.7.0 | 其他 | 否 | - |
-| `rison` | 2.0.1 | 其他 | 否 | 2026-07-05 |
-| `risset` | 3.3.9 | 其他 | 是 | - |
-| `rita-dsl` | 0.8.0 | 其他 | 否 | - |
-| `ritdu-slacker` | 1.6.0 | 其他 | 否 | - |
-| `rithm` | 14.8.0 | 其他 | 是 | 2026-08-16 |
-| `river` | 0.10.1 | 其他 | 是 | - |
-| `river` | 0.25.0 | 其他 | 是 | 2026-06-11 |
-| `river-client` | 0.6.2 | 其他 | 否 | 2026-08-27 |
-| `rivermarkets` | 0.11.0 | 其他 | 否 | - |
-| `riverpod-3-scanner` | 1.13.2 | 其他 | 否 | - |
-| `riveter` | 0.2.40 | 其他 | 否 | - |
-| `rivian-python-client` | 2.1.0 | 其他 | 否 | 2026-08-27 |
-| `rjieba` | 0.2.1 | 其他 | 是 | 2026-07-10 |
-| `rjmespath` | 0.2.6 | 其他 | 是 | 2026-08-01 |
-| `rjsmin` | 1.2.1 | 其他 | 是 | - |
-| `rjsmin` | 1.2.4 | 其他 | 是 | 2026-09-18 |
-| `rjsmin` | 1.2.5 | 其他 | 是 | 2026-07-09 |
-| `rjsonc` | 0.1.2 | 其他 | 是 | 2026-08-01 |
-| `rjsonnet` | 0.5.6 | 其他 | 是 | 2026-08-01 |
-| `rk-digi` | 2.2.0 | 其他 | 否 | - |
-| `rk4-sparse-cpp` | 0.2.10 | 其他 | 是 | 2026-08-20 |
-| `rknn-inspect` | 0.3.0 | 其他 | 是 | 2026-09-09 |
-| `rl-accel` | 0.9.1 | 其他 | 是 | 2026-06-09 |
-| `rl-sales-augment` | 0.9.7 | 其他 | 否 | - |
-| `rl-template` | 0.1.27 | 其他 | 否 | - |
-| `rlbot` | 1.68.0 | 其他 | 否 | 2026-08-06 |
-| `RLEMaskLib` | 0.8.1 | 其他 | 是 | - |
-| `rlgym-learn` | 1.0.5 | 其他 | 是 | 2026-08-28 |
-| `rlgym-learn-algos` | 0.2.6 | 其他 | 是 | 2026-09-17 |
-| `rlic` | 0.5.3 | 其他 | 是 | 2026-08-20 |
-| `rlmesh` | 0.0.5 | 其他 | 否 | 2026-08-18 |
-| `rlmodule` | 0.1.7 | 其他 | 否 | - |
-| `rlms` | 0.1.3 | 其他 | 否 | 2026-09-15 |
-| `rlogging` | 3.0.2 | 其他 | 否 | - |
-| `rloop` | 0.3.1 | 其他 | 是 | 2026-08-02 |
-| `rlottie-python` | 1.3.8 | 其他 | 是 | 2026-08-28 |
-| `rlp` | 4.1.0 | 其他 | 否 | 2026-08-27 |
-| `rlPyCairo` | 0.4.0 | 其他 | 否 | 2026-08-29 |
-| `rltest` | 0.7.27 | 其他 | 否 | 2026-07-08 |
-| `rm-lite` | 2026.8.1 | 其他 | 否 | - |
-| `Rmath4` | 4.4.2 | 其他 | 是 | 2026-08-31 |
-| `rmatrix` | 0.1.9 | 其他 | 否 | - |
-| `rmqaio` | 0.19.1 | 其他 | 否 | - |
-| `rms-fpzip` | 1.3.7 | 其他 | 是 | - |
-| `rms-polymath` | 2.0.0 | 其他 | 否 | - |
-| `rms-psfmodel` | 1.0.1 | 其他 | 否 | - |
-| `rmt-denoise` | 2.3.0 | 其他 | 否 | - |
-| `RNApolis` | 0.16.14 | 其他 | 否 | - |
-| `RNAvigate` | 1.1.4 | 其他 | 否 | - |
-| `rnba` | 0.2.6 | 其他 | 是 | - |
-| `rnet` | 2.4.2 | 其他 | 是 | 2026-08-25 |
-| `rnnoisepy` | 1.0.0 | 其他 | 是 | 2026-08-31 |
-| `rns` | 1.4.2 | 其他 | 否 | 2026-08-25 |
-| `rnspure` | 1.4.2 | 其他 | 否 | - |
-| `rnzb` | 0.6.0 | 其他 | 是 | 2026-08-01 |
-| `roa` | 0.2.0 | 其他 | 是 | 2026-06-17 |
-| `roadlib` | 1.7.0 | 其他 | 否 | 2026-08-27 |
-| `roadmodel` | 0.2.30 | 其他 | 否 | - |
-| `roadrecon` | 2.0.0 | 其他 | 否 | 2026-08-27 |
-| `roadtx` | 1.22.1 | 其他 | 否 | 2026-08-29 |
-| `roampal` | 0.5.8 | 其他 | 否 | - |
-| `roaring-landmask` | 0.11.0 | 其他 | 是 | 2026-09-09 |
-| `roark_analytics` | 2.24.0 | 数据科学与计算 | 否 | - |
-| `roastcoffea` | 0.1.2 | 其他 | 否 | - |
-| `robeex-ai-drone-api` | 0.2.13 | AI 与机器学习 | 否 | - |
-| `robin-commons` | 0.3.2 | 其他 | 否 | - |
-| `robin-sparkless` | 0.11.0 | 数据科学与计算 | 是 | - |
-| `robin-stocks` | 3.4.0 | 其他 | 否 | - |
-| `robo-cortex` | 0.6.1 | 其他 | 否 | - |
-| `robo-goggles` | 0.3.6 | 其他 | 否 | - |
-| `robo-market-search` | 1.6.0 | 其他 | 否 | - |
-| `robocad-py` | 1.4.6.0 | 其他 | 否 | - |
-| `robocorp` | 3.1.1 | 其他 | 否 | 2026-08-06 |
-| `robocorp-browser` | 2.4.0 | 通用办公 | 否 | - |
-| `robocorp-log` | 3.1.2 | 其他 | 否 | 2026-07-26 |
-| `robocorp-storage` | 1.1.0 | 其他 | 否 | 2026-07-25 |
-| `robocorp-tasks` | 4.1.1 | 其他 | 否 | 2026-07-26 |
-| `robocorp-vault` | 1.4.1 | 其他 | 是 | 2026-09-09 |
-| `robocorp-windows` | 1.1.2 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `robocorp-workitems` | 1.5.0 | 其他 | 否 | 2026-07-26 |
-| `robodk` | 6.0.1 | 其他 | 否 | - |
-| `robodock-sdk` | 0.2.0 | 其他 | 否 | - |
-| `robodyno` | 1.7.3 | 其他 | 否 | - |
-| `roboflow-slim` | 1.4.1 | 其他 | 否 | - |
-| `roboquant` | 2.8.1 | 其他 | 否 | - |
-| `roboreactor` | 0.1.8 | 其他 | 否 | - |
-| `robot-bus` | 1.2.1 | 其他 | 是 | - |
-| `robot-data-audit` | 0.5.3 | 数据科学与计算 | 否 | - |
-| `robot-md` | 1.10.4 | 其他 | 否 | - |
-| `robotcode` | 2.6.2 | 其他 | 否 | 2026-07-06 |
-| `robotcode-analyze` | 2.7.0 | 其他 | 否 | - |
-| `robotcode-core` | 2.7.0 | 其他 | 否 | 2026-07-24 |
-| `robotcode-jsonrpc2` | 2.7.0 | 其他 | 否 | 2026-09-13 |
-| `robotcode-language-server` | 2.7.0 | 其他 | 否 | - |
-| `robotcode-plugin` | 2.7.0 | 其他 | 否 | 2026-07-24 |
-| `robotcode-repl` | 2.7.0 | 其他 | 否 | - |
-| `robotcode-repl-server` | 2.7.0 | 其他 | 否 | - |
-| `robotcode-robot` | 2.7.0 | 其他 | 否 | 2026-07-27 |
-| `robotcode-runner` | 2.7.0 | 其他 | 否 | - |
-| `robotframework` | 7.4.2 | 开发工具与测试 | 否 | 2026-09-09 |
-| `robotframework-appiumlibrary` | 3.2.1 | 开发工具与测试 | 否 | - |
-| `robotframework-appiumwindows` | 0.1.18 | 开发工具与测试 | 否 | - |
-| `robotframework-archivelibrary` | 0.4.3 | 开发工具与测试 | 否 | 2026-07-14 |
-| `robotframework-assertion-engine` | 5.0.1 | 开发工具与测试 | 否 | 2026-07-04 |
-| `robotframework-clang` | 1.2.0 | 开发工具与测试 | 否 | - |
-| `robotframework-csvlibrary` | 0.0.5 | 开发工具与测试 | 否 | 2026-07-13 |
-| `robotframework-dashboard` | 2.1.0 | 开发工具与测试 | 否 | 2026-09-15 |
-| `robotframework-databaselibrary` | 2.4.1 | 开发工具与测试 | 否 | 2026-07-05 |
-| `robotframework-datadriver` | 1.11.2 | 开发工具与测试 | 否 | 2026-07-06 |
-| `robotframework-debuglibrary` | 2.5.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `robotframework-dependencylibrary` | 4.0.1 | 开发工具与测试 | 否 | 2026-07-14 |
-| `robotframework-excellib` | 2.0.1 | 开发工具与测试 | 否 | 2026-07-06 |
-| `robotframework-faker` | 6.0.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `robotframework-imaplibrary2` | 0.4.11 | 开发工具与测试 | 否 | 2026-07-16 |
-| `robotframework-jsonlibrary` | 0.5 | 开发工具与测试 | 否 | 2026-07-05 |
-| `robotframework-jsonrpcremote-protocol` | 0.2.0 | 开发工具与测试 | 否 | - |
-| `robotframework-keepasslibrary` | 0.12.0 | 开发工具与测试 | 否 | 2026-09-14 |
-| `robotframework-kubelibrary` | 0.8.11 | 开发工具与测试 | 否 | 2026-09-15 |
-| `robotframework-mbt` | 1.0.0 | 开发工具与测试 | 否 | - |
-| `robotframework-metrics` | 3.7.0 | 开发工具与测试 | 否 | 2026-08-18 |
-| `robotframework-openapitools` | 2.1.0 | 开发工具与测试 | 否 | - |
-| `robotframework-pabot` | 5.2.2 | 开发工具与测试 | 否 | - |
-| `robotframework-platynui` | 0.9.2 | 开发工具与测试 | 是 | 2026-09-15 |
-| `robotframework-qconnect-base` | 1.4.0 | 开发工具与测试 | 否 | - |
-| `robotframework-reportlens` | 0.1.8 | 开发工具与测试 | 否 | - |
-| `robotframework-reportportal` | 5.7.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `robotframework-requests` | 0.9.7 | 开发工具与测试 | 否 | 2026-07-03 |
-| `robotframework-retryfailed` | 0.2.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `robotframework-robosapiens` | 2.34.0 | 开发工具与测试 | 否 | 2026-08-31 |
-| `robotframework-rpycremote` | 0.0.30 | 开发工具与测试 | 否 | - |
-| `robotframework-schemathesislibrary` | 2.5.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `robotframework-seleniumlibrary` | 6.9.0 | 开发工具与测试 | 否 | - |
-| `robotframework-seleniumtestability` | 2.1.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `robotframework-stacktrace` | 0.4.1 | 开发工具与测试 | 否 | 2026-07-05 |
-| `robotframework-testdoc` | 0.8.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `robotframework-tidy` | 4.18.0 | 开发工具与测试 | 否 | - |
-| `RobotFramework-UDS` | 0.2.0 | 开发工具与测试 | 否 | - |
-| `robotframework_aivision` | 1.3.0 | 开发工具与测试 | 否 | - |
-| `RobotFramework_TestsuitesManagement` | 0.11.0 | 开发工具与测试 | 否 | - |
-| `robotics-dev` | 0.0.19 | 其他 | 否 | - |
-| `roboto-sai-sdk` | 0.6.1 | 基础设施与云服务 | 否 | - |
-| `robotpy-cli` | 2027.0.1b2 | 其他 | 否 | - |
-| `robotpy-installer` | 2027.0.0a8 | 其他 | 否 | 2026-09-15 |
-| `robotpy-native-wpiutil` | 2027.0.0a6 | 其他 | 是 | 2026-09-14 |
-| `robotrace-dev` | 0.3.0 | 其他 | 否 | - |
-| `robotremoteserver` | 1.1.1 | 其他 | 否 | 2026-07-06 |
-| `robotspy` | 0.13.0 | 其他 | 否 | 2026-07-04 |
-| `robovai-ocr` | 3.0.0 | 其他 | 否 | - |
-| `robust-downloader` | 0.0.2 | 其他 | 否 | - |
-| `robust-laplacian` | 1.1.0 | 其他 | 是 | 2026-08-18 |
-| `robust-mixed-dist` | 0.1.27 | 其他 | 否 | - |
-| `robusta-cli` | 1.3 | 其他 | 否 | - |
-| `robustcov` | 0.2.0 | 其他 | 是 | - |
-| `robyn-config` | 1.1.2 | 其他 | 否 | - |
-| `rocco` | 1.13.0 | 其他 | 是 | 2026-08-25 |
-| `rock_physics_open` | 1.0.1 | 其他 | 否 | - |
-| `rockblock9704` | 1.0.0 | 其他 | 是 | 2026-08-28 |
-| `rocket-fft` | 0.4.1 | 其他 | 是 | - |
-| `rocket3` | 20260526 | 其他 | 否 | 2026-08-25 |
-| `rocket3` | 20260526.0 | 其他 | 否 | - |
-| `rocket_framework` | 1.0.2 | 其他 | 否 | - |
-| `rocketcea` | 1.2.3 | 其他 | 是 | - |
-| `rocketdoo` | 3.1.6 | 其他 | 否 | - |
-| `rocketmq` | 0.4.4 | 其他 | 是 | 2026-08-20 |
-| `rocketmq-client-python` | 2.0.1rc1 | 其他 | 是 | 2026-06-22 |
-| `rocketpy` | 1.13.0 | 其他 | 否 | 2026-08-30 |
-| `rocketreach` | 2.1.8 | 其他 | 否 | 2026-07-17 |
-| `rocketride` | 1.3.0 | 其他 | 否 | - |
-| `rocketride-mcp` | 1.3.0 | AI 与机器学习 | 否 | - |
-| `rockhopper` | 0.2.0 | 其他 | 是 | 2026-08-19 |
-| `rocksdict` | 0.3.27 | 其他 | 是 | 2026-09-09 |
-| `rocksdict` | 0.3.29 | 其他 | 是 | - |
-| `rockset` | 2.1.2 | 其他 | 否 | 2026-08-27 |
-| `rocky-sdk` | 0.12.0 | 其他 | 否 | - |
-| `rocm-docs-core` | 1.40.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `rococo` | 1.3.4 | 其他 | 否 | 2026-08-30 |
-| `rocrate` | 0.15.1 | 其他 | 否 | 2026-09-09 |
-| `rodi` | - | 其他 | 否 | 2026-06-30 |
-| `rodmena-agentbus` | 0.9.44 | 其他 | 否 | 2026-08-26 |
-| `roe-ai` | 1.1.9 | AI 与机器学习 | 否 | - |
-| `roentgen-icons` | 0.16.0 | 其他 | 否 | - |
-| `roex_python` | 1.6.0 | 其他 | 否 | - |
-| `RoffIO` | 1.1.1 | 其他 | 是 | - |
-| `rofi-rbw` | 1.7.0 | 其他 | 否 | - |
-| `rofimoji` | 6.8.0 | 其他 | 否 | - |
-| `rogallo` | 1.11.0 | 其他 | 否 | - |
-| `rogue-ai-sdk` | 0.6.4 | AI 与机器学习 | 否 | - |
-| `roguewave` | 0.2.32 | 其他 | 否 | - |
-| `roguewavespectrum` | 2026.7.16.1 | 其他 | 否 | - |
-| `roifile` | 2026.7.30 | 其他 | 否 | 2026-09-09 |
-| `rollbar` | 1.4.0 | 其他 | 否 | 2026-08-05 |
-| `rollfast` | 1.0.0 | 其他 | 否 | - |
-| `rolo` | 0.8.3 | 其他 | 否 | 2026-09-13 |
-| `rols` | 0.4.0 | 其他 | 否 | - |
-| `roma` | 1.6.1 | 其他 | 否 | - |
-| `roman` | 5.2 | 其他 | 否 | 2026-07-04 |
-| `roman-numerals` | 4.1.0 | 其他 | 否 | 2026-07-05 |
-| `RombergIntegration` | 1.0.0 | 其他 | 是 | - |
-| `romcal` | 4.0.0b6 | 其他 | 是 | 2026-09-09 |
-| `romyq` | 0.11.0 | 其他 | 否 | - |
-| `ronbun` | 0.11.1 | 其他 | 否 | - |
-| `rookiepy` | 0.5.6 | 其他 | 是 | 2026-09-09 |
-| `roomkit` | 0.57.0 | 其他 | 否 | 2026-09-15 |
-| `roomkit-graph` | 0.2.0 | 其他 | 否 | 2026-08-31 |
-| `roomkit-sandbox` | 0.3.1 | 其他 | 否 | - |
-| `roomrubikspack` | 0.1.6 | 其他 | 否 | - |
-| `roomz` | 0.4.0 | 其他 | 否 | - |
-| `roost-ai` | 1.2.0 | AI 与机器学习 | 否 | - |
-| `roost-top` | 0.10.0 | 其他 | 否 | - |
-| `rootcause-sdk` | 1.8.0 | 其他 | 否 | - |
-| `rootdriver` | 0.9.3 | 其他 | 否 | - |
-| `rootly-mcp-server` | 2.3.20 | AI 与机器学习 | 否 | - |
-| `rootzerovault` | 4.1.0 | 其他 | 否 | - |
-| `rope` | 1.14.0 | 其他 | 否 | 2026-07-15 |
-| `ropesim` | 3.1.0 | 其他 | 是 | - |
-| `ropey-py` | 0.3.1 | 其他 | 是 | 2026-08-28 |
-| `ropgadget` | 7.7 | 其他 | 否 | 2026-07-05 |
-| `ropwr` | 1.2.0 | 其他 | 否 | 2026-09-09 |
-| `ros2top` | 0.4.0 | 其他 | 否 | - |
-| `rosbags` | 0.11.5 | 其他 | 否 | 2026-09-09 |
-| `rosclaw-how` | 1.3.0 | 其他 | 否 | 2026-08-31 |
-| `roscoe` | 2.7.0 | 其他 | 否 | - |
-| `rosdep2` | 0.26.0.2 | 其他 | 否 | - |
-| `rosdistro` | 1.0.1 | 其他 | 否 | 2026-07-16 |
-| `rose-opt` | 1.0.2 | 其他 | 否 | - |
-| `rose_pine_jupyterlab` | 0.3.4 | 数据科学与计算 | 否 | - |
-| `rosentic-mcp` | 0.2.4 | AI 与机器学习 | 否 | - |
-| `rosetta-cli` | 3.0.4 | 其他 | 否 | - |
-| `rosetta-mcp` | 3.0.4 | AI 与机器学习 | 否 | - |
-| `roskarl` | 3.1.31 | 其他 | 否 | - |
-| `roslibpy` | 2.1.0 | 其他 | 否 | 2026-09-14 |
-| `rospkg` | 1.6.1 | 其他 | 否 | 2026-07-05 |
-| `rosstat-flc` | 2.0.0 | 其他 | 否 | - |
-| `rosu-pp-py` | 4.0.2 | 其他 | 是 | 2026-08-01 |
-| `rote-cli` | 0.13.0 | 其他 | 否 | - |
-| `rotor-gateway` | 0.2.5 | 其他 | 否 | - |
-| `rouge` | 1.0.1 | 其他 | 否 | - |
-| `rouge_score` | 0.1.2 | 其他 | 否 | 2026-08-20 |
-| `rounders` | 0.2.0 | 其他 | 否 | 2026-07-07 |
-| `roundrobin` | 0.1.0 | 其他 | 否 | 2026-07-04 |
-| `route1io_connectors` | 0.21.1 | 其他 | 否 | - |
-| `route53-transfer-ng` | 1.0.9 | 其他 | 否 | - |
-| `routelabs-router` | 0.5.0 | 其他 | 否 | - |
-| `routes` | 2.5.1 | 其他 | 否 | 2026-07-04 |
-| `routingfilter` | 2.4.0 | 其他 | 否 | - |
-| `routingkit-cch` | 0.1.4 | 其他 | 是 | 2026-08-01 |
-| `routix` | 0.0.17 | 其他 | 否 | - |
-| `routrie` | 0.8.0 | 其他 | 是 | 2026-08-01 |
-| `routx` | 1.1.1 | 其他 | 是 | 2026-08-28 |
-| `rowanqol` | 2.0.1 | 其他 | 否 | - |
-| `roxie-api` | 0.4.6 | Web 与网络 | 否 | - |
-| `roxxel` | 0.9.14 | 其他 | 否 | - |
-| `roxy-sdk` | 0.1.1 | 其他 | 否 | 2026-08-29 |
-| `rozier-quantum` | 2.1.1 | 其他 | 否 | - |
-| `rp2040py` | 0.3.0 | 其他 | 是 | 2026-09-09 |
-| `RP5RS` | 3.0.4 | 其他 | 否 | - |
-| `rp_python_sdk` | 1.4.1 | 其他 | 否 | 2026-08-25 |
-| `rpa-erpnext` | 1.0.25 | 其他 | 否 | - |
-| `rpa_suite` | 1.9.2 | 其他 | 是 | - |
-| `rpaframework-assistant` | 6.0.0 | 其他 | 否 | 2026-08-31 |
-| `rpaframework-aws` | 8.0.1 | 基础设施与云服务 | 否 | 2026-09-17 |
-| `rpaframework-core` | 13.0.1 | 其他 | 否 | 2026-08-04 |
-| `rpaframework-google` | 12.0.0 | 其他 | 否 | - |
-| `rpaframework-hubspot` | 4.0.0 | 其他 | 否 | - |
-| `rpaframework-openai` | 5.0.0 | 其他 | 否 | - |
-| `rpaframework-pdf` | 11.0.2 | 通用办公 | 否 | - |
-| `rpcclient` | 8.2.0 | 其他 | 是 | - |
-| `rpdb` | - | 其他 | 否 | 2026-06-30 |
-| `rpds-py` | 0.10.6 | 其他 | 是 | - |
-| `rpds-py` | 0.20.1 | 其他 | 是 | - |
-| `rpds-py` | 0.23.1 | 其他 | 是 | 2026-09-10 |
-| `rpds-py` | 0.25.1 | 其他 | 是 | 2026-08-17 |
-| `rpds-py` | 0.26.0 | 其他 | 是 | - |
-| `rpds-py` | 0.27.0 | 其他 | 是 | 2026-09-10 |
-| `rpds-py` | 0.27.1 | 其他 | 是 | 2026-09-09 |
-| `rpds-py` | 0.30.0 | 其他 | 是 | 2026-08-16 |
-| `rpds-py` | 2026.5.1 | 其他 | 是 | 2026-09-09 |
-| `rpds-py` | 2026.6.3 | 其他 | 是 | 2026-07-31 |
-| `rpeasings` | 0.4.6 | 其他 | 是 | 2026-07-27 |
-| `rpg-map` | 0.1.0 | 其他 | 是 | 2026-09-16 |
-| `rpgPy` | 0.15.13 | 其他 | 是 | - |
-| `rpgPy` | 0.16.0 | 其他 | 是 | - |
-| `rpi-camera-ensemble` | 0.6.2 | 其他 | 否 | - |
-| `rpkbin` | 0.1.16 | 其他 | 否 | - |
-| `rpm-rs` | 0.25.1 | 其他 | 是 | 2026-09-14 |
-| `rpmautospec-core` | 0.2.0 | 其他 | 否 | - |
-| `rpmfile` | 2.2.1 | 其他 | 否 | 2026-07-04 |
-| `rpnpy` | 3.4 | 其他 | 否 | - |
-| `rppxml` | 0.1.4 | 其他 | 是 | 2026-08-01 |
-| `rpsutil` | 0.0.1 | 基础设施与云服务 | 是 | 2026-08-01 |
-| `rpyc` | 6.0.2 | 其他 | 否 | 2026-07-04 |
-| `rpyc-ng` | 7.0.15 | 其他 | 否 | - |
-| `rpycdec` | 0.1.13 | 其他 | 否 | - |
-| `rq` | 2.10.0 | 其他 | 否 | 2026-07-02 |
-| `rq-dashboard` | 0.9.0 | 其他 | 否 | - |
-| `rq-scheduler` | 0.14.0 | 基础设施与云服务 | 否 | 2026-07-04 |
-| `rqdb` | 1.6.5 | 其他 | 否 | 2026-09-14 |
-| `rql` | 1.0.2 | 其他 | 是 | - |
-| `rqrcode` | 0.0.1 | 其他 | 是 | 2026-08-01 |
-| `rqtreemesh` | 1.0.1 | 其他 | 是 | 2026-08-01 |
-| `rr-webapi` | 0.2.4 | 其他 | 否 | - |
-| `rra-tools` | 1.0.28 | 其他 | 否 | - |
-| `rrdtool-bindings` | 0.5.0 | 其他 | 是 | - |
-| `rregex` | 0.1.1 | 其他 | 是 | - |
-| `rs-bpe` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `rs1090` | 0.6.0 | 其他 | 是 | 2026-08-02 |
-| `rsa` | 4.9.1 | 其他 | 否 | 2026-07-10 |
-| `rsadpy` | 0.12.21 | 其他 | 否 | - |
-| `rsbio-seq` | 0.1.5 | 其他 | 是 | 2026-09-09 |
-| `rscheduler` | 0.2.1 | 基础设施与云服务 | 是 | 2026-07-28 |
-| `rschip` | 0.4.8 | 其他 | 否 | - |
-| `rsconnect` | 1.30.0 | 其他 | 否 | 2026-09-13 |
-| `rsconnect_python` | 1.30.0 | 其他 | 否 | 2026-09-09 |
-| `rsdos` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `RSeQC` | 5.0.5 | 其他 | 否 | - |
-| `rshf` | 0.2.2 | 其他 | 否 | - |
-| `rshrf` | 1.7.0 | 其他 | 否 | - |
-| `rsinstrument` | 1.124.0 | 其他 | 否 | 2026-07-16 |
-| `rsjwt` | 0.0.4 | 其他 | 是 | 2026-09-15 |
-| `rsl-rl-lib` | 5.4.2 | 其他 | 否 | 2026-08-06 |
-| `rslattice` | 0.1.1 | 其他 | 是 | 2026-09-09 |
-| `rsm-lang` | 1.5.1 | 其他 | 否 | - |
-| `rsp_jupyter_extensions` | 0.27.1 | 数据科学与计算 | 否 | - |
-| `rspace-client` | 2.7.2 | 其他 | 否 | - |
-| `rspx` | 0.1.2 | 其他 | 是 | 2026-07-22 |
-| `rspy-chess` | 0.1.0 | 其他 | 是 | 2026-08-25 |
-| `rspy-utilities` | 0.1.1 | 其他 | 是 | 2026-07-22 |
-| `rspyai` | 0.0.4 | 其他 | 是 | 2026-08-28 |
-| `rss-parser` | 4.4.0 | 其他 | 否 | 2026-08-25 |
-| `rss2podcast` | 0.19.0 | 其他 | 否 | - |
-| `rssdk` | 3.19 | 其他 | 是 | - |
-| `rsshogi` | 1.2.5 | Web 与网络 | 是 | - |
-| `rst-queue` | 0.1.9 | 基础设施与云服务 | 是 | - |
-| `rst2pdf` | 0.105 | 通用办公 | 否 | - |
-| `rstapi` | 1.2.0 | 其他 | 否 | - |
-| `rstar` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rstar-python` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rstar-python` | 0.2.0 | 其他 | 是 | 2026-09-17 |
-| `rstcheck` | 6.3.0 | 其他 | 否 | 2026-08-08 |
-| `rstcheck-core` | 1.3.0 | 其他 | 否 | 2026-07-04 |
-| `rstgen` | 26.8.0 | 其他 | 否 | - |
-| `rstr` | 3.2.2 | 其他 | 否 | 2026-07-03 |
-| `rstypes` | 0.1.1 | 其他 | 是 | 2026-08-01 |
-| `rsv` | 1.5.3 | 其他 | 是 | 2026-08-01 |
-| `rt` | 3.8.0 | 其他 | 否 | 2026-09-15 |
-| `rtb-data` | 2.0.0 | 数据科学与计算 | 否 | 2026-09-15 |
-| `rtbhouse-sdk` | 16.1.0 | 其他 | 否 | 2026-09-14 |
-| `rtdi_kafkaavro` | 0.11.7 | 基础设施与云服务 | 否 | - |
-| `rtest` | 0.0.46 | 其他 | 是 | - |
-| `rtf-tokenize` | 1.0.1 | 其他 | 是 | 2026-07-28 |
-| `rtfde` | 0.1.2.2 | 其他 | 否 | 2026-07-03 |
-| `rtfparse` | 0.9.5 | 其他 | 否 | 2026-08-08 |
-| `rtfunicode` | 2.3 | 其他 | 否 | 2026-07-16 |
-| `rtk-hermes` | 1.2.3 | 其他 | 否 | 2026-08-31 |
-| `rtmidi2` | 1.4.1 | 其他 | 是 | - |
-| `RTModel` | 3.3 | 其他 | 是 | 2026-08-16 |
-| `rtoml` | 0.13.0 | 其他 | 是 | 2026-08-01 |
-| `rtoml` | 0.14.0 | 其他 | 是 | - |
-| `rtorrent-rpc` | 0.9.7 | Web 与网络 | 否 | - |
-| `rtp` | 0.0.4 | 其他 | 否 | 2026-07-05 |
-| `rtree` | 1.4.1 | 其他 | 是 | 2026-07-13 |
-| `rtslib-fb` | 2.2.4 | 其他 | 否 | 2026-08-06 |
-| `rtsvg` | 0.1.23.20260420 | 其他 | 否 | - |
-| `rttt` | 1.9.2 | 其他 | 否 | - |
-| `ruamel-yaml` | 0.15.81 | 其他 | 否 | 2026-08-05 |
-| `ruamel-yaml-clib` | 0.2.14 | 其他 | 是 | 2026-07-26 |
-| `ruamel-yaml-clibz` | 0.3.7 | 其他 | 是 | 2026-07-06 |
-| `ruamel.yaml.clib` | 0.2.15 | 其他 | 是 | 2026-07-27 |
-| `ruamel.yaml.string` | 0.1.1 | 其他 | 否 | 2026-08-19 |
-| `ruapu` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rubforge` | 5.2.5 | 其他 | 否 | - |
-| `rubigramclient` | 1.7.43 | 其他 | 否 | 2026-08-29 |
-| `rubin-repertoire` | 2.1.0 | 其他 | 否 | 2026-09-17 |
-| `rubix-py` | 1.1.1 | 其他 | 否 | - |
-| `rubka` | 8.1.10 | 其他 | 否 | - |
-| `rubkey` | 2.0.8 | 其他 | 否 | - |
-| `rubplus` | 1.5.0 | 其他 | 否 | - |
-| `rubpy` | 7.3.5 | 其他 | 否 | 2026-08-26 |
-| `rubric` | 2.2.0 | 其他 | 否 | - |
-| `rucio` | 41.2.0 | 其他 | 否 | - |
-| `rucio-clients` | 41.2.1 | 其他 | 否 | 2026-09-09 |
-| `rucio-mcp` | 0.9.2 | AI 与机器学习 | 否 | - |
-| `ruckig` | 0.19.4 | 其他 | 是 | 2026-07-29 |
-| `rudder-sdk-python` | 2.1.4 | 其他 | 否 | 2026-08-29 |
-| `rudder-sdk-python` | 2.1.9 | 其他 | 否 | - |
-| `rude` | 0.1a4 | 其他 | 是 | 2026-08-02 |
-| `ruf-common` | 2.2.0 | 其他 | 否 | - |
-| `ruff` | 0.1.8 | 开发工具与测试 | 是 | - |
-| `ruff` | 0.11.13 | 开发工具与测试 | 是 | 2026-08-16 |
-| `ruff` | 0.12.12 | 开发工具与测试 | 是 | - |
-| `ruff` | 0.13.3 | 开发工具与测试 | 是 | - |
-| `ruff` | 0.15.13 | 开发工具与测试 | 是 | 2026-06-06 |
-| `ruff` | 0.15.22 | 开发工具与测试 | 是 | 2026-09-09 |
-| `ruff` | 0.16.10 | 开发工具与测试 | 是 | - |
-| `ruff` | 0.16.9 | 开发工具与测试 | 是 | - |
-| `ruff` | 0.4.10 | 开发工具与测试 | 是 | 2026-08-16 |
-| `ruff` | 0.6.9 | 开发工具与测试 | 是 | 2026-08-16 |
-| `ruff` | 0.7.4 | 开发工具与测试 | 是 | 2026-08-16 |
-| `ruff` | 0.9.10 | 开发工具与测试 | 是 | 2026-09-12 |
-| `ruff-api` | 0.1.0 | 开发工具与测试 | 是 | 2026-09-09 |
-| `ruff-format` | 0.5.2 | 开发工具与测试 | 是 | 2026-08-01 |
-| `ruff-lsp` | 0.0.62 | 开发工具与测试 | 否 | - |
-| `ruff-sync` | 0.1.8 | 开发工具与测试 | 否 | - |
-| `ruffly-all` | 0.6.2 | 开发工具与测试 | 是 | 2026-07-31 |
-| `rugosa` | 1.3.0 | 其他 | 否 | - |
-| `rule-audit` | 0.1.2 | 其他 | 否 | - |
-| `rule-engine` | 5.0.1 | 其他 | 否 | 2026-07-05 |
-| `rule-engine` | 5.0.2 | 其他 | 否 | 2026-09-09 |
-| `rule30py` | 0.3.0 | 其他 | 是 | 2026-07-31 |
-| `rulebricks` | 2.6.3 | 其他 | 否 | - |
-| `ruleminer` | 1.0.3 | 其他 | 否 | - |
-| `ruleopt` | 1.2.1 | 其他 | 是 | 2026-09-04 |
-| `rules` | 3.5 | 其他 | 否 | 2026-08-18 |
-| `rumdl` | 0.2.45 | 其他 | 是 | 2026-07-29 |
-| `rumoca` | 0.9.20 | 其他 | 是 | 2026-08-24 |
-| `run-codeql` | 1.6.0 | 其他 | 否 | - |
-| `run-yonder` | 0.1.5 | 其他 | 否 | - |
-| `run_with_logger` | 1.5.0 | 其他 | 否 | - |
-| `runapi-core` | 0.6.0 | 其他 | 否 | - |
-| `runapi-nano-banana` | 0.2.2 | 其他 | 否 | - |
-| `runapi-seedance` | 0.2.3 | 其他 | 否 | - |
-| `runcell` | 0.2.3 | 其他 | 否 | - |
-| `runch` | 1.11.1 | 其他 | 否 | - |
-| `rundec` | 0.7 | 其他 | 是 | 2026-07-31 |
-| `runenv` | 1.4.4 | 其他 | 否 | - |
-| `runestone` | 7.13.8 | 其他 | 否 | 2026-09-14 |
-| `runez` | 5.9.1 | 其他 | 否 | 2026-07-04 |
-| `RunFeemsSim` | 0.7.0 | 其他 | 否 | - |
-| `runhic` | 0.9.1 | 其他 | 否 | - |
-| `runkmc` | 0.1.1 | 其他 | 否 | 2026-08-01 |
-| `runlayer-hooks-sdk` | 0.2.2 | 其他 | 否 | 2026-08-29 |
-| `runlog-schema` | 0.5.0 | 其他 | 否 | - |
-| `runnylib` | 0.0.10 | 其他 | 否 | - |
-| `runopsy-adapter` | 0.1.9 | 其他 | 否 | - |
-| `runopsy-bench` | 0.1.9 | 其他 | 否 | - |
-| `runopsy-collector` | 0.1.9 | 其他 | 否 | - |
-| `runopsy-server` | 0.1.9 | 其他 | 否 | - |
-| `runpane` | 2.4.67 | 其他 | 否 | 2026-08-28 |
-| `runplz` | 3.15.2 | 其他 | 否 | - |
-| `runpod` | 1.12.0 | 其他 | 否 | - |
-| `runpod-flash` | 1.19.0 | 其他 | 否 | 2026-08-26 |
-| `runps` | 4.1.2 | 其他 | 否 | 2026-08-25 |
-| `runqd` | 0.4.17 | 其他 | 否 | 2026-08-01 |
-| `runrestic` | 0.5.31 | 其他 | 否 | - |
-| `runrms` | 0.7.5 | 其他 | 否 | - |
-| `runs` | 1.3.0 | 其他 | 否 | 2026-07-03 |
-| `runsmith` | 1.2.3 | 其他 | 否 | - |
-| `runspace-agent` | 0.4.2 | AI 与机器学习 | 否 | - |
-| `runspec` | 0.50.1 | 其他 | 否 | 2026-08-28 |
-| `runstats` | 2.0.0 | 其他 | 是 | 2026-07-08 |
-| `runtilities` | 3.0.1 | 其他 | 否 | - |
-| `runtime-builder` | 0.1.5 | 其他 | 否 | 2026-07-09 |
-| `runtime-narrative` | 1.5.4 | 其他 | 否 | - |
-| `runtm` | 0.2.140 | 其他 | 否 | - |
-| `runtm-api` | 0.2.140 | Web 与网络 | 否 | - |
-| `runtm-worker` | 0.2.140 | 其他 | 否 | - |
-| `runtype` | 0.5.3 | 其他 | 否 | - |
-| `runware` | 0.5.24 | 其他 | 否 | 2026-09-10 |
-| `runware-sdk` | 1.6.9 | 其他 | 否 | - |
-| `runwayml` | 5.19.1 | 其他 | 否 | 2026-09-10 |
-| `runwhen-platform-mcp` | 2026.8.14.2 | AI 与机器学习 | 否 | - |
-| `ruptures` | 1.1.10 | 其他 | 是 | 2026-08-04 |
-| `ruranges` | 0.2.7 | 其他 | 是 | 2026-09-17 |
-| `ruranges` | 0.2.9 | 其他 | 是 | - |
-| `ruranges-py` | 0.2.0 | 其他 | 是 | - |
-| `rusaint` | 0.16.3 | 其他 | 是 | 2026-08-01 |
-| `rushdb` | 2.10.0 | 其他 | 否 | - |
-| `rushti` | 2.3.2 | 其他 | 否 | - |
-| `rusket` | 0.1.94 | 其他 | 是 | 2026-08-01 |
-| `rusmppyc` | 0.4.0a2 | 其他 | 是 | 2026-09-17 |
-| `ruspectroscopy-tools` | 0.0.3 | 其他 | 是 | 2026-07-31 |
-| `rust-agent-engine` | 0.2.7 | AI 与机器学习 | 是 | - |
-| `rust-annie` | 0.2.3 | 其他 | 是 | 2026-09-15 |
-| `rust-civit-comfy-bindings` | 0.2.12 | 其他 | 是 | - |
-| `rust-code-analysis-python` | 0.0.4 | 其他 | 是 | 2026-08-24 |
-| `rust-fastdb` | 0.1.0 | 其他 | 是 | 2026-08-24 |
-| `rust-fatigue` | 0.1.8 | 其他 | 是 | - |
-| `rust-geo-python` | 0.1.8 | 其他 | 是 | 2026-09-17 |
-| `rust-graph` | 0.1.2 | 其他 | 是 | 2026-08-28 |
-| `rust-inspector` | 0.2.2 | 其他 | 否 | 2026-09-16 |
-| `rust-itertools` | 0.0.1 | 其他 | 是 | 2026-08-04 |
-| `rust-just` | 1.58.0 | 其他 | 是 | 2026-08-27 |
-| `rust-mahjong` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rust-native-keyring` | 0.2.0 | 基础设施与云服务 | 是 | 2026-08-01 |
-| `rust-neotools` | 0.0.6 | 其他 | 是 | 2026-08-16 |
-| `rust-nurbs` | 0.28.0 | 其他 | 是 | 2026-08-01 |
-| `rust-pgn-reader-python-binding` | 4.0.0 | 其他 | 是 | 2026-08-16 |
-| `rust-py-cache` | 0.2.3 | 其他 | 是 | - |
-| `rust-reversi` | 1.4.4 | 其他 | 是 | 2026-08-25 |
-| `rust-sasa-python` | 0.7.2 | 其他 | 否 | 2026-07-27 |
-| `rust-sasa-python` | 0.7.3 | 其他 | 是 | - |
-| `rust-simulation-tools` | 0.2.5 | 其他 | 是 | - |
-| `rust-template` | 0.2.12 | 其他 | 是 | - |
-| `rust-vocab` | 0.1.3 | 其他 | 是 | 2026-08-28 |
-| `rust_python_jsonpatch` | 0.1.11 | 其他 | 是 | 2026-08-28 |
-| `rust_x3dh` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `rustalib` | 0.3.4 | 其他 | 是 | - |
-| `rustamer` | 0.1.1 | 其他 | 是 | - |
-| `rustat-python-api` | 0.10.0 | Web 与网络 | 是 | - |
-| `rustbpe` | 0.1.0 | 其他 | 是 | 2026-09-09 |
-| `rustdash` | 1.0.1 | 其他 | 是 | 2026-08-24 |
-| `rusterize` | 0.9.1 | 其他 | 是 | - |
-| `rustfits` | 0.1.8 | 其他 | 是 | - |
-| `rustflow` | 0.1.0 | 其他 | 是 | 2026-08-31 |
-| `rustfluent` | 0.1.0a8 | 其他 | 是 | 2026-08-24 |
-| `rustfuzz` | 0.1.38 | 其他 | 是 | 2026-08-24 |
-| `rustgi` | 0.1.22 | 其他 | 是 | 2026-08-04 |
-| `rustici_software_cloud_v2` | 5.0.0 | 基础设施与云服务 | 否 | 2026-08-25 |
-| `rustima` | 0.3.0 | 其他 | 是 | - |
-| `rustlens` | 0.6.0 | 其他 | 是 | 2026-08-01 |
-| `rustmssql-python` | 0.1.10 | 其他 | 是 | - |
-| `rustoml` | 0.13.0 | 其他 | 是 | 2026-09-11 |
-| `rustpdf` | 0.4.8 | 通用办公 | 是 | - |
-| `rustpix` | 1.1.3 | 其他 | 是 | - |
-| `rustpy` | 0.3.0 | 其他 | 是 | 2026-09-09 |
-| `rustpy-toolkit` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `rustpy-xlsxwriter` | 0.6.1 | 通用办公 | 是 | 2026-09-09 |
-| `rustscenic` | 0.4.7 | 其他 | 是 | - |
-| `rustshogi` | 0.8.0 | 其他 | 是 | 2026-07-31 |
-| `rustsim` | 0.1.13 | 其他 | 否 | 2026-07-31 |
-| `rustup` | 1.29.0.1 | 其他 | 是 | 2026-08-28 |
-| `rustup-init-bin` | 1.29.0 | 其他 | 是 | 2026-09-09 |
-| `rustworkx` | 0.17.1 | 其他 | 是 | 2026-09-08 |
-| `rustworkx` | 0.18.0 | 其他 | 是 | 2026-07-07 |
-| `rustxes` | 0.2.11 | 其他 | 是 | 2026-08-01 |
-| `rusty-agent-sdk` | 0.1.0 | AI 与机器学习 | 是 | 2026-08-16 |
-| `rusty-logger` | 0.3.0 | 其他 | 是 | 2026-08-02 |
-| `rusty-polygon-geohasher` | 0.6.4 | 其他 | 是 | 2026-08-20 |
-| `rusty-todo-md` | 1.10.2 | 其他 | 是 | - |
-| `rusty-zip` | 0.1.0a2 | 其他 | 是 | 2026-08-28 |
-| `rusty_tags` | 0.7.0 | 其他 | 是 | 2026-08-16 |
-| `rustycalc` | 0.2.0 | 其他 | 是 | 2026-08-01 |
-| `rustymimi` | 0.4.1 | 其他 | 是 | 2026-08-02 |
-| `rustynum` | 0.1.7 | 其他 | 是 | 2026-08-24 |
-| `rustypot` | 1.5.0 | 其他 | 是 | 2026-08-16 |
-| `rustyrs` | 0.5.5 | 其他 | 是 | 2026-08-16 |
-| `rustyzipper` | 1.1.1 | 其他 | 是 | 2026-09-09 |
-| `rut-validator` | 1.0.0 | 其他 | 否 | - |
-| `rutextnorm` | 2.1.0 | 其他 | 否 | - |
-| `rutificador` | 2.0.0 | 其他 | 否 | - |
-| `ruuid4` | 0.2.0 | 其他 | 是 | 2026-08-28 |
-| `ruvon-sdk` | 0.1.5 | 其他 | 否 | - |
-| `ruyi` | 0.51.0 | 其他 | 否 | - |
-| `rvl` | 1.0.4 | 其他 | 是 | - |
-| `rvt-monitor` | 1.1.0 | 其他 | 否 | - |
-| `rwkv` | 0.8.32 | 其他 | 否 | - |
-| `rwmapeditor_exgcdwu` | 1.8.7.9 | 其他 | 否 | - |
-| `rwslib` | 1.2.15 | 其他 | 否 | - |
-| `RWTHColors` | 0.4.1 | 其他 | 否 | - |
-| `rwthomework` | 0.0.4.8 | 其他 | 否 | - |
-| `Rx` | 1.6.3 | 其他 | 否 | 2026-08-20 |
-| `Rx` | 3.2.0 | 其他 | 否 | - |
-| `rxfoundry.clients.cwp-api` | 1.16.0.5427 | Web 与网络 | 否 | - |
-| `rxfoundry.clients.swifty-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 |
-| `rxfoundry.clients.swifty-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 |
-| `rxfoundry.clients.swifty-oauth-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 |
-| `rxfoundry.clients.swifty-oauth-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 |
-| `rxfoundry.clients.swifty-receiver-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 |
-| `rxfoundry.clients.swifty-receiver-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 |
-| `rxing` | 0.1.0 | 其他 | 是 | 2026-08-01 |
-| `rxml` | 2.4.1 | 其他 | 是 | 2026-08-01 |
-| `rxon` | 1.0b15 | 其他 | 否 | - |
-| `ry` | 0.0.99 | 其他 | 是 | 2026-09-09 |
-| `rya` | 0.2.43 | 其他 | 否 | - |
-| `ryaml` | 0.5.1 | 其他 | 是 | - |
-| `ryeos-core` | 0.1.46 | 其他 | 否 | - |
-| `ryft_sdk` | 1.6.0 | 其他 | 否 | - |
-| `rykit` | 0.22.0 | 其他 | 否 | - |
-| `ryl` | 0.21.0 | 其他 | 是 | 2026-08-01 |
-| `ryland` | 0.17.0 | 其他 | 否 | - |
-| `rym-lpath` | 1.0.1 | 其他 | 否 | - |
-| `ryp` | 0.4.1 | 其他 | 否 | - |
-| `rypi` | 2026.7.14.0 | 其他 | 否 | - |
-| `ryry-cli` | 7.28 | 其他 | 否 | - |
-| `ryutils` | 9.0.19 | 其他 | 否 | - |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `R-AScan` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `r2d1` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `r2h2` | 1.2.36 | 其他 | 否 | - | 3.12 |
+| `r2pipe` | 1.9.8 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `r2py-rpart` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `r2py_kernsmooth` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `r2x-core` | 0.8.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `r2x-reeds` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `r2x-sienna` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `r7-surcom-api` | 0.10.12 | Web 与网络 | 否 | - | 3.12 |
+| `r7insight-python` | 1.0.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `rabbit-bq-job-optimizer` | 0.1.19 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `rabbit-client` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `rabbitizer` | 1.16.2 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `rabbitmq-utils` | 1.6.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `rabbitpy` | 3.0.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `rabo-dev-kit` | 1.2 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `rac-schema-validator` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `rac_es` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `raccoon` | 4.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `raccoontools` | 3.6.0 | 其他 | 否 | - | 3.12 |
+| `racdev-textcase` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `racplusplus` | 0.1.1 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `rad-tui-ide` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `radardef` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `radboy` | 0.0.1258 | 其他 | 否 | - | 3.12 |
+| `RadFiled3D` | 1.3.5 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `RadFiled3D` | 1.3.6 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `radiate` | 0.0.14 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `radical.asyncflow` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `radiens-core` | 0.0.9b4 | 其他 | 否 | - | 3.12 |
+| `radio-curses` | 0.20.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `radish-bdd` | 0.18.4 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `radix-heap` | 0.1.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `radix-mlp` | 0.0.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `radixtarget` | 4.2.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rafay_workflow_sdk` | 0.0.35 | 其他 | 否 | - | 3.12 |
+| `rafinat` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `rafmudaf-floris` | 4.6.4.post1.dev24 | 其他 | 否 | - | 3.12 |
+| `rafnixg` | 1.9.2 | 其他 | 否 | - | 3.12 |
+| `rafter-cli` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `rag-integration` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `ragbandit-core` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `ragcheck-cli` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `rageval-ai` | 0.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `ragger` | 1.47.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `ragie` | 2.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `ragleap-rag` | 0.12.2 | 其他 | 否 | - | 3.12 |
+| `ragpill` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `ragsanity` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `ragwire` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `rahavard` | 0.0.80 | 其他 | 否 | - | 3.12 |
+| `rail-engine` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `rail-score-sdk` | 2.6.1 | 其他 | 否 | - | 3.12 |
+| `railmux` | 0.4.1.dev6 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `railtownai` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `raily-ai` | 0.5.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `rainbow-rb-flat-buffers` | 0.0.79 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `rainbow-tensor` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `raincell` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `raindrop-agno` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `raindrop-ai` | 0.0.66 | AI 与机器学习 | 否 | 2026-08-06 | 3.12 |
+| `raindrop-azure-openai` | 0.0.10 | 基础设施与云服务 | 否 | - | 3.12 |
+| `raindrop-bedrock` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `raindrop-crewai` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `raindrop-deep-agents` | 0.0.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `raindrop-dspy` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `raindrop-google-adk` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `raindrop-langchain` | 0.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `raindrop-openai-agents` | 0.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `raindrop-pydantic-ai` | 0.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `raindrop-query` | 0.1.12 | 其他 | 否 | - | 3.12 |
+| `raindrop-strands` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `raindrop-vertex-ai` | 0.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `rainfallqc` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `rainflow` | 3.2.0 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `raito` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `raiutils` | 0.4.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `rajan_nse` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `rakam-frugal-ai` | 2026.7.28 | AI 与机器学习 | 否 | - | 3.12 |
+| `rakam-systems-core` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `rake-nltk` | 1.0.6 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `RAKEkeywords` | 0.3.2a1 | 其他 | 否 | - | 3.12 |
+| `raksha` | 0.2.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `rally-openstack` | 4.1.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `ramachandraw` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `ramanujantools` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `ramifice` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `ramjetio` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `rammappy` | 0.1.3 | 其他 | 是 | - | 3.12 |
+| `ramodels` | 65.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ramodels` | 66.0.1 | 其他 | 否 | - | 3.12 |
+| `ramose` | 2.8.3 | 其他 | 否 | - | 3.12 |
+| `ramp-packer` | 2.5.19 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `ramp-tool-openapi` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `ramses_rf` | 0.59.8 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `RamTorch` | 1.8.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `rancher-mcp` | 1.26.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `randcrack` | 0.3.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `randmac` | 0.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `random-address` | 2.1.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `random-allocation` | 1.0.5 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `random-number-mcp` | 0.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `random-password-generator` | 2.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `random-slugs` | 1.0.4 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `random-user-agent` | 1.0.1 | AI 与机器学习 | 否 | 2026-07-05 | 3.12 |
+| `random2` | 1.0.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `random_color_hex` | 3.0.5 | 其他 | 否 | - | 3.12 |
+| `random_word` | 1.0.13 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `RandomDataGenerators` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `randomgen` | 2.3.0 | 其他 | 是 | 2026-09-04 | 3.12, 3.13, 3.14, 3.15 |
+| `randomname` | 0.1.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `randomname` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `randompack` | 0.1.9 | 其他 | 是 | - | 3.14, 3.15 |
+| `randstadenterprise_edao_libraries` | 0.1.66 | 其他 | 否 | - | 3.12 |
+| `range-coding-cython` | 0.1.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `rangehttpserver` | 1.4.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `rango-basic-sdk` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `rank-bm25` | 0.2.2 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `ranobelib-python-sdk` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `ransacklib` | 2.0.0a1 | 其他 | 否 | - | 3.12 |
+| `rao` | 0.2.5 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `rapid-lambda` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `rapid_table` | 3.0.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `rapida-python` | 0.1.29 | 其他 | 否 | - | 3.12 |
+| `rapidata` | 3.26.1 | 其他 | 否 | - | 3.12 |
+| `RapidBalancer` | 0.0.9 | 其他 | 是 | - | 3.12 |
+| `rapidcube` | 0.2.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rapidfuzz` | 2.15.2 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `RapidFuzz` | 3.11.0 | 其他 | 是 | - | 3.12 |
+| `RapidFuzz` | 3.14.3 | 其他 | 是 | 2026-09-12 | 3.12, 3.13, 3.14, 3.15 |
+| `RapidFuzz` | 3.14.5 | 其他 | 否 | 2026-06-06 | 3.12 |
+| `RapidFuzz` | 3.14.6 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `rapidfuzz` | 3.4.0 | 其他 | 是 | - | 3.12 |
+| `rapidgzip` | 0.15.2 | 其他 | 是 | - | 3.12 |
+| `rapidgzip` | 0.16.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `rapidhash` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `rapidpipe` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `rapidpro-dash` | 1.21.1 | 其他 | 否 | - | 3.12 |
+| `rapidquery` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rapids-dask-dependency` | 26.6.0 | 数据科学与计算 | 否 | 2026-07-08 | 3.12 |
+| `rapids-dependency-file-generator` | 1.22.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `rapids-logger` | 0.2.3 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `rapidspeech-cuda` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `rapidstats` | 0.4.1 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `rapidtest` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `rapidxmltojson` | 0.2.5 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rapidyaml` | 0.15.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `raplan` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `rapsqlite` | 0.3.3 | 数据库与存储 | 是 | 2026-08-02 | 3.12 |
+| `raptorq-wheel` | 2.0.1 | 其他 | 是 | - | 3.12 |
+| `rapyer` | 1.3.6 | 其他 | 否 | - | 3.12 |
+| `rapyuta-io-cli` | 10.8.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `raqa` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `rarfile` | 4.5 | 其他 | 否 | - | 3.12 |
+| `rarg-python-patterns` | 0.0.4 | 其他 | 否 | - | 3.12 |
+| `raritan` | 4.3.14.52917 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `ras-commander` | 0.99.1 | 其他 | 否 | - | 3.12 |
+| `rasa-sdk` | 3.20.1 | 其他 | 否 | - | 3.12 |
+| `raschii` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `raschpy` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `raspihats` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `rassumfrassum` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `rastafari` | 0.2.3 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.15 |
+| `rastafari2` | 0.4.1.2 | 其他 | 是 | - | 3.12 |
+| `rasterio` | 1.3.3 | 其他 | 是 | - | 3.12 |
+| `rasterio` | 1.5.1.dev0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rasterio` | 1.5.2 | 其他 | 是 | - | 3.15 |
+| `rastro.ai` | 0.3.15 | AI 与机器学习 | 否 | - | 3.12 |
+| `rat-king-parser` | 4.2.4 | 其他 | 否 | - | 3.12 |
+| `ratarmountcore` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `ratelim` | 0.1.6 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `ratelimit` | 2.2.1 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `ratelimiter` | 1.2.0.post0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `rateslib` | 2.7.1 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `rath` | 3.12.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ratify-protocol` | 1.0.0a16 | 其他 | 否 | - | 3.12 |
+| `ratio` | 0.4.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `ratio-genetic-py` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `ratio1` | 3.5.52 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `ratiobalance` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `rationalbloks-mcp` | 0.11.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `rats-apps` | 0.16.0.dev20260612203649 | 其他 | 否 | - | 3.12 |
+| `rattr` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `rave-python` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `ravelpy` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `raven-logger` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `ravendb` | 7.2.3.post1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `ravendb-test-driver` | 7.2.5.post2 | 开发工具与测试 | 否 | - | 3.12 |
+| `ravyn` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `raw-agents` | 0.2.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `raw-bcrypt` | 0.1.0 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `raw-llm` | 1.1.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `rawformer` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `rawpy` | 0.26.1 | 其他 | 是 | - | 3.12 |
+| `rawpy` | 0.27.0 | 其他 | 是 | - | 3.12 |
+| `raxxla` | 0.3.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `ray` | 2.58.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `ray-decorator` | 0.1.18 | 数据科学与计算 | 否 | - | 3.12 |
+| `ray-haproxy` | 2.8.25 | 数据科学与计算 | 是 | - | 3.12 |
+| `raygun4py` | 8.0.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `raypyng` | 2.0.0a1 | 数据科学与计算 | 否 | - | 3.12 |
+| `raysect` | 0.9.1 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `rayvision-sync` | 3.1.8 | 数据科学与计算 | 否 | - | 3.12 |
+| `rayyan-sdk` | 1.0rc17 | 数据科学与计算 | 否 | - | 3.12 |
+| `razdel` | 0.5.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `razer-cli` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `razorpay` | 2.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `raztint` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `raztodo` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `rb-commons` | 0.7.31 | 其他 | 否 | - | 3.12 |
+| `rb-resume-parser` | 0.1.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `rbc-project` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `rbcl` | 1.1.2 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `rbeast` | 0.1.25 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `rbfly` | 0.11.1 | 其他 | 是 | - | 3.12 |
+| `rbintegrations` | 5.0.1 | 其他 | 否 | - | 3.12 |
+| `rbloom` | 1.5.2 | 其他 | 是 | - | 3.12 |
+| `rbloom` | 1.5.4 | 其他 | 是 | 2026-07-23 | 3.12 |
+| `rbx` | 3.31.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `rby1-sdk` | 0.10.0 | 其他 | 是 | - | 3.12 |
+| `rca-arch` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `rcabench` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `rcabench-platform` | 0.4.46 | 其他 | 否 | - | 3.12 |
+| `rcan` | 3.4.1 | 其他 | 否 | - | 3.12 |
+| `rcf-cli` | 2.1.8 | 其他 | 否 | - | 3.12 |
+| `rchitect` | 0.4.10 | 其他 | 是 | - | 3.12 |
+| `rclone` | 2.0.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `rclone-bin` | 1.75.1 | 其他 | 是 | - | 3.12 |
+| `rclone-python` | 0.1.24 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rcol` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `rcpchgrowth` | 4.5.1 | 其他 | 否 | - | 3.12 |
+| `rcpilot` | 1.10.2 | 其他 | 否 | - | 3.12 |
+| `rcplus_alloy_common` | 8.12.0 | 其他 | 否 | - | 3.12 |
+| `rcsb-api` | 1.7.3 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `rcsb.utils.dictionary` | 1.4 | 其他 | 否 | - | 3.12 |
+| `rcsb.utils.insilico3d` | 0.44 | 其他 | 否 | - | 3.12 |
+| `rcslice` | 1.1.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `rcssmin` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `rcssmin` | 1.2.1 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `rcssmin` | 1.2.2 | 其他 | 是 | 2026-07-06 | 3.12, 3.13, 3.14, 3.15 |
+| `rctclient` | 0.0.6 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rcx-tk` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `rda_python_dbms` | 2.0.9 | 其他 | 否 | - | 3.12 |
+| `rda_python_dsrqst` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `rda_python_setuid` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `rdapapi` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `rdat_kit` | 1.8.1 | 其他 | 否 | - | 3.12 |
+| `rdata` | 1.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rddensity` | 3.0 | 其他 | 否 | - | 3.12 |
+| `rdeploy` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `rdetoolkit` | 2.0.0 | 其他 | 是 | - | 3.12 |
+| `rdf-construct` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `rdf-engine` | 236 | 其他 | 否 | - | 3.12 |
+| `rdfizer` | 4.7.5.15.1.dev1785505243 | 其他 | 否 | - | 3.12 |
+| `rdflib` | 7.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rdflib-endpoint` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `rdflib-jsonld` | 0.6.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `rdflib-shim` | 1.0.3 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `rdiff` | 0.2.3 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `rdiffweb` | 7.1.0 | 其他 | 否 | - | 3.12 |
+| `rdk` | 1.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `rdkit` | 2026.3.3 | 其他 | 是 | 2026-06-17 | 3.12 |
+| `rdkit` | 2026.3.3.post1 | 其他 | 是 | 2026-08-03 | 3.12 |
+| `rdp` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `rdp` | 0.8 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `rdp2` | 1.1.2 | 其他 | 是 | - | 3.12 |
+| `rdp2` | 1.2.1 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `rds-snap` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `rds2py` | 0.10.6 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `rdt` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `rdxz2-utill` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `re-assert` | 1.1.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `re-mcp-core` | 3.0.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `re-mcp-ghidra` | 3.0.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `re-mcp-ida` | 3.0.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `re1sid-lib` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `re2c` | 4.0 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rea-dev` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `reach-mcp` | 0.3.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `reach_commons` | 0.18.71 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `reachcollective-utils` | 0.1.36 | 其他 | 否 | - | 3.12 |
+| `reachflow` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `reachy-mini-motor-controller` | 1.5.6 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14 |
+| `reachy-mini-rust-kinematics` | 1.0.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14 |
+| `reacthass` | 0.1.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `reaction-kinematics` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `reactivex` | 4.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `reacton` | 1.10.3 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `reactpy` | 2.0.0b13 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `read-aconity-layers` | 0.5.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `read-qrcode` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `readabilipy` | 0.3.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `readability-lxml` | 0.8.4.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `readchar` | 4.2.2 | 其他 | 是 | - | 3.12 |
+| `readerwriterlock` | 1.0.9 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `readmanager` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `readme-coverage-badger` | 1.1.0 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `readme-generator-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `readme_renderer` | 45.0 | 其他 | 否 | - | 3.12 |
+| `readonlydict` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `readsight` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `readthedocs-sphinx-ext` | 2.2.5 | 开发工具与测试 | 否 | - | 3.12 |
+| `ReadTheYAML` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `readyview` | 1.16.0 | 其他 | 否 | - | 3.12 |
+| `reahl-swordfish` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `reaktiv` | 0.24.2 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `real-estate-listing-mcp` | 1.0.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `real-time-monitor` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `real_ladybug` | 0.15.3 | 其他 | 是 | 2026-09-11 | 3.12, 3.13, 3.14, 3.15 |
+| `real_useragent` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `realitydefender` | 0.1.12 | 其他 | 否 | - | 3.12 |
+| `reallift` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `realms-gos` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `realtime` | 2.31.0 | 其他 | 否 | - | 3.12 |
+| `realtime-trains-py` | 2027.1.0b2 | 其他 | 否 | - | 3.12 |
+| `realtimex-sdk` | 1.7.28 | 其他 | 否 | - | 3.12 |
+| `rear-momiji` | 3.4.7 | 其他 | 否 | - | 3.12 |
+| `reasonable` | 0.4.4 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `reasoner-validator` | 6.0.2 | 其他 | 否 | - | 3.12 |
+| `reasoning-gym` | 0.1.25 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `reasoning_layer_python_sdk` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `rebake` | 0.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `rebop` | 0.10.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `rebop` | 0.9.7 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `rebound` | 4.6.0 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `rebrandly_otel` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `rebuild` | 0.1.36 | 其他 | 否 | - | 3.12 |
+| `rebulk` | 6.0.1 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `recanvas` | 1.3 | 其他 | 是 | - | 3.12 |
+| `recce` | 1.61.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `recce-cloud` | 1.61.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `recdb` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `recent-state-summarizer` | 0.0.16 | 其他 | 否 | - | 3.12 |
+| `recent_items_list` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `recentrifuge` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `receptor_utils` | 0.0.67 | 其他 | 否 | - | 3.12 |
+| `receptorctl` | 1.6.7 | 其他 | 否 | - | 3.12 |
+| `recete-python-sdk` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `recharge-api` | 2.0.8 | Web 与网络 | 否 | - | 3.12 |
+| `rechtspraak_extractor` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `rechunkit` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `recipe-scrapers` | 15.11.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `reclaim-sdk` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `reclass-rs` | 0.11.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `reclaude` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `recline` | 2026.5 | 其他 | 否 | - | 3.12 |
+| `recognizers-text` | 1.0.2a2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `recognizers-text-date-time` | 1.0.2a2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `recognizers-text-number` | 1.0.2a2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `recognizers-text-number-with-unit` | 1.0.2a2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `recombee-api-client` | 6.3.1 | Web 与网络 | 否 | - | 3.12 |
+| `recommender-xblock` | 5.1.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `record` | 4.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `recordclass` | 0.24 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `recordtype` | 1.4 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `RecruitmentCurveFitting` | 1.2.8 | 其他 | 否 | - | 3.12 |
+| `rectangle-packer` | 2.1.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `RecTools` | 0.19.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `rectpack` | 0.2.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `recurly` | 4.75.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `recurrent` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `recurrent` | 0.4.1 | 其他 | 否 | 2026-08-01 | 3.12 |
+| `recurring-ical-events` | 3.8.2 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `recursive-diff` | - | 其他 | 否 | 2026-07-08 | 3.12 |
+| `recursive_diff` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `recursivist` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `recusal` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `red-black-tree-mod` | 1.22 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `red-eye-browser` | 1.0.5 | 通用办公 | 否 | - | 3.12 |
+| `Red-Lavalink` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `red-molsim` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `redatlas` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `redbacktechpy` | 2026.5.0 | 其他 | 否 | - | 3.12 |
+| `redbaron` | 0.9.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `redbear` | 0.1.3 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `redbirdpy` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `redbot` | 2.6.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `redcap_toolbox` | 2026.6.19 | 其他 | 否 | - | 3.12 |
+| `redfetch` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `redfish` | 3.3.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `redfish` | 3.4.1 | 其他 | 否 | - | 3.12 |
+| `redflagbpm` | 2.0.0a4 | 其他 | 否 | - | 3.12 |
+| `redis` | 8.0.1 | 数据库与存储 | 否 | 2026-07-02 | 3.12 |
+| `redis` | 8.1.0 | 数据库与存储 | 否 | - | 3.12 |
+| `redis-agent-kit` | 0.5.0 | 数据库与存储 | 否 | - | 3.12 |
+| `redis-benchmarks-specification` | 0.3.35 | 开发工具与测试 | 否 | - | 3.12 |
+| `redis-dump-load` | 1.1 | 数据库与存储 | 否 | 2026-07-06 | 3.12 |
+| `redis-enterprise` | 0.10.0 | 数据库与存储 | 是 | - | 3.12 |
+| `redis-mcp-server` | 0.5.1 | 数据库与存储 | 否 | - | 3.12 |
+| `redis-message-queue` | 10.0.1 | 数据库与存储 | 否 | - | 3.12 |
+| `redis-py-cluster` | 2.1.3 | 数据库与存储 | 否 | 2026-07-03 | 3.12 |
+| `redis-rs` | 0.15.0 | 数据库与存储 | 是 | - | 3.12, 3.13 |
+| `redis-sentinel-url` | 1.0.1 | 数据库与存储 | 否 | 2026-07-05 | 3.12 |
+| `redis-simple-mq` | 2.0.1 | 数据库与存储 | 否 | 2026-07-07 | 3.12 |
+| `redis-simplify` | 4.1.0 | 数据库与存储 | 否 | - | 3.12 |
+| `redis_command_generator` | 0.7.10 | 数据库与存储 | 否 | 2026-09-13 | 3.12 |
+| `redis_command_generator` | 0.7.9 | 数据库与存储 | 否 | 2026-08-25 | 3.12 |
+| `redis_memory` | 0.4.3 | 数据库与存储 | 否 | - | 3.12 |
+| `redisbench-admin` | 0.12.34 | 数据库与存储 | 否 | 2026-09-13 | 3.12 |
+| `rediskit` | 0.0.44 | 数据库与存储 | 否 | - | 3.12 |
+| `redisvl` | 0.27.2 | 数据库与存储 | 否 | - | 3.12 |
+| `REDItools3` | 3.7 | 其他 | 否 | - | 3.12 |
+| `redlines` | 0.6.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `redlock` | 1.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `redmine-mcp-server` | 2.11.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `redmtz` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `rednblue` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `redo` | 3.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `redshift-comment-mcp` | 0.10.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `redshift-connector` | 2.1.15 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `redsl` | 1.2.64 | 其他 | 否 | - | 3.12 |
+| `redstone` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `redsync` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `redsys` | 0.4.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `redteam-arena` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `reduct-py` | 1.20.0 | 其他 | 否 | - | 3.12 |
+| `reductable-params` | 1.0.4 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `reducto-graph` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `reductoai` | 0.22.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `redup` | 0.4.46 | 其他 | 否 | - | 3.12 |
+| `redux-token` | 0.3.1 | 其他 | 是 | - | 3.12 |
+| `redzone-lib` | 1.0.17 | 其他 | 否 | - | 3.12 |
+| `reed-solomon-leopard` | 0.2.1 | 其他 | 是 | 2026-09-17 | 3.12, 3.13, 3.14, 3.15 |
+| `reedsolo` | 2.0.13 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `reeln-native` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `reena-meval` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `ref-management` | 1.1.3 | 其他 | 是 | - | 3.12 |
+| `refactron` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `refast` | 0.12.1 | 其他 | 否 | - | 3.12 |
+| `refcheck` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `refclone` | 0.6 | 其他 | 否 | - | 3.12 |
+| `refcuckoo` | 1.0 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14, 3.15 |
+| `referencing` | 0.37.0 | 其他 | 是 | 2026-06-30 | 3.12 |
+| `refgenie` | 0.13.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `refget` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `refine` | 0.14.1 | 其他 | 否 | - | 3.12 |
+| `refkit` | 0.0.4rc5 | 其他 | 否 | - | 3.12 |
+| `refkit-core` | 0.0.4rc5 | 其他 | 是 | - | 3.12 |
+| `reflex` | 0.9.5.post2 | 其他 | 是 | 2026-06-15 | 3.12 |
+| `reflex-base` | 0.9.6.post2 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `reflex-calendar` | 0.0.6 | 其他 | 否 | 2026-08-09 | 3.12 |
+| `reflex-chakra` | 0.8.2.post1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `reflex-components-code` | 0.9.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `reflex-components-core` | 0.9.6 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `reflex-components-dataeditor` | 0.9.1 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `reflex-components-gridjs` | 0.9.1 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `reflex-components-internal` | 0.0.26 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `reflex-components-lucide` | 1.0.2 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `reflex-components-markdown` | 0.9.3 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `reflex-components-moment` | 0.9.3 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `reflex-components-plotly` | 0.9.3 | 数据科学与计算 | 否 | 2026-07-09 | 3.12 |
+| `reflex-components-radix` | 0.9.5 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `reflex-components-react-player` | 0.9.1 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `reflex-components-recharts` | 0.9.2 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `reflex-components-sonner` | 0.9.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `reflex-docgen` | 0.9.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `reflex-hosting-cli` | 0.1.67 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `reflex-local-auth` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `reflex-monaco` | 0.0.3 | 其他 | 否 | - | 3.12 |
+| `reflink-copy` | 0.3.3 | 其他 | 是 | - | 3.12 |
+| `refnx` | 0.1.67 | 其他 | 是 | - | 3.12 |
+| `ReForma` | 0.30 | 其他 | 否 | - | 3.12 |
+| `reformat-gherkin` | 3.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `refractiveindex` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `refrax` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `refspy` | 0.11.9 | 其他 | 否 | - | 3.12 |
+| `refua-clinical` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `refua-preclinical` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `refurb` | 2.3.1 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `reg_normalizer` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `regain` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `regaudit-fhe` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `regdiffusion` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `regelum` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `regex` | 2016.3.2 | 其他 | 是 | - | 3.12 |
+| `regex` | 2021.8.28 | 其他 | 是 | - | 3.12 |
+| `regex` | 2022.10.31 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `regex` | 2022.9.13 | 其他 | 是 | - | 3.12 |
+| `regex` | 2023.10.3 | 其他 | 是 | - | 3.12 |
+| `regex` | 2023.12.25 | 其他 | 是 | - | 3.12 |
+| `regex` | 2024.11.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `regex` | 2024.9.11 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `regex` | 2025.11.3 | 其他 | 是 | - | 3.12 |
+| `regex` | 2025.7.34 | 其他 | 是 | - | 3.12 |
+| `regex` | 2026.1.15 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `regex` | 2026.11.15 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `regex` | 2026.11.9 | 其他 | 是 | - | 3.12 |
+| `regex` | 2026.2.28 | 其他 | 是 | - | 3.12 |
+| `regex` | 2026.4.4 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `regex` | 2026.5.9 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `regex` | 2026.7.19 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `regex` | 2026.9.10 | 其他 | 是 | - | 3.12 |
+| `regex` | 2026.9.29 | 其他 | 是 | - | 3.12 |
+| `regex-rust` | 0.4.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `regex-sampler` | 0.1.4 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `reghelp-client` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `regimeflow` | 1.0.12 | 其他 | 是 | - | 3.12 |
+| `regintel-mcp` | 0.6.1 | AI 与机器学习 | 是 | - | 3.12 |
+| `regionmask` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `regions` | 0.12 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `regis` | 0.1.92 | 其他 | 否 | - | 3.12 |
+| `registerMap` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `regix` | 0.1.33 | 其他 | 否 | - | 3.12 |
+| `regolo` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `regopy` | 1.5.2 | 其他 | 是 | - | 3.12 |
+| `regot` | 0.0.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `regres` | 0.1.58 | 其他 | 否 | - | 3.12 |
+| `regress` | 2025.10.1 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `regressionpack` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `regressout` | 0.0.2 | 其他 | 否 | - | 3.12 |
+| `regridding` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `regrun` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `regula-documentreader-webclient` | 9.6.923 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `regula_facesdk_webclient` | 8.3.783 | 其他 | 否 | - | 3.12 |
+| `regula_facesdk_webclient` | 8.4.806.dev0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `regulatory-webhook-mcp` | 1.0.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `rehive` | 1.3.13 | 其他 | 否 | - | 3.12 |
+| `rehline` | 0.1.2 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `reignite` | 0.14.7 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `rejected` | 4.0.0b1 | 其他 | 否 | - | 3.12 |
+| `rejson` | 0.5.6 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `reka-api` | 3.2.0 | Web 与网络 | 否 | 2026-08-18 | 3.12 |
+| `rekordbox-edit` | 0.8.0.dev14 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `rekuest-next` | 2.1.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `rel` | 0.4.9.27 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `relata-sdk` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `relationalai-gnns` | 0.3.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `relativetimebuilder` | 3.0.3 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `relatorio` | 1.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `relattrs` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `relaxai` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `relayshield-mcp` | 0.2.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `release-gate` | 0.10.1 | 其他 | 否 | - | 3.12 |
+| `releng-tool` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `reliabot` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `relife` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `relint` | 3.5.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `reliquary` | 0.1.0a2 | 其他 | 否 | - | 3.12 |
+| `relm` | 13.0.0 | 其他 | 否 | - | 3.12 |
+| `reloader.py` | 0.19.0 | 其他 | 否 | - | 3.12 |
+| `relprim` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `RelStorage` | 4.3.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `remarkable-mouse` | 7.2.0 | 其他 | 否 | - | 3.12 |
+| `remarkable-update-image` | 1.4.1 | 基础设施与云服务 | 否 | 2026-08-01 | 3.12 |
+| `rembg` | 2.0.78 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `rembus` | 0.8.13 | 其他 | 否 | - | 3.12 |
+| `remedy-ai` | 0.26.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `remembra` | 0.13.2 | 其他 | 否 | - | 3.12 |
+| `remembrane` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `rememhq` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `remfile` | 0.1.14 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `remindmail` | 1!3.5.0 | 其他 | 否 | - | 3.12 |
+| `reminis` | 0.34.0 | 其他 | 否 | - | 3.12 |
+| `remnawave` | 2.8.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `remnawave-api` | 3.2.2 | Web 与网络 | 否 | - | 3.12 |
+| `remora-fin` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `remote-pdb` | 2.1.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `remoterf` | 2.0.11 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `remotezip` | 0.12.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `remotezip2` | 0.0.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `remotion-lambda` | 4.0.513 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `remotion-lambda` | 4.0.514 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `remotior-sensus` | 0.7.7 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `remoulade` | 7.1.0rc1 | 其他 | 否 | - | 3.12 |
+| `remove-json-keys` | 1.10.2 | 其他 | 否 | - | 3.12 |
+| `removedup` | 1.1.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `remsol` | 0.2.4 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rencode` | 1.0.8 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `render_sdk` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `rendercanvas` | 2.7.2 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `rendercv` | 2.8 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rendercv-fonts` | 0.5.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `rendex` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `rene` | 0.2.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `renelick` | 1.0.0rc1.post1 | 其他 | 否 | - | 3.12 |
+| `renfe-cli` | 5.2.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `renfield` | 26.5.28 | 其他 | 否 | - | 3.12 |
+| `renju` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `reno` | 4.1.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `reno-sd` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `renoir-wikiart` | 3.8.0 | 其他 | 否 | - | 3.12 |
+| `renpho-escs20m` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `rensa` | 0.4.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `rensa` | 0.4.1 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `rentcast-client` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `rentdynamics` | 1.1.3 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `renumerate` | 2.4.3 | 其他 | 否 | - | 3.12 |
+| `renus` | 2.7.4 | 其他 | 否 | - | 3.12 |
+| `renux` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `reny` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `renzo` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `reo-census` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `reorder-python-imports` | 3.17.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `reorder_python_imports` | 3.18.0 | 其他 | 否 | - | 3.12 |
+| `repairwheel` | 0.6.2 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `repak` | 0.2.3.post1 | 其他 | 是 | - | 3.12 |
+| `repartipy` | 0.1.8 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `repath` | 0.9.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `repeaterbook` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `repid` | 2.1.4 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `replayai-sdk` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `replayx` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `replbase` | 0.0.77 | 其他 | 否 | - | 3.12 |
+| `repld-tool` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `repleafgbm` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `replicat` | 1.5.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `replicate` | 1.0.7 | 其他 | 否 | - | 3.12 |
+| `replication` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `replimap` | 0.5.8 | Web 与网络 | 否 | - | 3.12 |
+| `replit` | 4.1.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `replus` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `replyowl` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `repo-on-fire` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `repo-parser` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `repo-people` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `repo-rag` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `repo-scaffold` | 0.25.0 | 其他 | 否 | - | 3.12 |
+| `repo-structure` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `repo-to-text` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `repo2rlenv` | 0.8.8 | 其他 | 否 | - | 3.12 |
+| `repo_review` | 1.2.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `repoguess` | 0.0.6 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `repoindex` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `repolens-cli` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `repomatic` | 7.13.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `repomix` | 0.5.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `report-workflow` | 4.39.0 | 其他 | 否 | - | 3.12 |
+| `report_core` | 0.12.3 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14 |
+| `report_creator` | 1.2.6 | 其他 | 否 | - | 3.12 |
+| `reportbro-lib` | 3.12.2 | 其他 | 否 | - | 3.12 |
+| `reporters-db` | 3.2.43 | 数据库与存储 | 否 | 2026-07-15 | 3.12 |
+| `reportify-cli` | 0.1.60 | 其他 | 否 | - | 3.12 |
+| `reportify-sdk` | 0.3.59 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `reportlab` | 3.6.13 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `reportmailer` | 1.4.5 | 其他 | 否 | - | 3.12 |
+| `reportportal-client` | 5.7.7 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `repoze-lru` | 0.8 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `repoze-retry` | 2.2 | 其他 | 否 | - | 3.12 |
+| `repoze-sendmail` | 4.5 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `repoze-tm2` | 2.3 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `repoze-who` | 3.1.0 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `repoze.who` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `repoze.xmliter` | 2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `repp-tapping` | 1.4.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `Represent` | 2.2.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `reprint` | 0.6.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `repro-build` | 2.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `repro-lambda` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `reproject` | 0.20.0 | 其他 | 是 | - | 3.12 |
+| `reproject` | 0.21.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `reprostim` | 0.7.34 | 其他 | 是 | - | 3.12 |
+| `reps` | 0.5.11 | 其他 | 否 | - | 3.12 |
+| `reptor` | 0.37 | 其他 | 否 | - | 3.12 |
+| `republic` | 0.5.8 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `repull-sdk` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `req-compile` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `reqif` | 0.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `request-id-helper` | 1.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `request_session` | 0.16.6 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `requestium` | 0.5.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `requests` | 2.34.2 | Web 与网络 | 否 | 2026-07-02 | 3.12 |
+| `requests-aws-sign` | 0.1.6 | 基础设施与云服务 | 否 | 2026-07-03 | 3.12 |
+| `requests-aws4auth` | 1.3.2 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `requests-file` | 3.0.1 | Web 与网络 | 否 | - | 3.12 |
+| `requests-futures` | 1.0.2 | Web 与网络 | 否 | 2026-07-03 | 3.12 |
+| `requests-gssapi` | 1.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `requests-hardened` | 1.3.0 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `requests-ip-rotator` | 1.0.18 | Web 与网络 | 否 | 2026-09-14 | 3.12 |
+| `requests-mock-flask` | 2026.8.16 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `requests-ntlm2` | 6.6.0 | Web 与网络 | 否 | 2026-07-17 | 3.12 |
+| `requests-ntlm3` | 6.1.3b1 | Web 与网络 | 否 | 2026-07-17 | 3.12 |
+| `requests-oauthlib` | 2.0.0 | Web 与网络 | 否 | 2026-07-10 | 3.12 |
+| `requests-ratelimiter` | 0.10.0 | Web 与网络 | 否 | 2026-07-04 | 3.12 |
+| `requests-sse` | 0.5.3 | Web 与网络 | 否 | 2026-07-08 | 3.12 |
+| `requests-toolbelt` | 1.0.0 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `requests-tracker` | 0.3.3 | Web 与网络 | 否 | 2026-08-19 | 3.12 |
+| `requests-unixsocket` | 0.4.1 | Web 与网络 | 否 | 2026-07-03 | 3.12 |
+| `requests_auth` | 8.0.0 | Web 与网络 | 否 | 2026-08-18 | 3.12 |
+| `requests_ntlm` | 1.3.0 | Web 与网络 | 否 | 2026-08-27 | 3.12 |
+| `requests_oauth2client` | 1.8.0 | Web 与网络 | 否 | - | 3.12 |
+| `requests_pkcs12` | 1.27 | Web 与网络 | 否 | - | 3.12 |
+| `requestsexceptions` | 1.4.0 | Web 与网络 | 否 | 2026-07-04 | 3.12 |
+| `requireit` | 0.11.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `requirements-detector` | 1.5.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `requirements-language-server` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `requirements-parser` | 0.13.1 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `rerankers` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `reretry` | 0.11.8 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `rero-invenio-files` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `rero-invenio-thumbnails` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `reru` | 0.3.3 | 其他 | 是 | - | 3.12 |
+| `rerun-notebook` | 0.34.1 | 数据科学与计算 | 否 | 2026-07-27 | 3.12 |
+| `rerun-notebook` | 0.35.0 | 数据科学与计算 | 否 | 2026-07-27 | 3.12 |
+| `res-wind-up` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `resaid` | 0.2.21 | 其他 | 否 | - | 3.12 |
+| `resampler` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `resampy` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `research-buddy` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `research-companion` | 0.5.14 | 其他 | 否 | - | 3.12 |
+| `research-md` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `research-os` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `research-pipeline` | 0.32.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `research-vault` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `Researcher` | 0.4.3 | 其他 | 是 | 2026-06-22 | 3.12 |
+| `Resemblyzer` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `resend` | 2.34.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `reservoirpy` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `reset-bio` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `resfo` | 5.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `resfo-utilities` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `resgen-python` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `reshut` | 2.0.7 | 其他 | 否 | - | 3.12 |
+| `resilient-circuit` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `resize-right` | 0.0.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `reslock` | 0.12.1 | 其他 | 是 | - | 3.12 |
+| `resolve-robotics-uri-py` | 0.5.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `resolvekit` | 0.1.12 | 其他 | 否 | - | 3.12 |
+| `resolvelib` | 1.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `resolver_athena_client` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `resonate-sdk` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `resonators` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `resource-id` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `resourcebundle` | 2.2.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `resp-benchmark` | 0.2.4 | 开发工具与测试 | 是 | 2026-08-01 | 3.12 |
+| `respan-ai` | 4.2.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `respan-exporter-openai-agents` | 1.3.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `respan-instrumentation-openai-agents` | 1.1.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `respan-instrumentation-openinference` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `respan-sdk` | 2.7.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `respan-tracing` | 2.19.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `responder` | 9.2.0 | 其他 | 否 | - | 3.12 |
+| `respondpy` | 0.3.2 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `responses` | 0.26.2 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `respx` | 0.23.1 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `rest-condition` | 1.0.3 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `rest-framework-generic-relations` | 2.2.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `rest-framework-simplejwt` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `rest_framework_roles` | 1.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rest_mysql` | 1.3.4 | 数据库与存储 | 否 | - | 3.12 |
+| `restage` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `restalker` | 2.2.5 | 其他 | 否 | - | 3.12 |
+| `restate-sdk` | 1.0.4 | 其他 | 是 | 2026-09-11 | 3.12, 3.13, 3.14 |
+| `restfly` | 1.5.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `RESTFly` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `restful-checker` | 3.1.1 | Web 与网络 | 否 | - | 3.12 |
+| `restmapi` | 1.0.7.0 | 其他 | 否 | - | 3.12 |
+| `restmcp` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `restrictedpython` | 8.4 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `RestrictedPython` | 8.5 | 其他 | 否 | - | 3.12 |
+| `restructuredpython` | 2.6.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `restructuredtext-lint` | 2.0.2 | 开发工具与测试 | 否 | 2026-07-01 | 3.12 |
+| `result` | 0.17.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `resumablesha256` | 1 | 其他 | 否 | - | 3.12 |
+| `resumablesha256` | 1.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `resumecraft` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `resvg` | 0.2.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `resvg-cli` | 0.44.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `resvg-py` | 0.3.3 | 其他 | 是 | 2026-08-13 | 3.12 |
+| `resvg-py` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `resvg_python` | 0.1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `retab` | 0.0.157 | 其他 | 否 | - | 3.12 |
+| `retell-sdk` | 6.2.8 | 其他 | 否 | - | 3.12 |
+| `retinawhitenoise` | 1.0.1 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `retracesoftware` | 0.2.13 | 其他 | 是 | - | 3.12 |
+| `retrack` | 3.7.0 | 其他 | 否 | - | 3.12 |
+| `retrial` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `retrieval-observatory` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `retro-games` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `RetroFont` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `retry` | 0.9.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `retry-async` | 0.1.4 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `retry-decorator` | 1.1.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `retry-requests` | 2.0.0 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `retry2` | 0.9.5 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `retryhttp` | 1.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `retrying` | 1.3.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `retrying` | 1.4.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `returns` | 0.29.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `retworkx` | 0.17.1 | 其他 | 否 | - | 3.12 |
+| `reuse` | 6.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `reuters-style` | 0.0.5 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `rev_ai` | 2.21.0 | AI 与机器学习 | 否 | 2026-08-18 | 3.12 |
+| `revefi-llm-sdk` | 0.2.0 | AI 与机器学习 | 否 | 2026-09-14 | 3.12 |
+| `reveille` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `revenium-mcp` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `revenium-python-sdk` | 0.6.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `revenium_metering` | 6.8.3 | 其他 | 否 | - | 3.12 |
+| `reverberator` | 0.25 | 其他 | 否 | - | 3.12 |
+| `reverse-geocoder-whl` | 1.6 | 其他 | 是 | - | 3.12 |
+| `reverse_argparse` | 2.0.11 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `reverse_geocode` | 1.6.6 | 其他 | 否 | - | 3.12 |
+| `reversinglabs-sdk-py3` | 2.14.0 | 其他 | 否 | - | 3.12 |
+| `review-classification` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `review-tally` | 0.5.9 | 其他 | 否 | - | 3.12 |
+| `reviewcerberus` | 1.5.2 | 其他 | 否 | - | 3.12 |
+| `reviewd` | 0.7.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `revolutionhtl` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `revos` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `rewardguard` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `rewardguard-premium` | 2.0.11 | 其他 | 否 | - | 3.12 |
+| `rewire-sqlmodel` | 0.7.3 | 数据库与存储 | 否 | - | 3.12 |
+| `rextio` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `reykit` | 1.2.81 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `rf-agentskills` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `rf-groundingdino` | 0.3.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `rf-leafar` | 0.2.13 | 其他 | 否 | - | 3.12 |
+| `rf100vl` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `rfc-http-validate` | 0.3.6 | Web 与网络 | 否 | - | 3.12 |
+| `rfc2html` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `rfc3161-client` | 1.0.7 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `rfc3986` | 2.0.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `rfc3986-validator` | 0.1.1 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `rfc3987` | 1.3.8 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `rfc3987-syntax` | 1.1.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `rfc3987-syntax2` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `rfc5424-logging-handler` | 1.4.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `rfc8785` | 0.1.4 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `rfcman` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `rfcvoip` | 2.8.8 | 其他 | 否 | - | 3.12 |
+| `rfgboost` | 0.2.3 | 其他 | 是 | - | 3.12 |
+| `rfgen` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `rfiletype` | 0.2.2 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `RFL.authentication` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `RFL.build` | 1.9.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `RFL.core` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `RFL.log` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `RFL.permissions` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `RFL.settings` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `RFL.web` | 1.9.0 | Web 与网络 | 否 | - | 3.12 |
+| `rfproto` | 0.0.21 | 其他 | 否 | - | 3.12 |
+| `rfscorer` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `rfswarm-agent` | 1.5.3 | AI 与机器学习 | 否 | 2026-07-23 | 3.12 |
+| `rfswarm-manager` | 2.0.0.dev20260812085829 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rfswarm-reporter` | 2.0.0.dev20260812085829 | 其他 | 否 | - | 3.12 |
+| `rgapi` | 0.1.22 | 其他 | 是 | - | 3.12 |
+| `RGBMatrixEmulator` | 0.19.0 | 其他 | 否 | - | 3.12 |
+| `rgf-python` | 3.12.0 | 其他 | 是 | - | 3.12 |
+| `rgwadmin` | 2.4.6 | 其他 | 否 | - | 3.12 |
+| `rgxx` | 0.1.22 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rh-aws-saml-login` | 0.15.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `rh-model-signing` | 1.0.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rhdl` | 0.5.0.post1781017049 | 其他 | 否 | - | 3.12 |
+| `rhdllib` | 0.1.0.post1776948036 | 其他 | 否 | - | 3.12 |
+| `rHEALPixDGGS` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `rheedium` | 2026.6.16 | 其他 | 否 | - | 3.12 |
+| `Rheel-Data-Management` | 2.5 | 数据科学与计算 | 否 | - | 3.12 |
+| `rhesis` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `rhino_health` | 2.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rhiza-tools` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `rhjira` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `rhoban-cmeel-jsoncpp` | 1.9.4.9 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rhodecode-mcp-server` | 1.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `rhosocial-activerecord-mysql` | 1.0.0.dev19 | 数据库与存储 | 否 | - | 3.12 |
+| `rhosocial-activerecord-testsuite` | 1.0.0.dev16 | 其他 | 否 | - | 3.12 |
+| `rhubarbe` | 9.2.3 | 其他 | 否 | - | 3.12 |
+| `ria-toolkit-oss` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `ribasim` | 2026.1.2 | 其他 | 否 | - | 3.12 |
+| `ribasim_api` | 2026.1.2 | Web 与网络 | 否 | - | 3.12 |
+| `RiboMetric` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `RiboParser` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `ribs` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `rich` | 15.0.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `rich` | >=11.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rich-argparse` | 1.8.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rich-cli` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `rich-click` | 1.9.8 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `rich-codex` | 1.3.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `rich-color-ext` | 2.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `rich-gradient` | 0.3.13 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rich-inquirer` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `rich-metadata` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `rich-pyfiglet` | 2.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rich-rst` | 2.1.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `rich-tables` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `rich-text-renderer` | 0.2.8 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `rich-toolkit` | 0.20.3 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `richterm` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `ricibrowser` | 0.2.19 | 通用办公 | 否 | - | 3.12 |
+| `rics` | 6.2.1 | 其他 | 否 | - | 3.12 |
+| `rid-lib` | 3.3.0 | 其他 | 否 | - | 3.12 |
+| `ridge-detector` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `ridgeplot` | 0.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `riff` | 0.2 | 其他 | 否 | - | 3.12 |
+| `riffsdk` | 0.16.1 | 其他 | 否 | - | 3.12 |
+| `riffy` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `rigetti-quax` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `rigidformer` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `rignore` | 0.7.6 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `rigor` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `rigour` | 2.1.2 | 其他 | 是 | - | 3.12 |
+| `rigour` | 2.3.1 | 其他 | 是 | - | 3.12 |
+| `rigour` | 2.4.1 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `rigour` | 2.5.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `rigour` | 2.6.1 | 其他 | 是 | - | 3.12 |
+| `rigour` | 2.6.2 | 其他 | 是 | - | 3.12 |
+| `riichienv` | 0.4.8 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `ril` | 0.4.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `RIN-pytorch` | 0.8.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `rina-pp-pyb` | 1.0.4 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rindex` | 1.2.1 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `rindle` | 1.0.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `RinexParser` | 1.2.7rc2 | 其他 | 否 | - | 3.12 |
+| `ring-seq-py` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `ringcentral` | 0.9.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `ringdownanalysis` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `rink` | 0.2.9 | 其他 | 否 | - | 3.12 |
+| `rinohtype` | 0.5.6 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `rinzler` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `riotmanifest` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `ripe.atlas.cousteau` | 2.3.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `ripe.atlas.sagan` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `ripemd-hash` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `riper` | 0.2.9 | 其他 | 否 | - | 3.12 |
+| `ripgrep` | 14.1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `ripgrep` | 15.1.0 | 其他 | 是 | 2026-07-17 | 3.12 |
+| `ripgrep-bin` | 15.2.0 | 其他 | 是 | - | 3.12 |
+| `ripgrepy` | 2.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `ripplegw` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `rippleGW` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `ripples` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `ripser` | 0.6.15 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `riptide-watergraph` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `risansym` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `risclog.batou` | 3.12.1 | 其他 | 否 | - | 3.12 |
+| `rishi` | 0.1.24 | 其他 | 否 | - | 3.12 |
+| `risicare` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `risicare-core` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `rising-sse` | 0.12.dev0 | 其他 | 否 | - | 3.12 |
+| `risk_adjustment_model` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `risk_distributions` | 2.3.5 | 其他 | 否 | - | 3.12 |
+| `RiskLabAI` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `riskoptima` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `rison` | 2.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `risset` | 3.3.9 | 其他 | 是 | - | 3.12 |
+| `rita-dsl` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `ritdu-slacker` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `rithm` | 14.8.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `river` | 0.10.1 | 其他 | 是 | - | 3.12 |
+| `river` | 0.25.0 | 其他 | 是 | 2026-06-11 | 3.12 |
+| `river-client` | 0.6.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rivermarkets` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `riverpod-3-scanner` | 1.13.2 | 其他 | 否 | - | 3.12 |
+| `riveter` | 0.2.40 | 其他 | 否 | - | 3.12 |
+| `rivian-python-client` | 2.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rjieba` | 0.2.1 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `rjmespath` | 0.2.6 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rjsmin` | 1.2.1 | 其他 | 是 | - | 3.12 |
+| `rjsmin` | 1.2.4 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `rjsmin` | 1.2.5 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `rjsonc` | 0.1.2 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rjsonnet` | 0.5.6 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rk-digi` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `rk4-sparse-cpp` | 0.2.10 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `rknn-inspect` | 0.3.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rl-accel` | 0.9.1 | 其他 | 是 | 2026-06-09 | 3.12 |
+| `rl-sales-augment` | 0.9.7 | 其他 | 否 | - | 3.12 |
+| `rl-template` | 0.1.27 | 其他 | 否 | - | 3.12 |
+| `rlbot` | 1.68.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `RLEMaskLib` | 0.8.1 | 其他 | 是 | - | 3.12 |
+| `rlgym-learn` | 1.0.5 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rlgym-learn-algos` | 0.2.6 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `rlic` | 0.5.3 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `rlmesh` | 0.0.5 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `rlmodule` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `rlms` | 0.1.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `rlogging` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `rloop` | 0.3.1 | 其他 | 是 | 2026-08-02 | 3.12, 3.13, 3.14, 3.15 |
+| `rlottie-python` | 1.3.8 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rlp` | 4.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rlPyCairo` | 0.4.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `rltest` | 0.7.27 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `rm-lite` | 2026.8.1 | 其他 | 否 | - | 3.12 |
+| `Rmath4` | 4.4.2 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `rmatrix` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `rmqaio` | 0.19.1 | 其他 | 否 | - | 3.12 |
+| `rms-fpzip` | 1.3.7 | 其他 | 是 | - | 3.12 |
+| `rms-polymath` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `rms-psfmodel` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `rmt-denoise` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `RNApolis` | 0.16.14 | 其他 | 否 | - | 3.12 |
+| `RNAvigate` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `rnba` | 0.2.6 | 其他 | 是 | - | 3.12 |
+| `rnet` | 2.4.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `rnnoisepy` | 1.0.0 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `rns` | 1.4.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rnspure` | 1.4.2 | 其他 | 否 | - | 3.12 |
+| `rnzb` | 0.6.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `roa` | 0.2.0 | 其他 | 是 | 2026-06-17 | 3.12 |
+| `roadlib` | 1.7.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `roadmodel` | 0.2.30 | 其他 | 否 | - | 3.12 |
+| `roadrecon` | 2.0.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `roadtx` | 1.22.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `roampal` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `roaring-landmask` | 0.11.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `roark_analytics` | 2.24.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `roastcoffea` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `robeex-ai-drone-api` | 0.2.13 | AI 与机器学习 | 否 | - | 3.12 |
+| `robin-commons` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `robin-sparkless` | 0.11.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `robin-stocks` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `robo-cortex` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `robo-goggles` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `robo-market-search` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `robocad-py` | 1.4.6.0 | 其他 | 否 | - | 3.12 |
+| `robocorp` | 3.1.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `robocorp-browser` | 2.4.0 | 通用办公 | 否 | - | 3.12 |
+| `robocorp-log` | 3.1.2 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `robocorp-storage` | 1.1.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `robocorp-tasks` | 4.1.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `robocorp-vault` | 1.4.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `robocorp-windows` | 1.1.2 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `robocorp-workitems` | 1.5.0 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `robodk` | 6.0.1 | 其他 | 否 | - | 3.12 |
+| `robodock-sdk` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `robodyno` | 1.7.3 | 其他 | 否 | - | 3.12 |
+| `roboflow-slim` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `roboquant` | 2.8.1 | 其他 | 否 | - | 3.12 |
+| `roboreactor` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `robot-bus` | 1.2.1 | 其他 | 是 | - | 3.12 |
+| `robot-data-audit` | 0.5.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `robot-md` | 1.10.4 | 其他 | 否 | - | 3.12 |
+| `robotcode` | 2.6.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `robotcode-analyze` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `robotcode-core` | 2.7.0 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `robotcode-jsonrpc2` | 2.7.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `robotcode-language-server` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `robotcode-plugin` | 2.7.0 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `robotcode-repl` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `robotcode-repl-server` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `robotcode-robot` | 2.7.0 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `robotcode-runner` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `robotframework` | 7.4.2 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `robotframework-appiumlibrary` | 3.2.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-appiumwindows` | 0.1.18 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-archivelibrary` | 0.4.3 | 开发工具与测试 | 否 | 2026-07-14 | 3.12 |
+| `robotframework-assertion-engine` | 5.0.1 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `robotframework-clang` | 1.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-csvlibrary` | 0.0.5 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `robotframework-dashboard` | 2.1.0 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `robotframework-databaselibrary` | 2.4.1 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `robotframework-datadriver` | 1.11.2 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `robotframework-debuglibrary` | 2.5.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `robotframework-dependencylibrary` | 4.0.1 | 开发工具与测试 | 否 | 2026-07-14 | 3.12 |
+| `robotframework-excellib` | 2.0.1 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `robotframework-faker` | 6.0.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `robotframework-imaplibrary2` | 0.4.11 | 开发工具与测试 | 否 | 2026-07-16 | 3.12 |
+| `robotframework-jsonlibrary` | 0.5 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `robotframework-jsonrpcremote-protocol` | 0.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-jsonrpcremote-server` | 0.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-keepasslibrary` | 0.12.0 | 开发工具与测试 | 否 | 2026-09-14 | 3.12 |
+| `robotframework-kubelibrary` | 0.8.11 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `robotframework-mbt` | 1.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-metrics` | 3.7.0 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `robotframework-openapitools` | 2.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-pabot` | 5.2.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-platynui` | 0.9.2 | 开发工具与测试 | 是 | 2026-09-15 | 3.12 |
+| `robotframework-qconnect-base` | 1.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-reportlens` | 0.1.8 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-reportportal` | 5.7.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `robotframework-requests` | 0.9.7 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `robotframework-retryfailed` | 0.2.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `robotframework-robosapiens` | 2.34.0 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `robotframework-rpycremote` | 0.0.30 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-schemathesislibrary` | 2.5.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `robotframework-seleniumlibrary` | 6.9.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework-seleniumtestability` | 2.1.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `robotframework-stacktrace` | 0.4.1 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `robotframework-testdoc` | 0.8.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `robotframework-tidy` | 4.18.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `RobotFramework-UDS` | 0.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotframework_aivision` | 1.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `RobotFramework_TestsuitesManagement` | 0.11.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `robotics-dev` | 0.0.19 | 其他 | 否 | - | 3.12 |
+| `roboto-sai-sdk` | 0.6.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `robotpy-cli` | 2027.0.1b2 | 其他 | 否 | - | 3.12 |
+| `robotpy-installer` | 2027.0.0a8 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `robotpy-native-wpiutil` | 2027.0.0a6 | 其他 | 是 | 2026-09-14 | 3.12 |
+| `robotrace-dev` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `robotremoteserver` | 1.1.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `robotspy` | 0.13.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `robovai-ocr` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `robust-downloader` | 0.0.2 | 其他 | 否 | - | 3.12 |
+| `robust-laplacian` | 1.1.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `robust-mixed-dist` | 0.1.27 | 其他 | 否 | - | 3.12 |
+| `robusta-cli` | 1.3 | 其他 | 否 | - | 3.12 |
+| `robustcov` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `robyn-config` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `rocco` | 1.13.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `rock_physics_open` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `rockblock9704` | 1.0.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rocket-fft` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `rocket3` | 20260526 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rocket3` | 20260526.0 | 其他 | 否 | - | 3.12 |
+| `rocket_framework` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `rocketcea` | 1.2.3 | 其他 | 是 | - | 3.12 |
+| `rocketdoo` | 3.1.6 | 其他 | 否 | - | 3.12 |
+| `rocketisp` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `rocketmq` | 0.4.4 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `rocketmq-client-python` | 2.0.1rc1 | 其他 | 是 | 2026-06-22 | 3.12 |
+| `rocketpy` | 1.13.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `rocketreach` | 2.1.8 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `rocketride` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `rocketride-mcp` | 1.3.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `rockhopper` | 0.2.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `rocksdict` | 0.3.27 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rocksdict` | 0.3.29 | 其他 | 是 | - | 3.12 |
+| `rockset` | 2.1.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `rocky-sdk` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `rocm-docs-core` | 1.40.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `rococo` | 1.3.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `rocrate` | 0.15.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rodi` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `rodmena-agentbus` | 0.9.44 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `roe-ai` | 1.1.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `roentgen-icons` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `roex_python` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `RoffIO` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `rofi-rbw` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `rofimoji` | 6.8.0 | 其他 | 否 | - | 3.12 |
+| `rogallo` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `rogue-ai-sdk` | 0.6.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `roguewave` | 0.2.32 | 其他 | 否 | - | 3.12 |
+| `roguewavespectrum` | 2026.7.16.1 | 其他 | 否 | - | 3.12 |
+| `roifile` | 2026.7.30 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rollbar` | 1.4.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `rollfast` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `rolo` | 0.8.3 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `rols` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `roma` | 1.6.1 | 其他 | 否 | - | 3.12 |
+| `roman` | 5.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `roman-numerals` | 4.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `RombergIntegration` | 1.0.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `romcal` | 4.0.0b6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `romyq` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `ronbun` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `rookiepy` | 0.5.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `roomkit` | 0.57.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `roomkit-graph` | 0.2.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `roomkit-sandbox` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `roomrubikspack` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `roomz` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `roost-ai` | 1.2.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `roost-top` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `rootcause-sdk` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `rootdriver` | 0.9.3 | 其他 | 否 | - | 3.12 |
+| `rootly-mcp-server` | 2.3.20 | AI 与机器学习 | 否 | - | 3.12 |
+| `rootzerovault` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `rope` | 1.14.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `ropesim` | 3.1.0 | 其他 | 是 | - | 3.12 |
+| `ropey-py` | 0.3.1 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14 |
+| `ropgadget` | 7.7 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `ropwr` | 1.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `ros2top` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `rosbags` | 0.11.5 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rosclaw-how` | 1.3.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `roscoe` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `rosdep2` | 0.26.0.2 | 其他 | 否 | - | 3.12 |
+| `rosdistro` | 1.0.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `rose-opt` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `rose_pine_jupyterlab` | 0.3.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `rosentic-mcp` | 0.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `rosetta-cli` | 3.0.4 | 其他 | 否 | - | 3.12 |
+| `rosetta-mcp` | 3.0.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `roskarl` | 3.1.31 | 其他 | 否 | - | 3.12 |
+| `roslibpy` | 2.1.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `rospkg` | 1.6.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rosstat-flc` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `rosu-pp-py` | 4.0.2 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rot-converter` | 3.0.0b2 | 其他 | 否 | - | 3.12 |
+| `rotalabs-graph` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `rote-cli` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `rotor-gateway` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `rouge` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `rouge_score` | 0.1.2 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `rounders` | 0.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `roundrobin` | 0.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `route1io_connectors` | 0.21.1 | 其他 | 否 | - | 3.12 |
+| `route53-transfer-ng` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `routelabs-router` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `routes` | 2.5.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `routingfilter` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `routingkit-cch` | 0.1.4 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `routix` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `routrie` | 0.8.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `routx` | 1.1.1 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `roux` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `rowanqol` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `roxie-api` | 0.4.6 | Web 与网络 | 否 | - | 3.12 |
+| `roxxel` | 0.9.14 | 其他 | 否 | - | 3.12 |
+| `roxy-sdk` | 0.1.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `rozier-quantum` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `rp2040py` | 0.3.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `RP5RS` | 3.0.4 | 其他 | 否 | - | 3.12 |
+| `rp_python_sdk` | 1.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rpa-erpnext` | 1.0.25 | 其他 | 否 | - | 3.12 |
+| `rpa_suite` | 1.9.2 | 其他 | 是 | - | 3.12 |
+| `rpaframework-assistant` | 6.0.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `rpaframework-aws` | 8.0.1 | 基础设施与云服务 | 否 | 2026-09-17 | 3.12 |
+| `rpaframework-core` | 13.0.1 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `rpaframework-google` | 12.0.0 | 其他 | 否 | - | 3.12 |
+| `rpaframework-hubspot` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `rpaframework-openai` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `rpaframework-pdf` | 11.0.2 | 通用办公 | 否 | - | 3.12 |
+| `rpcclient` | 8.2.0 | 其他 | 是 | - | 3.12 |
+| `rpdb` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `rpds-py` | 0.10.6 | 其他 | 是 | - | 3.12 |
+| `rpds-py` | 0.20.1 | 其他 | 是 | - | 3.12 |
+| `rpds-py` | 0.23.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `rpds-py` | 0.25.1 | 其他 | 是 | 2026-08-17 | 3.12 |
+| `rpds-py` | 0.26.0 | 其他 | 是 | - | 3.12 |
+| `rpds-py` | 0.27.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `rpds-py` | 0.27.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rpds-py` | 0.30.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rpds-py` | 2026.5.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rpds-py` | 2026.6.3 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `rpeasings` | 0.4.6 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `rpg-map` | 0.1.0 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `rpgPy` | 0.15.13 | 其他 | 是 | - | 3.12 |
+| `rpgPy` | 0.16.0 | 其他 | 是 | - | 3.12 |
+| `rpi-camera-ensemble` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `rpi-ws281x` | 4.3.4 | 其他 | 是 | - | 3.12 |
+| `rpkbin` | 0.1.16 | 其他 | 否 | - | 3.12 |
+| `rpm-rs` | 0.25.1 | 其他 | 是 | 2026-09-14 | 3.12 |
+| `rpmautospec-core` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `rpmfile` | 2.2.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `rpnpy` | 3.4 | 其他 | 否 | - | 3.12 |
+| `rppxml` | 0.1.4 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rpsutil` | 0.0.1 | 基础设施与云服务 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rpyc` | 6.0.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `rpyc-ng` | 7.0.15 | 其他 | 否 | - | 3.12 |
+| `rpycdec` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `rq` | 2.10.0 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `rq-dashboard` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `rq-scheduler` | 0.14.0 | 基础设施与云服务 | 否 | 2026-07-04 | 3.12 |
+| `rqdb` | 1.6.5 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `rql` | 1.0.2 | 其他 | 是 | - | 3.12 |
+| `rqrcode` | 0.0.1 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rqtreemesh` | 1.0.1 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rr-webapi` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `rra-tools` | 1.0.28 | 其他 | 否 | - | 3.12 |
+| `rrdtool-bindings` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `rregex` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `rs-bpe` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13 |
+| `rs1090` | 0.6.0 | 其他 | 是 | 2026-08-02 | 3.12, 3.13, 3.14, 3.15 |
+| `rsa` | 4.9.1 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `rsadpy` | 0.12.21 | 其他 | 否 | - | 3.12 |
+| `rsbio-seq` | 0.1.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rscheduler` | 0.2.1 | 基础设施与云服务 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rschip` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `rsconnect` | 1.30.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `rsconnect_python` | 1.30.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rsdos` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `RSeQC` | 5.0.5 | 其他 | 否 | - | 3.12 |
+| `rshf` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `rshrf` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `rsinstrument` | 1.124.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `rsjwt` | 0.0.4 | 其他 | 是 | 2026-09-15 | 3.12, 3.13, 3.14, 3.15 |
+| `rsl-rl-lib` | 5.4.2 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `rslattice` | 0.1.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rsm-lang` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `rsp_jupyter_extensions` | 0.27.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `rspace-client` | 2.7.2 | 其他 | 否 | - | 3.12 |
+| `rspx` | 0.1.2 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `rspy-chess` | 0.1.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `rspy-utilities` | 0.1.1 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `rspyai` | 0.0.4 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rss-parser` | 4.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `rss2podcast` | 0.19.0 | 其他 | 否 | - | 3.12 |
+| `rssdk` | 3.19 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `rsshogi` | 1.2.5 | Web 与网络 | 是 | - | 3.12 |
+| `rst-queue` | 0.1.9 | 基础设施与云服务 | 是 | - | 3.12 |
+| `rst2pdf` | 0.105 | 通用办公 | 否 | - | 3.12 |
+| `rstapi` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `rstar` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rstar-python` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rstar-python` | 0.2.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `rstcheck` | 6.3.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `rstcheck-core` | 1.3.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `rstgen` | 26.8.0 | 其他 | 否 | - | 3.12 |
+| `rstr` | 3.2.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `rstypes` | 0.1.1 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rsv` | 1.5.3 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rt` | 3.8.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `rtb-data` | 2.0.0 | 数据科学与计算 | 否 | 2026-09-15 | 3.12 |
+| `rtbhouse-sdk` | 16.1.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `rtdi_kafkaavro` | 0.11.7 | 基础设施与云服务 | 否 | - | 3.12 |
+| `rtest` | 0.0.46 | 其他 | 是 | - | 3.12 |
+| `rtf-tokenize` | 1.0.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rtfde` | 0.1.2.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `rtfparse` | 0.9.5 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `rtfunicode` | 2.3 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `rtk-hermes` | 1.2.3 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `rtmidi2` | 1.4.1 | 其他 | 是 | - | 3.12 |
+| `RTModel` | 3.3 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rtoml` | 0.13.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rtoml` | 0.14.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `rtorrent-rpc` | 0.9.7 | Web 与网络 | 否 | - | 3.12 |
+| `rtp` | 0.0.4 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rtree` | 1.4.1 | 其他 | 是 | 2026-07-13 | 3.12 |
+| `rtslib-fb` | 2.2.4 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `rtsvg` | 0.1.23.20260420 | 其他 | 否 | - | 3.12 |
+| `rttt` | 1.9.2 | 其他 | 否 | - | 3.12 |
+| `ruamel-yaml` | 0.15.81 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `ruamel-yaml-clib` | 0.2.14 | 其他 | 是 | 2026-07-26 | 3.12 |
+| `ruamel-yaml-clibz` | 0.3.7 | 其他 | 是 | 2026-07-06 | 3.12 |
+| `ruamel.yaml.clib` | 0.2.15 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `ruamel.yaml.string` | 0.1.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `ruapu` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rubforge` | 5.2.5 | 其他 | 否 | - | 3.12 |
+| `rubigramclient` | 1.7.43 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `rubin-repertoire` | 2.1.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `rubix-py` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `rubka` | 8.1.10 | 其他 | 否 | - | 3.12 |
+| `rubkey` | 2.0.8 | 其他 | 否 | - | 3.12 |
+| `rubplus` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `rubpy` | 7.3.5 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `rubric` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `rucio` | 41.2.0 | 其他 | 否 | - | 3.12 |
+| `rucio-clients` | 41.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rucio-mcp` | 0.9.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `ruckig` | 0.19.4 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14, 3.15 |
+| `rudder-sdk-python` | 2.1.4 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `rudder-sdk-python` | 2.1.9 | 其他 | 否 | - | 3.12 |
+| `rude` | 0.1a4 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `ruf-common` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `ruff` | 0.1.8 | 开发工具与测试 | 是 | - | 3.12 |
+| `ruff` | 0.11.13 | 开发工具与测试 | 是 | 2026-08-16 | 3.12 |
+| `ruff` | 0.12.12 | 开发工具与测试 | 是 | - | 3.12 |
+| `ruff` | 0.13.3 | 开发工具与测试 | 是 | - | 3.12 |
+| `ruff` | 0.15.13 | 开发工具与测试 | 是 | 2026-06-06 | 3.12 |
+| `ruff` | 0.15.22 | 开发工具与测试 | 是 | 2026-09-09 | 3.12 |
+| `ruff` | 0.16.10 | 开发工具与测试 | 是 | - | 3.12 |
+| `ruff` | 0.16.9 | 开发工具与测试 | 是 | - | 3.12 |
+| `ruff` | 0.4.10 | 开发工具与测试 | 是 | 2026-08-16 | 3.12 |
+| `ruff` | 0.6.9 | 开发工具与测试 | 是 | 2026-08-16 | 3.12 |
+| `ruff` | 0.7.4 | 开发工具与测试 | 是 | 2026-08-16 | 3.12 |
+| `ruff` | 0.9.10 | 开发工具与测试 | 是 | 2026-09-12 | 3.12 |
+| `ruff-api` | 0.1.0 | 开发工具与测试 | 是 | 2026-09-09 | 3.12 |
+| `ruff-format` | 0.5.2 | 开发工具与测试 | 是 | 2026-08-01 | 3.13, 3.14, 3.15 |
+| `ruff-lsp` | 0.0.62 | 开发工具与测试 | 否 | - | 3.12 |
+| `ruff-sync` | 0.1.8 | 开发工具与测试 | 否 | - | 3.12 |
+| `ruffly-all` | 0.6.2 | 开发工具与测试 | 是 | 2026-07-31 | 3.12 |
+| `rugosa` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `rule-audit` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `rule-engine` | 5.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `rule-engine` | 5.0.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `rule30py` | 0.3.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `rulebricks` | 2.6.3 | 其他 | 否 | - | 3.12 |
+| `ruleminer` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `ruleopt` | 1.2.1 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `rules` | 3.5 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `rumdl` | 0.2.45 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `rumoca` | 0.9.20 | 其他 | 是 | 2026-08-24 | 3.13, 3.14, 3.15 |
+| `run-codeql` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `run-yonder` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `run_with_logger` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `runapi-core` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `runapi-nano-banana` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `runapi-seedance` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `runapi-wan` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `runcell` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `runch` | 1.11.1 | 其他 | 否 | - | 3.12 |
+| `runcycles-openai-agents` | 0.3.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `rundec` | 0.7 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `runenv` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `runestone` | 7.13.8 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `runestone-petljadoc` | 3.1.2.10 | 其他 | 否 | - | 3.12 |
+| `runez` | 5.9.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `RunFeemsSim` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `runhic` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `runkmc` | 0.1.1 | 其他 | 否 | 2026-08-01 | 3.12 |
+| `runlayer-hooks-sdk` | 0.2.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `runlog-schema` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `runnerase` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `runnylib` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `runopsy-adapter` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `runopsy-bench` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `runopsy-collector` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `runopsy-server` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `runpane` | 2.4.67 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `runplz` | 3.15.2 | 其他 | 否 | - | 3.12 |
+| `runpod` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `runpod-flash` | 1.19.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `runps` | 4.1.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `runqd` | 0.4.17 | 其他 | 否 | 2026-08-01 | 3.12 |
+| `runrestic` | 0.5.31 | 其他 | 否 | - | 3.12 |
+| `runrms` | 0.7.5 | 其他 | 否 | - | 3.12 |
+| `runs` | 1.3.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `runsmith` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `runspace-agent` | 0.4.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `runspec` | 0.50.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `runstats` | 2.0.0 | 其他 | 是 | 2026-07-08 | 3.12 |
+| `runtilities` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `runtime-builder` | 0.1.5 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `runtime-narrative` | 1.5.4 | 其他 | 否 | - | 3.12 |
+| `runtm` | 0.2.140 | 其他 | 否 | - | 3.12 |
+| `runtm-api` | 0.2.140 | Web 与网络 | 否 | - | 3.12 |
+| `runtm-worker` | 0.2.140 | 其他 | 否 | - | 3.12 |
+| `runtui` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `runtype` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `runware` | 0.5.24 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `runware-sdk` | 1.6.9 | 其他 | 否 | - | 3.12 |
+| `runwayml` | 5.19.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `runwhen-platform-mcp` | 2026.8.14.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `ruptures` | 1.1.10 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `ruranges` | 0.2.7 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `ruranges` | 0.2.9 | 其他 | 是 | - | 3.12 |
+| `ruranges-py` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `rusaint` | 0.16.3 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rushdb` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `rushti` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `rusket` | 0.1.94 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rusmppyc` | 0.4.0a2 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `ruspectroscopy-tools` | 0.0.3 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.15 |
+| `rust-agent-engine` | 0.2.7 | AI 与机器学习 | 是 | - | 3.12 |
+| `rust-annie` | 0.2.3 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `rust-civit-comfy-bindings` | 0.2.12 | 其他 | 是 | - | 3.12 |
+| `rust-code-analysis-python` | 0.0.4 | 其他 | 是 | 2026-08-24 | 3.12, 3.13 |
+| `rust-fastdb` | 0.1.0 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `rust-fatigue` | 0.1.8 | 其他 | 是 | - | 3.12 |
+| `rust-geo-python` | 0.1.8 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `rust-graph` | 0.1.2 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rust-inspector` | 0.2.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `rust-itertools` | 0.0.1 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `rust-just` | 1.58.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `rust-mahjong` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13 |
+| `rust-native-keyring` | 0.2.0 | 基础设施与云服务 | 是 | 2026-08-01 | 3.12, 3.13, 3.14 |
+| `rust-neotools` | 0.0.6 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rust-nurbs` | 0.28.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rust-pgn-reader-python-binding` | 4.0.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `rust-py-cache` | 0.2.3 | 其他 | 是 | - | 3.12 |
+| `rust-reversi` | 1.4.4 | 其他 | 是 | 2026-08-25 | 3.12, 3.13 |
+| `rust-sasa-python` | 0.7.2 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `rust-sasa-python` | 0.7.3 | 其他 | 是 | - | 3.12 |
+| `rust-simulation-tools` | 0.2.5 | 其他 | 是 | - | 3.12 |
+| `rust-template` | 0.2.12 | 其他 | 是 | - | 3.12 |
+| `rust-vocab` | 0.1.3 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rust_python_jsonpatch` | 0.1.11 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `rust_x3dh` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rustalib` | 0.3.4 | 其他 | 是 | - | 3.12 |
+| `rustamer` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `rustat-python-api` | 0.10.0 | Web 与网络 | 是 | - | 3.12 |
+| `rustbpe` | 0.1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rustdash` | 1.0.1 | 其他 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `rusterize` | 0.9.1 | 其他 | 是 | - | 3.12 |
+| `rustfits` | 0.1.8 | 其他 | 是 | - | 3.12 |
+| `rustflow` | 0.1.0 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `rustfluent` | 0.1.0a8 | 其他 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `rustfuzz` | 0.1.38 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `rustgi` | 0.1.22 | 其他 | 是 | 2026-08-04 | 3.12, 3.13 |
+| `rustici_software_cloud_v2` | 5.0.0 | 基础设施与云服务 | 否 | 2026-08-25 | 3.12 |
+| `rustima` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `rustlens` | 0.6.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rustmssql-python` | 0.1.10 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `rustoml` | 0.13.0 | 其他 | 是 | 2026-09-11 | 3.12, 3.13, 3.14 |
+| `rustpdf` | 0.4.8 | 通用办公 | 是 | - | 3.12 |
+| `rustpix` | 1.1.3 | 其他 | 是 | - | 3.12 |
+| `rustpy` | 0.3.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rustpy-toolkit` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rustpy-xlsxwriter` | 0.6.1 | 通用办公 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `rustscenic` | 0.4.7 | 其他 | 是 | - | 3.12 |
+| `rustshogi` | 0.8.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `rustsim` | 0.1.13 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `rustup` | 1.29.0.1 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rustup-init-bin` | 1.29.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rustworkx` | 0.17.1 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `rustworkx` | 0.18.0 | 其他 | 是 | 2026-07-07 | 3.12 |
+| `rustxes` | 0.2.11 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rusty-agent-sdk` | 0.1.0 | AI 与机器学习 | 是 | 2026-08-16 | 3.12 |
+| `rusty-logger` | 0.3.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `rusty-polygon-geohasher` | 0.6.4 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `rusty-todo-md` | 1.10.2 | 其他 | 是 | - | 3.12 |
+| `rusty-validator` | 0.1.1rc3 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `rusty-zip` | 0.1.0a2 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `rusty_tags` | 0.7.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rustycalc` | 0.2.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `rustymimi` | 0.4.1 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `rustynum` | 0.1.7 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `rustypot` | 1.5.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `rustyrs` | 0.5.5 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14 |
+| `rustyzipper` | 1.1.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rut-validator` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `rutextnorm` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `rutificador` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `ruuid4` | 0.2.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `ruvon-sdk` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `ruyi` | 0.51.0 | 其他 | 否 | - | 3.12 |
+| `rvl` | 1.0.4 | 其他 | 是 | - | 3.12 |
+| `rvt-monitor` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `rwkv` | 0.8.32 | 其他 | 否 | - | 3.12 |
+| `rwmapeditor_exgcdwu` | 1.8.7.9 | 其他 | 否 | - | 3.12 |
+| `rwslib` | 1.2.15 | 其他 | 否 | - | 3.12 |
+| `RWTHColors` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `rwthomework` | 0.0.4.8 | 其他 | 否 | - | 3.12 |
+| `Rx` | 1.6.3 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `Rx` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `rxfoundry.clients.cwp-api` | 1.16.0.5427 | Web 与网络 | 否 | - | 3.12 |
+| `rxfoundry.clients.swifty-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `rxfoundry.clients.swifty-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `rxfoundry.clients.swifty-oauth-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `rxfoundry.clients.swifty-oauth-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `rxfoundry.clients.swifty-receiver-api` | 1.14.0.5400 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `rxfoundry.clients.swifty-receiver-api` | 1.16.0.5427 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `rxing` | 0.1.0 | 其他 | 是 | 2026-08-01 | 3.12, 3.13 |
+| `rxml` | 2.4.1 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `rxon` | 1.0b15 | 其他 | 否 | - | 3.12 |
+| `ry` | 0.0.99 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `rya` | 0.2.43 | 其他 | 否 | - | 3.12 |
+| `ryaml` | 0.5.1 | 其他 | 是 | - | 3.12 |
+| `ryeos-core` | 0.1.46 | 其他 | 否 | - | 3.12 |
+| `ryft_sdk` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `rykit` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `ryl` | 0.21.0 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `ryland` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `rym-lpath` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `ryp` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `rypi` | 2026.7.14.0 | 其他 | 否 | - | 3.12 |
+| `ryry-cli` | 7.28 | 其他 | 否 | - | 3.12 |
+| `ryutils` | 9.0.19 | 其他 | 否 | - | 3.12 |

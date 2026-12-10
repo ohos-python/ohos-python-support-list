@@ -1,5693 +1,5878 @@
-# P 开头的 Python 包（5,687 个）
+# P 开头的 Python 包（5,872 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `p-brain` | 3.1.7 | 其他 | 否 | - |
-| `p-template-generator` | 1.2.21 | 其他 | 否 | - |
-| `p115center-sdk` | 0.0.17 | 其他 | 是 | - |
-| `p115cipher` | 0.0.5.4 | 其他 | 否 | 2026-08-25 |
-| `p115client` | 0.0.9.6.5.1 | 其他 | 否 | 2026-08-25 |
-| `p115oss` | 0.1.2 | 其他 | 否 | 2026-08-25 |
-| `p115tinydav` | 0.0.5.5.1 | 其他 | 否 | - |
-| `p123api` | 3.1.0 | 其他 | 否 | 2026-09-09 |
-| `p123client` | 0.0.9.4 | 其他 | 否 | - |
-| `p2api` | 1.1.9 | 其他 | 否 | - |
-| `p2bit` | 0.1.62 | 其他 | 否 | - |
-| `p2pclient` | 0.3.0 | 其他 | 否 | - |
-| `p3lib` | 1.1.169 | 其他 | 否 | 2026-09-09 |
-| `p4cmd` | 2.11.2 | 其他 | 否 | - |
-| `p4p` | 4.2.2 | 其他 | 是 | - |
-| `p4tools` | 0.23.0 | 其他 | 否 | - |
-| `p95` | 0.15.0 | 其他 | 是 | 2026-08-27 |
-| `p_tqdm` | 1.4.2 | 其他 | 否 | 2026-08-18 |
-| `paas_service` | 3.1.0 | 其他 | 否 | - |
-| `pabo` | 0.1.3 | 其他 | 是 | 2026-09-02 |
-| `pabulib-checker` | 1.0.8 | 其他 | 否 | - |
-| `pacifico` | 0.0.9.43 | 其他 | 否 | - |
-| `package-alert` | 0.7.1 | 其他 | 否 | - |
-| `package-events-bus` | 0.1.45 | 其他 | 否 | - |
-| `package-utils` | 0.8.5 | 其他 | 否 | 2026-08-31 |
-| `packagediscovery` | 0.3.0 | 其他 | 否 | - |
-| `packageurl-python` | 0.17.6 | 其他 | 否 | 2026-07-12 |
-| `packaging` | 26.2 | 其他 | 否 | 2026-08-19 |
-| `packaging-legacy` | 23.0.post0 | 其他 | 否 | 2026-07-07 |
-| `packbits` | 0.6 | 其他 | 否 | 2026-07-07 |
-| `packet-framing` | 0.3.0 | 其他 | 否 | - |
-| `packflow` | 0.4.0 | 其他 | 否 | - |
-| `packify` | 0.3.4 | 其他 | 否 | - |
-| `packingcubes` | 0.6.6 | 其他 | 否 | - |
-| `packmol` | 21.2.3 | 其他 | 是 | 2026-09-15 |
-| `packmol-memgen-minimal` | 1.1.24 | 其他 | 否 | - |
-| `packt` | 1.10.8 | 其他 | 否 | - |
-| `pacs008` | 0.0.9 | 其他 | 否 | - |
-| `pacs008-mcp` | 0.0.8 | AI 与机器学习 | 否 | - |
-| `pact-agents` | 1.2.0 | AI 与机器学习 | 否 | - |
-| `pact-passport` | 0.8.1 | 其他 | 否 | - |
-| `pact-python-cli` | 2.6.0.1 | 其他 | 是 | 2026-09-15 |
-| `pact-python-ffi` | 0.5.4.1 | 其他 | 是 | 2026-07-29 |
-| `pactown` | 0.1.173 | 其他 | 否 | 2026-09-17 |
-| `pactus-grpc` | 1.16.0 | Web 与网络 | 否 | - |
-| `padacioso` | 2.2.6a1 | 其他 | 否 | 2026-09-14 |
-| `paddle-python-sdk` | 1.15.0 | 其他 | 否 | 2026-09-09 |
-| `paddle_bfloat` | 0.1.7 | 其他 | 是 | 2026-08-31 |
-| `paddleocr` | 3.7.0 | 其他 | 是 | 2026-07-27 |
-| `paddlepaddle` | 3.5.0 | 其他 | 是 | 2026-07-21 |
-| `paddlex` | 3.7.2 | 其他 | 是 | 2026-09-09 |
-| `padmy` | 0.29.2 | 其他 | 否 | 2026-08-29 |
-| `pafy` | 0.5.5 | 其他 | 否 | 2026-07-24 |
-| `page-dewarp` | 0.3.4 | 其他 | 否 | - |
-| `page_book_generator` | 0.1.6 | 其他 | 否 | - |
-| `pagebar` | 0.1.5 | 其他 | 否 | - |
-| `pagefind` | 1.5.2 | 其他 | 否 | 2026-08-05 |
-| `pagefind-bin` | 1.5.2 | 其他 | 是 | 2026-09-15 |
-| `pagefind-bin-extended` | 1.5.2 | 其他 | 是 | 2026-09-09 |
-| `pagent` | 0.7.24 | 其他 | 否 | - |
-| `pagerduty` | - | 其他 | 否 | - |
-| `pagerduty` | 7.0.1 | 其他 | 否 | - |
-| `pagerduty-mcp` | 1.1.0 | AI 与机器学习 | 否 | 2026-09-09 |
-| `pagetomd` | 0.4.5 | 其他 | 否 | - |
-| `pageviewapi` | 0.5.0 | 其他 | 否 | - |
-| `paginate` | 0.5.7 | 其他 | 否 | 2026-07-02 |
-| `paho-mqtt` | 1.6.1 | 基础设施与云服务 | 否 | 2026-08-18 |
-| `paho-mqtt` | 2.1.0 | 基础设施与云服务 | 否 | 2026-08-18 |
-| `paicorelib` | 2.0.0 | 其他 | 否 | - |
-| `pain001` | 0.0.60 | 其他 | 否 | - |
-| `painted` | 0.14.0 | 其他 | 否 | - |
-| `paircode` | 0.14.3 | 其他 | 否 | - |
-| `pait` | 1.2 | 其他 | 否 | - |
-| `pajgps-api` | 0.4.0 | Web 与网络 | 否 | 2026-09-15 |
-| `paka.breadcrumbs` | 1.3.3 | 其他 | 否 | - |
-| `paka.cmark` | 2.4.1 | 其他 | 是 | - |
-| `paka.feedgenerator` | 1.5.2 | 其他 | 否 | - |
-| `paka.webstatic` | 3.3.2 | 其他 | 否 | - |
-| `paker` | 2.0.0 | 其他 | 是 | 2026-09-15 |
-| `pakgender` | 0.1.61 | 其他 | 否 | - |
-| `palace-opds` | 45.3.0 | 其他 | 否 | - |
-| `palaia` | 2.8.0 | 其他 | 否 | 2026-08-31 |
-| `palb-py` | 0.1.2 | 其他 | 是 | 2026-07-31 |
-| `palfrey` | 0.2.0 | 其他 | 否 | 2026-08-27 |
-| `Palima` | 1.15.6 | 其他 | 否 | - |
-| `palinex` | 0.4.2 | 其他 | 否 | - |
-| `palinode` | 0.13.0 | 其他 | 否 | - |
-| `palisade` | 0.1.4 | 其他 | 是 | - |
-| `pallets-sphinx-themes` | 2.5.0 | 开发工具与测试 | 否 | 2026-07-27 |
-| `PaLM-rlhf-pytorch` | 0.7.5 | AI 与机器学习 | 否 | 2026-08-28 |
-| `palmerpenguins` | 0.1.6 | 其他 | 否 | 2026-07-24 |
-| `palmwtc` | 0.4.2 | 其他 | 否 | - |
-| `pals_schema` | 0.3.0 | 其他 | 否 | 2026-08-28 |
-| `pam-python` | 0.2.7 | 其他 | 否 | - |
-| `pamda` | 2.10.0 | 其他 | 否 | - |
-| `pami` | 2026.7.29.1 | 其他 | 否 | 2026-08-26 |
-| `pamqp` | 4.0.0 | 其他 | 否 | 2026-07-03 |
-| `pan-airs-api-mgmt-sdk` | 0.4.0 | Web 与网络 | 否 | - |
-| `pan-aisecurity` | 0.11.0 | 基础设施与云服务 | 否 | 2026-08-28 |
-| `pan-os-python` | 1.13.1 | 其他 | 否 | 2026-09-10 |
-| `pan-scm-cli` | 2.0.0 | 其他 | 否 | - |
-| `pan-scm-sdk` | 0.15.1 | 其他 | 否 | 2026-08-29 |
-| `panasonic_ac_models` | 1.1.5 | 其他 | 否 | - |
-| `pancake-framework` | 0.2.8 | 其他 | 否 | - |
-| `pancakes-orm` | 6.2.10 | 数据库与存储 | 否 | - |
-| `pancalc-tools` | 0.2.4 | 其他 | 否 | - |
-| `pancharts` | 0.1.8.2 | 其他 | 否 | - |
-| `panchi` | 1.2.0 | 其他 | 否 | - |
-| `panda-client-light` | 2.0.6 | 其他 | 否 | - |
-| `panda-pytest-assertions` | 0.3.1 | 开发工具与测试 | 否 | - |
-| `panda-ronin` | 0.3.1 | 其他 | 否 | - |
-| `panda3d-interrogate` | 0.11.2 | 其他 | 是 | 2026-07-27 |
-| `pandadock` | 4.1.1 | 其他 | 否 | - |
-| `pandamap` | 4.3.0 | 其他 | 否 | - |
-| `pandapipes` | 0.14.0 | 其他 | 否 | 2026-08-25 |
-| `pandapower` | 3.5.6 | 其他 | 否 | - |
-| `pandaprobe` | 0.5.0 | 其他 | 否 | - |
-| `pandare` | 1.8.85 | 其他 | 否 | - |
-| `pandas` | 1.5.3 | 数据科学与计算 | 是 | 2026-08-19 |
-| `pandas` | 2.1.4 | 数据科学与计算 | 是 | 2026-08-15 |
-| `pandas` | 2.2.2 | 数据科学与计算 | 是 | 2026-08-15 |
-| `pandas` | 2.2.3 | 数据科学与计算 | 是 | 2026-08-05 |
-| `pandas` | 2.3.1 | 数据科学与计算 | 是 | 2026-08-15 |
-| `pandas` | 2.3.3 | 数据科学与计算 | 是 | 2026-08-05 |
-| `pandas` | 3.0.0 | 数据科学与计算 | 是 | 2026-08-15 |
-| `pandas` | 3.0.2 | 数据科学与计算 | 是 | 2026-06-09 |
-| `pandas` | 3.0.3 | 数据科学与计算 | 是 | 2026-07-23 |
-| `pandas` | 3.0.5 | 数据科学与计算 | 是 | 2026-08-20 |
-| `pandas-access` | 0.0.1 | 数据科学与计算 | 否 | 2026-07-09 |
-| `pandas-checks` | 2.0.2 | 数据科学与计算 | 否 | - |
-| `pandas-contract` | 0.11.5 | 数据科学与计算 | 否 | - |
-| `pandas-flavor` | 0.8.1 | 数据科学与计算 | 否 | 2026-07-04 |
-| `pandas-gbq` | 0.35.1 | 数据科学与计算 | 否 | 2026-09-14 |
-| `pandas-openscm` | 0.9.2 | 数据科学与计算 | 否 | - |
-| `pandas-plink` | 2.3.2 | 数据科学与计算 | 是 | - |
-| `pandas-sns-2-part1` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `pandas-sns-2-part3` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `pandas-sns-2-part4` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `pandas-sns-2-part5` | 0.9.0 | 数据科学与计算 | 否 | - |
-| `pandas-summary` | 0.2.0 | 数据科学与计算 | 否 | 2026-07-09 |
-| `pandas-ta` | 0.4.71b0 | 数据科学与计算 | 否 | 2026-08-08 |
-| `pandas-ta-classic` | 0.8.32 | 数据科学与计算 | 否 | - |
-| `pandas-vet` | 2023.8.2 | 数据科学与计算 | 否 | 2026-07-16 |
-| `pandas_market_calendars` | 5.4.0 | 数据科学与计算 | 否 | 2026-08-27 |
-| `pandasv2` | 2.4.4 | 数据科学与计算 | 否 | - |
-| `pandavro` | 1.9.0 | 其他 | 否 | 2026-08-08 |
-| `pandm` | 0.23.0 | 其他 | 否 | - |
-| `pandoc` | 2.4 | 其他 | 否 | 2026-08-18 |
-| `pandoc-cli-ohos` | 3.9 | 其他 | 是 | 2026-07-30 |
-| `pandoc-include` | 1.4.4 | 其他 | 否 | 2026-08-25 |
-| `pandoc-numbering` | 3.6.0.0 | 其他 | 否 | - |
-| `pandoc-tex-numbering` | 1.3.4 | 其他 | 否 | - |
-| `pandocfilters` | 1.4.3 | 其他 | 否 | 2026-08-25 |
-| `pandocfilters` | 1.5.1 | 其他 | 否 | 2026-07-11 |
-| `pandora` | 1.8.1 | 其他 | 是 | 2026-09-10 |
-| `pandora-tiktoken` | 0.3.1 | 其他 | 是 | 2026-08-16 |
-| `pandora_plugin_libsgm` | 1.5.8 | 其他 | 否 | - |
-| `panel-compiler` | 0.1.9 | 其他 | 否 | - |
-| `panel-flowdash` | 0.1.0b5 | 其他 | 否 | - |
-| `panel-live-server` | 0.5.0 | 其他 | 否 | - |
-| `panel-material-ui` | 0.14.2 | 其他 | 否 | 2026-09-09 |
-| `panel-tiles` | 0.3.0 | 其他 | 否 | - |
-| `panelsplit` | 2.1.0 | 其他 | 否 | - |
-| `panen-tweet` | 7.10.2026.2 | 其他 | 否 | - |
-| `panflute` | 2.3.1 | 其他 | 否 | 2026-08-28 |
-| `pangaeapy` | 1.1.2 | 其他 | 否 | - |
-| `pangram-sdk` | 1.0.0 | 其他 | 否 | - |
-| `pangres` | 4.2.1 | 其他 | 否 | 2026-08-27 |
-| `pangu` | 5.0.0 | 其他 | 否 | 2026-09-14 |
-| `panoptes-ui` | 1.6.0 | 其他 | 否 | - |
-| `panoptes-utils` | 0.5.3 | 其他 | 否 | - |
-| `panopticas` | 0.0.19 | 其他 | 否 | - |
-| `panorama-super-cli` | 1.12.1 | 其他 | 否 | - |
-| `panphon` | 0.22.2 | 其他 | 否 | - |
-| `pansi` | 2024.11.0 | 其他 | 否 | 2026-07-23 |
-| `panta-sim` | 1.6.0 | 其他 | 是 | 2026-08-04 |
-| `panther` | 5.5.0 | 其他 | 否 | - |
-| `panzi-json-logic` | 1.0.1 | 其他 | 否 | 2026-07-05 |
-| `PAOFLOW` | 2.9.3 | 其他 | 否 | - |
-| `paper-distiller` | 1.12.0 | 其他 | 否 | - |
-| `paper-docx` | 0.1.2 | 通用办公 | 否 | - |
-| `paper-mcp` | 0.7.0 | AI 与机器学习 | 否 | - |
-| `paper-plane-x-cli` | 0.1.8 | 其他 | 否 | - |
-| `paper-pptx` | 0.1.2 | 通用办公 | 否 | - |
-| `paper-qa` | 2026.8.12 | 其他 | 否 | - |
-| `paper-xlsx` | 0.2.0 | 通用办公 | 否 | - |
-| `paperless-asn-qr-codes` | 0.6.1.dev6 | 其他 | 否 | - |
-| `papermill` | 2.7.0 | 其他 | 否 | 2026-09-09 |
-| `papers-cli` | 2.17.2 | 其他 | 否 | - |
-| `papis` | 0.16.0 | 其他 | 否 | - |
-| `papr_memory` | 2.28.0 | 其他 | 否 | 2026-09-17 |
-| `papycli` | 0.18.1 | 其他 | 否 | - |
-| `par-cli-tts` | 0.6.1 | 其他 | 否 | - |
-| `par-sieve` | 1.5.0 | 其他 | 是 | 2026-07-27 |
-| `par2-circadian` | 1.1.8 | 其他 | 否 | - |
-| `par_ai_core` | 0.5.9 | AI 与机器学习 | 否 | - |
-| `paracelsus` | 0.15.0 | 其他 | 否 | 2026-07-09 |
-| `paraclient` | 1.37.5 | 其他 | 否 | - |
-| `parad` | 2.2.3 | 其他 | 否 | - |
-| `paradex-py` | 0.6.3 | 其他 | 是 | - |
-| `paradict` | 0.0.16 | 其他 | 否 | 2026-07-16 |
-| `paradigma` | 1.1.2 | 其他 | 否 | - |
-| `paradoxmachines-dlt-sources` | 0.1.0a9 | 其他 | 否 | - |
-| `paragraphs` | 1.0.1 | 其他 | 否 | 2026-07-06 |
-| `parajax` | 0.3.3 | 其他 | 否 | - |
-| `parallel-pandas` | 0.8 | 数据科学与计算 | 否 | 2026-08-29 |
-| `parallel-sparse-tools` | 0.2.5 | 其他 | 是 | 2026-07-31 |
-| `parallel-web-tools` | 0.9.2 | Web 与网络 | 否 | 2026-09-15 |
-| `parallelhours-mcp` | 0.2.1 | AI 与机器学习 | 否 | - |
-| `parallelworkloads` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `parallelworks-client` | 7.91.0 | 其他 | 否 | 2026-08-28 |
-| `param` | 2.4.1 | 其他 | 否 | 2026-08-05 |
-| `parameter-decorators` | 0.0.2 | 其他 | 否 | 2026-08-19 |
-| `parameter-expansion-patched` | 0.3.1 | 其他 | 否 | 2026-07-13 |
-| `parameterized` | 0.9.0 | 其他 | 否 | 2026-07-13 |
-| `parametrix` | 0.1.7 | 其他 | 否 | - |
-| `parametrize` | 0.1.1 | 其他 | 否 | 2026-07-16 |
-| `parametrize-from-file` | 0.21.0 | 其他 | 否 | 2026-07-08 |
-| `paramiko` | 5.0.0 | 其他 | 否 | 2026-07-15 |
-| `paramrf` | 0.32.0 | 其他 | 是 | - |
-| `paramsx` | 2.3.1 | 其他 | 否 | - |
-| `paramz` | 0.10.0 | 其他 | 否 | 2026-08-28 |
-| `parao` | 0.1.4 | 其他 | 否 | - |
-| `parasail` | 1.3.4 | 其他 | 是 | 2026-07-27 |
-| `paraug` | 0.7.0 | 其他 | 否 | - |
-| `parax` | 0.10.6 | 其他 | 否 | - |
-| `parcllabs` | 1.18.0 | 其他 | 否 | - |
-| `parfive` | 2.3.1 | 其他 | 否 | 2026-08-06 |
-| `parfor` | 2026.5.0 | 其他 | 否 | - |
-| `parglare` | 0.21.1 | 其他 | 否 | - |
-| `parityos` | 3.1.0 | 其他 | 否 | - |
-| `parkapi_sources` | 0.38.5 | 其他 | 否 | - |
-| `parllama` | 0.9.2 | 其他 | 否 | - |
-| `ParmEd` | 4.3.1 | 其他 | 是 | 2026-09-11 |
-| `parody-web` | 0.68.0 | Web 与网络 | 否 | 2026-08-28 |
-| `PAROS` | 2.0.0 | 其他 | 否 | - |
-| `parproc` | 0.7.1 | 其他 | 否 | - |
-| `parq-cli` | 0.2.0 | 其他 | 否 | - |
-| `parq-tools` | 0.5.3 | 其他 | 否 | - |
-| `parquet-py` | 0.2.1b0 | 数据科学与计算 | 是 | 2026-07-31 |
-| `parrygg` | 0.1.6 | 其他 | 否 | - |
-| `parsable` | 0.3.5 | 其他 | 否 | - |
-| `parse` | 1.22.1 | 其他 | 否 | 2026-07-13 |
-| `parse-1c-build` | 7.0.1 | 开发工具与测试 | 否 | - |
-| `parse-accept-language` | 0.1.2 | 其他 | 否 | 2026-06-30 |
-| `parse-changelog` | 1.0.11 | 其他 | 否 | - |
-| `parse-sdk` | 0.2.0 | 其他 | 否 | - |
-| `parse-trial-labs` | 0.5.0 | 其他 | 否 | - |
-| `parse-type` | 0.6.6 | 其他 | 否 | 2026-07-02 |
-| `parse_qwantz` | 2026.5.3 | 其他 | 否 | - |
-| `parse_qwantz` | 2026.8.0 | 其他 | 否 | - |
-| `parsec` | 3.17 | 其他 | 否 | 2026-08-19 |
-| `parsedatetime` | 2.6 | 其他 | 否 | 2026-07-12 |
-| `parsedmarc` | 11.0.3 | 其他 | 否 | - |
-| `parseforge` | 0.3.2 | 其他 | 否 | - |
-| `parsehub` | 2.1.11 | 其他 | 否 | 2026-08-28 |
-| `parsel` | 1.11.0 | 其他 | 否 | 2026-09-09 |
-| `parsel_text` | 2.0.2 | 其他 | 否 | - |
-| `parsely-dip` | 0.0.8 | 其他 | 否 | - |
-| `parseur-py` | 1.6.0 | 其他 | 否 | - |
-| `parsimoney` | 0.4.1 | 其他 | 否 | - |
-| `parsimonious` | 0.11.0 | 其他 | 否 | - |
-| `parsimonious` | 0.9.0 | 其他 | 否 | 2026-08-20 |
-| `parsimony-sec-edgar` | 0.0.2 | 其他 | 否 | - |
-| `parsley` | 1.3 | 其他 | 否 | 2026-07-16 |
-| `parsnip-cif` | 1.0.0 | 其他 | 是 | - |
-| `parso` | 0.8.7 | 其他 | 否 | 2026-07-10 |
-| `parsy` | 2.2 | 其他 | 否 | 2026-07-03 |
-| `partd` | 1.4.2 | 其他 | 否 | 2026-07-08 |
-| `partest` | 1.5.0 | 其他 | 否 | - |
-| `parth-dl` | 1.2.1 | 其他 | 否 | - |
-| `partial-injector` | 4.1.0 | 其他 | 否 | - |
-| `partial-json-fixer` | 0.5.3 | 其他 | 是 | 2026-07-27 |
-| `partial-json-parser` | 0.2.1.1.post7 | 其他 | 否 | 2026-07-02 |
-| `partialjson` | 1.1.0 | 其他 | 否 | 2026-07-05 |
-| `particle` | 1.0.0 | 其他 | 否 | 2026-07-03 |
-| `partition_igraph` | 0.0.8 | 其他 | 否 | - |
-| `partnermax` | 0.13.0 | 其他 | 否 | - |
-| `PartSegCore_compiled_backend` | 0.15.14 | 其他 | 是 | 2026-08-27 |
-| `parutils` | 1.3.7 | 其他 | 否 | - |
-| `parver` | 1 | 其他 | 否 | - |
-| `parver` | 1.0 | 其他 | 否 | 2026-07-03 |
-| `pashudhan_ai` | 0.4.0 | AI 与机器学习 | 否 | - |
-| `passacre` | 1.0.0 | 其他 | 是 | 2026-08-29 |
-| `passagemath-benzene` | 10.8.9 | 其他 | 是 | 2026-08-27 |
-| `passagemath-bliss` | 10.8.9 | 其他 | 是 | 2026-08-28 |
-| `passagemath-bootstrap` | 10.8.10rc1 | 其他 | 是 | - |
-| `passagemath-brial` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-buckygen` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-categories` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-categories` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-categories` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-cddlib` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-cddlib` | 10.8.9 | 其他 | 是 | 2026-09-10 |
-| `passagemath-cliquer` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-cmr` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-combinat` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-conf` | 10.8.7 | 其他 | 是 | 2026-08-18 |
-| `passagemath-conf` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-coxeter3` | 10.8.9 | 其他 | 是 | 2026-08-19 |
-| `passagemath-database-cunningham` | 10.8.10rc1 | 数据库与存储 | 否 | - |
-| `passagemath-database-kohel` | 10.8.10rc1 | 数据库与存储 | 否 | - |
-| `passagemath-database-mutation-class` | 10.8.10rc1 | 数据库与存储 | 否 | - |
-| `passagemath-database-odlyzko-zeta` | 10.8.10rc1 | 数据库与存储 | 是 | - |
-| `passagemath-database-stein-watkins-mini` | 10.8.10rc1 | 数据库与存储 | 是 | - |
-| `passagemath-database-symbolic-data` | 10.8.10rc1 | 数据库与存储 | 否 | - |
-| `passagemath-ecl` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-ecl` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-eclib` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-environment` | 10.8.10rc1 | 其他 | 否 | 2026-08-25 |
-| `passagemath-flint` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-frobby` | 10.8.7 | 其他 | 是 | 2026-08-01 |
-| `passagemath-gap` | 10.5.49 | 其他 | 是 | - |
-| `passagemath-gap` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-gap-pkg-agt-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - |
-| `passagemath-gap-pkg-caratinterface` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-gap-pkg-cddinterface` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-gap-pkg-ctbllib-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-ctbllib-data` | 10.8.7 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-curlinterface` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-gap-pkg-difsets-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - |
-| `passagemath-gap-pkg-factint-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 |
-| `passagemath-gap-pkg-float` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-gap-pkg-irredsol-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - |
-| `passagemath-gap-pkg-normalizinterface` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-gap-pkg-numericalsgps-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-primgrp-data` | 10.8.10rc1 | 数据科学与计算 | 是 | 2026-09-18 |
-| `passagemath-gap-pkg-primgrp-data` | 10.8.7 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-rcwa-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-semigroups` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-gap-pkg-sglppow-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - |
-| `passagemath-gap-pkg-simpcomp-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-smallgrp-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 |
-| `passagemath-gap-pkg-smallsemi-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-sonata-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-tomlib-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 |
-| `passagemath-gap-pkg-transgrp-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 |
-| `passagemath-gap-pkg-unitlib-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - |
-| `passagemath-gap-pkg-yangbaxter-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - |
-| `passagemath-gfan` | 10.8.9 | 其他 | 是 | 2026-08-19 |
-| `passagemath-giac` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-glpk` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-glucose` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-graphs` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-graphs` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-groups` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-gsl` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-highs` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-homfly` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-iml` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-kenzo` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-kissat` | 10.8.11 | 其他 | 是 | 2026-09-17 |
-| `passagemath-latte-4ti2` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-lcalc` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-libbraiding` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-libbraiding` | 10.8.9 | 其他 | 是 | 2026-08-19 |
-| `passagemath-libecm` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-linbox` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-lrslib` | 10.8.9 | 其他 | 是 | 2026-08-27 |
-| `passagemath-m4ri-m4rie` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-macaulay2-doc` | 10.8.10rc1 | 其他 | 是 | - |
-| `passagemath-maxima` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-mcqd` | 10.8.7 | 其他 | 是 | 2026-08-05 |
-| `passagemath-meataxe` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-modules` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-modules` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-modules` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-msolve` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-msolve` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-nauty` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-ntl` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-objects` | 10.8.10 | 其他 | 是 | 2026-09-15 |
-| `passagemath-objects` | 10.8.11 | 其他 | 是 | 2026-09-15 |
-| `passagemath-objects` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-objects` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-objects` | 10.8.9 | 其他 | 是 | 2026-08-19 |
-| `passagemath-palp` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-pari` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-pari-elldata` | 10.8.10rc1 | 其他 | 否 | 2026-09-09 |
-| `passagemath-pari-galdata` | 10.8.10rc1 | 其他 | 否 | - |
-| `passagemath-pari-galpol` | 10.8.10rc1 | 其他 | 是 | - |
-| `passagemath-pari-nflistdata` | 10.8.10rc1 | 其他 | 否 | - |
-| `passagemath-pari-nftables` | 10.8.10rc1 | 其他 | 否 | - |
-| `passagemath-pari-seadata` | 10.8.10rc1 | 其他 | 是 | - |
-| `passagemath-pari-seadata-big` | 10.8.10rc1 | 其他 | 否 | - |
-| `passagemath-pari-seadata-small` | 10.8.10rc1 | 其他 | 否 | - |
-| `passagemath-planarity` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-plantri` | 10.8.11 | 其他 | 是 | - |
-| `passagemath-plot` | 10.8.7 | 数据科学与计算 | 是 | 2026-08-19 |
-| `passagemath-polyhedra` | 10.8.13 | 其他 | 是 | - |
-| `passagemath-polyhedra` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-ppl` | 0.8.10.2 | 其他 | 是 | 2026-08-18 |
-| `passagemath-primesieve-primecount` | 0.1.1.2 | 其他 | 是 | 2026-08-16 |
-| `passagemath-qepcad` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-rankwidth` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-rubiks` | 10.8.9 | 其他 | 是 | 2026-08-27 |
-| `passagemath-schemes` | 10.8.7 | 其他 | 是 | - |
-| `passagemath-setup` | 10.8.10rc1 | 其他 | 否 | 2026-09-15 |
-| `passagemath-singular` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-sirocco` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-standard-no-symbolics` | 10.8.7 | 其他 | 是 | - |
-| `passagemath-sws2rst` | 10.8.10rc1 | 其他 | 否 | 2026-08-28 |
-| `passagemath-symbolics` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-sympow` | 10.8.9 | 其他 | 是 | - |
-| `passagemath-tachyon` | 10.8.7 | 其他 | 是 | 2026-08-19 |
-| `passagemath-tdlib` | 10.8.9 | 其他 | 是 | 2026-09-15 |
-| `passagemath-topcom` | 10.8.6 | 其他 | 是 | 2026-08-19 |
-| `passes-rs-py` | 4.0.2 | 其他 | 是 | 2026-07-31 |
-| `passlib` | 1.7.4 | 其他 | 否 | 2026-07-04 |
-| `passninja` | 1.5.1 | 其他 | 否 | - |
-| `passuth` | 0.3.3 | 其他 | 是 | 2026-08-19 |
-| `password-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
-| `password-gl` | 2.2.4 | 其他 | 否 | - |
-| `pastaq` | 0.11.5 | 其他 | 是 | - |
-| `Paste` | 3.10.1 | 其他 | 否 | 2026-08-28 |
-| `PasteDeploy` | 3.1.0 | 其他 | 否 | 2026-08-18 |
-| `pastel` | 0.2.1 | 其他 | 否 | 2026-07-02 |
-| `pastescript` | 3.7.0 | 其他 | 否 | 2026-08-08 |
-| `pastream` | 0.2.0.post2 | 其他 | 是 | - |
-| `patatt` | 0.8.0 | 其他 | 否 | 2026-09-14 |
-| `patch` | 1.16 | 其他 | 否 | 2026-07-05 |
-| `patch-cc` | 0.3.3 | 其他 | 否 | - |
-| `patch-manager` | 0.2.0 | 其他 | 否 | - |
-| `patch-ng` | 1.19.1 | 其他 | 否 | 2026-07-03 |
-| `patch-package` | 0.1.4 | 其他 | 否 | - |
-| `patch-package-py` | 0.2.1 | 其他 | 否 | - |
-| `patchdiff` | 1.0.0 | 其他 | 否 | - |
-| `patchelf` | 0.18.0.0 | 其他 | 是 | 2026-09-09 |
-| `patchelf` | 0.19.1.0 | 其他 | 是 | - |
-| `patcherctl` | 3.4.0 | 其他 | 否 | - |
-| `patcherly-connector` | 2.5.1 | 其他 | 否 | - |
-| `patchman` | 4.0.21 | 其他 | 否 | - |
-| `patchmatch-cython` | 0.1.4 | 其他 | 是 | 2026-07-27 |
-| `patchradar` | 2026.8.30 | 其他 | 否 | - |
-| `patchright` | 1.64.1 | 其他 | 是 | - |
-| `patchvec` | 0.5.9.1 | 其他 | 否 | - |
-| `patchworks` | 2.6.2 | 其他 | 否 | - |
-| `patchy` | 2.10.0 | 其他 | 否 | 2026-08-27 |
-| `patent-client-agents` | 0.26.4 | AI 与机器学习 | 否 | - |
-| `path` | 17.1.1 | 其他 | 否 | 2026-07-04 |
-| `path-and-address` | 2.0.1 | 其他 | 否 | 2026-08-19 |
-| `pathable` | 0.6.0 | 其他 | 否 | 2026-07-10 |
-| `pathbase` | 0.1.2 | 其他 | 否 | - |
-| `pathfinding-py` | 0.1.9 | 其他 | 是 | 2026-07-27 |
-| `pathlib` | 1.0.1 | 其他 | 否 | 2026-07-03 |
-| `pathlib-abc` | 0.5.2 | 其他 | 否 | 2026-07-12 |
-| `pathlib-artifactory` | 0.4.2 | 其他 | 否 | - |
-| `pathlib-mate` | 1.3.2 | 其他 | 否 | 2026-07-03 |
-| `pathlib2` | 2.3.7.post1 | 其他 | 否 | - |
-| `pathlib3x` | 2.0.3 | 其他 | 否 | 2026-07-13 |
-| `pathlibutil` | 0.3.8 | 其他 | 否 | - |
-| `pathling` | 9.8.0 | 其他 | 否 | 2026-08-31 |
-| `pathogen-embed` | 4.0.0 | 其他 | 否 | - |
-| `pathsim` | 0.25.0 | 其他 | 否 | - |
-| `pathspec` | 1.1.1 | 其他 | 否 | 2026-07-15 |
-| `pathway-subtyping` | 0.9.0 | 其他 | 否 | - |
-| `pathy` | 0.14.2 | 其他 | 否 | 2026-07-03 |
-| `pathy-svg` | 0.4.0 | 其他 | 否 | - |
-| `patiencediff` | 0.2.19 | 其他 | 是 | 2026-08-01 |
-| `patient-safety-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
-| `patito` | 0.8.6 | 其他 | 否 | 2026-09-11 |
-| `patool` | 4.0.5 | 其他 | 否 | 2026-08-05 |
-| `patroni` | 4.1.5 | 其他 | 否 | 2026-09-10 |
-| `patsy` | 1.0.2 | 其他 | 否 | 2026-07-11 |
-| `pattern_agentic_messaging` | 1.5.0 | AI 与机器学习 | 否 | - |
-| `pawagent` | 1.0.1 | 其他 | 否 | - |
-| `pawnlogic` | 0.3.2 | 其他 | 否 | - |
-| `paybridge-np` | 3.2.1 | 其他 | 否 | - |
-| `paybybot3` | 0.2.0 | 其他 | 否 | - |
-| `paygent-sdk` | 4.9.7 | 其他 | 否 | - |
-| `payi` | 0.1.0a183 | 其他 | 否 | - |
-| `payjpv2` | 1.1.0 | 其他 | 否 | - |
-| `payla-utils` | 0.3.26 | 其他 | 否 | 2026-08-27 |
-| `paylinker-django` | 0.1.6 | Web 与网络 | 否 | - |
-| `payloop` | 0.7.0 | 其他 | 否 | - |
-| `paymcp` | 0.8.4 | 其他 | 否 | - |
-| `payment_infra` | 1.0.7 | 其他 | 否 | - |
-| `payments-py` | 1.15.1 | 其他 | 否 | 2026-09-14 |
-| `paymentus-auth` | 1.0.1 | 其他 | 否 | 2026-08-25 |
-| `paymentus-core` | 1.0.4 | 其他 | 否 | 2026-09-14 |
-| `paynode-sdk-python` | 2.5.1 | 其他 | 否 | - |
-| `paypack-langchain` | 0.1.11 | AI 与机器学习 | 否 | - |
-| `paypal-checkout-serversdk` | 1.0.3 | 其他 | 否 | 2026-07-14 |
-| `paypalrestsdk` | 1.13.3 | 其他 | 否 | 2026-07-04 |
-| `paypayopa` | 1.0.9 | 其他 | 否 | 2026-09-09 |
-| `PayPaython-mobile` | 4.3.0 | 其他 | 否 | - |
-| `payrex-python` | 1.8.1 | 其他 | 否 | - |
-| `paytechuz` | 0.4.0 | 其他 | 否 | - |
-| `paytmchecksum` | 1.7.0 | 其他 | 否 | 2026-07-16 |
-| `Payton` | 1.6.1 | 其他 | 否 | 2026-08-29 |
-| `payu` | 1.3.4 | 其他 | 否 | - |
-| `pb_tool` | 3.5.2 | 其他 | 是 | - |
-| `pbat` | 0.0.28 | 其他 | 否 | - |
-| `pbi-enterprise-cli` | 1.2.0 | 其他 | 否 | - |
-| `pbirb-mcp` | 0.4.1 | AI 与机器学习 | 否 | - |
-| `pbkdf2` | 1.3 | 其他 | 否 | 2026-07-06 |
-| `pbpk-lite` | 1.3.0 | 其他 | 否 | - |
-| `PBQA` | 2.2.0 | 其他 | 否 | - |
-| `pbr` | 7.1.0 | 其他 | 否 | - |
-| `pbreflect` | 2.0.0 | 其他 | 否 | - |
-| `pbs-installer` | 2026.6.10 | 其他 | 否 | 2026-07-11 |
-| `pbspark` | 0.9.0 | 数据科学与计算 | 否 | 2026-07-07 |
-| `pbtools` | 0.47.0 | 其他 | 否 | 2026-09-09 |
-| `pbu` | 1.1.24 | 其他 | 否 | - |
-| `pbxproj` | 4.3.3 | 其他 | 否 | 2026-07-27 |
-| `pca` | 2.10.2 | 其他 | 否 | 2026-07-24 |
-| `pca-b-stream` | 2026.1 | 其他 | 否 | - |
-| `pcaspy` | 0.8.1 | 其他 | 是 | - |
-| `pcbdraw` | 1.3.0 | 其他 | 否 | - |
-| `pccm` | 0.4.16 | 其他 | 否 | 2026-07-08 |
-| `pcdl` | 4.1.6 | 其他 | 否 | - |
-| `pcell-mcp` | 0.5.2 | AI 与机器学习 | 否 | - |
-| `pcell-sdk` | 0.1.19 | 其他 | 否 | - |
-| `pcg-springer-features` | 0.4 | 其他 | 否 | - |
-| `pchemlibrary` | 0.1.6 | 其他 | 否 | - |
-| `pci-dss-mcp` | 1.0.10 | AI 与机器学习 | 否 | - |
-| `pcmflux` | 2.2.0 | 其他 | 是 | - |
-| `pcodec` | 1.0.2 | 其他 | 是 | 2026-08-01 |
-| `pcodedmp` | 1.2.6 | 其他 | 否 | 2026-07-05 |
-| `pcons` | 0.27.0 | 其他 | 是 | - |
-| `pcse` | 6.0.13 | 其他 | 否 | 2026-09-09 |
-| `pcst_fast` | 1.0.10 | 其他 | 是 | 2026-09-09 |
-| `pctheory` | 0.0.45 | 其他 | 否 | - |
-| `pctx-client` | 0.4.5 | 其他 | 否 | - |
-| `pcw_regrs_py` | 1.10.2 | 其他 | 是 | 2026-08-27 |
-| `pd-code-delete-nugatory` | 0.2.1 | 其他 | 否 | - |
-| `pd-code-to-diagram` | 0.1.10 | 其他 | 否 | - |
-| `pd-lfs` | 0.1.33 | 其他 | 否 | - |
-| `pdb-attach` | 3.0.1 | 其他 | 否 | 2026-07-05 |
-| `pdb-cpp` | 0.2.3 | 其他 | 是 | 2026-09-08 |
-| `pdb-tools` | 2.7.0 | 其他 | 否 | - |
-| `pdb2pqr` | 3.7.1 | 其他 | 否 | 2026-07-08 |
-| `pdbe-mcp-server` | 1.1.6 | AI 与机器学习 | 否 | - |
-| `pdbe-mmcif-validator` | 0.1.94 | 其他 | 否 | - |
-| `pdbp` | 1.8.2 | 其他 | 否 | 2026-07-04 |
-| `pdbr` | 0.9.7 | 其他 | 否 | 2026-07-05 |
-| `pddiktipy` | 2.1.1 | 其他 | 否 | - |
-| `pddl` | 0.4.8 | 其他 | 否 | 2026-08-28 |
-| `pddlpy` | 1.2.1 | 其他 | 否 | - |
-| `pdetransformer-ttt` | 0.0.1rc5 | AI 与机器学习 | 否 | - |
-| `pdex` | 0.3.0 | 其他 | 否 | - |
-| `pdf-autofillr-mapper` | 1.0.11 | 通用办公 | 否 | - |
-| `pdf-helper` | 0.4.0 | 通用办公 | 否 | - |
-| `pdf-inspector` | 0.2.6 | 通用办公 | 是 | 2026-08-25 |
-| `pdf-inspector` | 1.24.0 | 通用办公 | 是 | - |
-| `pdf-maker` | 0.62.3 | 通用办公 | 否 | - |
-| `pdf-modifier-mcp` | 1.6.0 | 通用办公 | 否 | - |
-| `pdf-tools-ai-mcp` | 1.0.9 | 通用办公 | 否 | - |
-| `pdf-tools-mcp` | 0.1.4 | 通用办公 | 否 | 2026-07-04 |
-| `pdf-watermark` | 3.1.0 | 通用办公 | 否 | - |
-| `pdf2` | 0.1.8 | 通用办公 | 是 | - |
-| `pdf2` | 0.2.1 | 通用办公 | 是 | - |
-| `pdf2dcm` | 0.7.2 | 通用办公 | 否 | - |
-| `pdf2html-engine` | 1.0.6 | 通用办公 | 否 | - |
-| `pdf2image` | 1.17.0 | 通用办公 | 否 | 2026-07-05 |
-| `pdf417gen` | 0.8.1 | 通用办公 | 否 | 2026-07-16 |
-| `pdf_oxide` | 0.3.77 | 通用办公 | 是 | - |
-| `pdfanalysis` | 0.1.24 | 通用办公 | 是 | - |
-| `pdfcrowd` | 6.7.0 | 通用办公 | 否 | 2026-08-25 |
-| `pdfdancer-client-python` | 3.0.2 | 通用办公 | 否 | - |
-| `pdfid` | 1.1.3 | 通用办公 | 否 | 2026-08-19 |
-| `pdfitdown` | 4.2.0 | 通用办公 | 是 | 2026-07-31 |
-| `PDFknife` | 2026.8.14.0 | 通用办公 | 否 | - |
-| `pdflinkcheck` | 1.5.16 | 通用办公 | 否 | 2026-08-28 |
-| `pdfluent` | 1.0.0b17.post5 | 通用办公 | 是 | - |
-| `PDFManagers` | 1.0.5 | 通用办公 | 否 | - |
-| `pdfminer-six` | 20260107 | 通用办公 | 否 | 2026-08-19 |
-| `pdfminer2` | 20151206 | 通用办公 | 否 | 2026-07-16 |
-| `pdfo` | 2.2.0 | 通用办公 | 是 | 2026-08-20 |
-| `pdfprep` | 0.2.2 | 通用办公 | 否 | - |
-| `PDFSentinel` | 3.0.1 | 通用办公 | 否 | - |
-| `pdfservices-sdk` | 4.2.0 | 通用办公 | 否 | 2026-08-08 |
-| `pdftopng` | 0.2.4 | 通用办公 | 是 | 2026-08-16 |
-| `pdftotext` | 2.2.2 | 通用办公 | 是 | - |
-| `pdftotext` | 4.0.0 | 通用办公 | 是 | 2026-08-02 |
-| `pdfxtmd` | 1.0.1 | 通用办公 | 是 | 2026-07-31 |
-| `pdg` | 2026 | 其他 | 否 | - |
-| `pdg` | 2026.0 | 其他 | 否 | - |
-| `pdiff` | 1.1.5 | 其他 | 否 | - |
-| `pdip` | 0.8.0 | 其他 | 否 | - |
-| `pdm` | 2.29.0 | 其他 | 否 | 2026-09-09 |
-| `pdm-backend` | 2.4.9 | 其他 | 否 | 2026-08-28 |
-| `pdm-build-locked` | 0.3.7 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pdm-datareader` | 2.5.5 | 其他 | 否 | - |
-| `pdm-dockerize` | 0.8.0 | 基础设施与云服务 | 否 | - |
-| `pdm-pep517` | 1.1.4 | 其他 | 否 | 2026-07-17 |
-| `pdmt5` | 1.2.2 | 其他 | 否 | - |
-| `pdnsbackup` | 1.0.11 | Web 与网络 | 否 | - |
-| `pdoc3` | 0.11.6 | 其他 | 否 | 2026-08-08 |
-| `pdpyras` | 5.4.1 | 其他 | 否 | - |
-| `pdqhash` | 0.2.8 | 其他 | 是 | 2026-08-31 |
-| `pdr` | 1.4.4 | 其他 | 否 | - |
-| `pdstools` | 5.0.0 | 其他 | 否 | 2026-08-26 |
-| `pdsx` | 0.1.8 | 其他 | 否 | - |
-| `pe` | 0.6.0 | 其他 | 是 | 2026-07-22 |
-| `peacepie` | 0.3.4 | 其他 | 否 | - |
-| `peachpayments-partner-marshmallow` | 1.3.0 | 其他 | 否 | - |
-| `peagen` | 0.2.1.dev11 | 其他 | 否 | - |
-| `peagen_templset_vue` | 0.1.1.dev30 | 其他 | 否 | - |
-| `peak-sdk` | 1.27.0 | 其他 | 否 | 2026-08-26 |
-| `peakrdl` | 1.5.0 | 其他 | 否 | - |
-| `peakrdl-cli` | 1.5.0 | 其他 | 否 | 2026-08-08 |
-| `peakrdl-html` | 2.12.2 | 其他 | 否 | 2026-07-26 |
-| `peakrdl-regblock` | 1.3.1 | 其他 | 否 | 2026-08-06 |
-| `peakrdl-svd` | 0.1.0 | 其他 | 否 | - |
-| `peakrdl-systemrdl` | 1.0.1 | 其他 | 否 | 2026-08-08 |
-| `peakrdl-uvm` | 2.4.0 | 其他 | 否 | 2026-09-09 |
-| `peaks2utr` | 1.5.2 | 其他 | 否 | - |
-| `peaky-peek` | 0.2.0 | 其他 | 否 | - |
-| `peaky-peek-server` | 0.2.0 | 其他 | 否 | - |
-| `peaq-os-sdk` | 0.5.0 | 其他 | 否 | - |
-| `pearmut` | 1.1.5 | 其他 | 是 | - |
-| `pebble` | 5.2.0 | 其他 | 否 | 2026-07-04 |
-| `pecan` | 1.8.0 | 其他 | 否 | 2026-07-08 |
-| `peclet` | 0.6.0 | 其他 | 否 | - |
-| `peclet-dem` | 0.4.0 | 其他 | 是 | - |
-| `peclet-flow` | 0.4.0 | 其他 | 是 | - |
-| `peclet-morton` | 0.2.1 | 其他 | 是 | - |
-| `peclet-pnm` | 0.1.0 | 其他 | 是 | - |
-| `pedal` | 3.0.1 | 其他 | 否 | - |
-| `pedalboard` | 0.9.19 | 其他 | 是 | - |
-| `pedantic` | 3.0.5 | 其他 | 否 | 2026-08-30 |
-| `pedon` | 0.1.0 | 其他 | 否 | - |
-| `peebee` | 1.3.5 | 其他 | 否 | - |
-| `peek-python` | 26.1.6 | 其他 | 否 | - |
-| `peeler` | 0.11.4 | 其他 | 否 | - |
-| `peeringdb` | 2.5.0 | 其他 | 否 | 2026-08-25 |
-| `peewee` | 3.13.3 | 数据库与存储 | 否 | 2026-08-03 |
-| `peewee` | 3.17.0 | 数据库与存储 | 是 | - |
-| `peewee` | 3.17.3 | 数据库与存储 | 否 | 2026-08-20 |
-| `peewee` | 3.17.8 | 数据库与存储 | 是 | - |
-| `peewee` | 3.17.9 | 数据库与存储 | 否 | 2026-06-09 |
-| `peewee-aio` | 3.1.6 | 数据库与存储 | 否 | - |
-| `peewee-async` | 2.1.0 | 数据库与存储 | 否 | - |
-| `peewee-migrate` | 1.15.0 | 数据库与存储 | 否 | 2026-08-05 |
-| `pefile` | 2021.5.13 | 其他 | 否 | - |
-| `pefile` | 2022.5.30 | 其他 | 否 | 2026-08-20 |
-| `pefile` | 2024.8.26 | 其他 | 否 | 2026-07-14 |
-| `pegamoid` | 2.13.0 | 其他 | 是 | - |
-| `peh-dataguard` | 0.6.0 | 其他 | 否 | - |
-| `peh-model` | 0.7.2 | 其他 | 否 | - |
-| `peid` | 2.3.1 | 其他 | 否 | - |
-| `pelican` | 4.12.0 | 其他 | 否 | 2026-07-28 |
-| `pelican-feed-planet` | 0.25.0 | 其他 | 否 | - |
-| `pelican-heatmap` | 0.7.1 | 其他 | 否 | - |
-| `pelican-image-process` | 3.4.0 | 基础设施与云服务 | 否 | - |
-| `pelican-katex` | 1.8.8 | 其他 | 否 | - |
-| `pelican-osm` | 0.15.0 | 其他 | 否 | - |
-| `pelican-summary-link` | 0.2.3 | 其他 | 否 | - |
-| `pelican-tabular` | 0.5.0 | 其他 | 否 | - |
-| `pelicun` | 3.10.0 | 其他 | 否 | - |
-| `pelorus` | 0.0.5 | 其他 | 是 | 2026-07-31 |
-| `pelorus-cli` | 0.0.5 | 其他 | 是 | 2026-07-31 |
-| `pem` | 23.1.0 | 其他 | 否 | 2026-08-19 |
-| `pemja` | 0.5.7 | 其他 | 是 | 2026-09-09 |
-| `penaltyblog` | 1.11.0 | 其他 | 是 | 2026-08-19 |
-| `pendra` | 0.9.0 | 其他 | 否 | - |
-| `pendulum` | 1.4.4 | 其他 | 是 | - |
-| `pendulum` | 1.5.1 | 其他 | 是 | - |
-| `pendulum` | 2.1.2 | 其他 | 是 | 2026-08-18 |
-| `pendulum` | 3.0.0 | 其他 | 是 | 2026-08-08 |
-| `pendulum` | 3.2.0 | 其他 | 否 | 2026-08-08 |
-| `penelope-shell-handler` | 0.21.0 | 其他 | 否 | - |
-| `penguin-aaa` | 0.2.1 | 其他 | 否 | - |
-| `penguin-dal` | 0.4.1 | 其他 | 否 | - |
-| `pengwann` | 0.5.2 | 其他 | 是 | 2026-09-11 |
-| `pentapy` | 1.4.1 | 其他 | 是 | 2026-07-27 |
-| `pentesttools` | 0.2.0 | 其他 | 否 | - |
-| `pentool` | 0.3.0 | 其他 | 否 | - |
-| `penwings` | 0.3.0.dev3 | 其他 | 否 | - |
-| `peopledatalabs` | 6.4.13 | 其他 | 否 | 2026-07-23 |
-| `pep440-rs` | 0.6.5 | 其他 | 是 | 2026-07-27 |
-| `pep508-rs` | 0.3.0 | 其他 | 是 | 2026-07-28 |
-| `pep562` | 1.1 | 其他 | 否 | 2026-07-13 |
-| `pep723-loader` | 0.11.0 | 其他 | 是 | - |
-| `pep8-naming` | 0.15.1 | 其他 | 否 | 2026-07-05 |
-| `pepcluster` | 0.1.7 | 其他 | 是 | - |
-| `pepe-cli` | 1.5.0 | 其他 | 否 | - |
-| `pephubclient` | 0.5.1 | 其他 | 否 | 2026-07-08 |
-| `pepip` | 0.0.10 | 其他 | 否 | - |
-| `pepper_c1` | 0.2.0 | 其他 | 否 | - |
-| `peppercompiler` | 0.1.3 | 其他 | 否 | 2026-08-25 |
-| `peppercorn` | 0.6 | 其他 | 否 | 2026-07-14 |
-| `peppermint-lang` | 0.4.0a2 | 其他 | 否 | - |
-| `peppy` | 0.40.8 | 其他 | 否 | 2026-09-09 |
-| `peprock` | 2.0.3 | 其他 | 否 | - |
-| `peprs` | 0.2.5 | 其他 | 是 | - |
-| `perago` | 0.6.1 | 其他 | 否 | - |
-| `perceiver-pytorch` | 0.9.0 | AI 与机器学习 | 否 | - |
-| `percemon` | 1.0.3 | 其他 | 是 | 2026-07-28 |
-| `percentify` | 1.0.2 | 其他 | 否 | 2026-09-13 |
-| `Perception` | 0.9.2 | 其他 | 是 | - |
-| `perceptron` | 0.4.0 | 其他 | 否 | - |
-| `perceptron-rust` | 0.1.3 | 其他 | 是 | 2026-07-28 |
-| `percy-appium-app` | 2.0.8 | 其他 | 否 | 2026-09-09 |
-| `percy-playwright` | 1.0.3 | 通用办公 | 否 | 2026-09-15 |
-| `percy-selenium` | 2.2.1 | 通用办公 | 否 | - |
-| `perf-analyzer` | 2.60.0 | 其他 | 否 | 2026-07-05 |
-| `perfact-api-app-model` | 0.5 | Web 与网络 | 否 | - |
-| `perfact-zodbsync` | 26.5.0 | 其他 | 否 | - |
-| `perfect-strangers` | 0.3.1 | 其他 | 否 | - |
-| `perfetto` | 0.57.1 | 其他 | 否 | 2026-07-26 |
-| `perfetto` | 0.57.2 | 其他 | 否 | 2026-07-26 |
-| `perfmetrics` | 4.3.0 | 其他 | 是 | 2026-07-31 |
-| `periodictable` | 2.1.0 | 其他 | 否 | 2026-09-09 |
-| `perky` | 0.9.3 | 其他 | 否 | 2026-07-07 |
-| `perl5` | 5.41.13 | 其他 | 是 | - |
-| `perlcompat` | 1.2 | 其他 | 否 | - |
-| `perm-test-rust` | 0.3.3 | 开发工具与测试 | 是 | 2026-07-27 |
-| `permanentbis` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `permetrics` | 2.1.0 | 其他 | 否 | 2026-08-25 |
-| `permi` | 0.3.0 | 其他 | 否 | - |
-| `permify` | 1.7.2 | 其他 | 否 | 2026-08-26 |
-| `permisapi-client` | 0.8.0 | 其他 | 否 | - |
-| `permisapi-mcp` | 0.5.8 | AI 与机器学习 | 否 | - |
-| `permitstack` | 1.0.0 | 其他 | 否 | - |
-| `PermutiveAPI` | 6.7.0 | 其他 | 否 | 2026-09-17 |
-| `perplexityai` | 0.40.0 | 其他 | 否 | 2026-07-15 |
-| `perseo-core` | 1.0.0 | 其他 | 否 | - |
-| `perseo-perturbations` | 1.0.0 | 其他 | 是 | - |
-| `perseo-quality` | 1.1.0 | 其他 | 否 | - |
-| `perseus-client` | 1.0.0rc19 | 其他 | 否 | - |
-| `perseus-ctx` | 1.0.26 | 其他 | 否 | - |
-| `persian` | 1.1.1 | 其他 | 否 | - |
-| `persiantools` | 6.2.0 | 其他 | 否 | 2026-08-25 |
-| `persim` | 0.3.8 | 其他 | 否 | 2026-07-24 |
-| `persist-queue` | 1.1.0 | 基础设施与云服务 | 否 | 2026-08-08 |
-| `persista` | 0.0.3 | 其他 | 否 | 2026-08-26 |
-| `persistedstate` | 26.1 | 其他 | 否 | - |
-| `Persistence` | 5.4 | 其他 | 是 | 2026-08-16 |
-| `persistent` | 6.7 | 其他 | 是 | 2026-07-28 |
-| `persisting-theory` | 1.0 | 其他 | 否 | 2026-08-25 |
-| `personakit` | 0.4.1a3 | 其他 | 否 | - |
-| `personal-finance-ai-mcp` | 1.0.8 | AI 与机器学习 | 否 | - |
-| `personal-slack-agent` | 0.1.18 | AI 与机器学习 | 否 | - |
-| `personal_knowledge_library` | 4.4.1 | 其他 | 否 | - |
-| `personalitygen` | 0.4.1 | 其他 | 否 | - |
-| `perspective-cli` | 0.2.5 | 其他 | 否 | - |
-| `perturbopy` | 0.7.2 | 其他 | 否 | 2026-08-08 |
-| `peshbeen` | 0.0.42 | 其他 | 否 | - |
-| `pestifer` | 3.19.1 | 其他 | 否 | 2026-09-09 |
-| `pet-care-ai-mcp` | 1.0.8 | AI 与机器学习 | 否 | - |
-| `petal-app-manager` | 0.2.7 | 其他 | 否 | - |
-| `petbox-dca` | 2.2.0 | 其他 | 否 | 2026-08-31 |
-| `petekio` | 0.3.15 | 其他 | 是 | - |
-| `petfishframework` | 1.3.0 | 其他 | 否 | - |
-| `petl` | 1.7.24 | 其他 | 否 | 2026-09-09 |
-| `petljadoc` | 1.4.10 | 其他 | 否 | - |
-| `petljapub` | 3.0.3 | 其他 | 否 | - |
-| `petname` | 2.9 | 其他 | 否 | 2026-07-06 |
-| `petro-mcp` | 1.1.2 | AI 与机器学习 | 否 | - |
-| `petropt` | 1.0.1 | 其他 | 否 | - |
-| `petrosa-otel` | 1.1.0 | 其他 | 否 | - |
-| `petrus` | 0.11.0 | 其他 | 是 | - |
-| `petsc` | 3.25.3 | 其他 | 是 | 2026-07-15 |
-| `petsird` | 0.10.0 | 其他 | 否 | - |
-| `petthermotools` | 1.1.6 | 其他 | 否 | - |
-| `peutils` | 0.0.134 | 其他 | 否 | - |
-| `peyeeye` | 1.1.3 | 其他 | 否 | - |
-| `pfb-imaging` | 0.0.11 | 其他 | 否 | - |
-| `pfc-mcp` | 0.5.1 | AI 与机器学习 | 否 | - |
-| `PFCSchemas` | 0.1.15 | 其他 | 否 | - |
-| `pfix` | 0.1.79 | 其他 | 否 | 2026-08-26 |
-| `pfsense-vshell` | 2.2.4 | 其他 | 否 | - |
-| `pftools` | 1.3.15 | 其他 | 否 | - |
-| `pfund-kit` | 0.1.17 | 其他 | 否 | - |
-| `pfzy` | 0.3.4 | 其他 | 否 | 2026-07-02 |
-| `pg-channel` | 0.0.7 | 其他 | 否 | - |
-| `pg-diag` | 0.10.8 | 其他 | 否 | - |
-| `pg-export` | 3.13.1 | 其他 | 否 | - |
-| `pg-migration` | 1.7.0 | 其他 | 否 | - |
-| `pg-mnemosyne-mcp` | 0.1.6 | AI 与机器学习 | 否 | - |
-| `pg0-embedded` | 0.15.2 | 其他 | 是 | - |
-| `pg_idx_manager` | 0.1.7 | 其他 | 否 | - |
-| `pg_upsert` | 1.24.0 | 其他 | 否 | - |
-| `pganonymize` | 0.13.0 | 其他 | 否 | - |
-| `pgcli` | 4.7.1 | 其他 | 否 | - |
-| `pgconnect` | 0.7.8 | 其他 | 否 | - |
-| `pgcooldown` | 0.3.14 | 其他 | 是 | 2026-07-27 |
-| `pgcopy` | 1.6.2 | 其他 | 否 | - |
-| `pgedr` | 0.3.0 | 其他 | 否 | - |
-| `pgembed` | 0.2.0 | 其他 | 是 | - |
-| `pgenlib` | 0.94.1 | 其他 | 是 | 2026-07-27 |
-| `pgenlib` | 2.0.1 | 其他 | 否 | 2026-07-27 |
-| `pgenlib` | 4.0.0 | 其他 | 否 | 2026-07-27 |
-| `pgeocode` | 0.5.0 | 其他 | 否 | 2026-07-05 |
-| `pgeof` | 0.3.4 | 其他 | 是 | 2026-07-27 |
-| `pgf` | 2.4 | 其他 | 是 | 2026-07-27 |
-| `pghstore` | 2.0.2 | 其他 | 是 | 2026-08-30 |
-| `pglast` | 6.16 | 其他 | 是 | - |
-| `pglast` | 6.3 | 其他 | 是 | 2026-09-09 |
-| `pglast` | 7.11 | 其他 | 是 | 2026-09-09 |
-| `pglast` | 7.2 | 其他 | 是 | 2026-09-09 |
-| `pglast` | 8.4 | 其他 | 是 | 2026-08-27 |
-| `pglift_cli` | 3.2.0 | 其他 | 否 | - |
-| `pglite` | 1.0.14 | 其他 | 否 | 2026-09-15 |
-| `pgm-build-deps` | 2026.8.17.65 | 开发工具与测试 | 否 | 2026-09-15 |
-| `pgmock` | 1.3.7 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pgmq` | 1.1.3 | 其他 | 否 | - |
-| `pgn-read` | 2.7 | 其他 | 否 | - |
-| `pgparse` | 1.0.3 | 其他 | 是 | 2026-08-16 |
-| `pgpq` | 0.12.0 | 其他 | 是 | 2026-08-25 |
-| `pgpy` | 0.6.0 | 其他 | 否 | 2026-08-06 |
-| `PGPy13` | 0.6.1rc1 | 其他 | 否 | - |
-| `pgqueuer` | 1.6.0 | 其他 | 否 | - |
-| `pgraph-python` | 0.6.5 | 其他 | 否 | - |
-| `pgrecon` | 0.4.0 | 其他 | 否 | - |
-| `pgsanity` | 0.3.0 | 其他 | 否 | 2026-07-05 |
-| `pgscatalog.core` | 1.1.1 | 其他 | 否 | - |
-| `PgsFile` | 0.7.3 | 其他 | 否 | - |
-| `pgslim` | 0.2.4 | 其他 | 否 | - |
-| `pgsqlasync2fast-fastapi` | 0.3.0 | Web 与网络 | 否 | - |
-| `pgstacrs` | 0.1.1 | 其他 | 是 | - |
-| `pgvector` | 0.5.0 | 其他 | 否 | - |
-| `pgvector-template` | 0.5 | 其他 | 否 | - |
-| `pgzip` | 0.4.0 | 其他 | 否 | 2026-07-07 |
-| `PH-ADORB` | 0.0.12 | 其他 | 否 | - |
-| `PH-units` | 1.5.38 | 其他 | 否 | 2026-08-26 |
-| `ph-utils` | 0.2.2 | 其他 | 否 | - |
-| `phable` | 0.1.29 | 其他 | 否 | 2026-09-15 |
-| `phani-aura-inspector` | 2.0.0 | 其他 | 否 | - |
-| `phantasma-sdk-py` | 3.0.0 | 其他 | 否 | - |
-| `phanterpwa` | 14.4.5 | 其他 | 否 | - |
-| `phantom-types` | 3.0.2 | 开发工具与测试 | 否 | - |
-| `pharia-skill-cli` | 0.4.9 | 其他 | 是 | 2026-07-27 |
-| `pharm0-contracts` | 0.3.3 | 其他 | 否 | - |
-| `pharmpy-core` | 2.1.1 | 其他 | 否 | - |
-| `phase1api` | 0.0.3 | 其他 | 否 | - |
-| `phased-array-modeling` | 1.4.0 | 数据科学与计算 | 否 | - |
-| `phasedm` | 1.2.1 | 其他 | 是 | 2026-07-27 |
-| `phaseportrait` | 1.3.3 | 其他 | 否 | - |
-| `phawd` | 0.3 | 其他 | 是 | 2026-07-27 |
-| `phc-ingestion` | 1.0.8 | 其他 | 否 | - |
-| `phcl` | 0.5.3 | 其他 | 否 | - |
-| `phd-deepread-workflow` | 0.2.2 | 其他 | 否 | - |
-| `pheme` | 21.13.2 | 其他 | 否 | - |
-| `phenom-api-management` | 0.0.22 | Web 与网络 | 否 | - |
-| `phenospy` | 0.278 | 其他 | 否 | - |
-| `phi-gateway` | 0.4.1 | 其他 | 否 | - |
-| `phial-slack` | 0.13.0 | 其他 | 否 | - |
-| `phidata` | 2.7.10 | 其他 | 否 | - |
-| `phidget22` | 1.26.20260821 | 其他 | 否 | 2026-09-09 |
-| `phidown` | 0.1.29 | 其他 | 否 | - |
-| `phik` | 0.12.5 | 其他 | 是 | 2026-08-01 |
-| `phileas` | 0.5 | 其他 | 是 | - |
-| `philips-airctrl` | 1.2.0 | 其他 | 否 | 2026-09-15 |
-| `philter-lite` | 0.6.0 | 其他 | 否 | - |
-| `phimaker` | 0.3.0 | 其他 | 是 | 2026-07-27 |
-| `phiml` | 1.16.1 | 其他 | 否 | - |
-| `phionyx-core` | 0.9.1 | 其他 | 是 | - |
-| `phitodeep` | 0.2.3 | 其他 | 否 | - |
-| `phlite-grpph` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `phlo-core-plugins` | 0.3.0 | 其他 | 否 | - |
-| `phlo-dagster` | 0.6.0 | 其他 | 是 | - |
-| `phlo-lineage` | 0.4.0 | 其他 | 否 | - |
-| `phlo-nessie` | 0.5.0 | 其他 | 否 | - |
-| `phlo-observatory` | 0.7.0 | 其他 | 是 | - |
-| `phlo-openmetadata` | 0.5.0 | 其他 | 否 | - |
-| `phlo-trino` | 0.5.0 | 其他 | 否 | - |
-| `phoebusgen` | 3.3.0 | 其他 | 否 | 2026-07-16 |
-| `phoenix-os` | 1.0.0 | 其他 | 否 | - |
-| `phone-iso3166` | 0.4.1 | 其他 | 否 | 2026-08-25 |
-| `phone_gen` | 3.0.33 | 其他 | 否 | 2026-09-13 |
-| `phonemizer` | 3.3.0 | 其他 | 否 | 2026-07-04 |
-| `phonenumbers` | 9.0.34 | 其他 | 否 | 2026-07-14 |
-| `phonenumbers` | 9.0.37 | 其他 | 否 | 2026-08-25 |
-| `phonenumberslite` | 9.0.38 | 其他 | 否 | 2026-09-09 |
-| `phonetics` | 1.0.5 | 其他 | 否 | 2026-07-15 |
-| `phonexia-deepfake-detection-client` | 4.3.0 | 其他 | 否 | - |
-| `phonexia-grpc` | 2.31.1 | Web 与网络 | 否 | - |
-| `phonexia-voice-activity-detection-client` | 2.2.0 | 其他 | 否 | - |
-| `phonexia-voiceprint-extraction-client` | 2.1.0 | 其他 | 否 | - |
-| `phonic` | 0.32.16 | 其他 | 否 | 2026-07-23 |
-| `phonikud` | 0.4.1 | 其他 | 否 | 2026-08-08 |
-| `phonikud-onnx` | 1.0.6 | AI 与机器学习 | 否 | 2026-08-09 |
-| `phonopy` | 2.47.1 | 其他 | 是 | - |
-| `phonopy` | 3.5.1 | 其他 | 是 | - |
-| `phonors` | 0.3.0 | 其他 | 是 | 2026-07-30 |
-| `phonors` | 5.15.2.2.3 | 其他 | 否 | 2026-07-30 |
-| `PhoPro` | 0.6.0 | 其他 | 否 | - |
-| `photerr` | 1.5.1 | 其他 | 否 | - |
-| `photo-cat` | 3.0.0 | 其他 | 是 | - |
-| `photo-metadata` | 0.3.2 | 其他 | 是 | - |
-| `photography-ai-mcp` | 1.0.8 | AI 与机器学习 | 是 | - |
-| `photokan` | 0.3.0 | 其他 | 否 | - |
-| `photomapai` | 1.2.1 | 其他 | 否 | - |
-| `photoncube` | 0.3.17 | 其他 | 是 | 2026-07-31 |
-| `photovault` | 0.8.0 | 其他 | 否 | - |
-| `photutils` | 2.3.0 | 其他 | 是 | - |
-| `photutils` | 3.0.0 | 其他 | 是 | 2026-08-16 |
-| `php2json` | 0.2 | 其他 | 是 | 2026-08-06 |
-| `phply` | 1.2.6 | 其他 | 否 | 2026-08-19 |
-| `phpypam` | 1.0.3 | 其他 | 否 | - |
-| `phrase-api` | 3.25.0 | Web 与网络 | 否 | 2026-07-08 |
-| `phrasplit` | 0.3.4 | 其他 | 否 | 2026-08-28 |
-| `phreeqc` | 1.1.1 | 其他 | 是 | 2026-09-15 |
-| `phreeqcrm` | 0.0.20 | 其他 | 是 | - |
-| `phronedge` | 2.5.0 | 其他 | 否 | - |
-| `phub` | 5.1.2 | 其他 | 是 | - |
-| `phuker-music` | 1.6.2 | 其他 | 否 | - |
-| `PHX` | 1.56.88 | 其他 | 否 | 2026-09-15 |
-| `phx-class-registry` | 5.2.2 | 其他 | 否 | 2026-07-08 |
-| `phx-filters` | 3.7.0 | 其他 | 否 | - |
-| `phx-paddock` | 0.3.2 | 其他 | 否 | - |
-| `phy-std-base-toknzer` | 0.1.17 | 其他 | 是 | - |
-| `phyelds` | 7.1.0 | 其他 | 否 | - |
-| `phykit` | 2.6.0 | 其他 | 否 | 2026-09-15 |
-| `phylo-treetime` | 0.12.1 | 其他 | 否 | - |
-| `phylo_utils` | 0.0.10 | 其他 | 是 | 2026-08-25 |
-| `phylodm` | 3.2.0 | 其他 | 是 | 2026-08-25 |
-| `phylopypruner` | 1.3.2 | 其他 | 否 | - |
-| `phylotrackpy` | 0.2.4 | 其他 | 是 | 2026-07-31 |
-| `phylotypy` | 0.3.3 | 其他 | 是 | - |
-| `phylozoo` | 0.2.6 | 其他 | 否 | - |
-| `phylustrator` | 0.2.15 | 其他 | 否 | - |
-| `PhyREC` | 0.9.1 | 其他 | 否 | - |
-| `physbox-mcp` | 0.7.0 | AI 与机器学习 | 否 | - |
-| `physfs.py` | 0.2.0 | 其他 | 是 | 2026-09-09 |
-| `physfs.py` | 0.3.0 | 其他 | 是 | - |
-| `physicar` | 1.8.5 | 其他 | 否 | - |
-| `physicell-settings` | 0.6.2 | 其他 | 否 | - |
-| `physicsworks` | 1.1.2 | 其他 | 否 | - |
-| `physrisk-lib` | 1.9.22 | 其他 | 否 | - |
-| `phystack-hub-client` | 6.8.0 | 其他 | 否 | - |
-| `pi` | 0.1.2 | 其他 | 否 | 2026-07-27 |
-| `pi-heif` | 1.3.0 | 其他 | 是 | - |
-| `pi-metaboqc` | 1.3.1 | 其他 | 否 | - |
-| `pi-tokenize` | 0.0.0 | 其他 | 否 | 2026-08-18 |
-| `pi_heif` | 1.4.0 | 其他 | 是 | 2026-08-19 |
-| `piboufilings` | 0.5.1 | 其他 | 否 | - |
-| `picarta` | 1.2.3 | 其他 | 否 | - |
-| `picblobs` | 0.1.7 | 其他 | 否 | - |
-| `piccolo` | 1.36.0 | 其他 | 否 | 2026-08-06 |
-| `piccolo-api` | 1.11.0 | Web 与网络 | 否 | 2026-09-10 |
-| `picho` | 0.1.8 | 其他 | 否 | - |
-| `pick` | 2.6.0 | 其他 | 否 | 2026-07-05 |
-| `picked_group_fdr` | 0.9.2 | 其他 | 否 | - |
-| `picklescan` | 1.0.5 | 其他 | 否 | - |
-| `pickleshare` | 0.7.5 | 其他 | 否 | 2026-07-01 |
-| `pickley` | 4.6.1 | 其他 | 否 | 2026-07-06 |
-| `pico-boot` | 0.2.0 | 其他 | 否 | - |
-| `pico-client-auth` | 0.7.0 | 其他 | 否 | - |
-| `pico-fastapi` | 0.4.0 | Web 与网络 | 否 | - |
-| `pico-ioc` | 2.5.1 | 其他 | 否 | - |
-| `pico-kafka` | 0.1.5 | 基础设施与云服务 | 否 | - |
-| `pico-testing` | 0.2.0 | 开发工具与测试 | 否 | - |
-| `picoapp` | 0.1.0 | 其他 | 是 | - |
-| `picoapp` | 0.2.1 | 其他 | 是 | 2026-09-15 |
-| `picobox` | 4.0.0 | 其他 | 否 | 2026-07-05 |
-| `picocrypto` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `picodev` | 0.1.12 | 其他 | 否 | - |
-| `picoid` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `picologging` | 0.9.3 | 其他 | 是 | - |
-| `picosvg` | 0.23.0 | 其他 | 否 | 2026-08-25 |
-| `picows` | 2.3.1 | 其他 | 是 | - |
-| `picsellia` | 6.34.0 | 其他 | 否 | 2026-07-23 |
-| `picsellia-pipelines-cli` | 0.7.4 | 其他 | 否 | - |
-| `picteus_ws_client` | 0.18.0 | 其他 | 否 | - |
-| `pictograph` | 1.69.68 | 其他 | 否 | - |
-| `pictologics` | 0.5.1 | 其他 | 否 | - |
-| `pid4cat-model` | 0.4.3 | 其他 | 否 | - |
-| `pidcalib2` | 1.5.6 | 其他 | 否 | - |
-| `pidibble` | 1.11.0 | 其他 | 否 | - |
-| `pidlockfile` | 0.3 | 其他 | 否 | 2026-08-19 |
-| `pidng` | 4.0.9 | 其他 | 是 | 2026-08-25 |
-| `piec` | 1.0.2 | 其他 | 否 | - |
-| `piecad` | 1.3.0 | 其他 | 否 | - |
-| `piecewise-rational` | 1.0.0 | 其他 | 否 | 2026-07-06 |
-| `piecewise-regression` | 1.5.0 | 其他 | 否 | - |
-| `piercloud-mcp` | 0.3.16 | AI 与机器学习 | 否 | - |
-| `pierre-storage` | 1.17.1 | 其他 | 否 | - |
-| `pieui` | 1.0.10 | 其他 | 否 | - |
-| `piexif` | 1.1.3 | 其他 | 否 | 2026-07-03 |
-| `piezo` | 0.9.2 | 其他 | 否 | - |
-| `piffle` | 0.9.0 | 其他 | 否 | - |
-| `pig-t3` | 1.1.3 | 其他 | 否 | - |
-| `pigment64` | 0.6.3 | 其他 | 是 | 2026-07-27 |
-| `PiHardwareInfo` | 0.7.0 | 其他 | 否 | - |
-| `piholelongtermstats` | 0.2.7 | 其他 | 否 | - |
-| `pii-protector` | 2.2.5 | 其他 | 否 | - |
-| `piilot-pack-compta-esms` | 0.27.0 | 其他 | 否 | - |
-| `piilot-pack-microsoft-365` | 0.2.3 | 其他 | 否 | - |
-| `piilot-pack-supabase` | 0.2.0 | 其他 | 否 | - |
-| `piilot-sdk` | 0.9.0 | 其他 | 否 | - |
-| `pika` | 1.4.4 | 其他 | 否 | - |
-| `pika-stubs` | 0.1.3 | 开发工具与测试 | 否 | 2026-07-06 |
-| `PikaBus` | 2.0.1 | 其他 | 否 | 2026-08-27 |
-| `pikepdf` | 10.10.0 | 通用办公 | 是 | 2026-08-19 |
-| `pikepdf` | 10.11.0 | 通用办公 | 是 | - |
-| `piki_rag` | 0.1.24 | 其他 | 否 | - |
-| `piki_rag_scrapper` | 0.1.16 | 其他 | 否 | - |
-| `pikpak-fuse` | 0.1.14 | 其他 | 是 | 2026-07-27 |
-| `pikpak-webdav` | 0.0.3 | 其他 | 是 | 2026-07-31 |
-| `PILasOPENCV` | 2.7 | 基础设施与云服务 | 否 | 2026-08-19 |
-| `pileup-aadr` | 0.5.0 | 其他 | 否 | - |
-| `pilfer` | 2.25.2 | 其他 | 否 | - |
-| `pilgram` | 2.0.0 | 其他 | 否 | 2026-07-06 |
-| `pilk-nogil` | 0.4.2 | 其他 | 是 | 2026-07-27 |
-| `pilkit` | 3 | 其他 | 否 | - |
-| `pilkit` | 3.0 | 其他 | 否 | 2026-07-05 |
-| `Pillow` | 10.1.0 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `pillow` | 10.4.0 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `pillow` | 11.2.1 | 基础设施与云服务 | 是 | 2026-09-12 |
-| `pillow` | 11.3.0 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `Pillow` | 12.2.0 | 基础设施与云服务 | 是 | 2026-06-30 |
-| `Pillow` | 12.3.0 | 基础设施与云服务 | 是 | 2026-08-19 |
-| `pillow-avif-plugin` | 1.5.2 | 基础设施与云服务 | 是 | 2026-09-09 |
-| `pillow-heif` | 1.4.0 | 基础设施与云服务 | 是 | 2026-07-09 |
-| `pillow-jxl-plugin` | 1.3.7 | 基础设施与云服务 | 是 | 2026-09-15 |
-| `pillow-jxl-plugin` | 1.3.8 | 基础设施与云服务 | 是 | - |
-| `pilmoji` | 2.0.5 | 其他 | 否 | 2026-07-21 |
-| `pilot-platform-common` | 2.19.0 | 其他 | 否 | - |
-| `pilot.linkstec` | 1.0.73 | 其他 | 否 | - |
-| `pilotspace-add` | 3.2.0 | 其他 | 否 | - |
-| `pims` | 0.7 | 其他 | 否 | 2026-07-08 |
-| `pina-mathlab` | 0.3.2.post2608 | 其他 | 否 | - |
-| `pinax-invitations` | 8.0.1 | 其他 | 否 | 2026-09-13 |
-| `pinax-referrals` | 4.4.0 | 其他 | 否 | 2026-08-31 |
-| `pinax-teams` | 3.0.1 | 其他 | 否 | 2026-09-13 |
-| `pinax-templates` | 3.0.1 | 其他 | 否 | - |
-| `pindakaas` | 0.5.1 | 其他 | 是 | 2026-07-27 |
-| `pineapple-pine` | 0.9.7 | 其他 | 否 | - |
-| `pinecone` | 10.0.0 | 其他 | 是 | - |
-| `pinecone` | 9.1.0 | 其他 | 是 | - |
-| `pinecone-client` | 6.0.0 | 其他 | 否 | 2026-08-08 |
-| `pinecone-plugin-assistant` | 3.0.3 | 其他 | 否 | 2026-08-29 |
-| `pinecone-plugin-inference` | 3.1.0 | 其他 | 否 | 2026-08-18 |
-| `pinecone-plugin-interface` | 0.0.7 | 其他 | 否 | 2026-08-27 |
-| `pinecone-text` | 0.11.0 | 其他 | 否 | 2026-08-08 |
-| `pinecone_haystack` | 6.3.0 | 其他 | 否 | - |
-| `pineforge-codegen` | 0.10.2 | 其他 | 否 | - |
-| `ping-rs` | 2.1.1 | 其他 | 是 | - |
-| `ping3` | 5.1.6 | 其他 | 否 | - |
-| `pinginstaller` | 2.1.13 | 其他 | 否 | - |
-| `pingintel-api` | 1.4.11 | Web 与网络 | 否 | 2026-09-13 |
-| `pingouin` | 0.6.1 | 其他 | 否 | 2026-07-31 |
-| `pingparsing` | 1.4.2 | 其他 | 否 | 2026-09-09 |
-| `pingrabber` | 2.2 | 其他 | 否 | - |
-| `pingtile` | 1.1.7 | 其他 | 是 | - |
-| `pingverter` | 2.1.6 | 其他 | 否 | - |
-| `pingwizard` | 1.0.26 | 其他 | 否 | - |
-| `PinInPy` | 1.0.2 | 其他 | 是 | 2026-08-16 |
-| `pinject` | 0.14.1 | 其他 | 否 | 2026-07-16 |
-| `pinotdb` | 9.1.2 | 其他 | 否 | 2026-07-15 |
-| `pinpointPy` | 1.4.1 | 其他 | 是 | - |
-| `pinpointPy-canary` | 1.3.3.3 | 其他 | 是 | - |
-| `pins` | 0.9.1 | 其他 | 否 | 2026-08-08 |
-| `pinstall` | 1.27 | 其他 | 否 | - |
-| `Pint` | 0.25.3 | 其他 | 否 | 2026-09-09 |
-| `pint-pandas` | 0.8.0 | 数据科学与计算 | 否 | 2026-07-06 |
-| `pint-xarray` | 0.6.1 | 数据科学与计算 | 否 | 2026-07-27 |
-| `pinterest-dl` | 1.3.0 | 其他 | 否 | 2026-08-31 |
-| `pinviz` | 0.19.0 | 其他 | 否 | - |
-| `Pinyiniser` | 2.0.4 | 其他 | 否 | - |
-| `pioarduino` | 6.1.19 | 其他 | 否 | 2026-08-06 |
-| `pionsdk` | 0.0.12 | 其他 | 是 | 2026-07-31 |
-| `piot-fixture-zzz-python` | 0.0.1784497453 | 其他 | 是 | 2026-08-06 |
-| `piot-fixture-zzz-python` | 0.0.1785871644 | 其他 | 是 | 2026-08-06 |
-| `piot-fixture-zzz-python-maturin` | 0.0.1784308286 | 其他 | 是 | 2026-07-22 |
-| `piou` | 0.37.0 | 其他 | 否 | - |
-| `pip` | 26.1.2 | 其他 | 否 | 2026-07-10 |
-| `pip-api` | 0.0.34 | Web 与网络 | 否 | 2026-08-29 |
-| `pip-check` | 3.2.1 | 其他 | 否 | 2026-07-05 |
-| `pip-check-reqs` | 2.5.6 | 其他 | 否 | 2026-07-16 |
-| `pip-check-updates` | 0.29.0 | 其他 | 否 | - |
-| `pip-chill` | 1.0.5 | 其他 | 否 | 2026-08-27 |
-| `pip-hello-world` | 0.1 | 其他 | 否 | 2026-07-04 |
-| `pip-install-test` | 0.5 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pip-licenses` | 5.5.5 | 其他 | 否 | 2026-07-14 |
-| `pip-licenses-cli` | 4.1.0 | 其他 | 否 | 2026-09-09 |
-| `pip-licenses-lib` | 1.2.2 | 其他 | 否 | 2026-08-11 |
-| `pip-pkg-info` | 0.1.0 | 其他 | 否 | - |
-| `pip-review` | 1.3.0 | 其他 | 否 | 2026-07-08 |
-| `pip-search-ex` | 2.0.9 | 其他 | 否 | - |
-| `pip-tools` | 7.5.3 | 其他 | 否 | 2026-07-12 |
-| `pip-tools` | 7.6.1 | 其他 | 否 | - |
-| `pip-upgrader` | 2.4.5 | 其他 | 否 | 2026-07-09 |
-| `pip-uv` | 0.1.14 | 其他 | 是 | - |
-| `pip2pi` | 0.8.2 | 其他 | 否 | 2026-07-07 |
-| `pip_api` | 0.0.35 | Web 与网络 | 否 | - |
-| `pip_compile_multi` | 3.3.1 | 其他 | 否 | 2026-09-09 |
-| `pip_system_certs` | 5.3 | 其他 | 否 | 2026-09-09 |
-| `pipcanary` | 0.1.1 | 其他 | 否 | - |
-| `pipcl` | 12 | 其他 | 否 | - |
-| `pipda` | 0.14.1 | 其他 | 否 | 2026-08-25 |
-| `pipdeptree` | 3.1.1 | 其他 | 否 | 2026-07-05 |
-| `pipdeptree` | 4.2.2 | 其他 | 是 | 2026-09-09 |
-| `pipe` | 2.2 | 其他 | 否 | 2026-07-13 |
-| `pipe21` | 1.24.0 | 其他 | 否 | 2026-09-16 |
-| `pipebio` | 5.7.0 | 其他 | 否 | - |
-| `pipecat-ai-small-webrtc-prebuilt` | 2.5.0 | AI 与机器学习 | 否 | 2026-08-03 |
-| `pipecatcloud` | 1.2.0 | 其他 | 否 | 2026-09-09 |
-| `pipedream` | 2.1.14 | 其他 | 否 | 2026-07-26 |
-| `pipedream` | 2.1.15 | 其他 | 否 | 2026-07-26 |
-| `pipefyUts` | 1.3.4 | 其他 | 否 | - |
-| `pipekit-sdk` | 7.4.9 | 其他 | 否 | - |
-| `pipelex-tools-py` | 0.2.0 | 其他 | 是 | 2026-08-26 |
-| `pipeline-dp` | 0.3.1 | 其他 | 否 | - |
-| `pipeline_csv` | 1.26 | 其他 | 否 | - |
-| `pipeline_labs` | 0.6.0 | 其他 | 否 | - |
-| `pipelinehub` | 0.1.25 | 其他 | 否 | - |
-| `pipelinewise-singer-python` | 3.0.2 | 其他 | 否 | - |
-| `pipen` | 1.2.0 | 其他 | 否 | 2026-09-17 |
-| `pipen-annotate` | 1.0.6 | 其他 | 否 | - |
-| `pipen-args` | 1.3.0 | 其他 | 否 | - |
-| `pipen-board` | 1.2.0 | 其他 | 否 | - |
-| `pipen-cli-gbatch` | 1.2.0 | 其他 | 否 | - |
-| `pipen-cli-init` | 1.1.2 | 其他 | 否 | - |
-| `pipen-cli-run` | 1.0.6 | 其他 | 否 | - |
-| `pipen-deprecated` | 1.0.3 | 其他 | 否 | - |
-| `pipen-diagram` | 1.1.2 | 其他 | 否 | - |
-| `pipen-dry` | 1.1.2 | 其他 | 否 | - |
-| `pipen-filters` | 1.1.3 | 其他 | 否 | - |
-| `pipen-lock` | 1.1.3 | 其他 | 否 | - |
-| `pipen-log2file` | 1.1.4 | 其他 | 否 | - |
-| `pipen-poplog` | 1.1.7 | 其他 | 否 | - |
-| `pipen-runinfo` | 1.1.5 | 其他 | 否 | - |
-| `pipen-verbose` | 1.1.4 | 其他 | 否 | - |
-| `pipenv` | 2026.8.0 | 开发工具与测试 | 否 | 2026-09-14 |
-| `piper` | 0.15.1 | 其他 | 否 | 2026-09-09 |
-| `piper-tts-plus` | 1.12.0 | 其他 | 否 | - |
-| `pipescript` | 0.0.27 | 其他 | 否 | - |
-| `pipestat` | 0.13.1 | 其他 | 否 | 2026-08-06 |
-| `pipetasks` | 0.1.13 | 其他 | 否 | - |
-| `pipfile` | 0.0.2 | 其他 | 否 | 2026-07-07 |
-| `pipguard` | 0.4.2 | 其他 | 否 | - |
-| `piphi-runtime-kit-python` | 0.7.1 | 其他 | 否 | - |
-| `pipmaster` | 1.1.13 | 其他 | 否 | - |
-| `pipreqs` | 0.5.0 | 其他 | 否 | - |
-| `pipreqs-fivetran` | 1.1.2 | 其他 | 否 | 2026-08-07 |
-| `piprints` | 4.1.12 | 其他 | 否 | - |
-| `pipu-cli` | 1.5.0 | 其他 | 否 | - |
-| `pipx` | 1.17.8 | 其他 | 否 | - |
-| `PIPython` | 2.13.0.2 | 数据科学与计算 | 否 | 2026-09-16 |
-| `piqp` | 0.6.3 | 其他 | 是 | 2026-08-18 |
-| `piqueserver` | 1.4.2 | 其他 | 是 | - |
-| `pisa-analysis` | 3.3.2 | 其他 | 否 | - |
-| `pisama-agent-sdk` | 0.4.0 | AI 与机器学习 | 否 | - |
-| `pisama-core` | 1.10.2 | 其他 | 否 | - |
-| `pisama-detectors` | 0.3.5 | 其他 | 否 | - |
-| `pisces` | 0.4.5.3 | 其他 | 否 | - |
-| `pismosendlogs` | 0.2.0 | 其他 | 否 | 2026-08-18 |
-| `piso` | 1.3.0 | 其他 | 否 | - |
-| `piston-rspy` | 0.4.3 | 其他 | 是 | 2026-08-18 |
-| `pitct` | 1.0.8 | 其他 | 是 | 2026-08-27 |
-| `pithosdb` | 1.0.1 | 其他 | 否 | - |
-| `piuma` | 1.2.0 | 其他 | 否 | - |
-| `piviz-3d` | 2.2.1 | 其他 | 否 | - |
-| `piwave` | 2.1.14 | 其他 | 否 | - |
-| `piwik-pro-mcp` | 0.8.0 | AI 与机器学习 | 否 | - |
-| `pixbridge` | 0.2.3 | 其他 | 否 | - |
-| `pixelarraycloudstorage` | 1.1.6 | 数据科学与计算 | 否 | - |
-| `pixelarrayllm` | 1.1.4 | 数据科学与计算 | 否 | - |
-| `pixelarraythirdparty` | 1.5.6 | 数据科学与计算 | 否 | - |
-| `pixelart-modules` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `pixelgen-pixelator-core` | 0.1.1 | 其他 | 是 | - |
-| `pixelhog` | 1.2.0 | 其他 | 是 | 2026-08-02 |
-| `pixelmatch` | 0.4.0 | 其他 | 否 | 2026-07-04 |
-| `pixeloe` | 0.1.4 | 其他 | 否 | 2026-08-05 |
-| `pixeltable-new` | 0.4.3 | 其他 | 否 | - |
-| `pixhomology` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `pixie-lab` | 0.8.1 | 其他 | 否 | - |
-| `pixiu` | 0.182.0 | 其他 | 否 | - |
-| `pixivd` | 3.3.1 | 其他 | 是 | - |
-| `pixpick` | 0.2.1 | 其他 | 否 | 2026-08-28 |
-| `pjdev-armis-sdk` | 5.1.13 | 其他 | 否 | - |
-| `pjdev-excel` | 5.1.13 | 通用办公 | 否 | 2026-08-31 |
-| `pjdev-gitlab` | 5.1.13 | 其他 | 否 | - |
-| `pjdev-message-broker` | 5.1.13 | 其他 | 否 | - |
-| `pjdev-sn-sdk` | 5.1.13 | 其他 | 否 | - |
-| `pjdev-sqlmodel` | 5.1.13 | 数据库与存储 | 否 | 2026-08-30 |
-| `pjrpc` | 2.2.0 | 其他 | 否 | - |
-| `PJYSDK` | 1.0.9 | 其他 | 否 | - |
-| `pkg-about` | 2.4.3 | 其他 | 否 | 2026-07-07 |
-| `pkg-deploy` | 1.1.1 | 其他 | 否 | - |
-| `pkg-exporter` | 0.2.8.dev151 | 其他 | 否 | 2026-08-27 |
-| `pkgconf` | 3.0.1.post0 | 其他 | 是 | 2026-08-27 |
-| `pkgconfig` | 1.6.0 | 其他 | 否 | 2026-09-09 |
-| `pkgcore` | 0.12.40 | 其他 | 否 | 2026-08-26 |
-| `pkgcore` | 0.12.48 | 其他 | 是 | - |
-| `pkgdb` | 0.2.3 | 其他 | 否 | - |
-| `pkgdev` | 0.2.17 | 其他 | 否 | - |
-| `pkginfo` | 1.13 | 其他 | 否 | - |
-| `pkginfo2` | 30.1.0 | 其他 | 否 | 2026-07-10 |
-| `pkglts` | 7.13.0 | 其他 | 否 | - |
-| `pkgq` | 0.3.2 | 其他 | 否 | - |
-| `pkgutil-resolve-name` | 1.3.10 | 其他 | 否 | 2026-07-12 |
-| `pki-tools` | 2.2.1 | 其他 | 否 | - |
-| `pkilint` | 0.13.3 | 其他 | 否 | - |
-| `pkn` | 0.5.0 | 其他 | 否 | 2026-08-29 |
-| `pkood` | 1.2.0 | 其他 | 否 | - |
-| `pkpass-olcf` | 2.9.6 | 其他 | 否 | - |
-| `pkrbot` | 1.1.0 | 其他 | 是 | 2026-07-27 |
-| `pktsplit` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `pl-horizontal` | 0.1.6 | 其他 | 是 | - |
-| `pl-python-sdk-full` | 0.5a1 | 其他 | 是 | 2026-07-28 |
-| `pl_build` | 1.5.1 | 开发工具与测试 | 否 | - |
-| `place-integration-api` | 0.2.4 | Web 与网络 | 否 | - |
-| `placebo` | 0.10.0 | 其他 | 否 | 2026-07-07 |
-| `placeholder` | 1.6 | 其他 | 否 | 2026-08-18 |
-| `plaidcloud-config` | 0.1.67 | 其他 | 否 | - |
-| `plaidcloud-rpc` | 1.15.0 | Web 与网络 | 否 | 2026-09-17 |
-| `plaidcloud-utilities` | 1.31.1 | 其他 | 否 | 2026-09-16 |
-| `plainbook` | 0.5.0 | 其他 | 否 | - |
-| `plaknit` | 0.3.1 | 其他 | 否 | - |
-| `planarity` | 1.0.0 | 其他 | 是 | 2026-07-08 |
-| `plane-agent` | 1.1.0 | AI 与机器学习 | 否 | - |
-| `plane-compose` | 0.5.2 | 其他 | 否 | - |
-| `plane-mcp-server` | 0.3.0 | AI 与机器学习 | 否 | 2026-08-25 |
-| `plane-mcp-server` | 0.3.1 | AI 与机器学习 | 否 | 2026-09-15 |
-| `plane-partitions` | 0.3.1 | 其他 | 是 | 2026-07-28 |
-| `plane-sdk` | 0.2.23 | 其他 | 否 | 2026-09-13 |
-| `planegcs` | 0.9.6 | 其他 | 是 | - |
-| `planet-auth` | 2.3.2 | 其他 | 否 | - |
-| `planetarypy` | 0.82.1 | 其他 | 否 | 2026-09-17 |
-| `planfile` | 0.1.123 | 其他 | 否 | 2026-08-26 |
-| `PlanQ` | 0.3.0 | 其他 | 否 | - |
-| `plansolve` | 0.27.0 | 其他 | 否 | - |
-| `plant-genomics-mcp` | 1.21.0 | AI 与机器学习 | 否 | - |
-| `planthire-ai-mcp` | 1.0.8 | AI 与机器学习 | 是 | - |
-| `plantod` | 0.1.10 | 其他 | 否 | - |
-| `plantstar-shared` | 2.0.3.0.2.41 | 其他 | 否 | - |
-| `plantuml-markdown` | 3.11.2 | 其他 | 否 | 2026-09-10 |
-| `planx-sdk` | 2.17.0 | 其他 | 否 | - |
-| `PlasmaCalcs` | 2026.6.0 | 其他 | 否 | - |
-| `plaster` | 1.1.2 | 其他 | 否 | 2026-08-25 |
-| `plaster-pastedeploy` | 1.0.1 | 其他 | 否 | 2026-07-03 |
-| `plastron-client` | 4.8.1 | 其他 | 否 | - |
-| `plastron-jobs` | 4.8.1 | 其他 | 否 | - |
-| `plastron-messaging` | 4.8.1 | 其他 | 否 | - |
-| `plastron-rdf` | 4.8.1 | 其他 | 否 | - |
-| `platform-api-python-client` | 4.25.0 | Web 与网络 | 否 | 2026-08-25 |
-| `platform-plugin-aspects` | 2.0.0 | 其他 | 否 | - |
-| `platform_utils` | 1.6.3 | 其他 | 是 | 2026-09-14 |
-| `plating` | 0.5.0 | 其他 | 否 | - |
-| `plattli` | 0.12.0 | 其他 | 否 | - |
-| `platypus-graph` | 0.1.6 | 其他 | 是 | 2026-07-28 |
-| `playa-pdf` | 1.1.0 | 通用办公 | 否 | 2026-08-26 |
-| `playback-studio` | 0.3.36 | 其他 | 否 | - |
-| `playerdatapy` | 1.21.1 | 其他 | 否 | - |
-| `playlist2podcast` | 2026.6.18 | 其他 | 否 | - |
-| `playmolecule` | 2.7.13 | 其他 | 否 | 2026-09-17 |
-| `playsound` | 1.3.0 | 其他 | 否 | 2026-08-28 |
-| `playsound3` | 3.3.2 | 其他 | 否 | 2026-09-15 |
-| `playwright` | 1.60.0 | 通用办公 | 否 | - |
-| `playwright` | 1.60.1 | 通用办公 | 是 | - |
-| `playwright` | 1.62.0 | 通用办公 | 否 | 2026-09-09 |
-| `playwright` | 1.64.1 | 通用办公 | 是 | - |
-| `playwright-captcha` | 0.1.5 | 通用办公 | 否 | 2026-09-14 |
-| `PlaywrightCapture` | 1.40.9 | 通用办公 | 否 | 2026-09-15 |
-| `plcc-ng` | 2.0.2 | 其他 | 否 | 2026-08-27 |
-| `pleasant-loggers` | 2.0.1 | 其他 | 否 | - |
-| `pleonasty` | 0.5.3 | 其他 | 否 | - |
-| `plesty-lib` | 0.3.5.dev3 | 其他 | 否 | - |
-| `plette` | 2.2.1 | 其他 | 否 | 2026-08-06 |
-| `plexapi` | - | 其他 | 否 | 2026-07-06 |
-| `PlexAPI` | 4.18.2 | 其他 | 否 | - |
-| `plexbar` | 1.2.5 | 其他 | 否 | - |
-| `plexus-python` | 0.8.0 | 其他 | 否 | - |
-| `plibflac` | 1.0.1 | 其他 | 是 | 2026-07-31 |
-| `plink` | 2.4.9 | 其他 | 否 | 2026-08-06 |
-| `plinkformatter` | 0.1.83 | 其他 | 否 | - |
-| `plinxore-tap-instagram-user` | 0.5.1 | 其他 | 否 | - |
-| `plistsync` | 0.7.0 | 其他 | 否 | - |
-| `plivo` | 4.63.0 | 其他 | 否 | - |
-| `plone.alterego` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.api` | 3.0.2 | Web 与网络 | 否 | 2026-09-15 |
-| `plone.app.caching` | 5.0.0 | 其他 | 否 | - |
-| `plone.app.content` | 5.0.0 | 其他 | 否 | - |
-| `plone.app.contentlisting` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.contenttypes` | 3.0.12 | 其他 | 否 | - |
-| `plone.app.customerize` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.app.debugtoolbar` | 2.0.0 | 其他 | 否 | - |
-| `plone.app.i18n` | 6.0.0a2 | 其他 | 否 | - |
-| `plone.app.intid` | 3.0.0 | 其他 | 否 | - |
-| `plone.app.iterate` | 7.0.0 | 其他 | 否 | - |
-| `plone.app.linkintegrity` | 6.0.0a1 | 其他 | 否 | 2026-09-14 |
-| `plone.app.locales` | 7.0.3 | 其他 | 否 | 2026-08-25 |
-| `plone.app.lockingbehavior` | 3.0.0 | 其他 | 否 | - |
-| `plone.app.multilingual` | 9.0.1 | 其他 | 否 | 2026-09-15 |
-| `plone.app.portlets` | 7.0.2 | 其他 | 否 | 2026-09-10 |
-| `plone.app.querystring` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.redirector` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.registry` | 4.0.0a1 | 其他 | 否 | 2026-09-14 |
-| `plone.app.relationfield` | 5.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.testing` | 8.0.2 | 开发工具与测试 | 否 | - |
-| `plone.app.textfield` | 2.0.2 | 其他 | 否 | 2026-09-13 |
-| `plone.app.theming` | 7.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.upgrade` | 4.1.0 | 其他 | 否 | - |
-| `plone.app.users` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.uuid` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.app.versioningbehavior` | 3.0.0 | 其他 | 否 | - |
-| `plone.app.viewletmanager` | 5.0.0 | 其他 | 否 | - |
-| `plone.app.widgets` | 6.0.0 | 其他 | 否 | 2026-09-15 |
-| `plone.app.workflow` | 7.0.0a1 | 其他 | 否 | - |
-| `plone.app.z3cform` | 5.0.1 | 其他 | 否 | 2026-09-14 |
-| `plone.autoform` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.autoinclude` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.base` | 4.0.2 | 其他 | 否 | - |
-| `plone.batching` | 3.0.0 | 其他 | 否 | 2026-09-09 |
-| `plone.behavior` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.browserlayer` | 4.0.0 | 通用办公 | 否 | 2026-08-25 |
-| `plone.cachepurging` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.caching` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.classicui` | 2.0.0 | 其他 | 否 | 2026-09-14 |
-| `plone.contentrules` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.dexterity` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.distribution` | 4.0.0 | 其他 | 否 | 2026-09-14 |
-| `plone.event` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.exportimport` | 2.0.1 | 其他 | 否 | - |
-| `plone.folder` | 4.0.2 | 其他 | 否 | 2026-09-14 |
-| `plone.formwidget.autocomplete` | 2.0.0 | 其他 | 否 | - |
-| `plone.formwidget.namedfile` | 4.0.0 | 其他 | 否 | - |
-| `plone.formwidget.recurrence` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.indexer` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.intelligenttext` | 5.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.jsonserializer` | 1.0.0 | 其他 | 否 | - |
-| `plone.keyring` | 5.0.0 | 基础设施与云服务 | 否 | 2026-08-25 |
-| `plone.locking` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.memoize` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.meta` | 2.11.1 | 其他 | 否 | - |
-| `plone.namedfile` | 8.1.0 | 其他 | 否 | 2026-09-14 |
-| `plone.outputfilters` | 6.0.1 | 其他 | 否 | - |
-| `plone.patternslib` | 9.10.6 | 其他 | 否 | - |
-| `plone.portlet.collection` | 5.0.1 | 其他 | 否 | - |
-| `plone.portlets` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.recipe.varnish` | 6.0.18 | 其他 | 否 | - |
-| `plone.recipe.zeoserver` | 4.0.1 | 其他 | 否 | - |
-| `plone.recipe.zope2instance` | 9.0.0 | 其他 | 否 | 2026-08-26 |
-| `plone.registry` | 3.0.1 | 其他 | 否 | 2026-08-25 |
-| `plone.releaser` | 3.1.1 | 其他 | 否 | 2026-08-29 |
-| `plone.resource` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.resourceeditor` | 5.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.rest` | 6.0.0 | 其他 | 否 | - |
-| `plone.rfc822` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.scale` | 5.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.schema` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.schemaeditor` | 5.0.1 | 其他 | 否 | - |
-| `plone.session` | 5.0.0 | 其他 | 否 | - |
-| `plone.staticresources` | 3.1.0a2 | 其他 | 否 | - |
-| `plone.stringinterp` | 3.0.0 | 其他 | 否 | - |
-| `plone.subrequest` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.supermodel` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.testing` | 10.0.1 | 开发工具与测试 | 否 | 2026-09-13 |
-| `plone.theme` | 5.0.0 | 其他 | 否 | 2026-09-14 |
-| `plone.tiles` | 4.0.0 | 其他 | 否 | 2026-09-17 |
-| `plone.transformchain` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `plone.uuid` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plone.z3cform` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `plonecli` | 7.0.0b15 | 其他 | 否 | - |
-| `plonetheme.barceloneta` | 4.1.0 | 其他 | 否 | 2026-08-25 |
-| `plonetheme.imioapps` | 2.65 | 其他 | 否 | - |
-| `ploomber-core` | 0.2.27 | 其他 | 否 | 2026-07-08 |
-| `ploston-core` | 1.7.0 | 其他 | 否 | - |
-| `plot-misc` | 2.3.0 | 数据科学与计算 | 否 | - |
-| `plot3d` | 1.10.1 | 其他 | 否 | - |
-| `plotbin` | 3.2.0 | 其他 | 否 | - |
-| `plotext` | 5.3.2 | 其他 | 否 | 2026-08-18 |
-| `plotext` | 6.0.0 | 其他 | 是 | 2026-08-27 |
-| `plotext` | 6.1.0 | 其他 | 是 | - |
-| `plotez` | 0.3.3.post1 | 其他 | 否 | - |
-| `plotfig` | 1.22.1 | 其他 | 否 | - |
-| `plothist` | 1.10.1 | 其他 | 否 | - |
-| `plotille` | 5.0.0 | 其他 | 否 | 2026-08-09 |
-| `plotille` | 6.0.5 | 其他 | 否 | 2026-07-15 |
-| `plotive` | 0.3.0 | 其他 | 否 | 2026-07-31 |
-| `plotly` | 6.9.0 | 数据科学与计算 | 否 | 2026-07-11 |
-| `plotsrv` | 0.3.1 | 其他 | 否 | - |
-| `plottoolbox` | 105.2.4 | 其他 | 否 | - |
-| `plover-stroke` | 1.1.0 | 其他 | 是 | 2026-07-28 |
-| `plover_spanish_mqd` | 3.1.0 | 其他 | 否 | - |
-| `plowman` | 0.5.2 | 其他 | 否 | - |
-| `plpygis` | 0.6.1 | 其他 | 否 | 2026-07-06 |
-| `pls` | 6.0.0.post1 | 其他 | 否 | 2026-08-18 |
-| `pltr-cli` | 0.16.0 | 其他 | 否 | - |
-| `PltStyler` | 0.0.11 | 其他 | 否 | - |
-| `pluau` | 0.1.2 | 其他 | 是 | 2026-07-28 |
-| `plucky` | 0.4.3 | 其他 | 否 | 2026-07-06 |
-| `plugadvpl` | 0.44.0 | 其他 | 否 | 2026-09-16 |
-| `plugantic` | 0.4.3 | 其他 | 否 | - |
-| `pluggable-namespace` | 2.2.1 | 其他 | 是 | 2026-07-28 |
-| `pluggy` | 1.6.0 | 其他 | 否 | 2026-08-19 |
-| `pluggy_sdk` | 1.0.0.post65 | 其他 | 否 | 2026-08-29 |
-| `plugin_jm_server` | 0.2.4 | 其他 | 否 | 2026-08-25 |
-| `pluginbase` | 1.0.1 | 其他 | 否 | 2026-09-09 |
-| `pluginforge` | 0.10.0 | 其他 | 否 | - |
-| `pluginlib` | 0.11.0 | 其他 | 否 | 2026-08-11 |
-| `plugllm` | 2.0.4 | 其他 | 否 | - |
-| `plugmem` | 0.12.0 | 其他 | 是 | - |
-| `plugp100` | 6.0.1 | 其他 | 否 | - |
-| `pluk` | 0.6.4 | 其他 | 否 | - |
-| `plum` | 2.9.0 | 其他 | 否 | 2026-09-17 |
-| `plum-dispatch` | 2.9.0 | 其他 | 否 | 2026-08-19 |
-| `plum-py` | 0.8.7 | 其他 | 否 | - |
-| `plum_tools` | 0.6.4 | 其他 | 否 | - |
-| `plumber-agent` | 1.1.2 | AI 与机器学习 | 否 | - |
-| `plumbing` | 2.11.4 | 其他 | 否 | - |
-| `plumbum` | 2.0.2 | 其他 | 否 | - |
-| `PlumedToHTML` | 0.126 | 其他 | 否 | 2026-08-30 |
-| `plumlang` | 0.1.7 | 其他 | 否 | - |
-| `plur-hermes` | 0.18.1 | 其他 | 否 | - |
-| `pluralio` | 2.2.0 | 其他 | 否 | - |
-| `pluralize` | 20260519.2 | 其他 | 否 | 2026-08-25 |
-| `pluralizer` | 2.0.0 | 其他 | 否 | 2026-07-06 |
-| `plush-fabric` | 1.2.0 | 其他 | 否 | - |
-| `plux` | 1.16.0 | 其他 | 否 | 2026-09-09 |
-| `ply` | 3.11 | 其他 | 否 | 2026-07-11 |
-| `plyara` | 2.2.8 | 其他 | 否 | 2026-08-28 |
-| `plyer` | 2.1.0 | 其他 | 否 | 2026-08-25 |
-| `plyfile` | 1.1.4 | 其他 | 否 | 2026-07-04 |
-| `plyrfm` | 0.0.1a21 | 其他 | 否 | - |
-| `plyvel` | 1.5.1 | 其他 | 是 | 2026-07-22 |
-| `plyvel-ci` | 1.5.1 | 其他 | 是 | 2026-09-15 |
-| `plzplz` | 0.0.20 | 其他 | 是 | 2026-08-20 |
-| `plzplz` | 0.0.21 | 其他 | 是 | 2026-08-20 |
-| `pm-implicit` | 0.7.3 | 其他 | 是 | 2026-09-14 |
-| `pm4pyminimal` | 2.7.23.6 | 其他 | 否 | - |
-| `pma_python` | 2.0.0.184 | 其他 | 否 | - |
-| `pmcgrab` | 3.0.1 | 其他 | 否 | - |
-| `pmcp` | 2.2.0 | 其他 | 是 | - |
-| `pmd-net-addr` | 0.0.3 | 其他 | 否 | 2026-08-25 |
-| `pmd-net-proto` | 0.0.3 | 其他 | 否 | 2026-08-25 |
-| `pmd-pytcp` | 0.3.7 | 其他 | 否 | 2026-08-25 |
-| `pmdarima` | 2.1.1 | 其他 | 是 | - |
-| `pmdsky-debug-py` | 10.5.2 | 开发工具与测试 | 否 | 2026-08-31 |
-| `pmedien` | 0.2.3 | 其他 | 否 | - |
-| `pmi-clang-format` | 19.1.0.2 | 其他 | 是 | - |
-| `pmoired` | 1.3.16 | 其他 | 否 | - |
-| `pmsec` | 2026.8.6 | 其他 | 否 | - |
-| `pmtiles` | 3.7.0 | 其他 | 否 | 2026-08-06 |
-| `pmu_tools` | 2026.7.24.0 | 其他 | 否 | - |
-| `pnap_bmc_api` | 2.4.0 | Web 与网络 | 否 | - |
-| `pnap_network_api` | 3.1.1 | Web 与网络 | 否 | - |
-| `pngquant-cli` | 3.0.3 | 其他 | 是 | 2026-08-25 |
-| `pngquant-py` | 0.1.1 | 其他 | 是 | 2026-07-31 |
-| `pnpl` | 0.2.0 | 其他 | 否 | - |
-| `pntx` | 0.13.0 | 其他 | 否 | - |
-| `pnutmap` | 0.8.4 | 其他 | 否 | - |
-| `pochi-verifier` | 0.2.3 | 其他 | 否 | - |
-| `pocket-desk-agent` | 3.5.1 | AI 与机器学习 | 否 | - |
-| `pocket-protector` | 26.4.1 | 其他 | 否 | 2026-08-28 |
-| `pocketbase` | 0.17.3 | 其他 | 否 | 2026-08-25 |
-| `pocketbase-bin` | 0.39.11 | 其他 | 是 | - |
-| `pocketeer` | 0.4.0 | 其他 | 否 | - |
-| `pockets` | 0.9.1 | 其他 | 否 | 2026-07-05 |
-| `pocketsearch` | 0.42.0 | 其他 | 否 | - |
-| `pocketsphinx` | 5.1.1 | 开发工具与测试 | 是 | 2026-08-25 |
-| `podcast-helper` | 1.1.4 | 其他 | 否 | - |
-| `podcastgen` | 0.1.7 | 其他 | 否 | - |
-| `podflare` | 0.0.22 | 其他 | 否 | - |
-| `podflow` | 20260602 | 其他 | 否 | - |
-| `podman` | 5.8.0 | 基础设施与云服务 | 否 | 2026-07-05 |
-| `podman-compose` | 1.6.0 | 基础设施与云服务 | 否 | 2026-07-17 |
-| `podojo-cli` | 1.19.0 | 其他 | 否 | 2026-08-31 |
-| `podstack` | 1.7.0 | 其他 | 否 | - |
-| `podtrack` | 0.6.4 | 其他 | 否 | - |
-| `poe2-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
-| `poelis-sdk` | 1.2.0 | 其他 | 否 | - |
-| `poemai-utils` | 3.2.9 | 其他 | 否 | - |
-| `poethepoet` | 0.48.0 | 其他 | 否 | 2026-08-05 |
-| `poetry-bumpversion` | 0.3.3 | 开发工具与测试 | 否 | 2026-08-08 |
-| `poetry-core` | 2.4.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `poetry-dynamic-versioning` | 1.10.0 | 开发工具与测试 | 否 | - |
-| `poetry-multiproject-plugin` | 2.0.0 | 开发工具与测试 | 否 | - |
-| `poetry-plugin-dotenv` | 3.3.2 | 开发工具与测试 | 否 | 2026-08-25 |
-| `poetry-plugin-export` | 1.10.0 | 开发工具与测试 | 否 | 2026-07-11 |
-| `poetry-plugin-pypi-mirror` | 0.6.4 | 开发工具与测试 | 否 | 2026-08-05 |
-| `poetry-plugin-shell` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-28 |
-| `poetry-pyinstaller-plugin` | 2.0.3 | 开发工具与测试 | 否 | - |
-| `pogo-migrate` | 0.4.6 | 其他 | 否 | 2026-08-31 |
-| `poi` | 1.2.8 | 其他 | 否 | 2026-09-13 |
-| `poincare` | 1.1.2 | 其他 | 否 | - |
-| `point-in-geojson` | 0.0.10 | 其他 | 是 | 2026-07-27 |
-| `point-topic-mcp` | 0.2.7 | AI 与机器学习 | 否 | 2026-09-17 |
-| `pointcloud-sax-reader` | 0.1.2 | 其他 | 是 | 2026-07-27 |
-| `pointcloud2` | 0.6.0 | 其他 | 否 | 2026-08-31 |
-| `pointers.py` | 3.0.1 | 其他 | 是 | 2026-08-28 |
-| `pointless` | 1.0.36 | 其他 | 是 | 2026-07-27 |
-| `pointpats` | 2.6.0 | 其他 | 否 | - |
-| `pointr-cloud-common` | 0.1.43 | 基础设施与云服务 | 否 | - |
-| `pokelance` | 0.2.17 | 其他 | 否 | - |
-| `pokercraft-local` | 2.3.0 | 其他 | 是 | 2026-09-11 |
-| `pokercraft-local-bankroll` | 0.4.0 | 其他 | 是 | 2026-07-27 |
-| `pokerkit` | - | 其他 | 否 | 2026-07-01 |
-| `pokrok` | 0.2.1 | 其他 | 否 | - |
-| `polako-finance` | 0.1.9 | 其他 | 否 | - |
-| `polar-high` | 3.7.0 | 其他 | 否 | - |
-| `polar-python` | 1.1.1 | 其他 | 否 | - |
-| `polar-sdk` | 1.0.2 | 其他 | 否 | - |
-| `polargrid-sdk` | 0.10.0 | 其他 | 否 | 2026-08-31 |
-| `polars` | 0.16.18 | 数据科学与计算 | 是 | - |
-| `polars` | 1.40.0 | 数据科学与计算 | 是 | 2026-06-09 |
-| `polars` | 1.40.1 | 数据科学与计算 | 是 | 2026-06-15 |
-| `polars` | 1.9.0 | 数据科学与计算 | 是 | 2026-09-12 |
-| `polars-ab-utils` | 0.0.1 | 数据科学与计算 | 是 | - |
-| `polars-deltalake` | 1.2.3 | 数据科学与计算 | 是 | 2026-09-10 |
-| `polars-distance` | 0.5.3 | 数据科学与计算 | 是 | 2026-08-18 |
-| `polars-geojson` | 0.3.2 | 数据科学与计算 | 是 | - |
-| `polars-grouper` | 0.5.0 | 数据科学与计算 | 是 | 2026-09-13 |
-| `polars-h3` | 0.7.1 | 数据科学与计算 | 是 | - |
-| `polars-hash` | 0.9.1 | 数据科学与计算 | 是 | 2026-09-09 |
-| `polars-iptools` | 0.2.1 | 数据科学与计算 | 是 | 2026-07-31 |
-| `polars-list-utils` | 1.0.0 | 数据科学与计算 | 是 | 2026-09-09 |
-| `polars-lts-cpu` | 1.33.1 | 数据科学与计算 | 是 | - |
-| `polars-network` | 0.0.3 | 数据科学与计算 | 是 | 2026-08-19 |
-| `polars-normal-stats` | 0.3.0 | 数据科学与计算 | 是 | - |
-| `polars-ols` | 0.3.5 | 数据科学与计算 | 是 | 2026-08-13 |
-| `polars-phonetics` | 0.2.0 | 数据科学与计算 | 是 | 2026-07-31 |
-| `polars-qf` | 0.1.0 | 数据科学与计算 | 是 | 2026-07-31 |
-| `polars-random` | 0.5.0 | 数据科学与计算 | 是 | - |
-| `polars-refkit` | 0.0.4rc5 | 数据科学与计算 | 是 | - |
-| `polars-runtime-32` | 1.35.2 | 数据科学与计算 | 是 | - |
-| `polars-runtime-32` | 1.40.0 | 数据科学与计算 | 是 | - |
-| `polars-runtime-32` | 1.40.1 | 数据科学与计算 | 是 | 2026-06-15 |
-| `polars-runtime-32` | 1.42.1 | 数据科学与计算 | 是 | - |
-| `polars-runtime-32` | 1.43.0 | 数据科学与计算 | 是 | 2026-07-27 |
-| `polars-runtime-32` | 1.44.0 | 数据科学与计算 | 是 | - |
-| `polars-simed` | 0.4.0 | 数据科学与计算 | 是 | 2026-09-13 |
-| `polars-splines` | 0.1.2 | 数据科学与计算 | 是 | 2026-07-27 |
-| `polars-statistics` | 0.6.0 | 数据科学与计算 | 是 | - |
-| `polars-strsim` | 0.2.5 | 数据科学与计算 | 是 | 2026-08-16 |
-| `polars_ds` | 0.12.1 | 数据科学与计算 | 是 | 2026-09-09 |
-| `polars_expr_transformer` | 0.5.7 | 数据科学与计算 | 否 | - |
-| `polarticks` | 0.7.2 | 其他 | 否 | - |
-| `polartox` | 0.5.0 | 开发工具与测试 | 否 | - |
-| `poli-sci-kit` | 2.0.3 | 其他 | 否 | - |
-| `polib` | 1.2.0 | 其他 | 否 | 2026-07-14 |
-| `policy_sentry` | 0.15.2 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `policyengine` | 5.0.2 | 其他 | 否 | 2026-09-15 |
-| `policyengine-core` | 3.33.12 | 其他 | 否 | - |
-| `policyengine-household-common` | 0.32.0 | 其他 | 否 | - |
-| `policyengine-il` | 0.1.5 | 其他 | 否 | - |
-| `policyengine-observability` | 1.4.0 | 其他 | 否 | 2026-09-17 |
-| `policyengine-uk` | 2.95.0 | 其他 | 否 | 2026-09-09 |
-| `policyuniverse` | 1.5.1.20231109 | 其他 | 否 | 2026-07-05 |
-| `polily` | 0.13.0 | 其他 | 否 | - |
-| `polish-inflection` | 0.7.3 | 其他 | 否 | - |
-| `polite-http` | 0.1.0 | Web 与网络 | 否 | 2026-08-27 |
-| `poliwrap` | 0.0.9 | 其他 | 否 | - |
-| `pollard` | 1.1.1 | 其他 | 否 | - |
-| `pollination-dragonfly-energy` | 0.2.10 | 其他 | 否 | - |
-| `pollination-dsl` | 1.0.1 | 其他 | 否 | - |
-| `pollination-honeybee-radiance` | 0.22.76 | 其他 | 否 | - |
-| `polling2` | 0.5.0 | 其他 | 否 | 2026-07-03 |
-| `pollux-ai` | 2.0.0rc3 | AI 与机器学习 | 否 | - |
-| `pollyxt_pipelines` | 1.16.2 | 其他 | 否 | - |
-| `polnor` | 1.5.0 | 其他 | 否 | - |
-| `poly-attention` | 0.4.0 | 其他 | 否 | - |
-| `poly-hammer-utils` | 0.4.0 | 其他 | 否 | - |
-| `poly_eip712_structs` | 0.0.1 | 其他 | 否 | 2026-08-18 |
-| `polyagamma` | 2.0.2 | 其他 | 是 | 2026-07-31 |
-| `polyanalyst6api` | 0.38.0 | 其他 | 否 | - |
-| `polyapi-python` | 0.3.20.dev3 | 其他 | 否 | 2026-09-16 |
-| `polyaxon` | 2.16.3 | 其他 | 否 | 2026-08-25 |
-| `polydep` | 0.1.16 | 其他 | 否 | - |
-| `polydown` | 0.4.1 | 其他 | 否 | - |
-| `polyfactory` | 3.3.0 | 其他 | 否 | 2026-09-09 |
-| `polyfile-weave` | 0.5.9 | 其他 | 否 | 2026-09-09 |
-| `polygenic` | 2.5.2 | 其他 | 否 | - |
-| `polygenic-pgx` | 2.5.31 | 其他 | 否 | - |
-| `polygit` | 0.3.4 | 其他 | 否 | - |
-| `polyglotdb` | 1.4.3 | 其他 | 否 | - |
-| `polygon-api-client` | 1.16.3 | Web 与网络 | 否 | 2026-07-05 |
-| `polygon3` | 3.0.9.1 | 其他 | 是 | 2026-07-25 |
-| `polygon_api` | 1.1.0 | Web 与网络 | 否 | - |
-| `polygraphy` | 0.50.3 | 其他 | 否 | 2026-08-06 |
-| `polyhedral-gravity` | 3.3.1 | 其他 | 是 | 2026-07-27 |
-| `polyleven` | 0.11.0 | 其他 | 是 | 2026-08-16 |
-| `polyleven` | 0.9.0 | 其他 | 是 | 2026-09-12 |
-| `polyline` | 2.0.4 | 其他 | 否 | 2026-08-08 |
-| `polyline-rs` | 1.5.0 | 其他 | 是 | 2026-07-31 |
-| `polylint` | 0.8.0 | 其他 | 是 | - |
-| `polylith-cli` | 1.48.3 | 其他 | 否 | 2026-07-27 |
-| `polymarket-apis` | 2.3.0 | 其他 | 否 | - |
-| `polymarket-client` | 0.6.0 | 其他 | 否 | 2026-08-25 |
-| `polymarket-pandas` | 0.13.3 | 数据科学与计算 | 否 | - |
-| `polymatch` | 0.7.1 | 其他 | 否 | - |
-| `polynode` | 0.14.1 | 其他 | 否 | 2026-08-28 |
-| `polyscope` | 2.6.1 | 其他 | 是 | 2026-09-16 |
-| `polysimulator` | 0.0.1 | 其他 | 否 | - |
-| `polystar` | 0.4.5 | 其他 | 是 | 2026-09-02 |
-| `polystore` | 0.1.30 | 其他 | 否 | - |
-| `polyswarm` | 4.3.0 | 其他 | 否 | - |
-| `polyswarm_api` | 4.3.0 | Web 与网络 | 否 | 2026-08-26 |
-| `polytomic` | 25.9.10 | 其他 | 否 | - |
-| `polytope-client` | 0.7.10 | 其他 | 否 | 2026-08-26 |
-| `poma` | 0.5.4 | 其他 | 否 | - |
-| `poma-memory` | 0.4.0 | 其他 | 否 | - |
-| `pomodoro-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - |
-| `pomoxis` | 0.4.2 | 其他 | 否 | - |
-| `pondpond` | 1.4.1 | 其他 | 否 | 2026-08-27 |
-| `ponens` | 1.9.1 | 其他 | 否 | - |
-| `pongogo` | 0.3.90 | 其他 | 否 | - |
-| `pontem` | 0.9.0 | 其他 | 否 | - |
-| `pontos` | 26.5.1.dev1 | 其他 | 否 | - |
-| `pony` | 0.7.20 | 其他 | 否 | 2026-08-29 |
-| `pooch` | 1.9.0 | 其他 | 否 | 2026-09-09 |
-| `poodle_async_mini` | 5.1.5.post1 | 其他 | 否 | - |
-| `pook` | 2.1.6 | 其他 | 否 | 2026-09-09 |
-| `poola` | 0.0.21 | 其他 | 否 | - |
-| `poorman_handshake` | 2.0.0a3 | 其他 | 否 | 2026-08-27 |
-| `poorwsgi` | 2.8.1 | 其他 | 否 | - |
-| `popbill` | 1.64.2 | 其他 | 否 | 2026-09-14 |
-| `PoPE-pytorch` | 0.2.1 | AI 与机器学习 | 否 | 2026-08-30 |
-| `popoto` | 1.8.2 | 其他 | 否 | - |
-| `popoto-api` | 0.7.1 | Web 与网络 | 否 | 2026-08-26 |
-| `popoto-shell` | 0.2.2 | 其他 | 否 | 2026-09-16 |
-| `poppler-utils` | 0.1.0 | 其他 | 否 | 2026-08-04 |
-| `poppy-py` | 0.2.1 | 其他 | 是 | 2026-07-27 |
-| `population-synthesis-toolkit` | 1.4.0 | 其他 | 否 | - |
-| `population_trend` | 5.12.0 | 其他 | 否 | - |
-| `populora` | 0.1.28 | 其他 | 否 | - |
-| `porespy` | 3.1.0 | 其他 | 否 | 2026-09-15 |
-| `pori` | 1.4.0 | 其他 | 否 | - |
-| `porkbun_ddns` | 2.0.0 | Web 与网络 | 否 | - |
-| `porosdata-designer` | 0.1.3 | 其他 | 否 | - |
-| `port-for` | 1.0.0 | 其他 | 否 | 2026-07-05 |
-| `port70` | 1.0.0 | 其他 | 否 | - |
-| `port79` | 1.0.0 | 其他 | 是 | - |
-| `portable-ffmpeg` | 0.3.0 | 基础设施与云服务 | 否 | - |
-| `portacode` | 2.1.2 | 其他 | 否 | - |
-| `portal` | 3.8.1 | 其他 | 否 | 2026-09-09 |
-| `portalocker` | 4.4.0 | 其他 | 否 | - |
-| `portend` | 3.2.1 | 其他 | 否 | 2026-07-04 |
-| `porter-sandbox` | 0.1.41 | 其他 | 否 | - |
-| `portforward` | 0.7.6 | 其他 | 是 | 2026-09-09 |
-| `portico-cli` | 0.1.8 | 其他 | 否 | - |
-| `portion` | 2.6.2 | 其他 | 否 | 2026-07-04 |
-| `portone-server-sdk` | 0.21.0 | 其他 | 否 | - |
-| `portover` | 0.9.0 | 其他 | 否 | - |
-| `portpicker` | 1.6.0 | 其他 | 否 | 2026-07-03 |
-| `portprobe` | 2.5.2 | 其他 | 否 | - |
-| `portulong.ptg` | 1.0.74 | 其他 | 否 | - |
-| `pos3` | 0.3.1 | 其他 | 否 | 2026-08-29 |
-| `posco-lp` | 1.2.6 | 其他 | 否 | - |
-| `poseidon-py` | 0.2.0 | 其他 | 是 | 2026-07-10 |
-| `poseidon_py` | 0.1.5 | 其他 | 是 | 2026-09-09 |
-| `poselib` | 2.0.5 | 其他 | 是 | - |
-| `positional-defaults` | 2023.4.19 | 其他 | 否 | 2026-08-18 |
-| `posix_ipc` | 1.3.2 | 其他 | 是 | 2026-07-22 |
-| `post-graph` | 0.8.0 | 其他 | 否 | - |
-| `post_for_me` | 1.16.0 | 其他 | 否 | - |
-| `postcode-to-timezone` | 2026.7.15 | 其他 | 否 | 2026-08-30 |
-| `postcraftin` | 2.35.0 | 其他 | 否 | - |
-| `postern-client` | 1.4.5 | 其他 | 否 | - |
-| `postgast` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `PostgresLite` | 1.0.0 | 数据库与存储 | 否 | - |
-| `postgresql-17` | 17.5 | 数据库与存储 | 否 | 2026-07-27 |
-| `postgresql-charms-single-kernel` | 16.3.5 | 数据库与存储 | 否 | 2026-08-26 |
-| `postgrest` | 2.31.0 | 数据库与存储 | 否 | 2026-09-13 |
-| `postgrid-python` | 2.3.0 | 其他 | 否 | 2026-07-08 |
-| `posthog` | 7.39.2 | 其他 | 否 | - |
-| `postmark-python` | 0.4.0 | 其他 | 否 | - |
-| `postmarker` | 1.0 | 其他 | 否 | 2026-08-28 |
-| `postprocessing_seismo_lib` | 0.2.3 | 其他 | 否 | - |
-| `posttroll` | 1.16.0 | 其他 | 否 | - |
-| `postulator` | 0.5.0 | 其他 | 否 | - |
-| `posture` | 0.13.3 | 其他 | 否 | - |
-| `postwing` | 0.6.0 | 其他 | 否 | - |
-| `posuto` | 2026.8.0 | 其他 | 否 | - |
-| `posym` | 1.3.2 | 其他 | 是 | 2026-08-25 |
-| `POT` | 0.9.7.post1 | 其他 | 是 | - |
-| `potato-head` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `potato_util` | 1.0.1 | 其他 | 否 | - |
-| `potent` | 0.8.1 | 其他 | 否 | - |
-| `potentials` | 0.4.2 | 其他 | 否 | 2026-08-31 |
-| `potpourri3d` | 1.4.0 | 其他 | 是 | 2026-08-16 |
-| `pottery` | 3.0.1 | 其他 | 否 | 2026-07-05 |
-| `pounce-solver` | 0.12.0 | 其他 | 是 | - |
-| `poutyne` | 1.19.0 | 其他 | 否 | 2026-09-15 |
-| `power-loop` | 5.2.2 | 其他 | 否 | - |
-| `power-pptx` | 2.10.0 | 通用办公 | 否 | - |
-| `powerbi-measure-tool` | 0.2.0 | 其他 | 否 | - |
-| `powerbot-client` | 2.32.9 | 其他 | 否 | 2026-07-09 |
-| `powerbot_asyncio_client` | 2.34.3 | 其他 | 否 | 2026-08-25 |
-| `powerboxes` | 0.3.1 | 其他 | 是 | 2026-08-25 |
-| `powercli` | 0.4.1 | 其他 | 否 | 2026-08-31 |
-| `powerlaw` | 2.0.0 | 其他 | 否 | - |
-| `powerlawrs` | 0.0.15 | 其他 | 是 | 2026-07-27 |
-| `powerline-shell` | 0.7.0 | 其他 | 否 | 2026-07-03 |
-| `powersensor-local` | 2.2.0 | 其他 | 否 | - |
-| `powertrace` | 0.1.9 | 其他 | 否 | - |
-| `powertrace-hooks` | 0.1.2 | 其他 | 否 | - |
-| `powertrain-build` | 1.17.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `powerwalk` | 1.0.0 | 其他 | 是 | 2026-09-09 |
-| `powfacpy` | 0.4.7 | 其他 | 否 | - |
-| `powl` | 2.3.7 | 其他 | 否 | - |
-| `pox` | 0.3.7 | 其他 | 否 | - |
-| `poxy` | 0.25.1 | 其他 | 否 | - |
-| `poyo` | 0.5.0 | 其他 | 否 | 2026-07-06 |
-| `PPanGGOLiN` | 2.3.1 | 其他 | 是 | - |
-| `PPClaw` | 1.12.0 | 其他 | 否 | - |
-| `ppft` | 1.7.8 | 其他 | 否 | 2026-07-08 |
-| `ppk2-api` | 0.9.2 | Web 与网络 | 否 | 2026-07-13 |
-| `pplitepy` | 0.0.57 | 其他 | 是 | 2026-08-25 |
-| `pplpy` | 0.9.0 | 其他 | 是 | - |
-| `pplx-cli` | 1.0.0 | 其他 | 否 | - |
-| `pproxy` | 2.7.9 | 其他 | 否 | 2026-07-16 |
-| `ppsim` | 1.0.2 | 其他 | 是 | 2026-09-11 |
-| `pptree` | 3.1 | 其他 | 否 | 2026-08-18 |
-| `pptx-mcp-server` | 0.5.1 | 通用办公 | 否 | - |
-| `pptx-slide-copier` | 0.1.5 | 通用办公 | 否 | - |
-| `pptx-templatex` | 0.3.0 | 通用办公 | 否 | - |
-| `pptx2md` | 2.0.6 | 通用办公 | 否 | - |
-| `ppussh` | 0.3.4 | Web 与网络 | 否 | - |
-| `ppxf` | 9.4.8 | 其他 | 否 | - |
-| `ppxf-sew` | 0.7.4 | 其他 | 否 | - |
-| `pqcrypto` | 0.4.0 | 其他 | 是 | 2026-07-27 |
-| `pqdict` | 1.5.1 | 其他 | 否 | 2026-08-28 |
-| `pqdm` | 0.2.0 | 其他 | 否 | 2026-07-05 |
-| `pr-commenter` | 0.2.4 | 其他 | 否 | 2026-08-08 |
-| `pr-decorator` | 1.1.5 | 其他 | 否 | - |
-| `pr-sentinel` | 2.3.0a1 | 其他 | 否 | - |
-| `praasper` | 0.8.2a1 | 其他 | 否 | - |
-| `pradvion` | 1.0.1 | 其他 | 否 | - |
-| `praetorian-cli` | 2.4.8 | 其他 | 是 | - |
-| `PRAGMAR` | 0.0.12 | 其他 | 否 | - |
-| `pragzip` | 0.6.0 | 其他 | 是 | 2026-07-27 |
-| `praiselul` | 0.4.1 | 其他 | 否 | - |
-| `praw` | 8.0.3 | 其他 | 否 | - |
-| `prawcore` | 4.0.0 | 其他 | 否 | 2026-07-04 |
-| `prc.api` | 0.20.2 | Web 与网络 | 否 | - |
-| `pre-commit-uv` | 4.3.0 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pre_commit` | 4.6.2 | 开发工具与测试 | 否 | - |
-| `pre_commit_hooks` | 6.0.0 | 开发工具与测试 | 否 | - |
-| `pre_commit_mirror_maker` | 1.13.1 | 开发工具与测试 | 否 | - |
-| `precise` | 1.0.0 | 其他 | 否 | - |
-| `predev-api` | 1.1.0 | Web 与网络 | 否 | - |
-| `predicthq` | 5.3.1 | 其他 | 否 | 2026-08-25 |
-| `predictionguard` | 2.11.2 | 其他 | 否 | - |
-| `predictorsdk` | 0.13.1 | 其他 | 否 | - |
-| `predictr` | 0.1.36 | 其他 | 否 | - |
-| `predikit` | 0.6.1 | 其他 | 否 | 2026-08-25 |
-| `pref` | 0.4.0 | 其他 | 否 | - |
-| `prefab-ui` | 0.20.2 | 其他 | 否 | 2026-09-09 |
-| `preface-spearnet` | 2.0.0b8 | 其他 | 否 | - |
-| `prefact` | 0.1.68 | 其他 | 否 | 2026-08-30 |
-| `prefactor-core` | 0.5.3 | 其他 | 否 | - |
-| `prefactor-http` | 0.4.3 | Web 与网络 | 否 | - |
-| `prefect-cloud` | 0.1.13 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `prefect-dask` | 0.3.7 | 数据科学与计算 | 否 | 2026-09-10 |
-| `prefect-databricks` | 0.4.2 | 其他 | 否 | 2026-09-15 |
-| `prefect-email` | 0.4.3 | 其他 | 否 | - |
-| `prefect-redis` | 0.2.14 | 数据库与存储 | 否 | 2026-09-09 |
-| `prefect-shell` | 0.3.6 | 其他 | 否 | 2026-09-10 |
-| `prefect-slack` | 0.4.0 | 其他 | 否 | - |
-| `prefect-snowflake` | 0.28.9 | 其他 | 否 | - |
-| `prefect-sqlalchemy` | 0.6.1 | 数据库与存储 | 否 | - |
-| `prefig` | 0.7.5.dev20260820054915 | 其他 | 否 | 2026-09-14 |
-| `prefixcommons` | 0.1.12 | 其他 | 否 | 2026-07-17 |
-| `prefixdate` | 0.5.0 | 其他 | 否 | 2026-07-04 |
-| `prefixed` | 0.9.0 | 其他 | 否 | 2026-07-04 |
-| `prefixfuzz` | 0.1.1 | 其他 | 是 | 2026-07-27 |
-| `prefixmaps` | 0.2.6 | 其他 | 否 | 2026-08-29 |
-| `prefixtrie` | 1.1.0 | 其他 | 是 | - |
-| `prefpicker` | 2.25.0 | 其他 | 否 | 2026-08-25 |
-| `prefpicker` | 2.26.0 | 其他 | 否 | 2026-09-13 |
-| `prehook` | 0.6.0 | 其他 | 否 | - |
-| `prek` | 0.4.14 | 其他 | 是 | 2026-08-27 |
-| `prek` | 0.4.9 | 其他 | 否 | 2026-07-14 |
-| `prelims-cli` | 0.0.11 | 其他 | 否 | - |
-| `preling` | 1.7.0 | 其他 | 否 | - |
-| `prellm` | 0.4.27 | 其他 | 否 | - |
-| `prelude-cli` | 2.6.15 | 其他 | 否 | - |
-| `prelude-cli-beta` | 1494 | 其他 | 否 | - |
-| `prelude-python-sdk` | 0.12.0 | 其他 | 否 | 2026-07-05 |
-| `premailer` | 3.10.0 | 其他 | 否 | 2026-07-03 |
-| `premise` | 2.4.9.1 | 其他 | 否 | - |
-| `premise_gwp` | 0.9.10 | 其他 | 否 | - |
-| `preparse` | 1.1.12 | 其他 | 否 | 2026-09-09 |
-| `preppy` | 5.2.1 | 其他 | 否 | 2026-09-09 |
-| `preset-cli` | 0.3.12 | 其他 | 否 | 2026-08-29 |
-| `preshed` | 2.0.1 | 其他 | 是 | - |
-| `preshed` | 3.0.13 | 其他 | 是 | 2026-07-15 |
-| `preshed` | 3.0.9 | 其他 | 是 | 2026-06-12 |
-| `presidio` | 2.2.364 | 其他 | 否 | 2026-09-17 |
-| `presidio_anonymizer` | 2.2.363 | 其他 | 否 | 2026-08-29 |
-| `presidio_structured` | 0.0.8 | 其他 | 否 | 2026-08-25 |
-| `presto-python-client` | 0.8.4 | 其他 | 否 | 2026-07-03 |
-| `presto-types-parser` | 0.0.2 | 开发工具与测试 | 否 | 2026-07-07 |
-| `prestool` | 1.1.6 | 其他 | 否 | - |
-| `pretalx-downstream` | 1.6.0 | 其他 | 否 | - |
-| `pretalx-public-voting` | 1.11.0 | 其他 | 否 | - |
-| `pretalx-venueless` | 1.9.0 | 其他 | 否 | - |
-| `pretalx-vimeo` | 2.8.0 | 其他 | 否 | - |
-| `pretalx-youtube` | 3.0.0 | 其他 | 否 | - |
-| `pretend` | 1.0.9 | 其他 | 否 | 2026-07-06 |
-| `pretext` | 2.49.2.dev20260818064122 | 其他 | 否 | - |
-| `pretia` | 0.0.1 | 其他 | 否 | - |
-| `pretix-bitpay` | 1.5.3 | 其他 | 否 | - |
-| `pretix-fattura-elettronica` | 0.2.17 | 其他 | 否 | - |
-| `pretix-fontpack-free` | 1.11.1 | 其他 | 否 | - |
-| `pretix-fzbackend-utils` | 2.0.20260730.1 | 其他 | 否 | - |
-| `pretix-gpwebpay` | 7.0.17 | 其他 | 否 | - |
-| `pretix-mailchimp` | 0.2.6 | 其他 | 否 | - |
-| `pretix-mollie` | 2.5.8 | 其他 | 否 | - |
-| `pretix-oppwa` | 1.4.4 | 其他 | 否 | - |
-| `pretix-pages` | 1.6.4 | 其他 | 否 | - |
-| `pretix-plugin-build` | 1.0.2 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pretix-servicefees` | 1.15.1 | 其他 | 否 | - |
-| `pretix-sofort` | 1.4.2 | 其他 | 否 | - |
-| `pretix-thepay` | 9.0.23 | 其他 | 否 | - |
-| `pretix-uic-barcode` | 1.8.4 | 其他 | 否 | - |
-| `pretix-xpay` | 1.0.20260705.6 | 其他 | 否 | - |
-| `pretorin` | 0.28.6 | 其他 | 否 | 2026-09-15 |
-| `prettierfier` | 1.0.3 | 其他 | 否 | 2026-07-04 |
-| `pretty-confusion-matrix` | 0.8.1 | 其他 | 否 | - |
-| `pretty-html-table` | 0.9.16 | 其他 | 否 | 2026-07-04 |
-| `pretty-mod` | 0.2.3 | 其他 | 是 | - |
-| `pretty_midi` | 0.2.11 | 其他 | 否 | 2026-08-28 |
-| `prettyconf` | 3.0.1 | 其他 | 否 | 2026-08-25 |
-| `prettypretty` | 0.12.0 | 其他 | 是 | 2026-07-27 |
-| `prettyprinter` | 0.18.0 | 其他 | 否 | 2026-07-04 |
-| `PrettyPrintTree` | 2.0.2 | 其他 | 否 | 2026-08-25 |
-| `prettytable` | 3.18.0 | 其他 | 否 | 2026-07-11 |
-| `prezmanifest` | 1.2.12 | 其他 | 否 | - |
-| `price-parser` | 0.5.1 | 其他 | 否 | 2026-07-05 |
-| `price-tracker-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - |
-| `pricehist` | 1.4.16 | 其他 | 否 | - |
-| `pricehub` | 0.0.13 | 其他 | 否 | 2026-09-15 |
-| `prices` | 1.1.1 | 其他 | 否 | 2026-07-13 |
-| `pridepy` | 0.0.16 | 其他 | 否 | - |
-| `prim-batch` | 0.7.4 | 其他 | 否 | - |
-| `prim-ctrl` | 0.8.6 | 其他 | 否 | - |
-| `primal-page` | 1.13.2 | 其他 | 否 | - |
-| `primalschemers` | 0.1.13 | 其他 | 是 | 2026-08-27 |
-| `primary-api-models` | 0.4.8 | Web 与网络 | 否 | - |
-| `prime` | 0.17.0 | 其他 | 否 | - |
-| `prime-evals` | 0.2.3 | 其他 | 否 | 2026-07-24 |
-| `prime-pydantic-config` | 0.4.3 | 其他 | 否 | 2026-08-25 |
-| `prime-sandboxes` | 0.4.0 | 其他 | 否 | - |
-| `prime-tunnel` | 0.1.10 | 其他 | 否 | 2026-09-09 |
-| `primecountpy` | 0.2.1 | 其他 | 是 | - |
-| `primer-x402` | 1.1.0 | 其他 | 否 | - |
-| `primer3-py` | 2.3.0 | 其他 | 是 | 2026-08-02 |
-| `primestg` | 1.62.0 | 其他 | 否 | - |
-| `primfunctions` | 0.1.103 | 其他 | 否 | - |
-| `primitive-pal` | 0.1.4 | 其他 | 是 | 2026-08-28 |
-| `primitivedotdev` | 1.22.0 | 其他 | 否 | 2026-08-30 |
-| `primp` | 0.15.0 | 其他 | 是 | - |
-| `primp` | 1.3.1 | 其他 | 是 | 2026-07-22 |
-| `primust-artifact-core` | 1.3.0 | 其他 | 否 | - |
-| `prinpy` | 1.0.0 | 其他 | 是 | - |
-| `print-color` | 0.4.7 | 其他 | 否 | 2026-08-25 |
-| `printer-core` | 0.0.13 | 其他 | 否 | - |
-| `printo` | 0.0.29 | 其他 | 否 | 2026-08-26 |
-| `PrintTolCalc` | 0.4.0.0 | 其他 | 否 | - |
-| `prior-lang` | 0.21.0 | 其他 | 否 | - |
-| `priority` | 2.0.0 | 其他 | 否 | 2026-07-03 |
-| `priorityprefix` | 1.5.0 | 其他 | 否 | - |
-| `priorrun-mcp` | 0.13.0 | AI 与机器学习 | 否 | - |
-| `prism-eda` | 1.0.1 | 其他 | 否 | - |
-| `prism-imageproc` | 0.0.4 | 其他 | 否 | - |
-| `prism-verify` | 1.6.0 | 其他 | 否 | - |
-| `prism_pruner` | 0.1.2 | 其他 | 否 | - |
-| `prisma` | 0.15.0 | 其他 | 否 | 2026-08-27 |
-| `prisma-flow` | 0.6.1 | 其他 | 否 | - |
-| `prisma-sase` | - | 其他 | 否 | 2026-06-30 |
-| `prisma_api` | 0.3.7 | Web 与网络 | 否 | - |
-| `prismadata` | 0.8.0 | 其他 | 否 | - |
-| `prismatoid` | 0.17.0 | 其他 | 是 | 2026-08-16 |
-| `prismer` | 1.9.0 | 其他 | 否 | - |
-| `prismguard` | 0.1.10 | 其他 | 否 | - |
-| `prismhr-mcp` | 0.1.0.dev57 | AI 与机器学习 | 否 | - |
-| `prismlang` | 0.1.2 | 其他 | 否 | - |
-| `prison` | 0.2.1 | 其他 | 否 | 2026-07-02 |
-| `pristan` | 0.0.24 | 其他 | 否 | - |
-| `privacyIDEA` | 3.13.3 | 其他 | 否 | - |
-| `private-attribute-cpp` | 1.4.11 | 其他 | 是 | 2026-07-27 |
-| `privy-client` | 0.6.0 | 其他 | 否 | - |
-| `probableparsing` | 0.0.1 | 其他 | 否 | 2026-07-03 |
-| `probablepeople` | 0.5.6 | 其他 | 否 | 2026-08-03 |
-| `probatio` | 0.11.1 | 其他 | 否 | - |
-| `probdiffeq` | 0.9.2 | 其他 | 否 | - |
-| `probe-search` | 0.4.10 | 其他 | 否 | - |
-| `probely` | 0.0.1a16 | 其他 | 否 | - |
-| `probmetrics` | 1.3.0 | 其他 | 否 | - |
-| `probotanki-lib` | 2.3.0 | 其他 | 是 | 2026-07-27 |
-| `probstructs` | 0.2.8 | 其他 | 是 | 2026-08-16 |
-| `proby` | 0.0.13 | 其他 | 是 | 2026-07-27 |
-| `proc-tap` | 1.1.1 | 其他 | 否 | - |
-| `proceed` | 0.1.6 | 其他 | 否 | - |
-| `proces` | 0.1.7 | 其他 | 否 | 2026-08-19 |
-| `process-gpt-mcp` | 0.3.1 | AI 与机器学习 | 否 | - |
-| `process-inspector` | 0.2.8 | 其他 | 是 | - |
-| `process-pilot` | 0.4.7 | 其他 | 否 | - |
-| `processes` | 7.0.4 | 其他 | 否 | - |
-| `processforge` | 0.3.15 | 其他 | 否 | - |
-| `processingtools` | 0.5.2b3 | 其他 | 否 | - |
-| `processor_tools` | 0.2.7 | 其他 | 否 | - |
-| `procodile` | 0.2.1.dev1 | 其他 | 否 | - |
-| `Procpath` | 1.15.1 | 其他 | 否 | 2026-09-16 |
-| `procustodibus_agent` | 1.10.3 | AI 与机器学习 | 否 | - |
-| `prodcycle` | 0.6.17 | 其他 | 否 | - |
-| `prodec` | 1.1.0 | 其他 | 否 | - |
-| `prodigy-plus-schedule-free` | 2.0.1 | 其他 | 否 | 2026-08-08 |
-| `prodigyopt` | 1.1.2 | 其他 | 否 | - |
-| `prodimopy` | 2.7.0 | 其他 | 否 | - |
-| `product-key-memory` | 0.3.0 | 其他 | 否 | 2026-08-09 |
-| `product-manager-agent` | 0.3.12 | AI 与机器学习 | 否 | - |
-| `productcategorizationapi` | 1.8.1 | 其他 | 否 | - |
-| `production-request` | 0.9.0 | 其他 | 是 | - |
-| `products-mailhost` | 6.1 | 其他 | 否 | 2026-08-08 |
-| `Products.BTreeFolder2` | 6.0 | 其他 | 否 | - |
-| `Products.CMFCore` | 3.9 | 其他 | 否 | 2026-09-10 |
-| `Products.CMFDynamicViewFTI` | 8.0.0 | 其他 | 否 | 2026-09-13 |
-| `Products.CMFEditions` | 5.0.0 | 其他 | 否 | 2026-09-14 |
-| `Products.CMFPlacefulWorkflow` | 4.0.0 | 其他 | 否 | - |
-| `Products.DateRecurringIndex` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `Products.EasyNewsletter` | 6.0.4 | 其他 | 否 | 2026-09-17 |
-| `Products.ExtendedPathIndex` | 6.0.0 | 其他 | 否 | 2026-09-13 |
-| `Products.GenericSetup` | 5.2 | 其他 | 否 | 2026-09-10 |
-| `Products.MimetypesRegistry` | 4.0.0 | 其他 | 否 | - |
-| `Products.PlonePAS` | 9.0.0 | 其他 | 否 | - |
-| `Products.PluggableAuthService` | 4.2.2 | 其他 | 否 | - |
-| `Products.PortalTransforms` | 5.0.0 | 其他 | 否 | - |
-| `Products.StandardCacheManagers` | 6.1 | 其他 | 否 | - |
-| `Products.statusmessages` | 6.0.0 | 其他 | 否 | 2026-09-13 |
-| `Products.ZCatalog` | 7.4 | 其他 | 否 | - |
-| `ProDy` | 2.6.1 | 其他 | 是 | 2026-08-25 |
-| `profiling-explorer` | 1.2.0 | 其他 | 否 | - |
-| `profitspot-mcp` | 1.1.2 | AI 与机器学习 | 否 | - |
-| `ProfiWiki` | 0.8.0 | 其他 | 否 | - |
-| `proglog` | 0.1.12 | 其他 | 否 | 2026-07-03 |
-| `programbench` | 1.2.4 | 其他 | 否 | - |
-| `programgarden` | 1.33.0 | 其他 | 否 | 2026-08-29 |
-| `programgarden-community` | 1.15.0 | 其他 | 否 | - |
-| `programgarden-core` | 1.25.0 | 其他 | 否 | 2026-08-30 |
-| `programgarden-finance` | 1.9.1 | 其他 | 否 | - |
-| `progress` | 1.6.1 | 其他 | 否 | 2026-07-03 |
-| `progress-session` | 0.30.5 | 其他 | 否 | - |
-| `progress-table` | 3.3.4 | 其他 | 否 | 2026-08-28 |
-| `progressbar` | 2.5 | 其他 | 否 | 2026-08-20 |
-| `progressbar2` | 4.6.0 | 其他 | 否 | - |
-| `progressbar33` | 2.4 | 其他 | 否 | 2026-08-20 |
-| `progtc` | 0.1.22 | 其他 | 否 | 2026-08-30 |
-| `proj-flow` | 0.32.0 | 其他 | 否 | - |
-| `project-aes` | 0.5.0 | 其他 | 否 | - |
-| `project-guide` | 2.21.0 | 其他 | 否 | 2026-08-27 |
-| `project-hub` | 0.16.0 | 其他 | 否 | - |
-| `project-markers` | 1.1.0 | 其他 | 否 | - |
-| `project-vault` | 15.0.0 | 其他 | 否 | - |
-| `project_llm_model` | 0.11.2 | AI 与机器学习 | 否 | - |
-| `ProjectAssessment` | 0.3.9 | 其他 | 否 | - |
-| `projectdavid` | 1.104.0 | 其他 | 否 | 2026-09-14 |
-| `projectdavid-platform` | 1.43.0 | 其他 | 否 | 2026-08-30 |
-| `projectdavid_common` | 0.72.1 | 其他 | 否 | 2026-09-16 |
-| `projectintel` | 1.0.2 | 其他 | 否 | - |
-| `ProjectManagerSdk` | 2026.160.203 | 其他 | 是 | - |
-| `projectpulsewire` | 3.0.1 | 其他 | 否 | - |
-| `projectreadmegen` | 8.0.1 | 其他 | 否 | - |
-| `projectwrap` | 202604.6.0 | 其他 | 否 | - |
-| `proker` | 4.16.11 | 其他 | 否 | 2026-08-28 |
-| `prollytree` | 0.4.1 | 其他 | 是 | - |
-| `promcp` | 0.5.2 | 其他 | 否 | - |
-| `prometheus-api-client` | 0.7.2 | 基础设施与云服务 | 否 | - |
-| `prometheus-async` | 26.1.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `prometheus-client` | 0.25.0 | 基础设施与云服务 | 否 | 2026-07-10 |
-| `prometheus-client-python-speedups` | 0.1.0 | 基础设施与云服务 | 是 | 2026-07-27 |
-| `prometheus-ebm` | 1.1.0 | 基础设施与云服务 | 否 | - |
-| `prometheus-fastapi-instrumentator` | - | 基础设施与云服务 | 否 | - |
-| `prometheus-pve-exporter` | 3.10.0 | 基础设施与云服务 | 否 | - |
-| `prometheus-pve-sd` | 5.1.10 | 基础设施与云服务 | 否 | - |
-| `prometheus-remote-writer` | 1.1.3 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `prometheus_flask_exporter` | 0.23.2 | 基础设施与云服务 | 否 | - |
-| `prometheux-mcp` | 0.1.12 | AI 与机器学习 | 否 | - |
-| `prometheux_chain` | 0.3.4 | 其他 | 否 | - |
-| `promise` | 2.3 | 其他 | 否 | 2026-08-14 |
-| `prompt-decorators` | 0.10.2 | 其他 | 否 | - |
-| `prompt-injection-defense` | 0.10.7 | 其他 | 否 | - |
-| `promptflow-core` | 1.18.5 | 其他 | 否 | 2026-07-25 |
-| `promptflow-tracing` | 1.18.5 | 其他 | 否 | - |
-| `promptguard-sdk` | 1.13.0 | 其他 | 否 | - |
-| `promptimus` | 0.1.26 | 其他 | 否 | - |
-| `promptlayer` | 1.5.1 | 其他 | 否 | 2026-07-26 |
-| `promptolian` | 2.3.5 | 其他 | 否 | - |
-| `promptrails` | 0.9.1 | 其他 | 否 | - |
-| `promptshields` | 3.2.0 | 其他 | 否 | - |
-| `promptukit` | 0.5.6 | 其他 | 否 | - |
-| `promptuna` | 1.35.3 | 其他 | 否 | - |
-| `promptuna-cli` | 1.35.3 | 其他 | 否 | - |
-| `promptuna-server` | 1.35.3 | 其他 | 否 | - |
-| `prompture` | 1.10.0 | 其他 | 否 | - |
-| `prompty` | 0.1.50 | 其他 | 否 | 2026-09-14 |
-| `promql-parser` | 0.10.0 | 其他 | 是 | 2026-07-09 |
-| `promtext-cli` | 0.2.1.dev20 | 其他 | 否 | 2026-08-28 |
-| `pronouncing` | - | 其他 | 否 | 2026-06-30 |
-| `pronto` | 2.7.3 | 其他 | 否 | 2026-07-21 |
-| `proof-citations` | 1.45.0 | 其他 | 否 | - |
-| `proof-engine-registry` | 1.45.0 | 其他 | 否 | - |
-| `proof-scaffold` | 0.0.13 | 其他 | 否 | - |
-| `proof_frog` | 0.6.0 | 其他 | 否 | - |
-| `proofagent-harness` | 0.12.1 | 其他 | 否 | - |
-| `proofof-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - |
-| `proofrag` | 0.8.0 | 其他 | 否 | - |
-| `propcache` | 0.5.2 | 其他 | 是 | 2026-08-16 |
-| `propelauth-byo` | 1.0.12 | 其他 | 否 | 2026-09-17 |
-| `propelauth-django-rest-framework` | 4.4.0 | Web 与网络 | 否 | 2026-08-25 |
-| `propelauth-fastapi` | 4.4.0 | Web 与网络 | 否 | - |
-| `propelauth-flask` | 4.4.0 | Web 与网络 | 否 | - |
-| `propelauth-py` | 4.4.0 | 其他 | 否 | - |
-| `proper-cli` | 2.0.0 | 其他 | 否 | - |
-| `properdocs` | 1.6.7 | 其他 | 否 | 2026-07-03 |
-| `property-cached` | 1.6.4 | 其他 | 否 | - |
-| `prophecy-libs` | 2.1.17 | 其他 | 否 | 2026-08-06 |
-| `prophy` | 1.2.5 | 其他 | 否 | 2026-07-09 |
-| `propka` | 3.5.1 | 其他 | 否 | 2026-08-18 |
-| `propline` | 0.38.0 | 其他 | 否 | 2026-08-31 |
-| `propp-fr` | 0.1.0 | 其他 | 是 | - |
-| `prospector` | 1.19.1 | 其他 | 否 | 2026-09-09 |
-| `prosperity4btest` | 5.0.0 | 其他 | 否 | - |
-| `prosperity4btx` | 5.0.0 | 其他 | 否 | - |
-| `prosperity4t` | 0.2.1 | 其他 | 否 | - |
-| `prospr` | 1.2.19 | 其他 | 是 | 2026-09-10 |
-| `protarrow` | 0.16.0 | 其他 | 否 | 2026-08-25 |
-| `protego` | 0.6.2 | 其他 | 否 | 2026-07-05 |
-| `protein-turnover` | 0.9.3 | 其他 | 否 | - |
-| `protein-turnover-website` | 0.9.3 | 其他 | 否 | - |
-| `protein_mood` | 1.0.13 | 其他 | 否 | - |
-| `ProteinClusterTools` | 1.0.18 | 其他 | 否 | - |
-| `proteobench` | 0.18.3 | 其他 | 否 | - |
-| `proteus` | 8.0.0 | 其他 | 否 | 2026-08-26 |
-| `protfasta` | 0.1.23 | 其他 | 否 | 2026-08-29 |
-| `protlabel` | 4.12.0 | 其他 | 否 | - |
-| `proto-plus` | 1.28.1 | 其他 | 否 | 2026-07-15 |
-| `proto-schema-parser` | 2.1.0 | 其他 | 否 | 2026-07-05 |
-| `protobuf` | 3.20.3 | 其他 | 是 | - |
-| `protobuf` | 4.25.9 | 其他 | 是 | - |
-| `protobuf` | 5.27.4 | 其他 | 是 | - |
-| `protobuf` | 6.33.6 | 其他 | 是 | 2026-08-16 |
-| `protobuf` | 7.34.1 | 其他 | 是 | 2026-06-06 |
-| `protobuf` | 7.35.1 | 其他 | 是 | 2026-07-15 |
-| `protobuf-decoder` | 0.4.0 | 其他 | 否 | 2026-07-09 |
-| `protobuf-py-ext` | 0.1.1 | 其他 | 是 | 2026-08-04 |
-| `protobuf-py-ext` | 0.3.0 | 其他 | 是 | - |
-| `protobuf-py-ext` | 0.5.0 | 其他 | 是 | - |
-| `protobuf-py-ext` | 0.6.0 | 其他 | 是 | - |
-| `protobuf-py-ext` | 0.7.0 | 其他 | 是 | - |
-| `protobuf-to-pydantic` | 0.3.3.1 | 其他 | 否 | 2026-08-08 |
-| `protobuf-uml-diagram` | 0.16 | 其他 | 否 | - |
-| `protobuf3-to-dict` | 0.1.5 | 其他 | 否 | 2026-07-02 |
-| `protoc-gen-connecpy` | 2.3.0 | 其他 | 是 | - |
-| `protoc-gen-connect-python` | 0.9.0 | 其他 | 是 | - |
-| `protoc-gen-openapiv2` | 0.0.1 | 其他 | 否 | 2026-09-09 |
-| `protoc-gen-validate` | 1.3.3 | 其他 | 否 | 2026-08-28 |
-| `protoc-wheel-0` | 30.2 | 其他 | 是 | - |
-| `protodantic-py` | 0.1.3 | 其他 | 否 | - |
-| `protogate` | 0.1.25 | 其他 | 否 | - |
-| `protolink` | 0.6.8 | 其他 | 否 | - |
-| `ProtoLLM` | 0.1.8 | 其他 | 否 | - |
-| `proton-driver` | 0.3.0 | 其他 | 是 | - |
-| `protoprimer` | 0.13.0.dev3 | 其他 | 否 | - |
-| `protopunica` | 0.14.8.post2 | 其他 | 是 | 2026-09-17 |
-| `protosaurus` | 0.4.0 | 其他 | 是 | 2026-07-27 |
-| `protostar` | 0.8.3 | 其他 | 否 | - |
-| `prototyyppi` | 2026.8.20 | 其他 | 否 | - |
-| `protovalidate` | 1.2.0 | 其他 | 否 | 2026-08-04 |
-| `protovalidate` | 2.1.0 | 其他 | 是 | - |
-| `protoxy` | 0.7.2 | 开发工具与测试 | 是 | - |
-| `prov` | 3.2.2 | 其他 | 否 | - |
-| `provablyfine` | 0.7.3 | 其他 | 否 | - |
-| `provael` | 0.35.0 | 其他 | 否 | - |
-| `provenant` | 0.1.6 | 其他 | 否 | - |
-| `provenex_core` | 0.0.1 | 其他 | 否 | - |
-| `provide-dir` | 0.1.2 | 其他 | 否 | 2026-07-07 |
-| `provide-telemetry` | 0.8.0 | 其他 | 否 | 2026-09-16 |
-| `provide-testkit` | 0.4.0 | 其他 | 否 | - |
-| `providerkit` | 1.1.2 | 其他 | 否 | - |
-| `providify` | 1.1.0 | 其他 | 否 | - |
-| `provo` | 1.2.1 | 其他 | 否 | - |
-| `prowler` | 5.37.1 | 其他 | 是 | 2026-08-06 |
-| `prowpt-mcp-server` | 0.3.1 | AI 与机器学习 | 否 | - |
-| `proxcli` | 0.16.2 | 其他 | 否 | - |
-| `proxima-cli` | 1.3.1 | 其他 | 否 | - |
-| `proxima-sdk` | 1.0.7 | 其他 | 否 | - |
-| `proxlb` | 2.2.0 | 其他 | 否 | - |
-| `proxmox-aiops` | 0.12.0 | 其他 | 否 | - |
-| `proxmox-mcp-server` | 1.4.1 | AI 与机器学习 | 否 | 2026-09-15 |
-| `proxmox_srvbackup` | 1.9.5 | 其他 | 否 | - |
-| `proxmoxer` | 2.3.0 | 其他 | 否 | 2026-09-09 |
-| `proxpi` | 1.4.0a0 | 其他 | 否 | - |
-| `proxsuite` | 0.7.3 | 其他 | 是 | 2026-08-19 |
-| `proxy-protocol` | 0.11.3 | 其他 | 否 | - |
-| `proxy-relay` | 1.4.0 | 其他 | 否 | - |
-| `proxy-tools` | 0.1.0 | 其他 | 否 | 2026-08-18 |
-| `proxy.py` | 2.4.10 | 其他 | 否 | - |
-| `proxyagent` | 0.62.1 | 其他 | 否 | - |
-| `proxyctl` | 0.5.13 | 其他 | 否 | - |
-| `proxycurl-py` | 0.1.0.post2 | 其他 | 否 | 2026-08-29 |
-| `proxyml` | 0.9.0 | 其他 | 否 | - |
-| `proxyproviders` | 0.2.2 | 其他 | 否 | 2026-06-30 |
-| `proxystore` | 1.1.0 | 其他 | 否 | 2026-09-15 |
-| `prrev` | 0.3.1 | 其他 | 否 | - |
-| `prs_connector_core` | 0.15.0 | 其他 | 否 | - |
-| `prstools` | 0.0.71 | 其他 | 否 | - |
-| `prufa-mcp` | 0.2.3 | AI 与机器学习 | 否 | - |
-| `prylint` | 0.4.2 | 其他 | 是 | - |
-| `ps-mem` | 3.14 | 其他 | 否 | 2026-07-04 |
-| `ps2ff` | 1.5.9 | 其他 | 否 | - |
-| `psa-car-controller` | 3.7.7 | 其他 | 否 | - |
-| `psat-api` | 4.2.0 | Web 与网络 | 否 | - |
-| `pscript` | 0.8.1 | 其他 | 否 | 2026-08-27 |
-| `psd-export` | 1.0.35 | 其他 | 是 | 2026-08-25 |
-| `psd-tools` | 1.10.7 | 其他 | 是 | 2026-09-08 |
-| `psd-tools` | 1.17.4 | 其他 | 是 | 2026-07-09 |
-| `psdb` | 1.2.0 | 其他 | 否 | - |
-| `pseek` | 3.0.1 | 其他 | 否 | - |
-| `psengine` | 2.11.0 | 其他 | 否 | 2026-08-30 |
-| `psfmodels` | 0.3.3 | 其他 | 否 | 2026-07-28 |
-| `psgscoring` | 0.22.0 | 其他 | 否 | 2026-08-31 |
-| `psi-io` | 2.2.1 | 其他 | 否 | - |
-| `psiaudio` | 0.4.7 | 其他 | 否 | - |
-| `psiemu` | 0.17.2 | 其他 | 否 | - |
-| `psiqdk-visualize` | 1.1.0 | 其他 | 否 | - |
-| `psiutils` | 1.0.4 | 其他 | 否 | - |
-| `psleigh` | 0.5.0 | 其他 | 是 | 2026-08-16 |
-| `psm-utils` | 1.5.5 | 其他 | 否 | 2026-09-17 |
-| `psmpy` | 0.3.16 | 其他 | 否 | 2026-08-27 |
-| `psn_monitor` | 1.8.4 | 其他 | 否 | - |
-| `psnfamily` | 0.6.0 | 其他 | 否 | - |
-| `psqlparse2` | 0.0.17 | 其他 | 是 | - |
-| `pst-search` | 1.1.1 | 其他 | 否 | - |
-| `psutil` | 5.9.5 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `psutil` | 6.0.0 | 基础设施与云服务 | 是 | 2026-08-16 |
-| `psutil` | 7.2.2 | 基础设施与云服务 | 是 | 2026-06-06 |
-| `psutil-home-assistant` | 0.0.1 | 基础设施与云服务 | 否 | 2026-07-12 |
-| `psutils` | 3.3.16 | 基础设施与云服务 | 否 | 2026-09-15 |
-| `psuuas-lingo` | 1.7.1 | 其他 | 否 | - |
-| `psy-taliro` | 3.1.0 | 其他 | 否 | - |
-| `psychopy-sphinx-theme` | 1.0.1 | 开发工具与测试 | 否 | - |
-| `psycopg-binary` | 3.2.1 | 数据库与存储 | 是 | - |
-| `psycopg-binary` | 3.3.4 | 数据库与存储 | 是 | 2026-08-26 |
-| `psycopg-binary` | 3.3.6 | 数据库与存储 | 是 | - |
-| `psycopg-c` | 3.3.4 | 数据库与存储 | 是 | 2026-06-17 |
-| `psycopg-c` | 3.3.6 | 数据库与存储 | 是 | - |
-| `psycopg2` | 2.9.12 | 数据库与存储 | 是 | 2026-08-16 |
-| `psycopg2-binary` | 2.9.10 | 数据库与存储 | 是 | 2026-09-17 |
-| `psycopg2-binary` | 2.9.11 | 数据库与存储 | 是 | - |
-| `psycopg2-binary` | 2.9.12 | 数据库与存储 | 是 | 2026-07-17 |
-| `psycopg2-binary` | 2.9.9 | 数据库与存储 | 是 | 2026-09-10 |
-| `psycopg2-pool` | 1.2 | 数据库与存储 | 否 | - |
-| `psycopg2cffi` | 2.9.0 | 数据库与存储 | 是 | 2026-09-09 |
-| `psygnal` | 0.15.1 | 其他 | 否 | 2026-08-19 |
-| `psymple` | 1.0.4 | 其他 | 否 | - |
-| `psyquartz` | 0.2.3 | Web 与网络 | 是 | 2026-07-27 |
-| `psytricks` | 2.3.0 | 其他 | 否 | - |
-| `pt403bypass` | 0.0.11 | 其他 | 否 | - |
-| `pta_reload` | 1.0.5 | 其他 | 否 | - |
-| `ptable` | 0.9.2 | 其他 | 否 | 2026-07-06 |
-| `ptal-api` | 0.18.3.0 | Web 与网络 | 否 | - |
-| `ptapitester` | 0.0.7 | 其他 | 否 | - |
-| `ptars` | 0.0.22 | 其他 | 是 | 2026-09-15 |
-| `ptcolors` | 1.0.4 | 其他 | 否 | - |
-| `ptcookiechecker` | 0.0.33 | 其他 | 否 | - |
-| `pted` | 1.6.0 | 其他 | 否 | - |
-| `ptemcee_for_orbitize` | 1.0.1 | 其他 | 否 | - |
-| `pter` | 3.23.1 | 其他 | 否 | - |
-| `ptf` | 0.12.0 | 其他 | 否 | - |
-| `ptfkit` | 0.1.0 | 其他 | 是 | 2026-08-16 |
-| `ptgp` | 0.1.2 | 其他 | 否 | - |
-| `pthost` | 1.0.17 | 其他 | 否 | - |
-| `ptiistild` | 1.0.13 | 其他 | 否 | - |
-| `ptinjector` | 0.0.21 | 其他 | 否 | - |
-| `ptinsearcher` | 1.0.42 | 其他 | 否 | - |
-| `ptipython-metapackage` | 2.16.1 | 数据科学与计算 | 是 | - |
-| `ptlibs` | 1.0.70 | 其他 | 否 | - |
-| `ptmanager` | 0.0.52 | 其他 | 否 | - |
-| `ptmethods` | 1.0.12 | 其他 | 否 | - |
-| `ptnmap` | 0.0.14 | 其他 | 否 | - |
-| `ptodnes` | 1.11.14 | 其他 | 否 | - |
-| `ptpyrs` | 0.1.2 | 其他 | 是 | 2026-07-27 |
-| `ptpython` | 3.0.32 | 其他 | 否 | 2026-08-08 |
-| `ptresheaders` | 0.0.28 | 其他 | 否 | - |
-| `ptsrvtester` | 1.3.6 | 其他 | 否 | - |
-| `ptssl` | 0.0.39 | 其他 | 否 | - |
-| `pttechnologies` | 0.0.46 | 其他 | 否 | - |
-| `ptuploader` | 0.0.12 | 其他 | 否 | - |
-| `ptvulns` | 0.0.18 | 其他 | 否 | - |
-| `ptwebdiscover` | 1.1.7 | 其他 | 否 | - |
-| `ptwordpress` | 0.0.42 | 其他 | 否 | - |
-| `ptyprocess` | 0.7.0 | 其他 | 否 | 2026-07-10 |
-| `ptyrad` | 1.0.0 | 其他 | 否 | - |
-| `pu4c` | 1.5.1 | 其他 | 否 | - |
-| `pub-ready-plots` | 1.4 | 其他 | 否 | - |
-| `pubby` | 0.2.21 | 其他 | 否 | - |
-| `pubchempy` | 1.0.4 | 其他 | 否 | 2026-08-10 |
-| `public` | 2020.12.3 | 其他 | 否 | 2026-08-18 |
-| `publication` | 0.0.3 | 其他 | 否 | 2026-07-02 |
-| `publicdotcom-cli` | 1.3.3 | 其他 | 否 | - |
-| `publicdotcom-mcp-server` | 0.6.1 | AI 与机器学习 | 否 | - |
-| `publicdotcom-py` | 0.1.22 | 其他 | 否 | 2026-08-25 |
-| `publicsuffix2` | 2.20191221 | 其他 | 否 | 2026-07-03 |
-| `publicsuffixlist` | 1.0.2.20260710 | 其他 | 否 | 2026-07-15 |
-| `publiplots` | 0.15.3 | 其他 | 否 | - |
-| `publish-event-sns` | 0.0.3 | 其他 | 否 | 2026-07-17 |
-| `pubmed-search-mcp` | 0.6.3 | AI 与机器学习 | 否 | - |
-| `pubmlp` | 0.6.0 | 其他 | 否 | - |
-| `pubnub` | 10.7.2 | 其他 | 否 | 2026-07-15 |
-| `pubpypack-first-package` | 0.0.2 | 其他 | 是 | 2026-07-27 |
-| `pubpypack-harmony-b-drs` | 0.0.2 | 其他 | 是 | 2026-07-27 |
-| `pubpypack-harmony-bill-melvin` | 0.0.4 | 其他 | 是 | 2026-07-27 |
-| `pubpypack-harmony-cindytsai` | 0.0.2 | 其他 | 是 | - |
-| `pubpypack-harmony-dane-hillard` | 0.0.2 | 其他 | 是 | 2026-07-28 |
-| `pubpypack-harmony-david-tozer` | 0.0.3 | 其他 | 是 | 2026-07-28 |
-| `pubpypack-harmony-edward-cheu` | 0.0.2 | 其他 | 是 | 2026-07-28 |
-| `pubpypack-harmony-jan-vium` | 0.0.4 | 其他 | 是 | 2026-08-25 |
-| `pubpypack-harmony-ricardo-zambrano` | 0.0.5 | 其他 | 是 | 2026-07-28 |
-| `pubpypack-harmony-shivam` | 0.0.2 | 其他 | 是 | 2026-08-16 |
-| `pubpypack-harmony-sourcedelica` | 0.0.6 | 其他 | 是 | 2026-08-16 |
-| `pubpypack-harmony-william-blackerby` | 0.0.3 | 开发工具与测试 | 是 | 2026-08-16 |
-| `pubpypack-package-test-package-albert-nanda` | 0.0.2 | 开发工具与测试 | 是 | 2026-08-25 |
-| `pubpypack_harmony_sreekanth_r` | 0.0.2 | 其他 | 是 | 2026-08-16 |
-| `pubsublib` | 0.1.23 | 其他 | 否 | - |
-| `pucas` | 0.11 | 其他 | 否 | - |
-| `puccinialin` | 0.1.13 | 其他 | 否 | 2026-07-14 |
-| `pucktrick` | 1.1.1 | 其他 | 否 | - |
-| `puda-comms` | 0.0.14 | 其他 | 否 | - |
-| `pudb` | 2025.1.5 | 其他 | 否 | 2026-08-08 |
-| `puffin-alpha` | 0.0.4 | 其他 | 是 | - |
-| `pull-cli` | 1.0.1 | 其他 | 否 | - |
-| `pullapprove` | 5.14.1 | 其他 | 否 | 2026-08-30 |
-| `pully` | 0.14.0 | 其他 | 否 | - |
-| `PuLP` | 3.3.2 | 其他 | 否 | 2026-08-27 |
-| `PuLP` | 4.2.0 | 其他 | 是 | - |
-| `pulp-cli` | 0.40.6 | 其他 | 否 | 2026-09-14 |
-| `pulp-cli-deb` | 0.5.0 | 其他 | 否 | 2026-08-06 |
-| `pulp-cli-gem` | 0.7.0 | 其他 | 否 | - |
-| `pulp-cli-maven` | 0.6.0 | 其他 | 否 | - |
-| `pulp-cli-ostree` | 0.7.2 | 其他 | 否 | - |
-| `pulp-gem` | 0.8.0 | 其他 | 否 | - |
-| `pulp-glue` | 0.40.1 | 其他 | 否 | 2026-08-06 |
-| `pulp-glue-deb` | 0.5.0 | 其他 | 否 | 2026-08-06 |
-| `pulp-glue-gem` | 0.7.0 | 其他 | 否 | - |
-| `pulp-glue-maven` | 0.6.0 | 其他 | 否 | - |
-| `pulp-maven` | 0.25.1 | 其他 | 否 | 2026-09-17 |
-| `pulp_ansible-client` | 0.21.17 | 基础设施与云服务 | 否 | 2026-08-31 |
-| `pulp_certguard-client` | 3.116.0 | 其他 | 否 | 2026-09-14 |
-| `pulp_container-client` | 2.29.0 | 其他 | 否 | 2026-08-27 |
-| `pulp_deb-client` | 3.10.0 | 其他 | 否 | 2026-09-13 |
-| `pulp_file-client` | 3.116.0 | 其他 | 否 | 2026-08-25 |
-| `pulp_maven-client` | 0.25.1 | 其他 | 否 | - |
-| `pulp_npm-client` | 0.10.0 | 其他 | 否 | - |
-| `pulp_python-client` | 3.34.0 | 其他 | 否 | 2026-08-30 |
-| `pulp_rpm-client` | 3.38.5 | 其他 | 否 | 2026-08-27 |
-| `pulpcore-client` | 3.116.0 | 其他 | 否 | 2026-08-25 |
-| `pulsar-client` | 3.13.0 | 其他 | 是 | - |
-| `pulsar-relay` | 0.2.1 | 其他 | 否 | - |
-| `pulsar-relay-client` | 0.2.2 | 其他 | 否 | 2026-09-14 |
-| `pulse-mantine` | 0.1.45 | 其他 | 否 | - |
-| `pulse-railway` | 0.3.13 | 其他 | 否 | - |
-| `pulse8-ai-cortex-knowledge-vault` | 1.6.0 | AI 与机器学习 | 否 | - |
-| `pulseqzero` | 1.0.3 | 其他 | 否 | - |
-| `pulsestreamer` | 2.1.2 | 其他 | 否 | - |
-| `pulumi-aws` | 7.40.0 | 基础设施与云服务 | 否 | 2026-08-05 |
-| `pulumi-command` | 4.5.0 | 其他 | 否 | 2026-08-05 |
-| `pulumi-datadog` | 5.8.0 | 基础设施与云服务 | 否 | 2026-07-17 |
-| `pulumi-docker-build` | 0.0.21 | 开发工具与测试 | 否 | 2026-08-04 |
-| `pulumi-docker-build` | 0.0.22 | 开发工具与测试 | 否 | 2026-08-04 |
-| `pulumi-esc-sdk` | 0.14.0 | 其他 | 否 | - |
-| `pulumi-gcp` | 9.30.0 | 其他 | 否 | 2026-07-17 |
-| `pulumi-kubernetes` | 4.33.0 | 基础设施与云服务 | 否 | 2026-07-17 |
-| `pulumi-policy` | 1.21.0 | 其他 | 否 | 2026-07-26 |
-| `pulumi-random` | 4.21.1 | 其他 | 否 | 2026-08-04 |
-| `pulumi-std` | 2.3.2 | 其他 | 否 | 2026-08-04 |
-| `pulumi-tls` | 5.5.1 | 其他 | 否 | 2026-08-05 |
-| `pulumi_archive` | 0.5.1 | 其他 | 否 | 2026-09-09 |
-| `pulumi_auth0` | 3.49.0 | 其他 | 否 | 2026-09-09 |
-| `pulumi_aws_native` | 1.81.0 | 基础设施与云服务 | 否 | - |
-| `pulumi_awsx` | 3.10.0 | 基础设施与云服务 | 否 | - |
-| `pulumi_azure` | 6.39.0 | 基础设施与云服务 | 否 | 2026-08-29 |
-| `pulumi_azure_native` | 3.28.0 | 基础设施与云服务 | 否 | - |
-| `pulumi_azuread` | 6.10.1 | 基础设施与云服务 | 否 | - |
-| `pulumi_cloudflare` | 6.18.0 | 其他 | 否 | 2026-08-28 |
-| `pulumi_databricks` | 1.113.0 | 其他 | 否 | - |
-| `pulumi_docker` | 5.2.0 | 基础设施与云服务 | 否 | 2026-09-09 |
-| `pulumi_eks` | 4.2.0 | 其他 | 否 | 2026-08-29 |
-| `pulumi_github` | 6.14.0 | 其他 | 否 | 2026-08-27 |
-| `pulumi_hcloud` | 1.39.1 | 其他 | 否 | 2026-08-29 |
-| `pulumi_lagoon` | 0.5.5 | 其他 | 否 | - |
-| `pulumi_oci` | 5.2.0 | 其他 | 否 | - |
-| `pulumi_postgresql` | 3.18.2 | 数据库与存储 | 否 | - |
-| `pulumi_pulumiservice` | 1.3.0 | 其他 | 否 | 2026-08-27 |
-| `pulumi_snowflake` | 2.18.0 | 其他 | 否 | 2026-08-28 |
-| `pulumi_tailscale` | 0.29.0 | 其他 | 否 | 2026-08-29 |
-| `pulumi_xyz` | 1.1.376 | 其他 | 否 | 2026-08-27 |
-| `pulumiverse-time` | 0.1.1 | 其他 | 否 | 2026-08-05 |
-| `pumpkin-solver` | 0.5.0 | 其他 | 是 | 2026-08-28 |
-| `pumpup-sdk` | 0.0.10 | 其他 | 否 | - |
-| `pumpwood-communication` | 2.4.50 | 其他 | 否 | - |
-| `puncover` | 0.8.0 | 其他 | 否 | - |
-| `pUnit` | 1.13.9 | 其他 | 否 | 2026-08-29 |
-| `punq` | - | 其他 | 否 | 2026-06-30 |
-| `punwrap` | 0.3.0 | 其他 | 是 | 2026-08-25 |
-| `punyecs` | 1.0.0 | 其他 | 否 | - |
-| `pupil-labs-neon-usb-imu` | 1.0.3 | 其他 | 是 | - |
-| `pupil_labs_uvc` | 1.0.4 | 其他 | 是 | - |
-| `pur` | 7.4.0 | 其他 | 否 | 2026-08-06 |
-| `purdy` | 2.4.1 | 其他 | 否 | - |
-| `pure-cdb` | 4.0.0 | 其他 | 是 | 2026-09-13 |
-| `pure-checker` | 2.1 | 其他 | 是 | 2026-07-28 |
-| `pure-interface` | 8.5.0 | 其他 | 否 | 2026-08-25 |
-| `pure-magic-rs` | 0.4.3 | 其他 | 是 | 2026-08-20 |
-| `pure-pcapy3` | 1.0.1 | 其他 | 否 | 2026-07-08 |
-| `pure-sasl` | 0.6.2 | 其他 | 否 | 2026-07-02 |
-| `pure-transport` | 0.2.0 | 其他 | 否 | 2026-07-07 |
-| `pure25519` | 0.0.1 | 其他 | 否 | 2026-07-06 |
-| `pureauth-pysdk` | 2.2.1 | 其他 | 否 | - |
-| `purecloudplatformclientv2` | 263.0.0 | 其他 | 否 | 2026-08-05 |
-| `pureini` | 0.10.0 | 其他 | 是 | - |
-| `puremagic` | 2.2.0 | 其他 | 否 | 2026-07-05 |
-| `purepython-aes` | 0.6.3 | 其他 | 否 | - |
-| `pureskillgg-csgo-dsdk` | 3.1.0 | 其他 | 否 | - |
-| `pureskillgg-dsdk` | 3.2.0 | 其他 | 否 | - |
-| `puresnmp_olt` | 0.0.22 | 其他 | 否 | - |
-| `purgatory` | 3.0.1 | 其他 | 否 | 2026-07-13 |
-| `purify` | 0.3.0 | 其他 | 否 | 2026-07-09 |
-| `purl` | 1.6 | 其他 | 否 | 2026-07-05 |
-| `purl-tools` | 0.2.8 | 其他 | 否 | - |
-| `purpleair_api` | 1.5.0 | Web 与网络 | 否 | - |
-| `purpleair_data_logger` | 1.5.0 | 数据科学与计算 | 否 | - |
-| `purreal` | 0.2.1 | 其他 | 否 | - |
-| `pushable` | 0.2.1 | 其他 | 否 | - |
-| `pushary` | 1.4.0 | 其他 | 否 | - |
-| `pusher` | 3.3.4 | 其他 | 否 | 2026-09-09 |
-| `pushi` | 0.6.10 | 其他 | 否 | 2026-08-29 |
-| `pushi-service` | 0.6.10 | 其他 | 否 | - |
-| `puslib` | 0.4.0 | 其他 | 否 | - |
-| `putfs` | 0.3.4 | 其他 | 否 | - |
-| `puup` | 0.1.11 | 其他 | 否 | - |
-| `puvinoise-sdk` | 0.3.74 | 其他 | 否 | 2026-08-28 |
-| `puzpy` | 0.6.1 | 其他 | 否 | 2026-08-27 |
-| `puzzle-generator` | 0.20.2 | 其他 | 否 | - |
-| `puzzle-rs` | 0.2.0 | 其他 | 是 | 2026-08-29 |
-| `puzzle-widget` | 0.1.18 | 其他 | 否 | - |
-| `puzzlekit` | 0.3.4 | 其他 | 否 | - |
-| `pve-cloud-schemas` | 3.2.4 | 基础设施与云服务 | 否 | - |
-| `pvevti` | 2026.5.5.0 | 其他 | 否 | - |
-| `pvi` | 0.13.1 | 其他 | 否 | 2026-08-31 |
-| `pvirie-utils` | 2.2.0 | 其他 | 否 | - |
-| `pviz-parser` | 0.2.2 | 其他 | 否 | - |
-| `pvlib` | 0.16.1 | 其他 | 否 | - |
-| `pvo` | 3.0.0 | 其他 | 否 | 2026-08-25 |
-| `pvtlib` | 1.15.1 | 其他 | 否 | - |
-| `pvw-cli` | 1.15.5 | 其他 | 否 | - |
-| `pvxslibs` | 1.5.2 | 其他 | 是 | - |
-| `pw-agent` | 1.57.0 | AI 与机器学习 | 否 | 2026-08-25 |
-| `pwdlib` | 0.3.0 | 其他 | 否 | 2026-08-08 |
-| `pwdlib` | 0.3.1 | 其他 | 否 | - |
-| `pwinput` | 1.0.3 | 其他 | 否 | 2026-08-18 |
-| `pwned-passwords-django` | 5.2.0 | Web 与网络 | 否 | 2026-08-08 |
-| `pwntools` | 4.15.0 | 其他 | 否 | 2026-07-31 |
-| `pwpush` | 0.16.6 | 其他 | 否 | - |
-| `px-utils` | 1.1.4 | 其他 | 否 | 2026-08-29 |
-| `px7-music` | 1.6.0 | 其他 | 否 | - |
-| `px7-radio` | 0.1.5 | 其他 | 否 | - |
-| `pxcli` | 0.7.1 | 其他 | 否 | - |
-| `pxgrid_util` | 0.8.0 | 其他 | 否 | - |
-| `pxr-ar` | 26.8 | 其他 | 是 | - |
-| `pxr-ar-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-arch` | 25.8 | 其他 | 是 | 2026-07-28 |
-| `pxr-arch` | 26.8 | 其他 | 是 | - |
-| `pxr-arch-dev` | 25.8 | 其他 | 是 | 2026-07-28 |
-| `pxr-arch-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-boost` | 25.8 | 其他 | 是 | 2026-07-28 |
-| `pxr-boost` | 26.8 | 其他 | 是 | - |
-| `pxr-boost-dev` | 25.8 | 其他 | 是 | 2026-07-28 |
-| `pxr-boost-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-gf` | 26.8 | 其他 | 是 | - |
-| `pxr-gf-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-js` | 26.8 | 其他 | 是 | - |
-| `pxr-js-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-kind` | 26.8 | 其他 | 是 | - |
-| `pxr-kind-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-pegtl-dev` | 25.8 | 其他 | 是 | 2026-09-09 |
-| `pxr-plug` | 26.8 | 其他 | 是 | - |
-| `pxr-plug-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-sdf` | 26.8 | 其他 | 是 | - |
-| `pxr-sdf-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-tbb` | 2023.1.0 | 其他 | 是 | - |
-| `pxr-tbb-dev` | 2023.1.0 | 其他 | 是 | 2026-09-16 |
-| `pxr-tf` | 26.8 | 其他 | 是 | - |
-| `pxr-tf-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-trace` | 26.8 | 其他 | 是 | - |
-| `pxr-trace-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-ts` | 26.8 | 其他 | 是 | - |
-| `pxr-ts-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-vt` | 26.8 | 其他 | 是 | - |
-| `pxr-vt-dev` | 26.8 | 其他 | 是 | - |
-| `pxr-work` | 26.8 | 其他 | 是 | - |
-| `pxr-work-dev` | 26.8 | 其他 | 是 | - |
-| `pxtx` | 0.8.0 | 其他 | 否 | - |
-| `pxutil` | 0.0.52 | 其他 | 是 | 2026-07-28 |
-| `pxv` | 1.0.6 | 其他 | 是 | - |
-| `pxwebpy` | 0.6.0 | 其他 | 否 | 2026-09-17 |
-| `py-3rdparty-mediawiki` | 0.19.6 | 其他 | 否 | - |
-| `py-a2lfile` | 0.0.8 | 其他 | 是 | - |
-| `py-acs-sdk` | 1.0.12 | 其他 | 否 | - |
-| `py-algorand-sdk` | 2.12.0 | 其他 | 否 | - |
-| `py-allspice` | 4.2.0 | 其他 | 否 | - |
-| `py-altdns` | 1.0.2 | Web 与网络 | 否 | 2026-09-09 |
-| `py-anycase` | 0.1.0 | 其他 | 是 | 2026-08-25 |
-| `py-aosmith` | 1.0.18 | 其他 | 否 | 2026-09-13 |
-| `py-appsheet` | 0.3.0 | 其他 | 否 | - |
-| `py-arkworks-bls12381` | 0.5.0 | 其他 | 是 | 2026-08-16 |
-| `py-arwen` | 0.0.2 | 其他 | 是 | 2026-09-09 |
-| `py-asyncutils` | 1.2.0 | 其他 | 否 | - |
-| `py-atc-ble-oepl` | 0.5.1 | 其他 | 否 | - |
-| `py-automapper` | 2.2.0 | 其他 | 否 | 2026-07-15 |
-| `py-ballisticcalc.exts` | 2.3.0 | 其他 | 是 | 2026-07-27 |
-| `py-bcrypt` | 0.4 | 基础设施与云服务 | 是 | 2026-07-06 |
-| `py-bip39-bindings` | 0.1.12 | 其他 | 是 | - |
-| `py-bip39-bindings` | 0.3.0 | 其他 | 是 | 2026-07-29 |
-| `py-builder-signing-sdk` | 0.0.2 | 其他 | 否 | 2026-08-08 |
-| `py-clob-client` | 0.34.6 | 其他 | 否 | 2026-08-05 |
-| `py-cluster-api` | 0.8.0 | Web 与网络 | 否 | - |
-| `py-code-visualizer` | 2.3.1 | 其他 | 否 | - |
-| `py-collect-kao` | 0.0.3 | 其他 | 是 | 2026-07-27 |
-| `py-combinator` | 0.2.0 | 其他 | 是 | 2026-07-27 |
-| `py-consul` | 1.7.1 | 其他 | 否 | - |
-| `py-conventional-semver` | 1.3.4 | 其他 | 否 | - |
-| `py-cord` | 2.8.1 | 其他 | 否 | - |
-| `py-cpuinfo` | 9.0.0 | 其他 | 否 | 2026-07-12 |
-| `py-dactyl` | 2.1.3 | 其他 | 否 | 2026-09-13 |
-| `py-device-detector` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `py-deviceid` | 0.1.1 | 其他 | 否 | - |
-| `py-docx-creator` | 0.2.0.14 | 通用办公 | 否 | - |
-| `Py-DOS-B1` | 1.6 | 其他 | 否 | - |
-| `py-doubly-linked-list` | 0.1.4 | 其他 | 是 | 2026-07-27 |
-| `py-draughts` | 1.9.0 | 其他 | 否 | - |
-| `py-ecc` | 8.0.0 | 其他 | 否 | 2026-09-09 |
-| `py-ed25519-bindings` | 1.0.2 | 其他 | 是 | 2026-07-27 |
-| `py-ed25519-zebra-bindings` | 1.3.0 | 其他 | 是 | 2026-08-04 |
-| `py-encase` | 0.0.35 | 其他 | 否 | - |
-| `py-evalexpr` | 1.1.1 | 其他 | 是 | 2026-07-28 |
-| `py-evm` | 0.12.1b1 | 其他 | 否 | - |
-| `py-excel-rs` | 1.0.2 | 通用办公 | 是 | 2026-08-25 |
-| `py-ezmail` | 2.6.0 | 其他 | 否 | - |
-| `py-fast-rsync` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `py-flare-common` | 0.1.11 | 其他 | 否 | - |
-| `py-flink-sql-gateway` | 0.1.6 | 数据库与存储 | 否 | - |
-| `py-framels` | 0.7.7 | 其他 | 是 | 2026-08-25 |
-| `py-grpc-prometheus` | 0.8.0 | 基础设施与云服务 | 否 | 2026-07-04 |
-| `py-healthcheck` | 1.10.1 | 其他 | 否 | 2026-07-08 |
-| `py-helper-mod` | 0.0.65 | 其他 | 否 | - |
-| `py-hikvision` | 2.0.2 | 其他 | 否 | - |
-| `py-horned-owl` | 1.4.1 | 其他 | 是 | 2026-08-20 |
-| `py-horned-owl-certus` | 0.5.2 | 其他 | 是 | 2026-07-28 |
-| `py-httpx-toolkit` | 1.0.9 | Web 与网络 | 否 | - |
-| `py-hydra` | 1.1.0 | 其他 | 是 | - |
-| `py-hydroweb` | 1.3.2 | 其他 | 否 | - |
-| `py-iam-expand` | 0.3.0 | 其他 | 否 | 2026-08-06 |
-| `py-identity-model` | 3.11.1 | 其他 | 否 | 2026-08-28 |
-| `py-indicatif` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `py-irclib` | 0.8.2 | 其他 | 否 | 2026-09-09 |
-| `py-isaac` | 0.3.5 | 其他 | 否 | - |
-| `py-itree` | 0.0.21 | 其他 | 是 | 2026-07-28 |
-| `py-jsonl` | 1.4.2 | 其他 | 否 | 2026-08-26 |
-| `py-key-value-aio` | 0.4.5 | 其他 | 否 | 2026-07-11 |
-| `py-key-value-shared` | 0.3.0 | 其他 | 否 | 2026-08-08 |
-| `py-lets-be-rational` | 1.1.2 | 其他 | 否 | 2026-08-06 |
-| `py-lmd` | 1.6.0 | 其他 | 否 | - |
-| `py-machineid` | 1.0.0 | 其他 | 否 | 2026-07-05 |
-| `py-markdown-table` | 1.3.0 | 其他 | 否 | 2026-07-04 |
-| `py-memoize` | 3.1.1 | 其他 | 否 | 2026-07-08 |
-| `py-minisign` | 0.21.1 | 其他 | 否 | 2026-08-28 |
-| `py-modelrunner` | 0.20.1 | 其他 | 否 | - |
-| `py-mon` | 2.3.0 | 其他 | 否 | - |
-| `py-money` | 0.5.0 | 其他 | 否 | 2026-07-04 |
-| `py-moneyed` | 3 | 其他 | 否 | - |
-| `py-moneyed` | 3.0 | 其他 | 否 | 2026-07-04 |
-| `py-multibase` | 2.0.0 | 其他 | 否 | 2026-07-07 |
-| `py-multicodec` | 1.0.0 | 其他 | 否 | 2026-07-07 |
-| `py-multihash` | 3.0.0 | 其他 | 否 | 2026-09-09 |
-| `py-near-primitives` | 0.2.12 | 其他 | 是 | 2026-07-28 |
-| `py-netgear-plus` | 0.6.4 | 其他 | 否 | - |
-| `py-netty` | 1.1.2 | 其他 | 否 | - |
-| `py-nickel` | 1.17.0 | 其他 | 是 | 2026-08-28 |
-| `py-nissan-leaf-obd-ble` | 0.1.2 | 其他 | 否 | - |
-| `py-nucflag` | 0.1.12 | 其他 | 是 | - |
-| `py-nusantara` | 0.3.3 | 其他 | 否 | - |
-| `py-ocsf-models` | 0.10.0 | 其他 | 否 | - |
-| `py-oidc-auth` | 2606.0.0 | 其他 | 否 | - |
-| `py-openapi-schema-to-json-schema` | 0.0.3 | 其他 | 否 | 2026-07-04 |
-| `py-opensonic` | 10.3.0 | 其他 | 否 | 2026-08-26 |
-| `py-pane` | 0.11.7 | 其他 | 否 | - |
-| `py-parry3d` | 0.0.1 | 其他 | 是 | 2026-08-25 |
-| `py-partiql-parser` | 0.6.3 | 其他 | 否 | - |
-| `py-pcapplusplus` | 1.0.12 | 其他 | 是 | - |
-| `py-pglite` | 0.5.3 | 其他 | 否 | 2026-08-08 |
-| `py-pluto` | 1.2.4 | 其他 | 否 | - |
-| `py-radix` | 1.1.0 | 其他 | 是 | 2026-07-07 |
-| `py-radix-sr` | 1.0.2 | 其他 | 是 | - |
-| `py-rattler` | 0.25.0 | 其他 | 是 | 2026-07-09 |
-| `py-rattler-build` | 0.73.0 | 开发工具与测试 | 是 | 2026-09-11 |
-| `py-replay-bg` | 2.0.0b1 | 其他 | 否 | - |
-| `py-rust-stemmers` | 0.1.8 | 其他 | 是 | 2026-07-09 |
-| `py-serializable` | 2.1.0 | 其他 | 否 | 2026-07-12 |
-| `py-sg` | 0.17 | 其他 | 是 | 2026-07-28 |
-| `py-simple-go-icp-interface` | 0.1.4 | 其他 | 否 | - |
-| `py-simple-sshd` | 0.1.9 | Web 与网络 | 否 | - |
-| `py-spdx-license` | 0.0.1 | 其他 | 否 | - |
-| `py-sphviewer2` | 2.0.3 | 其他 | 是 | 2026-07-28 |
-| `py-spy` | 0.4.2 | 其他 | 否 | 2026-07-14 |
-| `py-sr25519-bindings` | 0.2 | 其他 | 是 | - |
-| `py-sr25519-bindings` | 0.2.4 | 其他 | 是 | 2026-07-31 |
-| `py-star-tsp` | 2.0.0 | 其他 | 否 | - |
-| `py-ste` | 1.1.1 | 其他 | 是 | 2026-09-11 |
-| `py-stringmatching` | 0.4.7 | 其他 | 是 | 2026-08-28 |
-| `py-tes` | 1.1.4 | 其他 | 否 | 2026-08-30 |
-| `py-tgb` | 2.3.0 | 其他 | 是 | - |
-| `py-tlsh` | 5.0.0 | 其他 | 是 | - |
-| `py-transgpt` | 2.4 | 其他 | 是 | - |
-| `py-tree-sitter-spthy` | 1.2.2 | 开发工具与测试 | 是 | 2026-08-25 |
-| `py-tree-sitter-swift` | 0.0.1 | 开发工具与测试 | 是 | 2026-07-28 |
-| `py-trees` | 2.5.0 | 其他 | 否 | 2026-07-16 |
-| `py-ubjson` | 0.16.1 | 其他 | 是 | 2026-07-16 |
-| `py-uconnect` | 0.4.6 | 其他 | 否 | 2026-09-14 |
-| `py-uds` | 4.1.0 | 其他 | 否 | - |
-| `py-vapid` | 1.9.4 | 其他 | 否 | 2026-09-09 |
-| `py-walk` | 0.3.3 | 其他 | 否 | 2026-07-04 |
-| `py-webrtcrnnvad` | 0.0.1 | 其他 | 是 | 2026-07-31 |
-| `py-wecom-toolkit` | 1.0.11 | 其他 | 否 | - |
-| `py-whelk` | 0.4.0 | 其他 | 是 | 2026-07-31 |
-| `py-win-x86-64-gcc` | 0.1.2 | 其他 | 否 | - |
-| `py-wisharetec-toolkit` | 1.0.14 | 其他 | 否 | - |
-| `py-yaml12` | 0.1.0 | 其他 | 是 | 2026-08-25 |
-| `py-yfinance` | 0.1.18 | 其他 | 否 | - |
-| `py-yonder` | 0.2.4 | 其他 | 否 | - |
-| `py-yt-search` | 0.7.4 | 其他 | 否 | 2026-09-15 |
-| `py-zipkin` | 1.2.8 | 其他 | 否 | 2026-07-05 |
-| `py010parser` | 0.1.18 | 其他 | 否 | 2026-08-25 |
-| `py2app` | 0.28.10 | 其他 | 否 | - |
-| `py2appsigner` | 1.0.0 | 其他 | 否 | - |
-| `py2binmod` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `py2bit` | 0.3.3 | 其他 | 是 | - |
-| `py2dmath` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `py2Dmol` | 1.6.5 | 其他 | 否 | 2026-08-31 |
-| `py2hackCraft2` | 1.2.2 | 其他 | 否 | - |
-| `py2max` | 0.4.1 | 其他 | 否 | - |
-| `py2neo` | 2021.2.4 | 其他 | 否 | - |
-| `py2opsin` | 1.2.0 | 其他 | 否 | 2026-09-10 |
-| `py3-pinterest` | 2.0.0 | 其他 | 否 | - |
-| `py3-tts` | 4.1 | 其他 | 否 | - |
-| `py3-validate-email` | 1.0.5.post1 | 其他 | 否 | 2026-06-30 |
-| `py3-validate-email` | 1.0.5.post2 | 其他 | 否 | - |
-| `Py3AMF` | 0.9.1 | 其他 | 否 | 2026-08-25 |
-| `py3createtorrent` | 1.2.1 | 其他 | 否 | 2026-07-15 |
-| `py3d` | 0.1.92 | 其他 | 否 | 2026-08-27 |
-| `py3dbp` | 1.1.2 | 其他 | 否 | 2026-07-04 |
-| `py3dmol` | 2.5.5 | 其他 | 否 | 2026-09-10 |
-| `py3dns` | 4.0.2 | Web 与网络 | 否 | 2026-07-28 |
-| `py3langid` | 0.3.0 | 其他 | 否 | 2026-08-29 |
-| `py3nvml` | 0.2.7 | 其他 | 否 | 2026-07-07 |
-| `py3rijndael` | 0.3.3 | 其他 | 否 | 2026-07-09 |
-| `py3status` | 3.64 | 其他 | 否 | - |
-| `py3xui` | 0.7.0 | 其他 | 否 | 2026-09-09 |
-| `Py4HEAppE` | 2.8.0 | 其他 | 是 | - |
-| `py4hw` | 2026.2 | 其他 | 是 | - |
-| `py4swiss` | 0.3.1 | 其他 | 是 | 2026-07-28 |
-| `Py4ti2` | 0.5.1 | 其他 | 是 | 2026-09-12 |
-| `py4web` | 1.20260805.0 | 其他 | 否 | 2026-08-26 |
-| `py4web-debug-tools` | 1.3.4 | 开发工具与测试 | 否 | - |
-| `py50` | 1.1.0 | 其他 | 否 | - |
-| `py7zr` | 1.1.3 | 其他 | 否 | 2026-07-25 |
-| `py_abu` | 1.4.1 | 其他 | 否 | - |
-| `py_aide` | 0.60.5 | 其他 | 否 | 2026-08-27 |
-| `py_ballisticcalc` | 2.3.1 | 其他 | 否 | - |
-| `py_bandcamp` | 0.12.0a3 | 其他 | 否 | - |
-| `py_bash_wrapper` | 0.3.10 | 其他 | 否 | - |
-| `py_builder_relayer_client` | 0.0.2 | 其他 | 否 | - |
-| `py_capio_cl` | 1.5.1 | 其他 | 是 | 2026-08-25 |
-| `py_ccm15` | 1.1.2 | 其他 | 否 | 2026-08-25 |
-| `py_ce_forms_api` | 0.1.18 | Web 与网络 | 否 | - |
-| `py_clob_client_v2` | 1.2.0 | 其他 | 否 | - |
-| `py_ctln` | 0.4.10 | 其他 | 否 | - |
-| `py_did_multiplegt_dyn` | 0.1.9 | 其他 | 否 | - |
-| `py_dto` | 1.2.0 | 其他 | 否 | - |
-| `py_eb_model` | 1.3.1 | 其他 | 否 | - |
-| `py_ewr` | 2.4.9 | 其他 | 否 | - |
-| `py_ez_wikidata` | 0.4.2 | 其他 | 否 | - |
-| `py_fatigue` | 2.1.1 | 其他 | 否 | - |
-| `py_import_cycles` | 0.6.2 | 其他 | 否 | 2026-09-09 |
-| `py_ios_device` | 2.4.25 | 其他 | 否 | - |
-| `py_jwt_cpp` | 0.1.0 | Web 与网络 | 是 | 2026-09-09 |
-| `py_launch_blueprint` | 2.4.2 | 其他 | 否 | - |
-| `py_ppi_arg` | 0.2.3 | 其他 | 否 | - |
-| `py_sas_studio_custom_steps` | 2.2.2 | 其他 | 否 | - |
-| `py_sc_fermi` | 2.2.2 | 其他 | 否 | - |
-| `py_slvs` | 1.0.6 | 其他 | 是 | 2026-08-25 |
-| `py_spring_core` | 0.3.7 | 其他 | 否 | - |
-| `py_svg_hush` | 0.3.0 | 其他 | 是 | 2026-08-27 |
-| `py_wlcommands` | 0.6.11 | 其他 | 是 | - |
-| `pyaaf2` | 1.7.1 | 其他 | 否 | 2026-07-09 |
-| `pyaarlo` | 0.8.0.23 | 其他 | 否 | 2026-09-13 |
-| `pyab3p` | 0.1.1 | 其他 | 是 | - |
-| `pyabpoa` | 1.5.6 | 其他 | 是 | - |
-| `pyabpoa` | 1.5.7.1 | 其他 | 是 | 2026-09-18 |
-| `pyaccelsx` | 0.2.5 | 其他 | 是 | 2026-07-22 |
-| `pyacrcloud` | 1.0.12 | 其他 | 是 | - |
-| `pyacvd` | 0.4.0 | 其他 | 是 | - |
-| `pyadf` | 0.5.2 | 其他 | 是 | - |
-| `pyadi-iio` | 0.0.21 | 其他 | 否 | 2026-07-17 |
-| `pyadi-jif` | 0.1.8 | 其他 | 否 | - |
-| `pyado` | 0.9.2 | 其他 | 否 | - |
-| `pyaedt` | 1.4.0 | 其他 | 否 | 2026-08-25 |
-| `pyaerial` | 1.1.0 | 其他 | 否 | - |
-| `pyaes` | 1.6.1 | 其他 | 否 | 2026-08-14 |
-| `pyaesa` | 1.2.6 | 其他 | 否 | - |
-| `pyAesCrypt` | 6.1.1 | 其他 | 否 | - |
-| `pyaether` | 0.4.26 | 其他 | 否 | - |
-| `pyafv` | 0.4.16 | 其他 | 是 | 2026-07-22 |
-| `pyaga8` | 0.1.18 | 其他 | 是 | - |
-| `pyagent-patterns` | 0.3.0 | 其他 | 否 | - |
-| `pyahmia` | 0.11.4 | 其他 | 否 | - |
-| `pyahocorasick` | 2.1.0 | 其他 | 是 | 2026-06-09 |
-| `pyahocorasick` | 2.3.1 | 其他 | 是 | 2026-08-25 |
-| `pyahotts` | 0.1.1a2 | 其他 | 否 | - |
-| `pyairbnb` | 2.2.2 | 其他 | 否 | 2026-08-29 |
-| `pyairnow` | 1.4.1 | 其他 | 否 | 2026-08-25 |
-| `pyairobotrest` | 0.4.0 | 其他 | 否 | 2026-08-25 |
-| `pyairstage` | 3.2.2 | 其他 | 否 | 2026-09-15 |
-| `pyairtable` | 3.5.0.post1 | 其他 | 否 | - |
-| `pyairtouch` | 4.0.0 | 其他 | 否 | 2026-09-09 |
-| `pyais` | 3.1.0 | 其他 | 否 | 2026-07-09 |
-| `pyakamai` | 3.62 | 其他 | 否 | - |
-| `pyalex` | 0.21 | 其他 | 否 | 2026-08-28 |
-| `pyalexatodo` | 0.2.0 | 其他 | 是 | - |
-| `pyALF` | 2.6.post40 | 其他 | 否 | - |
-| `pyallel` | 2.2.0 | 其他 | 否 | - |
-| `pyaltar-icons` | 0.4.10 | 其他 | 否 | - |
-| `pyaltiumlib` | 0.7 | 其他 | 否 | - |
-| `pyamapping` | 1.0.0 | 其他 | 否 | - |
-| `pyamg` | 5.3.0 | 其他 | 是 | 2026-09-15 |
-| `pyaml` | 26.7.0 | 其他 | 是 | 2026-09-09 |
-| `pyaml-env` | 1.2.2 | 其他 | 否 | 2026-07-06 |
-| `pyams-app-msc` | 2.8.7 | 其他 | 否 | - |
-| `pyams-content` | 2.10.1 | 其他 | 否 | - |
-| `pyams-content-themes` | 2.2.0 | 其他 | 否 | - |
-| `pyams-utils` | 2.10.0 | 其他 | 否 | - |
-| `pyams-zmi` | 2.7.2 | 其他 | 否 | - |
-| `pyams_thesaurus` | 2.3.2 | 其他 | 否 | - |
-| `pyan3` | 2.7.0 | 其他 | 否 | 2026-09-14 |
-| `pyang` | 2.7.1 | 其他 | 否 | - |
-| `pyangbind` | 0.8.7 | 其他 | 否 | - |
-| `pyannotate` | 1.2.0 | 其他 | 否 | 2026-08-29 |
-| `pyannotators-acronyms` | 1.8.123 | 基础设施与云服务 | 否 | 2026-08-29 |
-| `pyannotators-entityfishing` | 1.6.49 | 其他 | 否 | - |
-| `pyannotators-patterns` | 1.8.39 | 其他 | 否 | - |
-| `pyannotators-spacymatcher` | 1.8.37 | AI 与机器学习 | 否 | - |
-| `pyannote-core` | 6.0.1 | 其他 | 否 | 2026-08-27 |
-| `pyannote-database` | 5.1.0 | 数据库与存储 | 否 | 2026-08-08 |
-| `pyannote-database` | 6.1.1 | 数据库与存储 | 否 | 2026-08-08 |
-| `pyannote-metrics` | 4.1 | 其他 | 否 | 2026-08-28 |
-| `pyannote-pipeline` | 4.0.0 | 其他 | 否 | - |
-| `pyannoteai-sdk` | 0.4.0 | 其他 | 否 | 2026-07-16 |
-| `pyanova-nano` | 0.3.4 | 其他 | 否 | - |
-| `pyansys-tools-variableinterop` | 0.1.4 | 其他 | 是 | - |
-| `pyant` | 1.1.5 | 其他 | 否 | - |
-| `pyanty` | 1.5.1 | 其他 | 否 | - |
-| `pyany-serde` | 0.1.10 | 其他 | 是 | - |
-| `pyanylist` | 0.0.6 | 其他 | 是 | - |
-| `pyaogmaneo` | 2.14.4 | 其他 | 是 | 2026-08-31 |
-| `pyap` | 0.3.1 | 其他 | 否 | 2026-07-15 |
-| `pyap2` | 0.2.17 | 其他 | 否 | 2026-07-15 |
-| `pyapacheatlas` | 0.16.0 | 其他 | 否 | 2026-08-29 |
-| `pyappdist` | 0.14.0 | 其他 | 否 | - |
-| `pyappstoreconnect` | 2.0.4 | 其他 | 否 | - |
-| `pyapriltags` | 3.4.3.1 | 其他 | 是 | - |
-| `PyArabic` | 0.6.15 | 其他 | 否 | 2026-08-25 |
-| `pyarallel` | 0.11.0 | 其他 | 否 | - |
-| `PyAres` | 1.2.0 | 其他 | 否 | - |
-| `pyarmips` | 0.11.4 | 其他 | 是 | 2026-07-27 |
-| `pyarmor-cli-core-alpine` | 8.1.1 | 其他 | 否 | 2026-08-06 |
-| `pyarmor.cli` | 9.2.6 | 其他 | 否 | - |
-| `pyarmor.cli.core` | 8.1.2 | 其他 | 是 | - |
-| `pyaro` | 0.2.1 | 其他 | 否 | - |
-| `pyarr` | 6.7.0 | 其他 | 否 | 2026-09-15 |
-| `pyarrow` | 19.0.1 | 数据科学与计算 | 是 | 2026-06-09 |
-| `pyarrow` | 20.0.0 | 数据科学与计算 | 是 | - |
-| `pyarrow` | 21.0.0 | 数据科学与计算 | 是 | 2026-09-15 |
-| `pyarrow` | 22.0.0 | 数据科学与计算 | 是 | - |
-| `pyarrow` | 23.0.1 | 数据科学与计算 | 是 | - |
-| `pyarrow` | 24.0.0 | 数据科学与计算 | 是 | 2026-08-16 |
-| `pyarrow` | 25.0.0 | 数据科学与计算 | 是 | 2026-08-15 |
-| `pyarrow` | 25.0.1 | 数据科学与计算 | 是 | 2026-09-16 |
-| `pyarrow` | 5.0.0 | 数据科学与计算 | 是 | - |
-| `pyarrow-client` | 1.7.0 | 数据科学与计算 | 否 | - |
-| `pyarrow-hotfix` | 0.7 | 数据科学与计算 | 否 | - |
-| `pyarrow-message` | 0.1.5 | 数据科学与计算 | 是 | 2026-07-27 |
-| `PyArtifactory` | 2.11.2 | 其他 | 否 | 2026-08-29 |
-| `pyartifin` | 0.5.0 | 其他 | 否 | - |
-| `pyarud` | 1.0.0 | 其他 | 否 | - |
-| `pyasic` | 0.79.0 | 其他 | 否 | 2026-08-25 |
-| `pyasic-rs` | 0.7.2 | 其他 | 是 | 2026-08-16 |
-| `pyasic-umhost` | 0.3.0.dev4 | 其他 | 否 | - |
-| `pyaskalono` | 0.2.0 | 其他 | 是 | 2026-07-10 |
-| `pyasn` | 1.6.2 | 其他 | 是 | 2026-09-09 |
-| `pyasn1` | 0.6.4 | 其他 | 否 | 2026-07-10 |
-| `pyasn1-fasder` | 0.1.3 | 其他 | 是 | 2026-08-28 |
-| `pyasn1-modules` | 0.4.2 | 其他 | 否 | 2026-07-10 |
-| `pyastar2d` | 1.1.4 | 其他 | 是 | 2026-07-28 |
-| `PyAstroSALT` | 0.2.2 | 其他 | 否 | - |
-| `pyasynchat` | 1.0.5 | 其他 | 否 | 2026-07-14 |
-| `pyasyncore` | 1.0.5 | 其他 | 否 | 2026-07-05 |
-| `PyAthena` | 3.35.4 | 其他 | 否 | - |
-| `pyatmo` | 9.9.0 | 其他 | 否 | 2026-09-13 |
-| `pyats-connections` | 26.6 | 其他 | 否 | 2026-07-28 |
-| `pyats-image-builder` | 26.7 | 基础设施与云服务 | 否 | - |
-| `pyats-log` | 26.6 | 其他 | 否 | 2026-07-28 |
-| `pyattimo` | 0.8.1 | 其他 | 是 | 2026-08-25 |
-| `pyatv` | 0.18.0 | 其他 | 否 | 2026-09-09 |
-| `PyAudio` | 0.2.14 | 基础设施与云服务 | 是 | 2026-06-13 |
-| `pyaudiotoolslib` | 0.0.2 | 基础设施与云服务 | 是 | 2026-08-25 |
-| `pyaugmecon` | 2.0.1 | 其他 | 否 | - |
-| `pyautogen` | 0.10.0 | 其他 | 否 | 2026-08-08 |
-| `PyAutoGUI` | 0.9.54 | 其他 | 是 | - |
-| `pyautotrace` | 0.0.7 | 其他 | 是 | 2026-08-25 |
-| `pyaux` | 5.1.0 | 其他 | 否 | - |
-| `pyauxlib` | 0.16.2 | 其他 | 否 | - |
-| `pyavd` | 6.4.0.dev1 | 其他 | 否 | - |
-| `pyavd-utils` | 0.0.6 | 其他 | 是 | - |
-| `pyavd-utils` | 0.0.7 | 其他 | 是 | 2026-09-09 |
-| `pyavm` | 0.9.9 | 其他 | 否 | 2026-07-21 |
-| `pyawaitable` | 2.0.1 | 其他 | 否 | 2026-09-09 |
-| `pyawscron` | 1.0.7 | 基础设施与云服务 | 否 | 2026-07-04 |
-| `pyaxencoapi` | 1.0.9 | 其他 | 否 | 2026-09-13 |
-| `pyaxml` | 0.1.1 | 其他 | 是 | 2026-09-11 |
-| `pyaxmlparser` | 0.3.31 | 其他 | 否 | - |
-| `pyaxp` | 0.2.4 | 其他 | 是 | 2026-09-15 |
-| `pyazo_cli` | 0.5.2 | 其他 | 否 | - |
-| `pyazul` | 3.2.1 | 其他 | 否 | - |
-| `PYB11Generator` | 2026.5.0 | 其他 | 否 | - |
-| `pyb2d3` | 0.11.1 | 其他 | 是 | 2026-07-27 |
-| `pyBADA` | 0.1.14 | 其他 | 否 | - |
-| `pyballistic.exts` | 2.2.0 | 其他 | 是 | 2026-07-27 |
-| `pyballistics` | 1.2.1 | 其他 | 是 | 2026-07-27 |
-| `pybanquo` | 0.1.1 | 其他 | 是 | 2026-08-28 |
-| `pybarb` | 0.5.3 | 其他 | 否 | 2026-08-28 |
-| `pybarcodes` | 1.2.4 | 其他 | 否 | - |
-| `pybare` | 1.3.0 | 其他 | 否 | - |
-| `pybars3` | 0.9.7 | 其他 | 否 | 2026-08-18 |
-| `pybars4` | 0.9.13 | 其他 | 否 | 2026-07-05 |
-| `pybase16384` | 0.3.9 | 其他 | 是 | 2026-07-27 |
-| `pybase62` | 1.0.0 | 其他 | 否 | 2026-07-14 |
-| `pybase64` | 1.0.2 | 其他 | 是 | 2026-09-09 |
-| `pybase64` | 1.4.3 | 其他 | 是 | 2026-07-22 |
-| `pybaseballstats` | 0.6.1 | 其他 | 否 | - |
-| `pybasedb-json` | 0.5.0 | 其他 | 否 | - |
-| `pybaselines` | 1.2.1 | 其他 | 否 | - |
-| `pybasemkit` | 0.2.5 | 其他 | 否 | - |
-| `pybaseutils` | 2.4.34 | 其他 | 否 | 2026-08-30 |
-| `pybass-emu` | 0.9.0 | 其他 | 否 | - |
-| `pybatchexecute` | 1.0.0 | 其他 | 否 | 2026-07-06 |
-| `pybboxes` | 0.2.0 | 其他 | 否 | - |
-| `pybcf` | 1.3.7 | 其他 | 是 | 2026-08-25 |
-| `pybcj` | 1.0.7 | 其他 | 是 | 2026-07-09 |
-| `pybcj` | 1.0.8 | 其他 | 是 | 2026-09-10 |
-| `pybcl` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `pybcsv` | 1.5.14 | 其他 | 是 | - |
-| `pybdsim` | 3.8.0 | 其他 | 否 | - |
-| `pybedlite` | 1.1.0 | 其他 | 否 | 2026-09-09 |
-| `pybedrock` | 0.0.7 | 其他 | 是 | 2026-07-28 |
-| `pybedtools` | 0.12.0 | 其他 | 是 | - |
-| `pybeepop-plus` | 0.3.0 | 其他 | 否 | 2026-08-29 |
-| `pybeerxml` | 3.0.0 | 其他 | 否 | - |
-| `pybencher` | 2.4.2 | 其他 | 否 | - |
-| `pybenutils` | 7.12.0 | 其他 | 是 | - |
-| `pybgcode_jneilliii` | 0.2.1 | 其他 | 是 | 2026-09-15 |
-| `pybgpkit-parser` | 0.18.0 | 其他 | 是 | - |
-| `pybibtexer` | 0.3.45 | 其他 | 否 | - |
-| `pybids` | 0.22.0 | 其他 | 否 | - |
-| `pybiginteger` | 1.3.5 | 其他 | 是 | 2026-07-28 |
-| `pybigtools` | 0.3.0 | 其他 | 是 | - |
-| `pyBigWig` | 0.3.26 | 其他 | 是 | - |
-| `pybinbot` | 1.12.1 | 其他 | 否 | 2026-09-14 |
-| `pybind11` | 3.1.0 | 其他 | 否 | 2026-09-13 |
-| `pybind11-coordtransform` | 0.1.3 | 其他 | 是 | 2026-07-27 |
-| `pybind11-fmm` | 0.0.4 | 其他 | 是 | - |
-| `pybind11-jsoncons` | 0.1.4 | 其他 | 是 | 2026-07-27 |
-| `pybind11-mkdoc` | 3.0.0 | 其他 | 否 | - |
-| `pybind11-numpy-example` | 1.0.1 | 数据科学与计算 | 是 | 2026-07-27 |
-| `pybind11-pixelmatch` | 0.1.6 | 其他 | 是 | 2026-07-27 |
-| `pybind11-rdp` | 0.1.5 | 其他 | 是 | 2026-08-16 |
-| `pybind11-stubgen` | 2.5.5 | 其他 | 否 | 2026-07-04 |
-| `pybioclip` | 2.1.6 | 其他 | 否 | - |
-| `pybiogsp` | 2.1.3 | 其他 | 否 | - |
-| `pybiolib` | 1.4.363 | 其他 | 否 | - |
-| `pybip39` | 0.1.0 | 其他 | 是 | 2026-08-25 |
-| `pybirdbuddy` | 0.1.0 | 其他 | 否 | 2026-08-28 |
-| `pybispectra` | 1.3.2 | 其他 | 否 | - |
-| `pybit` | 5.17.0 | 其他 | 否 | 2026-07-15 |
-| `pybit7z` | 0.4.0 | 其他 | 是 | 2026-08-25 |
-| `pybitset` | 0.0.2 | 其他 | 是 | 2026-07-27 |
-| `pyBKT` | 1.4.3 | 其他 | 是 | - |
-| `pybktree` | 1.1 | 其他 | 否 | 2026-06-30 |
-| `pybliss` | 2025.5 | 其他 | 是 | 2026-08-25 |
-| `pyblu` | 2.1.0 | 其他 | 否 | 2026-08-25 |
-| `pybluecurrent` | 0.3.0 | 其他 | 否 | - |
-| `pybluemonday` | 0.0.14 | 其他 | 是 | - |
-| `pybmd` | 2026.2.0 | 其他 | 否 | - |
-| `pybmodes` | 1.18.0 | 其他 | 否 | - |
-| `pybmoore` | 2.2.0 | 其他 | 是 | 2026-08-29 |
-| `pybondmachine` | 1.1.85 | 其他 | 否 | - |
-| `PyBoolector` | 3.2.4.38488416565 | 其他 | 是 | - |
-| `pyboomi-cli` | 0.17.0 | 其他 | 否 | - |
-| `pybotchi` | 4.1.4 | 其他 | 否 | - |
-| `pybotx` | 0.76.5 | 其他 | 否 | 2026-08-28 |
-| `pyboxen` | - | 其他 | 否 | 2026-06-30 |
-| `pyboy` | 2.7.1 | 其他 | 是 | - |
-| `pybrary` | 0.2631.4 | 其他 | 否 | 2026-08-31 |
-| `pybreaker` | 1.4.1 | 其他 | 否 | 2026-07-12 |
-| `pybricks` | 4.0.0 | 其他 | 否 | - |
-| `pybrid-computing-native` | 0.12.10 | 其他 | 是 | - |
-| `pybritive` | 2.4.0rc1 | 其他 | 否 | 2026-09-16 |
-| `pyBROTlib` | 1.2.0 | 其他 | 否 | - |
-| `pybsm` | 0.16.0 | 其他 | 否 | 2026-08-26 |
-| `pybtex` | 0.26.1 | 其他 | 否 | 2026-07-05 |
-| `pybtex-docutils` | 1.0.3 | 其他 | 否 | 2026-07-04 |
-| `pybtrfs` | 0.6.4 | 其他 | 是 | - |
-| `PyBugReporter` | 1.0.15 | 其他 | 否 | - |
-| `pybuildkite` | 1.3.0 | 其他 | 否 | - |
-| `pybump` | 1.14.2 | 其他 | 否 | 2026-09-13 |
-| `pybuoy` | 0.5.10 | 其他 | 否 | - |
-| `pyburn` | 0.1.7 | 其他 | 是 | 2026-08-25 |
-| `pybvh` | 0.8.2 | 其他 | 否 | - |
-| `pybwa` | 2.3.2 | 其他 | 是 | 2026-09-15 |
-| `pyc-wheel` | 2.4.3 | 其他 | 否 | 2026-08-06 |
-| `pyca_epics` | 3.3.3 | 其他 | 是 | 2026-08-25 |
-| `pycachy` | 0.0.19 | 其他 | 否 | - |
-| `pycactus` | 0.5.0 | 其他 | 否 | - |
-| `pycadf` | 4.1.0 | 其他 | 否 | - |
-| `pycafe-server` | 0.13.2 | 其他 | 否 | - |
-| `pycairo` | 1.27.0 | 其他 | 是 | - |
-| `pycairo` | 1.29.1 | 其他 | 是 | 2026-06-09 |
-| `pycalendar_api` | 0.7.0 | Web 与网络 | 否 | - |
-| `pycalverter` | 1.6.1 | 其他 | 否 | 2026-07-16 |
-| `pycambia` | 0.2.0 | 其他 | 是 | 2026-08-25 |
-| `pycameleon` | 0.2.11 | 其他 | 是 | 2026-09-09 |
-| `pycampbellcr1000` | 0.4 | 其他 | 否 | 2026-08-13 |
-| `pycamt` | 1.1.1 | 其他 | 否 | - |
-| `pycapi` | 0.82.1 | 其他 | 是 | 2026-07-27 |
-| `pycapnp` | 2.1.0 | 其他 | 是 | - |
-| `pycapnp` | 2.2.4 | 其他 | 是 | - |
-| `pycaption` | 2.3.8 | 其他 | 否 | 2026-08-25 |
-| `pycares` | 4.11.0 | 其他 | 是 | 2026-08-31 |
-| `pycares` | 5.0.1 | 其他 | 是 | 2026-07-16 |
-| `pycargoebuild` | 0.16.0 | 其他 | 否 | - |
-| `pycarlo` | 0.12.579 | 其他 | 否 | 2026-07-05 |
-| `pycarlo` | 0.15.124 | 其他 | 否 | 2026-08-04 |
-| `pycarlo` | 0.15.77 | 其他 | 否 | 2026-08-04 |
-| `pycarta` | 0.3.12 | 其他 | 否 | - |
-| `pycasbin` | - | 其他 | 否 | - |
-| `pycasbin` | 2.8.0 | 其他 | 否 | - |
-| `pycascadeui` | 3.11.0 | 其他 | 否 | - |
-| `pycatalyst` | 0.0.15 | 其他 | 否 | - |
-| `pycatima` | 1.981 | 其他 | 是 | 2026-07-27 |
-| `PyCBA` | 1.0.1 | 其他 | 否 | 2026-08-31 |
-| `PyCBC` | 2.11.0 | 其他 | 是 | 2026-09-02 |
-| `pycbf` | 0.9.6.7 | 其他 | 是 | - |
-| `pyccolo` | 0.0.95 | 其他 | 否 | 2026-09-09 |
-| `pycdc` | 0.1.0 | 其他 | 否 | 2026-08-25 |
-| `pycddl` | 0.6.4 | 其他 | 是 | 2026-09-09 |
-| `pycddlib` | 2.1.8.post1 | 其他 | 是 | - |
-| `pycddlib` | 3.0.2 | 其他 | 是 | - |
-| `pycdfpp` | 0.11.0 | 其他 | 是 | 2026-08-31 |
-| `pycdlib` | 1.16.0 | 其他 | 否 | 2026-08-29 |
-| `pycdstar` | 1.2.2 | 其他 | 否 | 2026-08-31 |
-| `pycego` | 1.3.0 | 其他 | 是 | 2026-08-16 |
-| `pycelest` | 0.8.1 | 其他 | 否 | - |
-| `pycentral` | 2.0a24 | 其他 | 否 | 2026-08-25 |
-| `pycep-parser` | 0.7.0 | 其他 | 否 | 2026-08-05 |
-| `pycextensions` | 0.2.0 | 其他 | 是 | 2026-07-28 |
-| `pycfmodel` | 2.1.2 | 其他 | 否 | 2026-09-15 |
-| `pycft` | 1.0.0 | 其他 | 是 | 2026-07-28 |
-| `PyCG` | 0.0.8 | 其他 | 否 | 2026-08-19 |
-| `pycgdescent` | 0.11.0 | 其他 | 是 | 2026-08-16 |
-| `pych-client` | 0.4.5 | 其他 | 否 | - |
-| `pyChainable` | 0.1.3 | 其他 | 否 | - |
-| `pychallonge` | 3.0.0 | 其他 | 否 | - |
-| `pychemist` | 0.0.15 | 其他 | 否 | - |
-| `pychlorinator` | 0.3.0 | 其他 | 否 | - |
-| `pychnosz` | 1.5.2 | 其他 | 是 | - |
-| `pychnosz` | 1.5.3 | 其他 | 是 | - |
-| `pychomp2` | 1.1.2 | 其他 | 是 | 2026-07-27 |
-| `pychonet` | 2.8.1 | 其他 | 否 | - |
-| `pychoosealicense` | 2026.5.19 | 其他 | 否 | - |
-| `pychop` | 0.6.1 | 其他 | 否 | - |
-| `pychord` | 1.4.0 | 其他 | 否 | 2026-08-26 |
-| `pychrome` | 0.2.4 | 其他 | 否 | 2026-07-07 |
-| `pychromecast` | 14.0.10 | 其他 | 否 | 2026-07-26 |
-| `pychrony` | 1.1.0 | 其他 | 是 | - |
-| `pychum` | 1.4.3 | 其他 | 否 | - |
-| `pyci-check` | 0.3.2 | 其他 | 否 | - |
-| `PyCifRW` | 4.4 | 其他 | 是 | - |
-| `pycinante` | 1.0.6 | 其他 | 否 | - |
-| `pycirclemedianfilter` | 1.0.0 | 其他 | 是 | 2026-08-16 |
-| `pyckett` | 0.1.35 | 其他 | 否 | - |
-| `Pyckles` | 0.7.0 | 其他 | 否 | 2026-08-28 |
-| `pyClamd` | 0.4.0 | 其他 | 否 | 2026-09-09 |
-| `pyclang` | - | 其他 | 否 | 2026-06-30 |
-| `pyclasp` | 0.8.12 | 其他 | 否 | - |
-| `pyclassparser` | 0.8.4 | 其他 | 否 | - |
-| `pycld2` | 0.42 | 其他 | 是 | 2026-07-09 |
-| `pycld3` | 0.22 | 其他 | 是 | - |
-| `pycldf` | 2.1.1 | 其他 | 否 | 2026-09-13 |
-| `pyclean` | 3.7.0 | 其他 | 否 | 2026-09-09 |
-| `pyclesperanto-opencl` | 0.24.0 | 其他 | 是 | - |
-| `pycliarr` | 1.0.28 | 其他 | 否 | - |
-| `pyclibrary` | 0.3.0 | 其他 | 否 | - |
-| `pyclipper` | 1.3.0.post4 | 其他 | 是 | 2026-08-19 |
-| `pyclipper` | 1.4.0 | 其他 | 是 | 2026-06-06 |
-| `pycln` | 2.6.0 | 其他 | 否 | 2026-08-08 |
-| `pyclothoids` | 0.2.0 | 其他 | 是 | 2026-07-10 |
-| `pyCloudy` | 0.9.19 | 其他 | 否 | - |
-| `pyclsp` | 4.0.1 | 其他 | 否 | - |
-| `pyclts` | 4.0.2 | 其他 | 否 | - |
-| `pyclustering` | 0.10.1.2 | 其他 | 是 | 2026-09-07 |
-| `pycmap` | 0.2.20 | 其他 | 否 | - |
-| `pycmarkgfm` | 1.2.1 | 其他 | 是 | 2026-08-16 |
-| `pycmox` | 0.2.4 | 其他 | 是 | 2026-07-27 |
-| `pycmplot` | 0.4.0 | 其他 | 否 | - |
-| `pycmsgen` | 6.1.1 | 其他 | 是 | - |
-| `pycnite` | 2024.7.31 | 其他 | 否 | 2026-07-04 |
-| `pycoare` | 0.4.2 | 其他 | 否 | - |
-| `pycobertura` | 4.1.0 | 其他 | 否 | - |
-| `pycocotools` | 2.0.11 | 其他 | 是 | 2026-09-09 |
-| `pycocotools` | 2.0.6 | 其他 | 是 | - |
-| `pycocotools` | 2.0.8 | 其他 | 是 | 2026-06-06 |
-| `pycocotools-killeen` | 2 | 其他 | 否 | - |
-| `pycocotools-killeen` | 2.0 | 其他 | 是 | 2026-08-04 |
-| `pycodb` | 0.2.0 | 其他 | 否 | - |
-| `pycodcif` | 3.0.1 | 其他 | 是 | - |
-| `pycode-kg` | 0.23.1 | 其他 | 否 | - |
-| `pycodec2` | 4.1.1 | 其他 | 否 | 2026-08-01 |
-| `pycodeloop` | 0.8.2 | 其他 | 否 | - |
-| `pycodestyle` | 2.14.0 | 其他 | 否 | - |
-| `pycodify` | 0.1.3 | 其他 | 否 | - |
-| `pycognito` | 2024.5.1 | 其他 | 否 | - |
-| `pycoin` | 0.92718.20260405 | 其他 | 否 | 2026-08-28 |
-| `pycoin_rs` | 0.1.0 | 其他 | 是 | 2026-09-09 |
-| `pycoingecko` | 3.2.0 | 其他 | 否 | 2026-07-05 |
-| `pycollada` | 0.9 | 其他 | 否 | 2026-08-13 |
-| `pycolorutils` | 1.2.9 | 其他 | 否 | - |
-| `pycombinatorial` | 2.2.7 | 其他 | 否 | - |
-| `pycomcigan` | 1.4.1 | 其他 | 否 | - |
-| `pycomex` | 0.29.0 | 其他 | 否 | - |
-| `pycommons` | 0.8.103 | 其他 | 否 | - |
-| `pycomposefile` | 0.0.34 | 其他 | 否 | 2026-07-03 |
-| `pyconarr` | 0.4.88 | 其他 | 否 | - |
-| `pyconcepticon` | 4.0.0 | 其他 | 否 | - |
-| `pyconfigurator` | 0.4.19 | 其他 | 否 | 2026-08-08 |
-| `pyconfind` | 0.6.0 | 其他 | 否 | - |
-| `pyconfix` | 0.20.0 | 其他 | 否 | - |
-| `pyconify` | 0.2.1 | 其他 | 否 | - |
-| `pycons3rt3` | 0.0.31 | 其他 | 否 | - |
-| `PyContactFile` | 0.3.2 | 其他 | 否 | - |
-| `pycontree` | 1.0.8 | 其他 | 是 | 2026-08-01 |
-| `pyconvert` | 0.0.1 | 其他 | 否 | - |
-| `pyconverters-cairn_xml` | 1.6.106 | 其他 | 否 | - |
-| `pyconverters-inscriptis` | 1.8.50 | 其他 | 否 | - |
-| `pyconverters-mistralocr` | 1.6.129 | 其他 | 否 | - |
-| `pyconverters-newsml` | 1.8.37 | 其他 | 否 | - |
-| `pyconverters-openai_audio` | 1.8.41 | 基础设施与云服务 | 否 | - |
-| `pyconverters-openai_vision` | 1.6.92 | 其他 | 否 | - |
-| `pyconverters-paddleocr` | 1.8.47 | 其他 | 否 | - |
-| `pyconverters-pyexcel` | 1.8.53 | 通用办公 | 否 | - |
-| `pyconverters-pyword` | 1.6.48 | 其他 | 否 | - |
-| `pyconverters-whisperx` | 1.8.47 | 其他 | 否 | 2026-09-09 |
-| `pycooldown` | 0.1.0b11 | 其他 | 是 | 2026-08-19 |
-| `pycooltext-api` | 0.1.2 | Web 与网络 | 否 | - |
-| `pycord-rest-bot` | 0.3.0 | 其他 | 否 | - |
-| `pycorex` | 1.0.38 | 其他 | 否 | - |
-| `pycorpdiff` | 0.1.0a27 | 其他 | 否 | - |
-| `pycosat` | 0.6.6 | 其他 | 是 | 2026-06-11 |
-| `pycotovia` | 0.6.0a1 | 其他 | 否 | - |
-| `pycouchdb` | 1.17.1 | 数据库与存储 | 否 | 2026-09-15 |
-| `pycountry` | 26.2.16 | 其他 | 否 | 2026-07-14 |
-| `pycountry-convert` | 0.7.2 | 其他 | 否 | 2026-07-14 |
-| `pycoverm` | 0.6.2 | 其他 | 是 | 2026-09-02 |
-| `pycowsay` | 0.0.0.2 | 其他 | 否 | 2026-07-08 |
-| `pycpack` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `pycparser` | 3 | 其他 | 否 | - |
-| `pycparser` | 3.0 | 其他 | 否 | 2026-07-08 |
-| `pycparserext` | 2026.1 | 其他 | 否 | 2026-09-13 |
-| `pycpfcnpj` | 1.9 | 其他 | 否 | 2026-07-06 |
-| `pycrashreport` | 2.0.0 | 其他 | 否 | 2026-07-05 |
-| `pycrate` | 0.8.1 | 其他 | 否 | 2026-09-13 |
-| `pycrc32` | 0.3.0 | 其他 | 是 | 2026-07-27 |
-| `pycrdfcli` | 1.7 | 其他 | 否 | - |
-| `pycrdt` | 0.13.1 | 其他 | 是 | 2026-09-12 |
-| `pycrdt` | 0.14.1 | 其他 | 是 | 2026-07-09 |
-| `pycrdt` | 0.14.3 | 其他 | 是 | - |
-| `pycrdt` | 0.14.4 | 其他 | 是 | - |
-| `pycrdt-store` | 0.1.5 | 其他 | 否 | 2026-09-09 |
-| `pycrdt-websocket` | 0.16.4 | Web 与网络 | 否 | 2026-09-10 |
-| `pycreditools` | 0.5.1 | 其他 | 否 | - |
-| `pycredoai` | 1.2.1 | 其他 | 否 | - |
-| `pycrfpp` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `PyCriCodecsEx` | 0.0.5 | 其他 | 是 | 2026-09-09 |
-| `pycrome` | 1.4.6 | 其他 | 否 | - |
-| `pycron` | 3.2.0 | 基础设施与云服务 | 否 | 2026-07-04 |
-| `pycronado` | 1.0.6 | 基础设施与云服务 | 否 | - |
-| `pycronofy` | 2.1.0 | 基础设施与云服务 | 否 | 2026-08-06 |
-| `pycroscope` | 0.4.0 | 其他 | 否 | - |
-| `pycryptodome` | 3.10.1 | 其他 | 是 | 2026-07-27 |
-| `pycryptodome` | 3.15.0 | 其他 | 是 | - |
-| `pycryptodome` | 3.16.0 | 其他 | 是 | 2026-08-30 |
-| `pycryptodome` | 3.17 | 其他 | 是 | - |
-| `pycryptodome` | 3.19.1 | 其他 | 是 | 2026-09-10 |
-| `pycryptodome` | 3.20.0 | 其他 | 是 | 2026-08-30 |
-| `pycryptodome` | 3.21 | 其他 | 是 | - |
-| `pycryptodome` | 3.21.0 | 其他 | 是 | - |
-| `pycryptodome` | 3.23.0 | 其他 | 是 | 2026-07-28 |
-| `pycryptodome-test-vectors` | 1.0.8 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pycryptodomex` | 3.14.1 | 其他 | 是 | - |
-| `pycryptodomex` | 3.15.0 | 其他 | 是 | - |
-| `pycryptodomex` | 3.22.0 | 其他 | 是 | 2026-06-06 |
-| `pycryptodomex` | 3.23.0 | 其他 | 是 | 2026-08-16 |
-| `pycse` | 2.11.2 | 其他 | 否 | - |
-| `pyCSM` | 1.0.10 | 其他 | 否 | - |
-| `pycstruct` | 0.12.2 | 其他 | 否 | 2026-07-09 |
-| `pycsvschema` | 0.0.6 | 其他 | 否 | 2026-07-09 |
-| `pyct` | 0.6.0 | 其他 | 否 | 2026-07-05 |
-| `pyctcdecode` | 0.5.0 | 其他 | 否 | 2026-07-08 |
-| `pycti` | 7.260722.0 | 其他 | 否 | 2026-08-04 |
-| `pycti` | 7.260803.0 | 其他 | 否 | 2026-08-04 |
-| `pycubrid` | 1.6.2 | 其他 | 否 | - |
-| `pycuc` | 2.9.0 | 其他 | 否 | - |
-| `pycufsm` | 0.2.0 | 其他 | 是 | 2026-08-19 |
-| `pycups` | 2.0.4 | 其他 | 是 | 2026-09-09 |
-| `pycurl` | 7.45.6 | 其他 | 是 | 2026-06-06 |
-| `pycut-pursuit` | 0.1.4 | 其他 | 是 | - |
-| `pycvcqv` | 0.7.4 | 其他 | 否 | - |
-| `pycvi-lib` | 1.0.1 | 其他 | 否 | - |
-| `pycvt` | 0.1.0.post202607181215 | 其他 | 否 | - |
-| `pycw_fn` | 0.1.2 | 其他 | 是 | 2026-08-27 |
-| `pycxxfilt` | 1.0.0 | 其他 | 是 | 2026-09-09 |
-| `pycycles` | 1.0.10 | 其他 | 是 | 2026-08-25 |
-| `pycyphal` | 1.27.1 | 其他 | 否 | - |
-| `pycyphal2` | 2.0.0.dev9 | 其他 | 否 | - |
-| `pycyto` | 0.1.15 | 其他 | 否 | - |
-| `pydabpumps` | 2.0.7 | 其他 | 否 | 2026-09-17 |
-| `pydae` | 1.6.0 | 其他 | 是 | 2026-09-18 |
-| `pydaikin` | 2.19.0 | 其他 | 否 | 2026-09-14 |
-| `pydal` | 3.20260526.0 | 其他 | 否 | 2026-08-25 |
-| `pydal2sql` | 1.3.5 | 其他 | 否 | - |
-| `pydantable` | 1.19.2 | 其他 | 否 | 2026-08-30 |
-| `pydantable-native` | 1.19.2 | 其他 | 是 | 2026-08-25 |
-| `pydantic` | 2.14.0a1 | 其他 | 否 | 2026-08-19 |
-| `pydantic-ai-absurd` | 0.8.0 | AI 与机器学习 | 否 | 2026-09-15 |
-| `pydantic-ai-backend` | 0.2.29 | AI 与机器学习 | 否 | 2026-09-09 |
-| `pydantic-ai-cloudflare` | 0.2.5 | AI 与机器学习 | 否 | - |
-| `pydantic-ai-guardrails` | 2.0.0 | AI 与机器学习 | 否 | - |
-| `pydantic-ai-harness` | 0.29.0 | AI 与机器学习 | 否 | 2026-09-09 |
-| `pydantic-ai-kernel` | 1.5.1 | AI 与机器学习 | 否 | - |
-| `pydantic-ai-litellm` | 0.2.8 | AI 与机器学习 | 否 | 2026-08-25 |
-| `pydantic-ai-middleware` | 0.2.4 | AI 与机器学习 | 否 | 2026-07-23 |
-| `pydantic-ai-shields` | 0.3.4 | AI 与机器学习 | 否 | 2026-08-28 |
-| `pydantic-ai-skills` | 1.1.0 | AI 与机器学习 | 否 | 2026-07-05 |
-| `pydantic-ai-todo` | 0.2.7 | AI 与机器学习 | 否 | 2026-08-10~08-11 |
-| `pydantic-apply` | 0.9.1 | 其他 | 否 | - |
-| `pydantic-argparse` | 0.10.0 | 其他 | 否 | 2026-09-09 |
-| `pydantic-async-validation` | 0.5.1 | 其他 | 否 | 2026-08-28 |
-| `pydantic-asyncapi` | 0.3.2 | 其他 | 否 | 2026-08-25 |
-| `pydantic-avro` | 0.10.0 | 其他 | 否 | 2026-07-04 |
-| `pydantic-changedetect` | 0.11.1 | 其他 | 否 | 2026-08-25 |
-| `pydantic-cli` | 10.0.0 | 其他 | 否 | 2026-07-09 |
-| `pydantic-collections` | 0.6.0 | 其他 | 否 | 2026-09-09 |
-| `pydantic-core` | 2.1.2 | 其他 | 是 | - |
-| `pydantic-core` | 2.16.1 | 其他 | 是 | - |
-| `pydantic-core` | 2.20.1 | 其他 | 是 | 2026-08-15 |
-| `pydantic-core` | 2.27.0 | 其他 | 是 | - |
-| `pydantic-core` | 2.33.2 | 其他 | 是 | 2026-08-25 |
-| `pydantic-core` | 2.41.5 | 其他 | 是 | 2026-08-16 |
-| `pydantic-core` | 2.46.0 | 其他 | 是 | 2026-08-15 |
-| `pydantic-core` | 2.46.4 | 其他 | 是 | 2026-08-16 |
-| `pydantic-core` | 2.47.0 | 其他 | 是 | 2026-08-19 |
-| `pydantic-core` | 2.50.0 | 其他 | 是 | - |
-| `pydantic-core` | 2.50.1 | 其他 | 是 | - |
-| `pydantic-core` | 2.50.2 | 其他 | 是 | - |
-| `pydantic-core` | 2.50.4 | 其他 | 是 | - |
-| `pydantic-core` | 2.50.5 | 其他 | 是 | - |
-| `pydantic-espresso` | 0.0.1 | 其他 | 否 | - |
-| `pydantic-evals` | 2.32.1 | 其他 | 否 | - |
-| `pydantic-extra` | 1.2.2 | 其他 | 否 | - |
-| `pydantic-extra-types` | 2.11.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pydantic-forms` | 2.6.0 | 其他 | 否 | 2026-08-26 |
-| `pydantic-function-models` | 0.1.12 | 其他 | 否 | 2026-07-05 |
-| `pydantic-geojson` | 0.3.2 | 其他 | 否 | 2026-07-24 |
-| `pydantic-gitlab-webhooks` | 0.3.53 | 其他 | 否 | - |
-| `pydantic-graph` | 2.7.0 | 其他 | 否 | 2026-08-27 |
-| `pydantic-handlebars` | 0.2.1 | 其他 | 否 | 2026-09-09 |
-| `pydantic-jsonschema` | 0.0.13 | 其他 | 否 | - |
-| `pydantic-market-data` | 0.4.1 | 数据科学与计算 | 否 | - |
-| `pydantic-modelable` | 0.4.0 | 其他 | 否 | - |
-| `pydantic-mongo` | 3.1.0 | 其他 | 否 | 2026-07-09 |
-| `pydantic-monty` | 0.0.17 | 其他 | 是 | 2026-09-09 |
-| `pydantic-monty` | 0.0.18 | 其他 | 是 | 2026-07-09 |
-| `pydantic-monty-client` | 0.0.21 | 其他 | 是 | 2026-09-12 |
-| `pydantic-monty-client` | 1.0.0 | 其他 | 是 | - |
-| `pydantic-monty-runtime` | 0.0.21 | 其他 | 是 | 2026-09-10 |
-| `pydantic-monty-runtime` | 0.0.23 | 其他 | 是 | 2026-09-17 |
-| `pydantic-numpy` | 9.0.2 | 数据科学与计算 | 否 | 2026-08-08 |
-| `pydantic-ocsf` | 3.0.0 | 其他 | 否 | - |
-| `pydantic-openapi-helper` | 1.0.5 | 其他 | 否 | 2026-08-25 |
-| `pydantic-partial` | 0.11.1 | 其他 | 否 | 2026-07-08 |
-| `pydantic-partials` | 4.1.0 | 其他 | 否 | 2026-08-25 |
-| `pydantic-pint` | 0.5.0 | 其他 | 否 | 2026-09-13 |
-| `pydantic-settings` | 2.14.2 | 其他 | 否 | 2026-07-10 |
-| `pydantic-settings-export` | 1.1.3 | 其他 | 否 | 2026-09-17 |
-| `pydantic-settings-manager` | 3.8.0 | 其他 | 否 | - |
-| `pydantic-spark` | 1.0.1 | 数据科学与计算 | 否 | 2026-07-08 |
-| `pydantic-sqlalchemy` | 0.0.10 | 数据库与存储 | 否 | - |
-| `pydantic-string-url` | 1.0.2 | 其他 | 否 | 2026-07-23 |
-| `pydantic-super-model` | 2.0.1 | 其他 | 否 | - |
-| `pydantic-tes` | 0.4.0 | 其他 | 否 | 2026-09-09 |
-| `pydantic-to-html` | 0.2.0 | 其他 | 否 | 2026-07-07 |
-| `pydantic-to-pyarrow` | 0.1.6 | 数据科学与计算 | 否 | - |
-| `pydantic-to-typescript` | 2.0.0 | 其他 | 否 | - |
-| `pydantic-xml` | 2.21.0 | 其他 | 否 | 2026-08-28 |
-| `pydantic-yaml` | 1.7.0 | 其他 | 否 | 2026-08-05 |
-| `pydantic-zarr` | 0.10.0 | 其他 | 否 | 2026-09-14 |
-| `pydantic2-settings-vault` | 2.0.0 | 其他 | 否 | - |
-| `pydantic_core` | 2.10.1 | 其他 | 是 | 2026-08-16 |
-| `pydantic_core` | 2.27.2 | 其他 | 是 | 2026-08-16 |
-| `pydantic_core` | 2.33.0 | 其他 | 是 | - |
-| `pydantic_core` | 2.33.1 | 其他 | 是 | 2026-08-16 |
-| `pydantic_core` | 2.41.1 | 其他 | 是 | 2026-09-09 |
-| `pydantic_core` | 2.41.4 | 其他 | 是 | 2026-08-16 |
-| `pydantic_core` | 2.46.3 | 其他 | 是 | 2026-09-09 |
-| `pydantic_core` | 2.46.5 | 其他 | 是 | 2026-08-31 |
-| `pydantic_encryption` | 0.12.0 | 其他 | 否 | - |
-| `pydantic_json_patch` | 2.1.0 | 其他 | 否 | - |
-| `pydantic_logger` | 0.1.21 | 其他 | 否 | - |
-| `pydapter` | 1.3.2 | 其他 | 否 | 2026-08-28 |
-| `pydartdiags` | 0.7.0 | 其他 | 否 | - |
-| `pydash` | 8.0.6 | 其他 | 否 | 2026-08-10~08-11 |
-| `pydash` | 8.1.0 | 其他 | 否 | - |
-| `pydataframer` | 0.12.1 | 数据科学与计算 | 否 | - |
-| `pydatagraphs` | 0.6.3 | 其他 | 否 | - |
-| `pyDatalog` | 0.22.4 | 其他 | 是 | - |
-| `pydataxm` | 0.3.18 | 其他 | 否 | 2026-08-28 |
-| `PyDbLite3` | 3.2.0 | 其他 | 否 | 2026-09-13 |
-| `pydbml` | 1.2.1 | 其他 | 否 | 2026-07-06 |
-| `pydbsp` | 2.1.0 | 其他 | 否 | - |
-| `pydbtools` | 5.9.1 | 其他 | 否 | 2026-08-31 |
-| `pyddm` | 0.9.0 | 其他 | 是 | 2026-09-10 |
-| `pydds` | 0.0.8 | 其他 | 是 | 2026-07-27 |
-| `pydeb-s3` | 0.7.4 | 其他 | 否 | - |
-| `pydecision` | 5.1.1 | 其他 | 否 | - |
-| `pydeck` | 0.9.3 | 其他 | 否 | - |
-| `pydecs` | 2026.7.10 | 其他 | 否 | - |
-| `pydeflate` | 2.6.1 | 其他 | 否 | - |
-| `pydelatin` | 0.3.0 | 其他 | 是 | 2026-07-27 |
-| `pydelfini` | 1.23.1 | 其他 | 否 | - |
-| `pydelijn` | 2.0.1 | 其他 | 否 | 2026-09-13 |
-| `pyDeltaRCM` | 2.3.0 | 其他 | 否 | - |
-| `pydemumble` | 0.1.2 | 其他 | 是 | 2026-09-09 |
-| `pydemumble` | 0.1.3 | 其他 | 是 | 2026-09-09 |
-| `pydepgate` | 0.7.0 | 其他 | 否 | - |
-| `pydeprecate` | 0.10.1 | 其他 | 否 | 2026-07-04 |
-| `pydeps` | 3.0.7 | 其他 | 否 | 2026-08-06 |
-| `pydeseq2` | 0.5.4 | 其他 | 否 | 2026-09-10 |
-| `pydevd` | 3.5.0 | 其他 | 是 | - |
-| `pydevd-pycharm` | 261.26222.68 | 其他 | 是 | - |
-| `pydevd-pycharm` | 262.8665.186 | 其他 | 否 | 2026-08-02 |
-| `pydevd-pycharm` | 263.6259.38 | 其他 | 是 | - |
-| `pydevicetree` | 0.0.13 | 其他 | 否 | 2026-08-19 |
-| `pydftracer` | 2.0.4 | 其他 | 否 | 2026-09-14 |
-| `pydfuutil` | 0.11.2 | 其他 | 否 | - |
-| `pydgq` | 1.1.0 | 其他 | 是 | - |
-| `pydgraph` | 25.2.0 | 其他 | 否 | - |
-| `pydicom` | 3.0.2 | 其他 | 否 | 2026-08-04 |
-| `pydicom-jpeg-decoder` | 0.2.1 | 其他 | 是 | 2026-08-25 |
-| `pydicts` | 1.5.0 | 其他 | 否 | - |
-| `PyDIET` | 0.9.9 | 其他 | 是 | - |
-| `pydifact` | 0.2.3 | 其他 | 否 | 2026-07-06 |
-| `PyDiffGame` | 2.0.4 | 其他 | 否 | - |
-| `pydiggs` | 1.0.0 | 其他 | 否 | - |
-| `pydis_core` | 11.10.0 | 其他 | 否 | - |
-| `pydiscodb` | 0.9.5 | 其他 | 是 | 2026-09-15 |
-| `pydispatcher` | 2.0.7 | 其他 | 否 | 2026-07-03 |
-| `pydisseqt` | 0.2.1 | 其他 | 是 | 2026-08-25 |
-| `PyDistintoX` | 0.3.2 | 开发工具与测试 | 否 | - |
-| `pydivert` | 3.1.3 | 其他 | 否 | 2026-09-10 |
-| `pydivkit` | 32.61.0 | 其他 | 否 | 2026-08-29 |
-| `pydivsufsort` | 0.0.20 | 其他 | 是 | 2026-07-27 |
-| `pydk` | 0.0.55 | 其他 | 否 | - |
-| `pydlt` | 0.3.5 | 其他 | 否 | - |
-| `pydma` | 1.1.2 | 其他 | 否 | - |
-| `pydmt` | 0.3.35 | 其他 | 否 | - |
-| `pydna` | 5.5.16 | 其他 | 否 | 2026-09-15 |
-| `pydo` | 0.39.0 | 其他 | 否 | 2026-07-15 |
-| `pydocket` | 0.24.1 | 其他 | 否 | 2026-09-14 |
-| `pydocstringformatter` | 1.0.0 | 其他 | 否 | 2026-08-06 |
-| `pydocstyle` | 6.3.0 | 其他 | 否 | 2026-07-03 |
-| `pydoctor` | 25.10.1 | 其他 | 否 | 2026-08-08 |
-| `pydoe` | 1.3.0 | 其他 | 否 | 2026-08-28 |
-| `pydoll-python` | 2.23.1 | 其他 | 否 | 2026-08-29 |
-| `pydomo` | 0.3.0.16 | 其他 | 否 | 2026-08-08 |
-| `pydoover` | 1.14.0 | 其他 | 否 | 2026-08-30 |
-| `pydorado` | 2.7.0 | 其他 | 否 | - |
-| `pydoris` | 1.2.0 | 其他 | 否 | 2026-08-05 |
-| `pydoris-custom` | 1.1.0 | 其他 | 否 | 2026-09-11 |
-| `pydot` | 4.0.1 | 其他 | 否 | 2026-08-08 |
-| `pydot-ng` | 2.0.0 | 其他 | 否 | 2026-07-07 |
-| `pydotplus` | 2.0.2 | 其他 | 否 | 2026-07-21 |
-| `Pydowndoc` | 2.4.2 | 其他 | 否 | - |
-| `pydpc` | 0.2.1 | 其他 | 是 | - |
-| `pydpf` | 1.2.1 | 其他 | 否 | - |
-| `pydra2app` | 0.20.7 | 其他 | 否 | - |
-| `pydrawise` | 2026.7.0 | 其他 | 否 | 2026-09-13 |
-| `pydreamplet` | 2.2.1 | 其他 | 否 | - |
-| `pydriller` | 2.1 | 其他 | 否 | - |
-| `pydriller` | 2.10 | 其他 | 否 | 2026-08-10~08-11 |
-| `PyDriller` | 2.12 | 其他 | 否 | - |
-| `pydriosm` | 2.4.0 | 其他 | 否 | - |
-| `pyDRMetrics` | 0.0.8 | 其他 | 否 | - |
-| `pydro` | 0.1.2 | 其他 | 是 | 2026-07-27 |
-| `pydrobert-kaldi` | 0.6.4 | 其他 | 是 | 2026-09-03 |
-| `pydroplet` | 2.4.0 | 其他 | 否 | 2026-08-25 |
-| `pydruid` | 0.6.9 | 其他 | 否 | 2026-07-03 |
-| `pydsdl` | 1.25.0 | 其他 | 否 | 2026-08-25 |
-| `pydseamslib` | 2.6.0 | 其他 | 是 | 2026-09-03 |
-| `pydsmc` | 0.3.9 | 其他 | 否 | - |
-| `pydssp` | 0.9.1 | 其他 | 否 | 2026-08-08 |
-| `PyDTMC` | 9.0.0 | 其他 | 否 | 2026-08-28 |
-| `pydub-stubs` | 0.25.1.6 | 开发工具与测试 | 否 | 2026-07-24 |
-| `pyduktape2` | 0.5.0 | 其他 | 是 | 2026-07-28 |
-| `pyduktape3` | 0.1.2 | 其他 | 是 | 2026-07-28 |
-| `pydustmasker` | 3.2.0 | 其他 | 是 | 2026-07-28 |
-| `pydvdcss` | 1.5.0 | 其他 | 否 | - |
-| `pydvma` | 2.4.1 | 其他 | 否 | - |
-| `pydy` | 0.9.4 | 其他 | 否 | - |
-| `pydyf` | 0.12.1 | 其他 | 否 | 2026-07-12 |
-| `pydynamodb` | 0.8.2 | 数据库与存储 | 否 | 2026-09-09 |
-| `pyeapi` | 1.0.4 | 其他 | 否 | 2026-07-07 |
-| `pyease-grpc` | 1.8.0 | Web 与网络 | 否 | - |
-| `pyeasee` | 0.8.18 | 其他 | 否 | - |
-| `pyEasyMatrixDb` | 0.3.4 | 其他 | 否 | - |
-| `pyeasyphd` | 0.5.6 | 其他 | 否 | - |
-| `PyEasyUtils` | 0.3.7 | 其他 | 是 | - |
-| `pyeauidf` | 1.2.0 | 其他 | 否 | - |
-| `pyeboot` | 0.2.3 | 其他 | 是 | 2026-07-28 |
-| `pyebur128` | 0.1.1 | 其他 | 是 | 2026-09-09 |
-| `pyecharts` | 2.1.0 | 其他 | 否 | 2026-07-04 |
-| `pyechorobotics` | 1.2.0 | 其他 | 否 | - |
-| `pyeclib` | 1.8.0 | 其他 | 是 | 2026-07-28 |
-| `pyecm` | 0.0.3 | 其他 | 是 | 2026-08-04 |
-| `pyecm-tools` | 1.0.2 | 其他 | 是 | 2026-07-27 |
-| `pyecobee` | 2.0.0b1 | 其他 | 否 | - |
-| `pyEDAA.CLITool` | 0.4.4 | 其他 | 否 | - |
-| `pyEDAA.IPXACT` | 0.6.6 | 其他 | 否 | - |
-| `pyEDAA.OutputFilter` | 0.16.0 | 其他 | 否 | - |
-| `pyEDAA.Reports` | 0.18.0 | 其他 | 否 | 2026-08-27 |
-| `pyedb` | 0.83.0 | 其他 | 否 | 2026-09-09 |
-| `pyedflib` | 0.1.42 | 其他 | 是 | 2026-07-08 |
-| `pyedsdk` | 0.2.16 | 其他 | 否 | - |
-| `pyee` | 13.0.1 | 其他 | 否 | 2026-07-10 |
-| `pyeebls` | 0.2.0 | 其他 | 是 | - |
-| `pyEELSMODEL` | 1.0.9 | 其他 | 否 | - |
-| `pyefd` | 1.8.0 | 其他 | 否 | - |
-| `pyegui` | 0.5.0 | 其他 | 是 | 2026-08-25 |
-| `pyehm` | 2.2 | 其他 | 是 | 2026-09-04 |
-| `pyelastica` | 1.0.0 | 其他 | 否 | 2026-08-31 |
-| `pyeldom` | 2.1.1 | 其他 | 否 | - |
-| `pyelftools` | 0.33 | 其他 | 否 | 2026-08-05 |
-| `pyelink` | 1.2.0 | 其他 | 是 | - |
-| `pyElli` | 0.23.1 | 其他 | 否 | - |
-| `pyellispeed` | 0.1.0 | 其他 | 是 | 2026-09-17 |
-| `pyembive` | 0.7.0 | 其他 | 是 | 2026-07-28 |
-| `pyemd-rs` | 0.1.4 | 其他 | 是 | 2026-07-28 |
-| `pyemu` | 1.7.0 | 其他 | 否 | - |
-| `pyenet` | 1.3.14 | 其他 | 是 | 2026-09-15 |
-| `pyenet` | 1.3.17 | 其他 | 是 | 2026-08-25 |
-| `pyenet-vladfi` | 1.3.19 | 其他 | 是 | 2026-07-28 |
-| `pyEnigma` | 1.0.0 | 其他 | 否 | - |
-| `pyenphase` | 3.2.3 | 其他 | 否 | 2026-08-25 |
-| `pyenphase` | 4.0.0 | 其他 | 否 | 2026-09-14 |
-| `pyensembl` | 2.10.4 | 其他 | 否 | 2026-09-10 |
-| `pyenv-native` | 0.4.0 | 其他 | 否 | - |
-| `pyenvisalink` | 4.1 | 其他 | 否 | 2026-08-25 |
-| `pyepo` | 2.2.7 | 其他 | 否 | - |
-| `pyepp` | 0.2.0 | 其他 | 否 | - |
-| `pyerfa` | 2.0.1.5 | 其他 | 是 | 2026-07-05 |
-| `pyerlc-v2` | 2.1.1 | 其他 | 否 | - |
-| `pyeryx` | 0.6.0 | 其他 | 是 | - |
-| `pyesasky` | 2.0.6 | 其他 | 是 | - |
-| `pyescrypt` | 0.1.0 | 其他 | 是 | 2026-08-03 |
-| `pyESDL` | 26.7.1 | 其他 | 否 | - |
-| `pyet` | 1.5.0 | 其他 | 否 | 2026-08-27 |
-| `pyetm` | 2.0.2 | 其他 | 否 | - |
-| `pyetp` | 0.0.56 | 其他 | 否 | - |
-| `pyettj` | 0.4.1 | 其他 | 否 | - |
-| `pyevaljs3` | 0.2.4 | 其他 | 否 | - |
-| `pyeventsystem` | 0.1.0 | 其他 | 否 | 2026-07-16 |
-| `pyevermizer` | 0.50.1 | 其他 | 是 | 2026-07-28 |
-| `pyevspace` | 0.16.1 | 其他 | 是 | 2026-07-28 |
-| `pyevtk` | 1.7.0 | 其他 | 否 | 2026-07-07 |
-| `pyexasol` | 2.2.3 | 其他 | 否 | 2026-07-16 |
-| `pyexcel` | 0.7.6 | 通用办公 | 否 | - |
-| `pyexcel-io` | 0.6.8 | 通用办公 | 否 | 2026-07-03 |
-| `pyexcel-xls` | 0.7.1 | 通用办公 | 否 | 2026-07-04 |
-| `pyexcel-xlsx` | 0.6.1 | 通用办公 | 否 | 2026-07-04 |
-| `PyExcelerate` | 0.13.0 | 通用办公 | 否 | - |
-| `PyExecJS` | 1.5.1+ohos1 | 其他 | 是 | 2026-07-15 |
-| `PyExifTool` | 0.5.6 | 其他 | 否 | 2026-09-09 |
-| `pyexiv2` | 2.16.0 | 其他 | 是 | 2026-09-09 |
-| `pyextrasafe` | 0.1.0a1 | 其他 | 是 | 2026-07-28 |
-| `pyextremes` | 2.5.0 | 其他 | 否 | 2026-09-09 |
-| `pyezvizapi` | 1.0.5.0 | 其他 | 否 | 2026-09-13 |
-| `pyfabric` | 0.1.14 | 其他 | 否 | - |
-| `pyfabricops` | 0.6.0 | 其他 | 否 | 2026-08-28 |
-| `pyfacer` | 0.0.5 | 其他 | 否 | - |
-| `pyFAI` | 2026.5.0 | 其他 | 是 | 2026-08-15 |
-| `pyfaidx` | 0.9.0.4 | 其他 | 否 | 2026-09-10 |
-| `pyfake` | 0.0.13 | 其他 | 否 | - |
-| `pyfaktory` | 0.2.13 | 其他 | 否 | 2026-09-15 |
-| `pyfamsa` | 0.6.2 | 其他 | 是 | - |
-| `pyfanedit` | 0.3.1a2 | 其他 | 否 | - |
-| `pyfar` | 0.8.1 | 其他 | 否 | 2026-09-15 |
-| `pyfarmhash` | 0.3.2 | 其他 | 是 | 2026-09-09 |
-| `pyfarmhash` | 0.5.0 | 其他 | 是 | - |
-| `pyfastatools` | 2.5.0 | 其他 | 是 | 2026-07-28 |
-| `pyfastcdc` | 0.3.0 | 其他 | 是 | 2026-07-28 |
-| `pyfastchem` | 4.0.3 | 其他 | 是 | 2026-09-09 |
-| `pyfastcms` | 0.1.6 | 其他 | 否 | - |
-| `pyfastlz` | 0.0.1 | 其他 | 是 | 2026-07-28 |
-| `pyfastlz-infernitydev` | 0.0.3 | 其他 | 是 | 2026-08-25 |
-| `pyfastmask` | 1.2.0 | 其他 | 是 | 2026-07-28 |
-| `pyfastnet` | 3.1.0 | 其他 | 否 | - |
-| `pyfastnoiselite` | 0.0.7 | 其他 | 是 | 2026-07-28 |
-| `pyfastpfor` | 1.4.0 | 其他 | 是 | - |
-| `pyfastx` | 2.2.0 | 其他 | 是 | - |
-| `pyfastx` | 2.3.1 | 其他 | 是 | 2026-07-28 |
-| `pyfatx` | 0.0.8 | 其他 | 是 | - |
-| `pyfaup-rs` | 0.4.16 | 其他 | 是 | 2026-08-01 |
-| `pyfcm` | 2.1.0 | 其他 | 否 | 2026-07-17 |
-| `pyfedic` | 26.4.0 | 其他 | 否 | - |
-| `pyfemtet` | 1.10.0 | 其他 | 否 | - |
-| `pyfend` | 0.1.2 | 其他 | 是 | 2026-08-28 |
-| `pyferris` | 0.5.2 | 其他 | 是 | 2026-08-30 |
-| `pyfers` | 2.1.0 | 其他 | 否 | - |
-| `pyffish` | 0.0.89 | 其他 | 是 | - |
-| `pyffx` | 0.3.0 | 其他 | 否 | 2026-07-16 |
-| `pyfgs` | 0.0.3 | 其他 | 是 | - |
-| `pyfhiaims` | 1.1.1 | 其他 | 否 | - |
-| `pyficache` | 2.6.0 | 其他 | 否 | - |
-| `pyfiglet` | 0.7.2 | 其他 | 否 | 2026-09-09 |
-| `pyfiglet` | 1.0.4 | 其他 | 否 | 2026-07-03 |
-| `pyfigma-types` | 0.1.11 | 开发工具与测试 | 否 | - |
-| `pyfileindex` | 0.2.2 | 其他 | 否 | 2026-08-26 |
-| `pyfileserv` | 0.14.2 | 其他 | 否 | - |
-| `pyfim` | 6.28 | 其他 | 是 | 2026-08-19 |
-| `pyfindmaxima` | 0.1.5 | 其他 | 是 | 2026-07-28 |
-| `pyfinite` | 1.9.1 | 其他 | 否 | 2026-07-06 |
-| `pyfirefly` | 0.1.16 | 其他 | 否 | 2026-08-25 |
-| `pyfireservicerota` | 0.0.49 | 其他 | 否 | 2026-08-25 |
-| `pyfis` | 1.15.0 | 其他 | 否 | - |
-| `pyfish` | 1.2.0 | 其他 | 否 | - |
-| `pyfitparsernative` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pyfixest` | 0.60.0 | 其他 | 是 | - |
-| `PyFJCore` | 1.0.1 | 其他 | 是 | 2026-08-16 |
-| `pyflagsercount` | 0.5.0 | 其他 | 是 | - |
-| `pyflakes` | 3.4.0 | 其他 | 否 | 2026-07-11 |
-| `pyflapjack` | 1.1.1 | 其他 | 否 | - |
-| `pyflared` | 0.1.0 | 其他 | 是 | - |
-| `PyFLASH-analysis` | 0.1.4 | 其他 | 否 | - |
-| `pyflatbush` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pyflexfloat` | 0.1.2 | 其他 | 是 | 2026-07-28 |
-| `pyflic-ble` | 0.2.3 | 其他 | 否 | - |
-| `pyflind` | 0.4.6 | 其他 | 否 | - |
-| `pyflipper` | 0.22 | 其他 | 否 | 2026-08-29 |
-| `pyflowcl` | 2026.5.0 | 其他 | 否 | - |
-| `pyflowlauncher` | 1.1.0 | 其他 | 否 | - |
-| `pyfluids` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `pyflux` | 0.4.15 | 其他 | 是 | 2026-09-01 |
-| `pyflwdir` | 0.5.12 | 其他 | 否 | 2026-09-13 |
-| `pyfmma` | 0.1.2 | 其他 | 是 | 2026-07-28 |
-| `pyfoam` | 2026.6 | 其他 | 否 | 2026-08-26 |
-| `pyfoci` | 0.7.1 | 其他 | 否 | - |
-| `pyfock` | 0.1.5 | 其他 | 否 | - |
-| `pyfolioanalytics` | 0.3.1 | 数据科学与计算 | 否 | - |
-| `pyfonts` | 1.4.1 | 其他 | 否 | 2026-08-25 |
-| `pyformance` | 0.4 | 其他 | 否 | 2026-09-09 |
-| `pyformatters-afp_quality` | 1.8.33 | 其他 | 否 | - |
-| `pyformatters-json` | 1.6.25 | 其他 | 否 | - |
-| `pyformatters-tabular` | 1.8.47 | 其他 | 否 | - |
-| `pyformlang` | - | 其他 | 否 | 2026-06-30 |
-| `pyfortool` | 0.2.19 | 其他 | 否 | - |
-| `pyfqmr` | 0.5.0 | 其他 | 是 | 2026-08-31 |
-| `pyfracturedjson` | 2.2.0 | 其他 | 是 | 2026-08-16 |
-| `pyframe_eval` | 0.0.3.2 | 其他 | 是 | 2026-08-16 |
-| `pyfrctc` | 0.15 | 其他 | 否 | - |
-| `pyfreeproxy` | 0.5.1 | 其他 | 否 | 2026-08-29 |
-| `pyfreerdp` | 0.0.2 | 其他 | 是 | - |
-| `pyfreerdp` | 0.0.4 | 其他 | 是 | - |
-| `pyFRF` | 1.4.0 | 其他 | 否 | - |
-| `pyfrpc` | 0.2.13 | 其他 | 是 | 2026-09-15 |
-| `pyfsr` | 0.19.0 | 其他 | 否 | - |
-| `PyFT8` | 3.7.4 | 其他 | 否 | 2026-09-17 |
-| `pyftdi` | 0.57.2 | 其他 | 否 | 2026-09-09 |
-| `pyftpkit` | 0.1.2 | Web 与网络 | 是 | 2026-07-28 |
-| `pyfuga` | 0.3.0 | 其他 | 否 | - |
-| `pyfunceble-dev` | 4.4.1 | 其他 | 否 | 2026-07-26 |
-| `pyfunceble-process-manager` | 1.0.11 | 其他 | 否 | 2026-08-06 |
-| `pyfunctional` | 1.5.0 | 其他 | 否 | 2026-07-05 |
-| `pyfunkyheatmap` | 0.1.8 | 其他 | 否 | - |
-| `pyfurnace` | 1.3.0 | 其他 | 否 | - |
-| `pyfusefilter` | 1.2.1 | 其他 | 是 | 2026-07-28 |
-| `pyfusion` | 1.0.5 | 其他 | 否 | - |
-| `pyfuzon` | 0.4.0 | 其他 | 是 | 2026-09-09 |
-| `pyfva` | 0.0.46 | 其他 | 否 | - |
-| `pyfxr` | 0.3.0 | 其他 | 是 | - |
-| `pyfxtran` | 0.1.5 | 其他 | 是 | - |
-| `pyfzf` | 0.3.1 | 其他 | 否 | 2026-07-05 |
-| `pyg-engine` | 1.3.2 | 其他 | 是 | 2026-08-25 |
-| `pyg90alarm` | 3.0.1 | 其他 | 否 | - |
-| `pygad` | 3.7.0 | 其他 | 否 | 2026-09-09 |
-| `pygafro` | 1.3.5 | 其他 | 是 | 2026-08-25 |
-| `pygaljs` | 1.0.2 | 其他 | 否 | 2026-07-07 |
-| `pygam` | 0.12.0 | 其他 | 是 | - |
-| `pygame` | 2.6.1 | 基础设施与云服务 | 是 | 2026-06-11 |
-| `pyganak` | 2.6.3 | 其他 | 是 | - |
-| `pygaposa` | 0.2.7 | 其他 | 否 | - |
-| `pygarble` | 0.8.0 | 其他 | 否 | 2026-09-15 |
-| `pygarden` | 0.3.35 | 其他 | 否 | - |
-| `pygcc` | 1.5.3 | 其他 | 否 | - |
-| `pygdbmi` | 0.11.0.0 | 其他 | 否 | 2026-07-04 |
-| `pygearman` | 0.2.6 | 其他 | 否 | - |
-| `pygelf` | 0.4.3 | 其他 | 否 | - |
-| `pygenetic_code` | 0.21.3 | 其他 | 是 | - |
-| `PyGenStability` | 0.2.7 | 其他 | 是 | 2026-09-17 |
-| `pygensuggestions` | 2.3.0 | 其他 | 否 | - |
-| `pygent` | 1.0.0 | 其他 | 否 | - |
-| `pygeocodio` | 2.0.1 | 其他 | 否 | 2026-09-17 |
-| `pygeoda` | 0.1.2 | 其他 | 否 | 2026-07-28 |
-| `pygeodesic` | 0.1.11 | 其他 | 是 | - |
-| `pygeodesy` | 26.6.24 | 其他 | 否 | 2026-09-09 |
-| `pygeodiff` | 2.3.0 | 其他 | 是 | - |
-| `pygeofilter` | 0.4.0 | 其他 | 否 | - |
-| `pygeohash` | 3.3.1 | 其他 | 是 | 2026-09-09 |
-| `pygeoif` | 1.6.0 | 其他 | 否 | - |
-| `pygeometa` | 0.21.1 | 其他 | 否 | 2026-09-17 |
-| `pygeotile` | 1.0.6 | 其他 | 否 | 2026-07-09 |
-| `pygerduty` | 0.38.3 | 其他 | 否 | 2026-07-04 |
-| `pygerrit2` | 2.0.15 | 其他 | 否 | 2026-07-08 |
-| `pygfc` | 1.1.0 | 其他 | 是 | 2026-07-28 |
-| `pygfxd` | 1.0.5 | 其他 | 是 | 2026-09-09 |
-| `pyghidra` | 3.1.0 | 其他 | 否 | 2026-08-13 |
-| `pyghidra-lite` | 0.7.0 | 其他 | 否 | - |
-| `pyghidra-mcp` | 0.2.5 | AI 与机器学习 | 否 | 2026-09-15 |
-| `pyghmi` | 1.6.19 | 其他 | 否 | - |
-| `pygifsicle` | 1.1.0 | 其他 | 否 | 2026-08-20 |
-| `pygismeteo` | 8.0.2 | 其他 | 否 | - |
-| `pygit2` | 1.18.2 | 其他 | 是 | - |
-| `pygit2` | 1.20.0 | 其他 | 是 | 2026-09-09 |
-| `pygitguardian` | 1.34.0 | 其他 | 否 | 2026-09-09 |
-| `pygithub` | 2.9.1 | 其他 | 否 | 2026-07-10 |
-| `pygixml` | 0.12.1 | 其他 | 是 | 2026-07-28 |
-| `pyglenn` | 0.1.13 | 其他 | 否 | - |
-| `pyglet` | 2.1.15 | 其他 | 是 | - |
-| `pyglm` | 2.8.3 | 其他 | 是 | 2026-08-18 |
-| `pyglobalsearch` | 0.6.0 | 其他 | 是 | 2026-07-28 |
-| `pyglossary` | 5.4.2 | 其他 | 否 | - |
-| `pyglottolog` | 4.0.1 | 其他 | 否 | 2026-09-17 |
-| `pyglove` | 0.4.5 | 其他 | 否 | 2026-09-09 |
-| `pygls` | 2.1.1 | 其他 | 否 | 2026-07-03 |
-| `pygltflib` | 1.16.5 | 其他 | 否 | 2026-07-05 |
-| `pygm` | 1.0.1 | 其他 | 是 | 2026-08-25 |
-| `pygmars` | 1.0.0 | 其他 | 否 | 2026-07-13 |
-| `pygments-ansi-color` | 0.3.0 | 其他 | 否 | 2026-07-08 |
-| `pygments-markdown-lexer` | 0.1.0.dev39 | 其他 | 否 | 2026-08-20 |
-| `pygments-openssl` | 2.0 | 基础设施与云服务 | 否 | - |
-| `pygments-rzk` | 0.1.6 | 其他 | 否 | - |
-| `pygments-styles` | 0.3.0 | 其他 | 否 | 2026-09-17 |
-| `pygnmi` | 0.8.15 | 其他 | 否 | 2026-08-08 |
-| `pygnss` | 2.1.3 | 其他 | 是 | 2026-07-28 |
-| `pygnss-tec` | 0.4.2 | 其他 | 是 | 2026-08-25 |
-| `pygnssutils` | 1.2.6 | 其他 | 否 | 2026-08-26 |
-| `pygobuildinfo` | 0.1.30 | 其他 | 是 | - |
-| `pygodide` | 0.1.0 | 其他 | 否 | - |
-| `pygogo` | - | 其他 | 否 | 2026-07-06 |
-| `pygogo` | 1.3.0 | 其他 | 否 | - |
-| `pygorpmrustinfo` | 0.1.0.post1 | 其他 | 是 | - |
-| `pygoruut` | 0.8.1 | 其他 | 否 | - |
-| `pygoslin` | 2.2.4 | 其他 | 否 | - |
-| `pygount` | 3.2.0 | 其他 | 否 | 2026-07-05 |
-| `pygptj` | 2.0.3 | 其他 | 是 | 2026-09-03 |
-| `pygqlc` | 3.8.7 | 其他 | 否 | - |
-| `pygram11` | 0.15.0 | 其他 | 是 | 2026-09-02 |
-| `pygraph-mcp` | 0.8.0 | AI 与机器学习 | 否 | - |
-| `pygraph-tool` | 2.0.0 | 其他 | 否 | - |
-| `pygraphviz` | 1.14 | 其他 | 是 | 2026-09-09 |
-| `pygreat` | 2026.0.0 | 其他 | 否 | - |
-| `pygremlinbox-apsl` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-busl-1-1` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-c-uda-1-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-cc-by-sa-3-0-de` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-cc-by-sa-4-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-cddl-1-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-epl-2-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-eupl-1-1` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-eupl-1-2` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-gpl-3-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-lgpl-3-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-mpl-2-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-osl-3-0` | 2.1.0 | 其他 | 否 | - |
-| `pygremlinbox-polyform-noncommercial-1-0-0` | 2.1.0 | 其他 | 否 | - |
-| `PyGreSQL` | 6.2.3 | 其他 | 是 | - |
-| `pygrib` | 2.1.8 | 其他 | 是 | - |
-| `pygridsio` | 2.1 | 其他 | 否 | - |
-| `pygrinder` | 0.7 | 其他 | 否 | - |
-| `pygrok` | 1.0.0 | 其他 | 否 | 2026-07-13 |
-| `pygros` | 0.3.0 | 其他 | 是 | 2026-07-28 |
-| `pygryfsmart` | 0.4.1 | 其他 | 否 | - |
-| `pygsti` | 0.10.2 | 其他 | 是 | 2026-09-11 |
-| `pygtail` | 0.14.0 | 其他 | 否 | 2026-07-09 |
-| `pygti` | 1.1.1 | 其他 | 否 | - |
-| `pygtide` | 0.9.1 | 其他 | 是 | - |
-| `pygtrie` | 2.5.0 | 其他 | 否 | 2026-08-25 |
-| `pygubu-designer` | 0.45 | 其他 | 否 | - |
-| `pyguetzli` | 1.0.18 | 其他 | 是 | 2026-09-09 |
-| `PyGuitarPro` | 0.11 | 其他 | 否 | 2026-09-14 |
-| `pygvas` | 0.9.7 | 其他 | 是 | - |
-| `pygwalk` | 0.3.1 | 其他 | 否 | - |
-| `pyhabitat` | 1.3.9 | 其他 | 否 | 2026-08-28 |
-| `pyhacrf-datamade` | 0.2.8 | 其他 | 是 | 2026-07-29 |
-| `pyhail` | 3.4.2 | 其他 | 是 | - |
-| `pyhalo` | 1.4.9 | 其他 | 否 | - |
-| `pyhaloxml` | 3.1.2 | 其他 | 是 | 2026-08-25 |
-| `PyHamcrest` | 2.1.0 | 其他 | 否 | - |
-| `pyhamcrest` | 4.0.2 | 其他 | 否 | 2026-08-12 |
-| `pyHAMS` | 1.3.1 | 其他 | 是 | 2026-09-15 |
-| `pyhana` | 1.0.1 | 其他 | 否 | - |
-| `pyhanko-certvalidator` | 0.32.1 | 其他 | 否 | - |
-| `pyharm` | 0.4.9 | 其他 | 是 | 2026-09-02 |
-| `pyhausbus` | 1.0.52 | 其他 | 是 | - |
-| `pyhcal` | 1.2.1 | 其他 | 否 | - |
-| `pyhcl` | 0.4.5 | 其他 | 否 | 2026-07-05 |
-| `pyhctsa` | 1.1.0 | 其他 | 是 | - |
-| `pyhdb` | 0.3.4 | 其他 | 否 | 2026-07-06 |
-| `pyhdb_rs` | 0.3.13 | 其他 | 是 | - |
-| `pyhdbpp` | 2.1.0 | 其他 | 否 | - |
-| `pyhdc` | 2.2.2 | 其他 | 否 | - |
-| `pyhdf` | 0.11.6 | 其他 | 是 | - |
-| `pyhdf` | 0.11.7 | 其他 | 是 | 2026-08-15 |
-| `pyhdf5_handler` | 0.11 | 数据科学与计算 | 否 | - |
-| `pyhead` | 6.1.1 | 其他 | 否 | - |
-| `pyheck` | 0.1.5 | 其他 | 是 | 2026-09-17 |
-| `pyhelm3` | 0.5.7 | 其他 | 否 | - |
-| `pyhelper-utils` | 2.0.3 | 其他 | 否 | 2026-08-07 |
-| `pyhelty` | 0.2.1 | 其他 | 否 | 2026-08-25 |
-| `pyhepmc` | 2.16.1 | 其他 | 是 | 2026-09-04 |
-| `pyhid-usb-relay` | 1.3.0 | 其他 | 否 | 2026-08-30 |
-| `pyhindsight` | 20260600 | 其他 | 否 | - |
-| `pyhipp` | 0.4.0 | 其他 | 否 | - |
-| `pyhive` | 0.7.0 | 其他 | 否 | 2026-07-02 |
-| `PyHiveLMS` | 2.1.1 | 其他 | 否 | - |
-| `pyhnsw` | 0.2.3 | 其他 | 是 | 2026-08-04 |
-| `pyhocon` | 0.3.63 | 其他 | 否 | 2026-07-03 |
-| `pyholdsport` | 0.0.10 | 其他 | 否 | - |
-| `pyholos` | 0.4.1 | 其他 | 否 | - |
-| `pyhpke` | 0.6.5 | 其他 | 否 | 2026-08-05 |
-| `pyhscodes` | 2.0.5 | 其他 | 否 | - |
-| `pyhtml2md` | 1.8.0 | 其他 | 是 | 2026-07-28 |
-| `pyhubblenetwork` | 0.13.0 | Web 与网络 | 否 | - |
-| `pyhud` | 0.1.3 | 其他 | 是 | - |
-| `pyhumps` | 3.8.0 | 其他 | 否 | 2026-07-11 |
-| `pyhvac` | 0.1.6 | 其他 | 是 | - |
-| `pyhyperminhash` | 0.2.2 | 其他 | 是 | 2026-07-28 |
-| `pyibaby` | 0.1.10 | 其他 | 否 | - |
-| `pyicat-plus` | 2.3.0 | 其他 | 否 | 2026-08-25 |
-| `pyicat-plus` | 3.0.0rc1 | 其他 | 否 | 2026-09-14 |
-| `pyiceberg` | 0.10.0 | 其他 | 是 | 2026-09-11 |
-| `pyiceberg-core` | 0.10.1 | 其他 | 是 | - |
-| `pyiceberg-core` | 0.8.0 | 其他 | 是 | - |
-| `pyicer` | 0.1.3 | 其他 | 是 | 2026-07-28 |
-| `pyicu` | 2.16.2 | 其他 | 是 | 2026-09-09 |
-| `pyicu-binary` | 2.7.4 | 其他 | 是 | 2026-08-06 |
-| `pyicu-wheels` | 2.15.2 | 其他 | 是 | - |
-| `pyicumessageformat` | 1.0.0 | 其他 | 否 | 2026-07-13 |
-| `pyield` | 0.55.2 | 其他 | 否 | 2026-09-13 |
-| `pyiges` | 0.3.4 | 其他 | 否 | 2026-08-25 |
-| `pyignite` | 0.6.1 | 其他 | 是 | - |
-| `pyigtl` | 0.3.4 | 其他 | 否 | - |
-| `Pyiiko` | 0.5.0 | 其他 | 否 | - |
-| `pyiks` | 0.7.0 | 其他 | 是 | 2026-07-28 |
-| `pyimagedl` | 0.5.2 | 其他 | 否 | - |
-| `pyimg4` | 0.8.8 | 其他 | 否 | - |
-| `pyimouapi` | 1.3.5 | 其他 | 否 | 2026-08-25 |
-| `pyimporters-csv` | 1.6.462 | 其他 | 否 | 2026-08-29 |
-| `pyimporters-json` | 1.6.161 | 其他 | 否 | - |
-| `pyimporters-mesh` | 1.6.228 | 其他 | 否 | - |
-| `pyimporters-obo` | 1.6.207 | 其他 | 否 | - |
-| `pyimporters-plugins` | 1.6.372 | 其他 | 否 | 2026-09-16 |
-| `pyimporters-skos` | 1.6.229 | 其他 | 否 | - |
-| `pyimporters-skos-rf` | 1.6.222 | 其他 | 否 | - |
-| `pyincusd` | 7.3.0 | 其他 | 否 | - |
-| `pyIndego` | 3.2.3 | 其他 | 否 | 2026-08-28 |
-| `pyinfra` | 3.10.0 | 其他 | 否 | 2026-08-06 |
-| `pyInjection` | 2026.6.4.0 | 其他 | 否 | - |
-| `pyinjector` | 1.3.0 | 其他 | 是 | - |
-| `pyink` | 26.5.1 | 其他 | 否 | 2026-09-09 |
-| `pyinmean` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `pyinstaller` | 6.21.0 | 其他 | 是 | 2026-06-17 |
-| `pyinstaller-hooks-contrib` | 2026.6 | 其他 | 否 | 2026-08-10~08-11 |
-| `pyinstaller-hooks-contrib` | 2026.7 | 其他 | 否 | - |
-| `pyinstaller-hooks-contrib` | 2026.8 | 其他 | 否 | - |
-| `pyinstaller-versionfile` | 3.1.0 | 其他 | 否 | 2026-07-08 |
-| `PyInstallerEx` | 0.3.2 | 其他 | 否 | - |
-| `pyinstantmeshes` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `pyinstrument` | 5.0.1 | 其他 | 是 | - |
-| `pyinstrument` | 5.1.2 | 其他 | 是 | 2026-06-06 |
-| `pyinstrument-cext` | 0.2.4 | 其他 | 是 | 2026-08-03 |
-| `pyinsts` | 0.1.0 | 其他 | 否 | - |
-| `pyintelliclima` | 0.4.1 | 其他 | 否 | 2026-08-25 |
-| `pyinterfaces` | 0.8.0 | 其他 | 否 | - |
-| `pyintervals` | 1.6.3 | 其他 | 否 | 2026-08-30 |
-| `pyintesishome` | 2.3.0 | 其他 | 否 | 2026-09-13 |
-| `pyIntradel` | 0.0.7 | 其他 | 否 | - |
-| `PyInventory` | 0.25.0 | 其他 | 否 | - |
-| `pyion2json` | 0.0.2 | 其他 | 否 | 2026-08-31 |
-| `pyipma` | 3.0.10 | 其他 | 否 | 2026-08-25 |
-| `PyiPNG` | 1.0.3 | 其他 | 否 | 2026-08-20 |
-| `pyirena` | 1.1.0b8 | 其他 | 否 | - |
-| `pyirf` | 0.14.0 | 其他 | 否 | 2026-09-15 |
-| `PyIRI` | 0.1.7 | 其他 | 否 | - |
-| `pyIRoGlass` | 0.6.7 | 其他 | 否 | - |
-| `pyiron_base` | 0.15.16 | 其他 | 否 | - |
-| `pyiron_dataclasses` | 0.0.13 | 其他 | 否 | - |
-| `pyiron_snippets` | 1.5.0 | 其他 | 否 | 2026-08-28 |
-| `pyiron_workflow` | 0.19.2 | 其他 | 否 | - |
-| `pyirsdk` | 1.3.6 | 其他 | 否 | 2026-08-28 |
-| `pyirx` | 1.24.1 | 其他 | 否 | - |
-| `pyisemail` | - | 其他 | 否 | 2026-06-30 |
-| `pyisg` | 0.1.8 | 其他 | 是 | 2026-08-25 |
-| `pyiso8583` | 4.0.1 | 其他 | 否 | 2026-07-05 |
-| `pyistp` | 0.8.2 | 其他 | 否 | - |
-| `pyisy` | 3.7.0 | 其他 | 否 | 2026-08-25 |
-| `pyisyox` | 6.0.0 | 其他 | 否 | - |
-| `pyit2fls` | 0.9.0 | 其他 | 否 | - |
-| `pyitc` | 1.1.0 | 其他 | 是 | 2026-07-28 |
-| `pyitt` | 1.7.6 | 其他 | 是 | 2026-07-28 |
-| `pyivia` | 0.2.51 | 其他 | 否 | - |
-| `pyixapi` | 0.3.0 | 其他 | 否 | - |
-| `pyixx` | 0.1.0 | 其他 | 是 | - |
-| `pyjanitor` | 0.32.26 | 其他 | 否 | 2026-09-10 |
-| `pyjarowinkler` | 3.0.0 | 其他 | 否 | - |
-| `pyjavaproperties3` | 0.6 | 其他 | 否 | 2026-07-05 |
-| `pyjelly` | 0.8.0 | 其他 | 是 | 2026-08-18 |
-| `pyjelly` | 0.8.1 | 其他 | 是 | - |
-| `pyjerasure` | 1.0.1 | 其他 | 是 | 2026-07-28 |
-| `pyjess` | 0.10.1 | 其他 | 是 | - |
-| `pyjevsim` | 2.1.1 | 其他 | 否 | - |
-| `pyjexl-extended` | 0.2.5 | 其他 | 否 | - |
-| `PyJHora` | 4.8.7 | 其他 | 否 | 2026-09-14 |
-| `pyjls` | 0.17.0 | 其他 | 否 | 2026-07-08 |
-| `pyjokes` | 0.8.3 | 其他 | 否 | 2026-07-08 |
-| `pyjon-utils` | 0.7 | 其他 | 否 | 2026-06-30 |
-| `pyjoulescope-driver` | 2.4.1 | 其他 | 是 | - |
-| `pyjpeg` | 0.9 | 其他 | 否 | - |
-| `pyjpegls` | 1.5.1 | 其他 | 是 | 2026-08-13 |
-| `pyjq` | 2.6.0 | 其他 | 是 | 2026-08-05 |
-| `pyjsg` | 0.12.4 | 其他 | 否 | 2026-08-06 |
-| `pyjslint` | 0.3.4 | 其他 | 否 | 2026-07-09 |
-| `pyjson` | 1.4.1 | 其他 | 否 | 2026-07-09 |
-| `pyjson5` | 1.6.9 | 其他 | 是 | 2026-09-09 |
-| `pyjson5` | 2.0.0 | 其他 | 是 | 2026-08-29 |
-| `pyjson5` | 2.0.1 | 其他 | 是 | 2026-07-09 |
-| `pyjson5x` | 1.6.2.1 | 其他 | 是 | 2026-07-28 |
-| `pyjsonpatch` | 0.1.3 | 其他 | 否 | 2026-07-06 |
-| `pyjudilibre` | 0.14.6 | 其他 | 否 | - |
-| `pyjuris` | 2.0.0 | 其他 | 否 | - |
-| `pyjust` | 1.18.1 | 其他 | 是 | - |
-| `pyjvcprojector` | 2.0.6 | 其他 | 否 | 2026-08-25 |
-| `pyjwkest` | 1.4.4 | 其他 | 否 | 2026-07-05 |
-| `PyJWT` | 2.12.1 | 其他 | 否 | 2026-06-09 |
-| `pyjwt-key-fetcher` | 0.8.0 | 其他 | 否 | - |
-| `pykada` | 1.1.3 | 其他 | 否 | - |
-| `pykalman` | 0.11.2 | 其他 | 否 | 2026-08-06 |
-| `pykalshi` | 2.0.0 | 其他 | 否 | 2026-09-16 |
-| `pykalshi-client` | 1.3.0 | 其他 | 否 | - |
-| `pykaos` | 0.9.0 | 其他 | 否 | - |
-| `PyKaTeX` | 0.1.1 | 其他 | 是 | 2026-08-20 |
-| `pykdebugparser` | 1.2.8 | 其他 | 否 | 2026-08-05 |
-| `pykdeconnect` | 0.1.1 | 其他 | 是 | 2026-07-28 |
-| `pykdtree` | 1.4.3 | 其他 | 是 | 2026-08-16 |
-| `pyked` | 0.5.0 | 其他 | 否 | - |
-| `pykefcontrol` | 0.9.3 | 其他 | 否 | 2026-09-16 |
-| `pykern` | 20260629.165311 | 其他 | 否 | 2026-09-13 |
-| `pykickoff` | 2.4.1 | 其他 | 否 | - |
-| `pykk` | 0.1.8 | 其他 | 是 | 2026-08-16 |
-| `pykka` | 4.4.2 | 其他 | 否 | 2026-09-09 |
-| `pykmertools` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `pykokoro` | 0.8.5 | 其他 | 否 | 2026-08-30 |
-| `pykolofinance` | 8.16.0 | 其他 | 否 | - |
-| `pyKOOH` | 0.5.1 | 其他 | 否 | - |
-| `pykostal` | 0.2.0 | 其他 | 否 | - |
-| `pykrige` | 1.7.3 | 其他 | 是 | 2026-08-13 |
-| `pykrx` | 1.2.8 | 其他 | 否 | 2026-07-06 |
-| `pyks2` | 1.2.0 | 其他 | 否 | - |
-| `pyksolve` | 0.0.11 | 其他 | 是 | 2026-07-28 |
-| `pyktx` | 5.0.0rc1 | 其他 | 是 | - |
-| `pykube-ng` | 23.6.0 | 其他 | 否 | 2026-07-17 |
-| `pykumo` | 0.5.3 | 其他 | 否 | 2026-08-28 |
-| `pykunai` | 0.1.13 | 其他 | 否 | - |
-| `pyKVFinder` | 0.9.3 | 其他 | 是 | 2026-08-16 |
-| `pykwb` | 0.0.21 | 其他 | 否 | 2026-08-25 |
-| `pykwork` | 0.0.6 | 其他 | 否 | - |
-| `pykyber` | 1.0.5 | 其他 | 是 | 2026-08-04 |
-| `pylabeador` | 0.9.0 | 其他 | 否 | - |
-| `pylamarzocco` | 2.4.3 | 其他 | 否 | 2026-09-13 |
-| `pylammpsmpi` | 0.5.0 | 其他 | 否 | - |
-| `pylarnitech` | 0.3.0 | 其他 | 否 | - |
-| `pyLasaDataset` | 0.2.1 | 其他 | 否 | - |
-| `pylast` | 7.1.0 | 其他 | 否 | 2026-07-09 |
-| `pylatex` | 1.4.2 | 其他 | 否 | 2026-07-04 |
-| `pylatexenc` | 2.1 | 其他 | 否 | 2026-08-18 |
-| `pylatexenc` | 2.10 | 其他 | 否 | 2026-07-25 |
-| `pylazydocker` | 0.23.1 | 基础设施与云服务 | 是 | - |
-| `pylbfgs` | 0.2.0.16 | 其他 | 是 | 2026-08-13 |
-| `pylcs` | 0.1.1 | 其他 | 是 | 2026-08-06 |
-| `pylcs-rs` | 0.1.2 | 其他 | 是 | 2026-07-22 |
-| `PyLD` | 2.0.1 | 其他 | 否 | 2026-08-25 |
-| `pyld` | 3.1.0 | 其他 | 否 | 2026-08-06 |
-| `pyLDAvis` | 3.4.1 | 其他 | 否 | 2026-08-28 |
-| `pyldraw3` | 1.7.0 | 其他 | 否 | - |
-| `pyleak` | 0.2.0 | 其他 | 否 | 2026-07-07 |
-| `pylearnspec` | 0.13.0 | 其他 | 否 | - |
-| `pylegend` | 1.1.3 | 其他 | 否 | - |
-| `pylegifrance` | 1.7.1 | 其他 | 否 | 2026-08-28 |
-| `pylego` | 0.1.46 | 其他 | 是 | - |
-| `pylego-blocks` | 0.1.15 | 其他 | 否 | - |
-| `pylerc` | 4.2.0 | 其他 | 是 | - |
-| `pyleri` | 1.5.1 | 其他 | 否 | 2026-07-13 |
-| `pylertalertmanager` | 0.1.1 | 其他 | 否 | 2026-06-30 |
-| `pylev` | 1.4.0 | 其他 | 否 | 2026-07-04 |
-| `pylexibank` | 4.1.0 | 其他 | 否 | - |
-| `pylext` | 0.2.1 | 其他 | 是 | 2026-08-25 |
-| `pylibcue` | 0.5.2 | 其他 | 是 | - |
-| `pylibCZIrw` | 6.1.0 | 其他 | 是 | 2026-09-15 |
-| `pylibdatachannel` | 0.2.0 | 其他 | 是 | - |
-| `pylibfdt` | 1.7.2.post1 | 其他 | 是 | - |
-| `pylibfinder` | 0.2.4 | 其他 | 是 | - |
-| `pylibfst` | 0.2.1 | 其他 | 是 | 2026-08-25 |
-| `pylibftdi` | 0.24.0 | 其他 | 否 | 2026-09-09 |
-| `pylibgeohash` | 0.2.3 | 其他 | 是 | 2026-07-28 |
-| `pylibiio` | 0.25 | 其他 | 否 | 2026-07-17 |
-| `pylibjpeg` | 2.1.0 | 其他 | 否 | 2026-08-08 |
-| `pylibjpeg-libjpeg` | 2.4.0 | 其他 | 是 | 2026-07-22 |
-| `pylibjpeg-openjpeg` | 2.5.0 | 其他 | 是 | 2026-07-22 |
-| `pylibjpeg-rle` | 2.2.0 | 其他 | 是 | 2026-09-17 |
-| `pyliblinear` | 250 | 其他 | 否 | - |
-| `pyliblinear` | 250.0 | 其他 | 是 | 2026-07-28 |
-| `pyliblo3` | 0.16.4 | 其他 | 是 | - |
-| `pyliblzfse` | 0.4.1 | 其他 | 是 | 2026-07-15 |
-| `pylibmagic` | 0.5.0 | 其他 | 是 | 2026-08-16 |
-| `pylibmql` | 0.1.12 | 其他 | 是 | 2026-07-28 |
-| `pylibsparseir` | 0.9.0 | 其他 | 是 | 2026-09-09 |
-| `pylibsrtp` | 1.0.0 | 其他 | 是 | 2026-07-09 |
-| `pylibsufr` | 0.1.11 | 其他 | 是 | 2026-07-28 |
-| `pylibyear` | 0.5.0 | 其他 | 否 | 2026-09-09 |
-| `pyliebherrhomeapi` | 0.5.1 | 其他 | 否 | 2026-09-13 |
-| `pylife` | 2.3.1 | 其他 | 是 | 2026-09-10 |
-| `pylife-odbclient` | 2.3.1 | 数据库与存储 | 否 | - |
-| `pylife-odbserver` | 2.3.1 | 其他 | 否 | - |
-| `pylinac` | 3.47.0 | 其他 | 否 | 2026-09-15 |
-| `pylinalg` | 0.6.8 | 其他 | 否 | 2026-07-06 |
-| `pylindol` | 0.5.2 | 其他 | 否 | - |
-| `pyline-core` | 3.2.0 | 其他 | 否 | - |
-| `pylinearfold` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `pylink-square` | 2.0.1 | 其他 | 否 | 2026-09-09 |
-| `pylinkage` | 1.1.0 | 其他 | 否 | - |
-| `pylint` | 4.0.6 | 开发工具与测试 | 否 | - |
-| `pylint-actions` | 0.6.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pylint-celery` | 0.3 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pylint-django` | 2.8.0 | 开发工具与测试 | 否 | - |
-| `pylint-exit` | 1.2.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pylint-flask` | 0.6 | 开发工具与测试 | 否 | 2026-07-15 |
-| `pylint-gitlab` | 2.1.1 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pylint-json2html` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pylint-junit` | 0.3.5 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pylint-nautobot` | 1.1.0 | 开发工具与测试 | 否 | - |
-| `pylint-odoo` | 10.0.11 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pylint-per-file-ignores` | 3.2.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pylint-plugin-utils` | 0.9.0 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pylint-pydantic` | 0.4.1 | 开发工具与测试 | 否 | - |
-| `pylint-pytest` | 1.1.8 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pylint-quotes` | 0.2.3 | 开发工具与测试 | 否 | 2026-07-23 |
-| `pylint-venv` | - | 开发工具与测试 | 否 | 2026-06-30 |
-| `pylite-orm` | 0.1.4 | 数据库与存储 | 否 | - |
-| `pylite3` | 0.0.1 | 其他 | 是 | 2026-08-25 |
-| `pylitterbot` | 2025.6.4 | 其他 | 否 | 2026-09-13 |
-| `pylizlib` | 0.6.5 | 其他 | 否 | 2026-08-31 |
-| `pyllamacpp` | 2.4.3 | 其他 | 是 | 2026-09-02 |
-| `pyllhttp` | 6.8.0 | 其他 | 是 | - |
-| `pylmcf` | 1.0.0 | 其他 | 是 | 2026-08-16 |
-| `pylmcf` | 1.1.0 | 其他 | 是 | 2026-08-20 |
-| `pyln-client` | 26.6.6 | 其他 | 否 | 2026-09-13 |
-| `pyln-proto` | 26.6.6 | 其他 | 否 | 2026-08-25 |
-| `pyln-testing` | 26.6.6 | 开发工具与测试 | 否 | 2026-09-16 |
-| `pyload-ng` | 0.5.0b3.dev101 | 其他 | 否 | 2026-09-16 |
-| `PyLoadAPI` | 2.1.0 | 其他 | 否 | 2026-08-25 |
-| `pylocket` | 1.1.20 | 其他 | 否 | - |
-| `pylocres` | 0.2 | 其他 | 否 | - |
-| `pylocuszoom` | 2.1.1 | 其他 | 否 | - |
-| `pylode` | 3.6.0 | 其他 | 否 | 2026-08-25 |
-| `pylogbeat` | 2.1.0 | 其他 | 否 | 2026-07-04 |
-| `pylogix` | 1.1.6 | 其他 | 否 | 2026-09-10 |
-| `pylogram` | 0.17.0 | 其他 | 否 | - |
-| `pylogshield` | 0.4.0 | 其他 | 否 | - |
-| `pylogtracer` | 0.2.2 | 其他 | 否 | - |
-| `PyLOOBins` | 2.0.14 | 其他 | 否 | - |
-| `pylookyloo` | 1.41.0 | 其他 | 否 | 2026-08-29 |
-| `pyloops` | 1.21.2.1 | 其他 | 否 | 2026-08-30 |
-| `pylotoncycle` | 0.9.5 | 其他 | 否 | 2026-08-29 |
-| `pyloudnorm` | 0.2.0 | 其他 | 否 | 2026-07-25 |
-| `pylpp_boards_pp` | 0.4.1 | 其他 | 是 | 2026-08-25 |
-| `pylppinv` | 4.0.0 | 其他 | 否 | - |
-| `pylru` | 1.3.1 | 其他 | 否 | 2026-07-05 |
-| `pylsp-mypy` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pylspci` | 0.4.3 | 其他 | 否 | 2026-07-08 |
-| `pylsqpack` | 0.3.24 | 其他 | 是 | 2026-07-09 |
-| `pylsqpack-gcc49` | 0.3.1 | 其他 | 是 | 2026-08-15 |
-| `pyLSV2` | 1.6.3 | 其他 | 否 | - |
-| `pylti1p3next` | 2.0.2 | 其他 | 否 | - |
-| `pyltp` | 0.4.0 | 其他 | 是 | 2026-09-09 |
-| `pyltspice` | 6.0.1 | 其他 | 否 | - |
-| `pylu` | 1.1.0 | 其他 | 是 | - |
-| `pyluach` | 2.3.0 | 其他 | 否 | 2026-07-03 |
-| `pyludusavi` | 0.3.0 | 其他 | 否 | - |
-| `pylukeroberts` | 0.7.0 | 其他 | 否 | - |
-| `pylunasvg` | 0.2.0 | 其他 | 是 | 2026-07-28 |
-| `pylutron` | 0.4.2 | 其他 | 否 | 2026-08-25 |
-| `pyluwen` | 0.8.5 | 其他 | 是 | - |
-| `pyluwen` | 0.9.0 | 其他 | 是 | 2026-08-25 |
-| `pylxd` | 2.4.2 | 其他 | 否 | 2026-09-09 |
-| `pylxpweb` | 0.10.0b3 | 其他 | 否 | 2026-09-15 |
-| `pylyzer` | 0.0.82 | 其他 | 是 | 2026-08-25 |
-| `pylzss` | 0.3.4 | 其他 | 是 | 2026-08-08 |
-| `pylzss` | 0.3.8 | 其他 | 是 | 2026-07-05 |
-| `pylzss` | 0.3.9 | 其他 | 是 | - |
-| `pymadoka-ng` | 0.3.11 | 其他 | 否 | - |
-| `pymadx` | 3.2.1 | 其他 | 否 | - |
-| `pymafft` | 0.1.2 | 其他 | 是 | - |
-| `pymagba` | 0.5.0 | 其他 | 是 | 2026-07-28 |
-| `pymagento` | 2.14.0 | 其他 | 否 | - |
-| `pymahjong` | 1.1.2 | 其他 | 是 | - |
-| `pymainprocess` | 0.1.3 | 其他 | 是 | 2026-08-25 |
-| `pymaketool` | 3.0.0rc10 | 其他 | 否 | - |
-| `pymakeutils` | 1.5.0 | 其他 | 否 | - |
-| `pymantic` | 1.0.1 | 其他 | 否 | 2026-08-08 |
-| `pymanuf` | 2026.8.1 | 其他 | 否 | - |
-| `pymap3d` | 3.2.0 | 其他 | 否 | - |
-| `pymarc` | - | 其他 | 否 | 2026-07-01 |
-| `PyMARE` | 0.0.11 | 其他 | 否 | 2026-08-27 |
-| `pymarkdownlnt` | 0.9.39 | 其他 | 否 | 2026-09-09 |
-| `pymartini` | 0.5.1 | 其他 | 是 | 2026-09-04 |
-| `PyMatching` | 2.4.0 | 其他 | 是 | 2026-08-16 |
-| `pymatchit` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pymatgen` | 2025.10.7 | 其他 | 是 | - |
-| `pymatgen-analysis-alloys` | 0.0.9 | 其他 | 否 | - |
-| `pymatgen-analysis-defects` | 2026.10.16 | 其他 | 否 | - |
-| `pymatgen-core` | 0.0.post1.dev1+gdbd0954b9 | 其他 | 是 | 2026-08-19 |
-| `pymatgen-core` | 2026.8.13 | 其他 | 是 | 2026-08-16 |
-| `pymatgen-core` | 2026.9.23 | 其他 | 是 | - |
-| `pymatgen-io-aims` | 0.2.1 | 其他 | 否 | - |
-| `pymatgen-io-validation` | 0.1.4 | 其他 | 否 | - |
-| `pymatreader` | 1.2.3 | 其他 | 否 | 2026-07-09 |
-| `PyMatting` | 1.1.15 | 其他 | 否 | 2026-09-09 |
-| `pymatviz` | 0.18.0 | 其他 | 否 | 2026-08-25 |
-| `pymaven-patch` | 0.3.2 | 其他 | 否 | 2026-07-21 |
-| `pymavlink` | 2.4.27 | 其他 | 是 | 2026-08-19 |
-| `pymavlink` | 2.4.49 | 其他 | 是 | 2026-08-16 |
-| `pymaybe` | 0.1.6 | 其他 | 否 | 2026-07-06 |
-| `pymbolic` | 2025.1 | 其他 | 否 | 2026-08-08 |
-| `pymbusparser` | 0.3.0 | 其他 | 是 | 2026-07-28 |
-| `pymc` | 6.2.0 | 其他 | 否 | 2026-08-04 |
-| `pymc_core` | 1.0.12 | 其他 | 否 | - |
-| `pymchelper` | 2.9.6 | 其他 | 否 | - |
-| `PyMCTranslate` | 1.2.47 | 其他 | 否 | - |
-| `PyMCubes` | 0.1.6 | 其他 | 是 | 2026-09-09 |
-| `pymd4c` | 1.3.0 | 其他 | 是 | 2026-08-25 |
-| `pymdm` | 0.7.0 | 其他 | 否 | - |
-| `pymdoccbor` | 1.4.0 | 其他 | 否 | - |
-| `pymdown-extensions` | 11.0.1 | 其他 | 否 | - |
-| `pymediainfo` | 7.0.1 | 其他 | 是 | 2026-09-09 |
-| `pymediainfo-pyroblack` | 6.1.2 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pymediainfo-pyrofork` | 6.0.2 | 其他 | 否 | 2026-07-13 |
-| `pymediate` | 0.10.0 | 其他 | 否 | - |
-| `pymeeus` | 0.5.12 | 其他 | 否 | 2026-07-04 |
-| `Pymem` | 1.14.0 | 其他 | 否 | - |
-| `pymembar` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pymemesuite` | 0.1.0a4 | 其他 | 是 | - |
-| `pymemsim` | 0.5.0 | 其他 | 否 | - |
-| `pymend` | 3.2.2 | 其他 | 否 | - |
-| `pymergetic-common` | 0.0.22 | 其他 | 否 | - |
-| `pymermaider` | 0.1.6 | 其他 | 是 | 2026-07-28 |
-| `pymeshfix` | 0.18.1 | 其他 | 是 | - |
-| `pymesomb` | 2.1.2 | 其他 | 否 | - |
-| `pymeta3` | 0.5.1 | 其他 | 否 | 2026-07-05 |
-| `pymetadata` | 0.5.12 | 其他 | 否 | 2026-08-31 |
-| `pymetaheuristic` | 7.4.4 | 其他 | 否 | - |
-| `pymetallum` | 0.5.10 | 其他 | 否 | - |
-| `pyMetaModel` | 0.6.10 | 其他 | 否 | - |
-| `pymetdecoder` | 0.2.2 | 其他 | 否 | - |
-| `pymeteobridgedata` | 0.1.23 | 其他 | 否 | - |
-| `pymetis` | 2025.2.2 | 其他 | 是 | 2026-08-06 |
-| `pymetrica` | 1.6.0 | 其他 | 否 | - |
-| `pymetropolis` | 0.11.0 | 其他 | 否 | - |
-| `pymgclient` | 1.6.0 | 其他 | 是 | 2026-09-10 |
-| `pymiele` | 0.4.1 | 其他 | 否 | 2026-07-16 |
-| `pymilvus-model` | 0.3.2 | 数据库与存储 | 否 | 2026-08-08 |
-| `pymimir` | 0.13.63 | 其他 | 是 | - |
-| `pymimir-rgnn` | 0.2.10 | 其他 | 否 | - |
-| `pymimir-rl` | 0.2.7 | 其他 | 否 | - |
-| `pyminizip` | 0.2.6 | 其他 | 是 | 2026-07-05 |
-| `pymisp` | 2.5.34.2 | 其他 | 否 | 2026-09-10 |
-| `pymissive` | 1.3.11 | 其他 | 否 | - |
-| `pymitsubishi` | 0.5.2 | 其他 | 否 | - |
-| `pymitter` | 1.1.3 | 其他 | 否 | 2026-08-08 |
-| `pymkpsxiso` | 0.2.0 | 其他 | 是 | 2026-08-04 |
-| `pymkv2` | 2.3.2 | 其他 | 否 | - |
-| `pymlconf` | 4.1.1 | 其他 | 否 | 2026-09-15 |
-| `pymmcore` | 12.5.1.75.0 | 其他 | 是 | - |
-| `pymmeans` | 0.2.7 | 其他 | 否 | - |
-| `pymmg` | 1.0.0 | 其他 | 是 | 2026-08-25 |
-| `pymobiledetect` | 1.3.2 | 其他 | 否 | 2026-07-08 |
-| `pymochow` | 2.4.1 | 其他 | 否 | 2026-08-06 |
-| `pymodaq_data` | 5.2.8 | 数据科学与计算 | 否 | 2026-08-31 |
-| `pymodaq_utils` | 5.2.7 | 其他 | 否 | 2026-08-31 |
-| `pymodbus` | 3.14.0 | 其他 | 否 | 2026-07-15 |
-| `pymodbustcp` | 0.3.0 | 其他 | 否 | 2026-07-14 |
-| `pyModeS` | 3.6.0 | 其他 | 否 | 2026-09-09 |
-| `pymods` | 2.0.14 | 其他 | 否 | - |
-| `pymoebot` | 0.4.0 | 其他 | 否 | - |
-| `pymonetdb` | 1.9.1 | 其他 | 否 | - |
-| `pymongo` | 4.12.0 | 数据库与存储 | 是 | 2026-06-06 |
-| `pymongo` | 4.15.1 | 数据库与存储 | 是 | 2026-09-17 |
-| `pymongo` | 4.3.3 | 数据库与存储 | 否 | 2026-09-10 |
-| `pymongo` | 4.6.3 | 数据库与存储 | 是 | 2026-08-16 |
-| `pymongo` | 4.8.0 | 数据库与存储 | 是 | 2026-08-16 |
-| `pymongo-auth-aws` | 1.3.0 | 数据库与存储 | 否 | 2026-07-03 |
-| `pymongo-inmemory` | 0.5.0 | 数据库与存储 | 否 | 2026-07-08 |
-| `pymongo-schema` | 0.4.2 | 数据库与存储 | 否 | - |
-| `pymongo-search-utils` | 0.3.0 | 数据库与存储 | 否 | 2026-07-10 |
-| `pymongoarrow` | 1.15.0 | 数据库与存储 | 是 | 2026-09-10 |
-| `pymongocrypt` | 1.18.1 | 数据库与存储 | 是 | - |
-| `pymonocypher` | 3.1.3.6 | 其他 | 否 | 2026-08-03 |
-| `pymonocypher` | 4.0.3.0 | 其他 | 否 | 2026-06-30 |
-| `pymonocypher` | 4.0.3.3 | 其他 | 是 | 2026-09-09 |
-| `pymonoprice` | 0.6.1 | 其他 | 否 | - |
-| `pymoo` | 0.6.1.1 | 其他 | 是 | 2026-09-10 |
-| `pymoo` | 0.6.2 | 其他 | 是 | 2026-08-25 |
-| `pymor` | 2025.2.2 | 其他 | 否 | - |
-| `pymorphy2` | 0.9.1 | 其他 | 否 | 2026-07-08 |
-| `pymorphy3` | 2.0.6 | 其他 | 否 | 2026-07-06 |
-| `pymorphy3-dicts-ru` | 2.4.417150.4580142 | 其他 | 否 | 2026-07-06 |
-| `pymoten` | 0.1.3 | 其他 | 否 | - |
-| `pymousetracker` | 1.2.3 | 其他 | 是 | - |
-| `pymox` | 1.5.0 | 其他 | 否 | 2026-09-16 |
-| `pymp3` | 0.2.0 | 其他 | 是 | - |
-| `pymp305` | 0.5.3 | 其他 | 否 | - |
-| `pymp4` | 1.4.0 | 其他 | 否 | 2026-07-04 |
-| `Pympler` | 1.1 | 其他 | 否 | - |
-| `pymqi` | 1.12.13 | 其他 | 是 | - |
-| `pymrm` | 2.3.1 | 其他 | 否 | - |
-| `pymscada-html` | 0.2.7b8 | 其他 | 否 | - |
-| `pymseed` | 0.9.5 | 其他 | 是 | 2026-08-31 |
-| `pymseed` | 1.0.1 | 其他 | 是 | - |
-| `PyMsgBox` | 2.0.1 | 其他 | 是 | 2026-06-08 |
-| `pymsgbus` | 0.4.8 | 其他 | 否 | - |
-| `pymsh` | 1.2.3 | 其他 | 否 | - |
-| `pymsis` | 0.12.0 | 其他 | 是 | - |
-| `pymss-core` | 0.1.6 | 其他 | 否 | - |
-| `pymssql` | 2.3.13 | 其他 | 是 | 2026-06-15 |
-| `pymsteams` | 0.2.5 | 其他 | 否 | 2026-08-29 |
-| `pymsym` | 0.3.5 | 其他 | 是 | 2026-08-25 |
-| `pymud` | 0.22.8 | 其他 | 否 | - |
-| `pymulter` | 0.2.0 | 其他 | 是 | 2026-08-25 |
-| `pymultirole-plugins` | 1.8.33 | 其他 | 否 | 2026-07-16 |
-| `pymunk` | 6.9.0 | 其他 | 是 | 2026-08-16 |
-| `PyMuPDF` | 1.25.1 | 通用办公 | 是 | 2026-06-08 |
-| `PyMuPDF` | 1.28.0 | 通用办公 | 是 | 2026-07-16 |
-| `pymupdf` | 1.28.2 | 通用办公 | 是 | 2026-09-09 |
-| `pymupdf-layout` | 1.28.0 | 通用办公 | 是 | 2026-09-13 |
-| `pymupdf-layout` | 1.28.2 | 通用办公 | 是 | - |
-| `pymupdf-stubs` | 1.28.2 | 开发工具与测试 | 否 | - |
-| `pymusicxml` | 0.5.8 | 其他 | 否 | - |
-| `PyMutSpec` | 0.0.15 | 其他 | 否 | - |
-| `pymycobot` | 4.0.6 | 其他 | 否 | - |
-| `pymyenergi` | 0.2.3 | 其他 | 否 | - |
-| `PyMyGekko` | 1.6.0 | 其他 | 否 | 2026-08-30 |
-| `pymysql` | 1.2.0 | 数据库与存储 | 否 | 2026-07-15 |
-| `pymysql-pool` | 0.5.0 | 数据库与存储 | 否 | 2026-07-06 |
-| `pymysqllock` | 0.2.0 | 数据库与存储 | 否 | 2026-07-07 |
-| `pymzml` | 2.6.1 | 其他 | 否 | 2026-07-22 |
-| `PyNaCl` | 1.3.0 | 其他 | 是 | - |
-| `PyNaCl` | 1.5.0 | 其他 | 是 | 2026-06-06 |
-| `PyNaCl` | 1.6.0 | 其他 | 是 | 2026-08-16 |
-| `PyNaCl` | 1.6.2 | 其他 | 是 | 2026-08-16 |
-| `PyNAFF` | 1.2.0 | 其他 | 否 | - |
-| `pynamicalsys` | 1.6.0 | 其他 | 否 | - |
-| `pynamodb` | 6.1.0 | 其他 | 否 | - |
-| `pynanalogue` | 0.1.7 | 其他 | 是 | 2026-09-09 |
-| `pynanoflann` | 0.10.0 | 其他 | 是 | 2026-07-28 |
-| `pynanoid` | 0.2.0 | 其他 | 是 | 2026-07-28 |
-| `pynapple` | 0.11.4 | 其他 | 否 | 2026-09-15 |
-| `pynautobot` | 3.1.1 | 其他 | 否 | 2026-08-27 |
-| `pynball` | 1.5.9 | 其他 | 否 | - |
-| `PyNBT` | 3.2.0 | 其他 | 否 | 2026-08-29 |
-| `pynds` | 0.0.4 | 其他 | 是 | 2026-07-28 |
-| `pynear` | 2.6.0 | 其他 | 是 | 2026-09-03 |
-| `pyned2lla` | 0.1.1 | 其他 | 是 | 2026-07-28 |
-| `pynest-api` | 0.6.2 | Web 与网络 | 否 | - |
-| `pynetbox` | 7.8.0 | 其他 | 否 | 2026-07-04 |
-| `pynetcor` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `pynetdicom` | 3.0.4 | 其他 | 否 | 2026-09-10 |
-| `pynetim` | 0.5.5 | 其他 | 是 | - |
-| `pynetlink` | 1.6.0 | 其他 | 否 | - |
-| `pyNetSchoolApi` | 0.1.4 | 其他 | 否 | - |
-| `pynetsnmp-2` | 0.2.0 | 其他 | 否 | 2026-08-29 |
-| `pynexrad` | 0.0.33 | 其他 | 是 | 2026-08-25 |
-| `pynfse-nacional` | 0.9.5 | 其他 | 否 | - |
-| `pyngb` | 0.5.0 | 其他 | 否 | - |
-| `pynguin` | 0.46.0.dev0 | 其他 | 否 | - |
-| `pynhl` | 0.6.9 | 其他 | 否 | 2026-09-14 |
-| `pyniryo` | 1.2.5 | 其他 | 否 | - |
-| `PyNiteFEA` | 3.0.0 | 其他 | 否 | 2026-09-13 |
-| `pynliner` | 0.8.0 | 其他 | 否 | 2026-07-06 |
-| `pyNlple` | 0.10.7 | 其他 | 否 | - |
-| `pynlptool` | 0.3.1 | 其他 | 否 | - |
-| `pynmea2` | 1.19.0 | 其他 | 否 | 2026-07-08 |
-| `pynmeagps` | 1.1.5 | 其他 | 否 | 2026-07-06 |
-| `pynmrstar` | 3.3.4 | 其他 | 是 | - |
-| `pynmrstar` | 3.3.6 | 其他 | 是 | 2026-09-09 |
-| `pynmrstar` | 3.5.1 | 其他 | 是 | 2026-09-09 |
-| `pynndescent` | 0.6.0 | 其他 | 否 | 2026-09-09 |
-| `pynng` | 0.9.0 | 其他 | 是 | 2026-07-10 |
-| `PyNomadBBO` | 4.5.1 | 其他 | 是 | 2026-09-09 |
-| `PyNomaly` | 0.4.0 | 其他 | 否 | 2026-08-25 |
-| `PyNonpar` | 0.3.0 | 其他 | 否 | - |
-| `PyNormaliz` | 2.24 | 其他 | 是 | - |
-| `pynose` | 1.5.5 | 其他 | 否 | 2026-07-17 |
-| `pynpm` | - | 其他 | 否 | 2026-07-01 |
-| `pynput` | 1.8.2 | 其他 | 是 | - |
-| `pynrrd` | 1.1.3 | 其他 | 否 | 2026-08-08 |
-| `Pyntb` | 2026.1.1 | 其他 | 否 | - |
-| `pyntbci` | 1.9.0 | 其他 | 否 | - |
-| `pyntc` | 3.2.3a0 | 其他 | 否 | 2026-09-15 |
-| `pynucastro` | 3.0.0 | 其他 | 否 | - |
-| `pynukez` | 4.0.24 | 其他 | 否 | - |
-| `pyNukiBT` | 0.0.20 | 其他 | 否 | - |
-| `pynurex` | 1.9.3 | 其他 | 是 | 2026-07-28 |
-| `pynusinov` | 3.0.4b0 | 其他 | 否 | - |
-| `pynvim` | 0.6.0 | 其他 | 否 | - |
-| `pynwb` | 4.2.0 | 其他 | 否 | 2026-09-09 |
-| `pynyhtm` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pynzb` | 1.34.8 | 其他 | 否 | 2026-07-24 |
-| `pyo3-h3` | 0.1.1 | 其他 | 是 | 2026-08-25 |
-| `pyo3-partition-tree` | 0.0.5 | 其他 | 是 | - |
-| `pyoaev` | 3.260818.1 | 其他 | 否 | - |
-| `pyobfus` | 0.5.15 | 其他 | 否 | - |
-| `pyobfus-mcp` | 0.3.6 | AI 与机器学习 | 否 | - |
-| `pyobjtojson` | 0.10.2 | 其他 | 否 | 2026-08-26 |
-| `pyobo` | 0.13.4 | 其他 | 否 | 2026-09-16 |
-| `pyobs-auth` | 2.0.0.dev7 | 其他 | 否 | - |
-| `pyobscenity` | 0.1.1 | 其他 | 否 | - |
-| `PyObservability` | 5.0.4 | 其他 | 否 | - |
-| `pyobservablejs` | 0.0.9 | 其他 | 否 | - |
-| `pyobvector` | 0.2.28 | 其他 | 否 | 2026-07-09 |
-| `pyocat` | 1.3.2 | 其他 | 否 | - |
-| `pyocient` | 3.9.0 | 其他 | 否 | - |
-| `pyocse` | 0.1.3 | 其他 | 否 | 2026-09-17 |
-| `pyocto` | 0.2.0 | 其他 | 是 | 2026-09-04 |
-| `pyod` | 3.6.5 | 其他 | 否 | 2026-08-28 |
-| `pyod` | 3.6.6 | 其他 | 否 | - |
-| `pyod` | 3.6.7 | 其他 | 否 | - |
-| `pyodata` | 1.12.0 | 其他 | 否 | 2026-08-06 |
-| `pyodbc` | 4.0.39 | 数据库与存储 | 是 | - |
-| `pyodbc` | 5.1.0 | 数据库与存储 | 是 | - |
-| `pyodbc` | 5.2.0 | 数据库与存储 | 是 | 2026-06-06 |
-| `pyodbc-mi` | 1.1.25 | 数据库与存储 | 是 | - |
-| `pyodcs` | 0.9.1 | 其他 | 是 | - |
-| `pyodide-mkdocs-theme` | 5.6.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pyodide-py` | 0.27.7 | 其他 | 否 | 2026-07-16 |
-| `pyodim` | 0.6.2 | 其他 | 否 | - |
-| `pyodk` | 1.3.0 | 其他 | 否 | - |
-| `pyodps` | 0.13.0 | 其他 | 是 | 2026-07-10 |
-| `pyodps_catalog` | 0.4.0 | 其他 | 否 | - |
-| `pyodr` | 6.9.0 | 其他 | 是 | - |
-| `pyoe2-craftpath` | 0.5.1 | Web 与网络 | 是 | 2026-08-25 |
-| `pyogrio` | 0.13.0 | 其他 | 是 | 2026-08-27 |
-| `pyOMA_2` | 1.4.2 | 其他 | 否 | - |
-| `pyomie` | 1.2.0 | 其他 | 否 | 2026-08-25 |
-| `pyomo-cvp` | 0.7.2 | 其他 | 否 | - |
-| `pyomo-pounce` | 0.10.0 | 其他 | 否 | - |
-| `pyomo-ripopt` | 0.8.2 | 其他 | 是 | - |
-| `pyone` | 7.3.80 | 其他 | 否 | 2026-07-23 |
-| `pyonear` | 0.1.0 | 其他 | 是 | 2026-08-16 |
-| `PyOngc` | 1.2.2 | 其他 | 否 | - |
-| `pyonir` | 0.0.96 | 其他 | 否 | - |
-| `pyontoenv` | 0.6.4 | 其他 | 否 | - |
-| `pyooz` | 0.0.8 | 其他 | 是 | 2026-08-16 |
-| `pyop` | 3.5.0 | 其他 | 否 | - |
-| `pyopa` | 0.8.6 | 其他 | 是 | - |
-| `pyopal` | 0.7.3 | 其他 | 是 | - |
-| `pyopcode` | 0.4.0 | 其他 | 是 | 2026-07-28 |
-| `pyopenapi-gen` | 5.1.8 | 其他 | 否 | - |
-| `pyopencl` | 2026.1.2 | 其他 | 是 | - |
-| `PyOpenGL` | 3.1.10 | 其他 | 是 | 2026-06-07 |
-| `PyOpenGL-accelerate` | 3.1.10 | 其他 | 是 | - |
-| `pyopenjtalk` | 0.4.1 | 其他 | 是 | 2026-08-18 |
-| `pyopenjtalk-plus` | 0.4.1.post9 | 其他 | 是 | - |
-| `pyOpenSSL` | 25.1.0 | 基础设施与云服务 | 否 | 2026-06-06 |
-| `pyOpenTTDAdmin` | 1.1.0 | 其他 | 是 | 2026-08-16 |
-| `pyOpenVBA` | 3.4.0 | 其他 | 否 | 2026-09-17 |
-| `pyopenxlsx` | 1.4.2 | 通用办公 | 是 | 2026-08-25 |
-| `PyOPL` | 2.0 | 其他 | 是 | 2026-08-16 |
-| `PyOptik` | 3.0.0 | 其他 | 否 | 2026-09-17 |
-| `pyoptinterface` | 0.6.1 | 其他 | 是 | - |
-| `pyorbital` | 1.12.1 | 其他 | 否 | 2026-08-05 |
-| `pyorc` | 0.11.0 | 其他 | 是 | - |
-| `pyorcasdk` | 1.1.0 | 其他 | 是 | 2026-07-28 |
-| `pyorthanc` | 1.23.0 | 其他 | 否 | - |
-| `pyoso` | 0.9.1 | 其他 | 否 | - |
-| `pyoti` | 0.4.1 | 其他 | 否 | - |
-| `PyOTP` | 2.10.0 | 其他 | 否 | 2026-08-25 |
-| `pyotrs` | 1.5.3 | 其他 | 否 | - |
-| `pyouro` | 1.2.7 | 其他 | 否 | - |
-| `pyoverkiz` | 2.1.1 | 其他 | 否 | - |
-| `pyoverseerrcontinued` | 0.1.7 | 其他 | 否 | - |
-| `pyowm` | 3.5.0 | 其他 | 否 | 2026-07-17 |
-| `pyown` | 0.5.0 | 其他 | 否 | - |
-| `pyoxigraph` | 0.5.13 | 其他 | 是 | - |
-| `pyoxigraph` | 0.5.9 | 其他 | 是 | 2026-07-10 |
-| `pyoxipng` | 9.1.1 | 其他 | 是 | 2026-07-22 |
-| `pyp2spec` | 0.15.0 | 其他 | 否 | - |
-| `PyPAC` | 0.19.0 | 其他 | 否 | 2026-09-09 |
-| `PyPaf` | 1.0.4 | 其他 | 否 | - |
-| `pypagate` | 0.7.1 | 其他 | 否 | - |
-| `pypaimon` | 2.0.0 | 其他 | 否 | - |
-| `pypalp` | 0.2.0 | 其他 | 是 | 2026-07-30 |
-| `pypandoc` | 1.17 | 其他 | 否 | 2026-07-04 |
-| `pypandoc-binary` | 1.17 | 其他 | 是 | 2026-07-30 |
-| `pypandora` | 1.12.5 | 其他 | 否 | - |
-| `pypaq` | 1.18.6 | 其他 | 否 | - |
-| `pyparsing` | 3.3.2 | 其他 | 否 | 2026-07-10 |
-| `pyparsing-rs` | 0.2.7 | 其他 | 是 | 2026-08-28 |
-| `pypatchworkpp` | 1.4.1 | 其他 | 是 | 2026-07-30 |
-| `pypaystack2` | 3.3.0 | 其他 | 否 | 2026-08-28 |
-| `pypblib` | 0.0.4 | 其他 | 是 | - |
-| `pypcap` | 1.3.0 | 其他 | 否 | 2026-08-05 |
-| `pypcapkit` | 1.3.5.post42 | 其他 | 否 | 2026-09-13 |
-| `pypcaptools` | 2.6 | 其他 | 否 | - |
-| `pypcd4` | 1.4.3 | 其他 | 否 | 2026-07-24 |
-| `pypcode` | 4.0.0 | 其他 | 是 | 2026-09-09 |
-| `pypd` | 1.1.0 | 其他 | 否 | 2026-08-27 |
-| `pypdb` | 2.11 | 其他 | 否 | 2026-08-29 |
-| `pypddl-datasets` | 0.0.12 | 其他 | 否 | - |
-| `pypdf` | 6.14.2 | 通用办公 | 否 | - |
-| `pypdf3` | 1.0.6 | 通用办公 | 否 | 2026-07-06 |
-| `pypdf4` | 1.27.0 | 通用办公 | 否 | 2026-07-06 |
-| `PyPDFForm` | 5.5.5 | 通用办公 | 否 | - |
-| `pypdfium2` | 4.30.0 | 通用办公 | 是 | 2026-09-09 |
-| `pypdfium2` | 5.10.1 | 通用办公 | 否 | 2026-08-02 |
-| `pypdfium2` | 5.12.1 | 通用办公 | 是 | 2026-08-19 |
-| `pypdfium2` | 5.12.1+dirty | 通用办公 | 否 | 2026-08-02 |
-| `pypdfium2` | 5.13.0 | 通用办公 | 是 | - |
-| `pypdfium2` | 5.14.0 | 通用办公 | 是 | - |
-| `pypdftk` | 0.5 | 通用办公 | 否 | 2026-07-04 |
-| `pypdftotext` | 0.4.1 | 通用办公 | 否 | - |
-| `pypdu` | 0.1.10 | 其他 | 是 | 2026-08-25 |
-| `pypeeringmanager` | 1.3.0 | 其他 | 否 | - |
-| `pypeg2` | - | 其他 | 否 | 2026-06-30 |
-| `pypeg2` | 2.15.2 | 其他 | 否 | 2026-08-19 |
-| `pypeline-runner` | 1.37.0 | 其他 | 否 | - |
-| `pypeline-semantic-release` | 0.5.1 | 其他 | 否 | - |
-| `pypeman` | 0.6.6 | 其他 | 否 | - |
-| `pypentair` | 0.4.3 | 其他 | 否 | - |
-| `pypepp` | 0.15.3 | 其他 | 是 | - |
-| `pypercache` | 0.2.0 | 其他 | 否 | - |
-| `pyperclip` | 1.11.0 | 其他 | 是 | 2026-06-11 |
-| `pyperformance` | 1.14.0 | 其他 | 否 | 2026-07-23 |
-| `pyperscan` | 0.3.0 | 其他 | 是 | 2026-08-25 |
-| `pypestutils` | 0.3.0 | 其他 | 是 | 2026-09-17 |
-| `pypet2bids` | 1.5.1 | 其他 | 否 | - |
-| `PyPetaKit5D` | 1.4.6.1 | 其他 | 否 | - |
-| `pypetb` | 1.0.4 | 其他 | 否 | - |
-| `pypetkitapi` | 1.28.0 | 其他 | 否 | - |
-| `pypeto` | 1.3.3 | 其他 | 否 | - |
-| `pypff` | 1.0.4 | 其他 | 否 | - |
-| `pypfmt` | 1.1.11 | 其他 | 否 | 2026-09-16 |
-| `pypgconfig` | 0.1.0a2 | 其他 | 否 | 2026-07-06 |
-| `pypgstac` | 0.9.12 | 其他 | 否 | - |
-| `pypgx` | 0.27.0 | 其他 | 否 | - |
-| `pyPhases` | 0.7.1 | 其他 | 否 | - |
-| `pyphen` | 0.17.2 | 其他 | 否 | 2026-07-12 |
-| `pyphen` | 0.18.1 | 其他 | 否 | 2026-08-25 |
-| `pyphonetics` | 0.5.3 | 其他 | 否 | 2026-07-16 |
-| `pyphysio` | 4.8.0 | 其他 | 否 | - |
-| `pypi-attestations` | 0.0.30 | 其他 | 否 | - |
-| `pypi-demo-hello-aymg` | 0.13.0 | 其他 | 否 | - |
-| `pypi-json` | 0.4.0 | 其他 | 否 | 2026-07-15 |
-| `pypi-jump-to` | 1.1.3 | 其他 | 是 | 2026-08-24 |
-| `pypi-simple` | 1.8.0 | 其他 | 否 | - |
-| `pypi_command_line` | 1.10.1 | 其他 | 否 | - |
-| `pypickle` | 2.0.2 | 其他 | 否 | - |
-| `pypicosdk` | 1.7.5 | 其他 | 否 | - |
-| `PyPika` | 0.48.9 | 其他 | 否 | - |
-| `pypika-tortoise` | 0.6.5 | 其他 | 否 | 2026-07-05 |
-| `pypikchr` | 0.2.0 | 其他 | 是 | 2026-07-28 |
-| `pypiles` | 0.5.2 | 其他 | 否 | - |
-| `pypinyin` | 0.55.0 | 其他 | 否 | 2026-08-08 |
-| `pypinyin-dict` | 0.9.0 | 其他 | 否 | 2026-09-09 |
-| `pypiron` | 0.0.14 | 其他 | 是 | - |
-| `pypiserver` | 2.4.2 | 其他 | 否 | - |
-| `pypistats` | 1.14.0 | 其他 | 否 | 2026-08-06 |
-| `pypitch` | 2 | 其他 | 否 | - |
-| `pypitch` | 2.0 | 其他 | 是 | 2026-07-28 |
-| `pypiwrap` | 2.1.0 | 其他 | 否 | - |
-| `pypkgkit` | 2.2.0 | 其他 | 否 | - |
-| `pyplantsim` | 1.0.0 | 其他 | 是 | - |
-| `pyplayready` | 0.8.5 | 其他 | 否 | - |
-| `pypng` | 0.20220715.0 | 其他 | 否 | 2026-07-05 |
-| `PyPNM` | 2.30.12.34.post1 | 其他 | 否 | - |
-| `pypointcloud` | 0.1.0 | 其他 | 是 | 2026-08-24 |
-| `pypoints2grid` | 0.2.2 | 其他 | 是 | 2026-08-24 |
-| `pypolestar` | 1.12.7 | 其他 | 否 | 2026-09-15 |
-| `pypolyline` | 0.5.8 | 其他 | 是 | 2026-08-06 |
-| `pypoolstation` | 0.8.0 | 其他 | 否 | - |
-| `pypop-genomics` | 1.4.2 | 其他 | 是 | - |
-| `pyportainer` | 1.0.44 | 其他 | 否 | 2026-08-25 |
-| `pyportfolioopt` | 1.6.0 | 其他 | 否 | 2026-09-09 |
-| `pyportion` | 1.11.0 | 其他 | 否 | - |
-| `PyPowder` | 0.0.0a5 | 其他 | 否 | - |
-| `PYPOWER` | 5.1.21 | 其他 | 否 | 2026-09-15 |
-| `pypowerstore` | 3.5.0.0 | 其他 | 否 | 2026-08-18 |
-| `pypowerwall-server` | 0.4.3 | 其他 | 否 | - |
-| `pypowhegparse` | 0.0.10 | 其他 | 否 | - |
-| `pyppbox-torchreid` | 1.4.1.0 | AI 与机器学习 | 是 | - |
-| `pyppeteer` | 2.0.0 | 其他 | 否 | 2026-09-09 |
-| `pyppmd` | 1.1.1 | 其他 | 是 | 2026-08-17 |
-| `pyppmd` | 1.3.1 | 其他 | 是 | 2026-08-05 |
-| `pyppms` | 4.0.0 | 其他 | 否 | - |
-| `pypptx-with-oxml` | 1.0.3 | 通用办公 | 否 | - |
-| `pyprefab` | 0.6.2 | 其他 | 否 | - |
-| `pyprep` | 0.9.0 | 其他 | 否 | - |
-| `pypresence` | 4.6.2 | 其他 | 否 | 2026-07-15 |
-| `pyPreservica` | 4.0.3 | 其他 | 否 | - |
-| `pyprind` | 2.11.3 | 其他 | 否 | 2026-07-07 |
-| `pyprj` | 0.18.1 | 其他 | 否 | - |
-| `pyprobables` | 0.7.0 | 其他 | 否 | 2026-07-07 |
-| `pyproc` | 0.3.3 | 其他 | 否 | - |
-| `pyprocessors-afp_entities` | 1.6.290 | 其他 | 否 | - |
-| `pyprocessors-afp_keywords` | 1.8.44 | 其他 | 否 | - |
-| `pyprocessors-bel_entities` | 0.5.116 | 其他 | 否 | - |
-| `pyprocessors-capitalizer` | 1.8.47 | 其他 | 否 | - |
-| `pyprocessors-categories_from_annotations` | 1.8.47 | 其他 | 否 | - |
-| `pyprocessors-chunk_sentences` | 1.8.84 | 其他 | 否 | 2026-09-17 |
-| `pyprocessors-deepl` | 1.8.41 | 其他 | 否 | - |
-| `pyprocessors-document_fingerprint` | 1.8.45 | 其他 | 否 | - |
-| `pyprocessors-generative_augmenter` | 0.5.71 | 其他 | 否 | - |
-| `pyprocessors-glotlid` | 1.6.16 | 其他 | 否 | - |
-| `pyprocessors-iptc_mapper` | 1.8.51 | 其他 | 否 | - |
-| `pyprocessors-nameparser` | 1.8.47 | 其他 | 否 | - |
-| `pyprocessors-openai_completion` | 1.6.434 | 其他 | 否 | 2026-08-29 |
-| `pyprocessors-pseudonimizer` | 1.8.47 | 其他 | 否 | - |
-| `pyprocessors-reconciliation` | 1.8.47 | 其他 | 否 | - |
-| `pyprocessors-rf_consolidate` | 1.8.43 | 其他 | 否 | - |
-| `pyprocessors-segment_renseignor` | 1.8.43 | 其他 | 否 | - |
-| `pyprocessors-standoff2inline` | 1.8.45 | 其他 | 否 | - |
-| `pyprocessors-tag2segment` | 1.8.49 | 其他 | 否 | - |
-| `pyprocessors-xcago_reconciliation` | 0.5.52 | 其他 | 否 | - |
-| `pyprocore` | 2.4.0 | 其他 | 否 | - |
-| `pyprodrisk` | 2.0.4 | 其他 | 否 | - |
-| `pyprof2calltree` | 1.4.5 | 其他 | 否 | 2026-07-08 |
-| `pyproforma` | 0.2.5 | 其他 | 否 | - |
-| `pyproj` | 3.4.1 | 数据科学与计算 | 是 | - |
-| `pyproj` | 3.5.0 | 数据科学与计算 | 是 | - |
-| `pyproj` | 3.6.1 | 数据科学与计算 | 是 | - |
-| `pyproj` | 3.7.1 | 数据科学与计算 | 是 | 2026-06-06 |
-| `pyproj` | 3.7.2 | 数据科学与计算 | 是 | 2026-08-16 |
-| `pyproject` | 1!0.1.3 | 数据科学与计算 | 是 | - |
-| `pyproject-api` | 1.11.0 | 数据科学与计算 | 否 | 2026-09-09 |
-| `pyproject-appimage` | 4.3 | 数据科学与计算 | 否 | - |
-| `pyproject-flake8` | 7.0.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pyproject-fmt` | 2.21.2 | 数据科学与计算 | 是 | - |
-| `pyproject-fmt` | 2.25.1 | 数据科学与计算 | 是 | 2026-07-09 |
-| `pyproject-fmt-rust` | 1.2.1 | 数据科学与计算 | 是 | 2026-08-24 |
-| `pyproject-hooks` | 1.2.0 | 数据科学与计算 | 否 | 2026-07-05 |
-| `pyproject-metadata` | 0.11.0 | 数据科学与计算 | 否 | 2026-07-01 |
-| `pyproject-metadata` | 0.12.1 | 数据科学与计算 | 否 | 2026-09-09 |
-| `pyproject-parser` | 0.14.0 | 数据科学与计算 | 否 | 2026-08-08 |
-| `pyproject-toml` | 0.1.0 | 数据科学与计算 | 否 | 2026-07-15 |
-| `pyproject2conda` | 0.23.2 | 数据科学与计算 | 否 | - |
-| `pyprojectx` | 4.0.0 | 数据科学与计算 | 否 | - |
-| `pyprojroot` | 0.3.0 | 数据科学与计算 | 否 | 2026-07-07 |
-| `pyprotect-package` | 1.4.1 | 其他 | 是 | 2026-08-16 |
-| `pyprusalink` | 3.1.0 | 其他 | 否 | - |
-| `pypsexec` | 0.3.0 | 其他 | 否 | 2026-07-08 |
-| `pypsrp` | 0.9.1 | 其他 | 否 | 2026-07-05 |
-| `pypst` | 0.8.1 | 其他 | 否 | - |
-| `PyPtt` | 2.3.7 | 其他 | 否 | 2026-09-17 |
-| `pyPublicDecompWT` | 2.8.1.6 | 其他 | 是 | 2026-09-09 |
-| `pypubsub` | 4.0.7 | 其他 | 否 | 2026-08-08 |
-| `pypugjs` | 7.0.0 | 其他 | 否 | 2026-08-06 |
-| `pypulsepal` | 0.4.6 | 其他 | 否 | - |
-| `pypura` | 2.1.3 | 其他 | 否 | 2026-09-13 |
-| `pypureomapi` | 1.1 | 其他 | 否 | - |
-| `pypydispatcher` | 2.1.2 | 其他 | 否 | 2026-08-18 |
-| `PyPyNum` | 1.19.0 | 其他 | 否 | - |
-| `pypyp` | 1.3.0 | 其他 | 否 | 2026-08-27 |
-| `pypytools` | 0.6.2 | 其他 | 否 | 2026-07-28 |
-| `pypz-io-sniffer` | 0.10.2 | 其他 | 否 | - |
-| `pyqasm` | 1.0.4 | 其他 | 是 | - |
-| `pyqdt` | 0.9.3 | 其他 | 否 | - |
-| `pyqgc` | 1.0.0 | 其他 | 否 | 2026-08-27 |
-| `pyqint` | 1.4.3 | 其他 | 是 | - |
-| `pyqir` | 0.12.5 | 其他 | 是 | - |
-| `pyqmc-rust` | 0.1.9 | 其他 | 是 | 2026-08-16 |
-| `pyqmh-tools` | 0.0.9 | 其他 | 否 | - |
-| `pyqqmusicdes` | 0.1.1 | 其他 | 是 | 2026-07-28 |
-| `pyqrack` | 2.25.4 | 其他 | 是 | - |
-| `pyqrcode` | 1.2.1 | 其他 | 否 | 2026-08-19 |
-| `pyqrllib` | 1.2.6 | 其他 | 是 | - |
-| `pyqt-builder` | 1.19.1 | 基础设施与云服务 | 否 | 2026-07-09 |
-| `pyqt5-stubs` | 5.15.6.0 | 开发工具与测试 | 否 | 2026-07-13 |
-| `PyQt5_sip` | 12.18.0 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `PyQt5_sip` | 12.19.0 | 基础设施与云服务 | 是 | 2026-08-18 |
-| `PyQt6-sip` | 13.13.1 | 基础设施与云服务 | 是 | - |
-| `PyQt6_sip` | 13.10.3 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `PyQt6_sip` | 13.11.1 | 基础设施与云服务 | 是 | 2026-09-10 |
-| `PyQt6_sip` | 13.12.0 | 基础设施与云服务 | 是 | 2026-08-18 |
-| `pyqttier` | 0.2.9 | 基础设施与云服务 | 否 | - |
-| `pyquadkey2` | 0.3.2 | 其他 | 是 | 2026-07-28 |
-| `pyqual` | 0.1.151 | 其他 | 否 | 2026-09-16 |
-| `PyQuantimClient` | 2.0.83 | 其他 | 否 | 2026-09-15 |
-| `pyquaternion` | 0.9.9 | 其他 | 否 | 2026-07-03 |
-| `pyqueen` | 1.2.5 | 其他 | 否 | - |
-| `pyquery` | 2.0.1 | 其他 | 否 | 2026-07-15 |
-| `pyqula` | 0.0.93 | 其他 | 否 | - |
-| `pyqwest` | 0.10.0 | 其他 | 是 | - |
-| `pyqwest` | 0.6.2 | 其他 | 是 | 2026-09-11 |
-| `pyqwest` | 0.9.0 | 其他 | 是 | - |
-| `pyqwikswitch` | 1.0.7 | 其他 | 否 | 2026-08-25 |
-| `pyrabbit` | 1.1.0 | 其他 | 否 | 2026-07-13 |
-| `pyrabbit2` | 1.0.7 | 其他 | 否 | 2026-07-13 |
-| `pyrad` | 2.5.4 | 其他 | 否 | 2026-08-05 |
-| `pyrad2` | 3.2 | 其他 | 否 | - |
-| `pyrademacher` | 0.18.0 | 其他 | 否 | 2026-09-13 |
-| `pyradiance` | 1.2.4 | 其他 | 是 | 2026-07-28 |
-| `pyrage` | 1.3.0 | 其他 | 是 | 2026-08-08 |
-| `pyrage` | 1.4.0 | 其他 | 是 | - |
-| `pyraksamp` | 0.1.9 | 其他 | 是 | - |
-| `pyramid` | 2.1 | 其他 | 否 | - |
-| `pyramid-helpers` | 2.2.1 | 其他 | 否 | - |
-| `pyramid-mako` | 1.1.0 | 其他 | 否 | 2026-07-03 |
-| `pyramid-retry` | 2.1.1 | 其他 | 否 | 2026-07-16 |
-| `pyramid-tm` | 2.6 | 其他 | 否 | 2026-07-05 |
-| `pyramid_jinja2` | 2.10.1 | 其他 | 否 | 2026-09-09 |
-| `pyramid_multiauth` | 1.1.0 | 其他 | 否 | 2026-08-25 |
-| `pyramid_openapi3` | 0.22.0 | 其他 | 否 | 2026-09-09 |
-| `pyranges1` | 1.4.3 | 其他 | 否 | - |
-| `pyransac3d` | 0.7.0 | 其他 | 否 | - |
-| `pyrate-limiter` | 4.5.0 | 其他 | 否 | - |
-| `pyrates` | 1.2.3 | 其他 | 否 | - |
-| `pyraymesh` | 0.2.6 | 数据科学与计算 | 是 | 2026-08-24 |
-| `pyrcdevs` | 2.2.1 | 其他 | 否 | - |
-| `pyrcel` | 2.0.0 | 其他 | 否 | - |
-| `pyrcelib` | 2026.0.9 | 其他 | 否 | - |
-| `pyrcn` | 0.1.0 | 其他 | 否 | - |
-| `pyrct2` | 0.10.0 | 其他 | 否 | - |
-| `pyrcv` | 1.2.5 | 其他 | 否 | - |
-| `pyrdfa3` | 3.6.5 | 其他 | 否 | 2026-08-11 |
-| `pyrdnap` | 26.7.31 | 其他 | 否 | - |
-| `pyre-extensions` | 0.0.32 | 其他 | 否 | 2026-07-14 |
-| `pyre2` | 0.3.10 | 其他 | 是 | 2026-09-09 |
-| `pyreaddbc` | 2.0.4 | 其他 | 是 | 2026-09-09 |
-| `pyreadline` | 2.1 | 其他 | 否 | 2026-07-16 |
-| `pyreadline3` | 3.5.6 | 其他 | 是 | - |
-| `pyreadr` | 0.5.0 | 其他 | 是 | - |
-| `pyreadr` | 0.5.6 | 其他 | 是 | 2026-07-22 |
-| `pyreadstat` | 1.3.4 | 其他 | 是 | 2026-09-09 |
-| `pyrealm` | 3.0.0rc3 | 其他 | 否 | 2026-08-28 |
-| `Pyrebase4` | 4.9.0 | 其他 | 否 | - |
-| `pyrecap` | 0.0.1a10 | 其他 | 否 | - |
-| `pyrecracker` | 0.6.4 | 其他 | 否 | - |
-| `pyrefinery` | 0.1.0 | 其他 | 是 | 2026-08-24 |
-| `pyrefly` | 0.39.4 | 其他 | 是 | 2026-09-15 |
-| `pyrefly` | 1.3.2 | 其他 | 是 | - |
-| `pyregion` | 2.3.0 | 其他 | 是 | - |
-| `pyRegRep` | 14 | 其他 | 否 | - |
-| `pyregrws` | 1.0.0 | 其他 | 否 | - |
-| `pyreinfolib` | 0.8.0 | 其他 | 否 | - |
-| `pyRejseplan` | 1.0.9 | 其他 | 否 | - |
-| `pyrelatics2` | 1.0.0a1 | 其他 | 否 | - |
-| `pyrematch` | 1.2.1 | 其他 | 是 | 2026-09-10 |
-| `pyrepl` | 0.11.5 | 其他 | 否 | - |
-| `pyrepo-mcda` | 0.1.15 | 其他 | 是 | - |
-| `PyReprism` | 0.2.0 | 其他 | 否 | - |
-| `pyreqwest` | 0.12.4 | 其他 | 是 | 2026-09-10 |
-| `pyreqwest-impersonate` | 0.5.5 | 其他 | 是 | 2026-07-28 |
-| `pyresample` | 1.35.0 | 其他 | 是 | 2026-08-05 |
-| `pyresidfp` | 0.17.0 | 其他 | 是 | 2026-07-28 |
-| `pyresilience` | 0.4.0 | 其他 | 否 | - |
-| `pyresin` | 0.0.13 | 其他 | 是 | 2026-09-09 |
-| `pyrestoolbox` | 3.7.5 | 其他 | 否 | 2026-08-26 |
-| `pyrestore` | 1.1.0 | 其他 | 是 | - |
-| `pyRestTable` | 2020.0.11 | 其他 | 否 | - |
-| `pyrex-rocksdb` | 0.4.1 | 数据库与存储 | 是 | - |
-| `pyrf24` | 0.6.0 | 其他 | 是 | 2026-08-28 |
-| `pyrfc3339` | 2.1.0 | 其他 | 否 | 2026-07-01 |
-| `pyrfc6266` | 1.0.2 | 其他 | 否 | 2026-07-13 |
-| `pyrff` | 2.2.0 | 其他 | 否 | - |
-| `pyRFXtrx` | 0.34.0 | 其他 | 否 | 2026-08-25 |
-| `pyric` | 0.1.6.3 | 其他 | 否 | 2026-07-15 |
-| `pyriemann` | 0.12 | 其他 | 否 | 2026-09-10 |
-| `pyrig` | 18.59.1 | 其他 | 否 | 2026-09-14 |
-| `pyrig-codecov` | 3.16.45 | 其他 | 否 | - |
-| `pyrig-containers` | 3.15.46 | 其他 | 否 | 2026-08-28 |
-| `pyrig-executables` | 3.15.3 | 其他 | 否 | 2026-08-28 |
-| `pyrig-overrides` | 4.20.29 | 其他 | 否 | 2026-09-16 |
-| `pyrig-pypi` | 3.19.4 | 其他 | 否 | - |
-| `pyrig-resources` | 3.13.46 | 其他 | 否 | 2026-09-16 |
-| `pyrig-runtime` | 3.23.11 | 其他 | 否 | 2026-09-14 |
-| `pyrig-runtime-overrides` | 2.14.46 | 其他 | 否 | - |
-| `pyright` | 1.1.411 | 开发工具与测试 | 否 | 2026-07-11 |
-| `pyril` | 1.0.0 | 其他 | 否 | 2026-09-09 |
-| `pyrime` | 0.2.3 | 其他 | 是 | 2026-08-01 |
-| `Pyriod` | 0.5.0 | 其他 | 否 | - |
-| `pyrisco` | 0.8.0 | 其他 | 否 | 2026-09-13 |
-| `pyrle` | 0.0.44 | 其他 | 是 | - |
-| `pyRMSD` | 4.2.1 | 其他 | 是 | 2026-08-18 |
-| `Pyro` | 3.16 | 其他 | 是 | 2026-07-02 |
-| `pyro5` | 5.17 | 其他 | 否 | 2026-08-10~08-11 |
-| `pyroaring` | 1.0.3 | 其他 | 是 | 2026-09-09 |
-| `pyroaring` | 1.1.0 | 其他 | 是 | 2026-07-15 |
-| `pyrobale` | 0.7.0 | 其他 | 否 | - |
-| `pyroblack` | 3.0.3 | 开发工具与测试 | 否 | - |
-| `pyroblock` | 2.3.79 | 其他 | 否 | - |
-| `pyrobosim` | 5.0.0 | 其他 | 否 | - |
-| `pyrobuf` | 0.9.3 | 其他 | 是 | 2026-08-26 |
-| `pyrocko` | 2026.6.2 | 其他 | 是 | 2026-08-08 |
-| `pyrodigal` | 3.7.1 | 其他 | 是 | - |
-| `pyroflow` | 0.2.1 | 其他 | 否 | - |
-| `pyrofork` | 2.3.69 | 其他 | 否 | 2026-07-09 |
-| `pyrofs` | 0.1.1 | 其他 | 是 | - |
-| `Pyrogram` | 2.0.106 | 其他 | 否 | 2026-08-19 |
-| `pyrogram-client` | 0.0.17 | 其他 | 否 | - |
-| `pyrogram-navy` | 2.0.211.dev0 | 其他 | 否 | - |
-| `pyroherd` | 0.4.2 | 其他 | 否 | - |
-| `pyroll-core` | 3.1.14 | 其他 | 否 | - |
-| `pyroll-pillar-model` | 3.0.4 | 其他 | 否 | - |
-| `pyroll-ring-model-thermal` | 3.0.6 | 其他 | 否 | - |
-| `pyroltrilinos` | 0.5.6 | 其他 | 是 | - |
-| `pyroma` | 5.0.1 | 其他 | 否 | - |
-| `pyromark` | 0.9.13 | 其他 | 是 | 2026-07-09 |
-| `pyromind-sdk` | 0.1.9 | 其他 | 否 | - |
-| `PyRoot` | 0.3.1 | 其他 | 否 | 2026-08-18 |
-| `pyroots` | 0.5.0 | 其他 | 否 | 2026-07-09 |
-| `pyrootutils` | 1.0.4 | 其他 | 否 | 2026-08-25 |
-| `pyroscope-io` | 0.8.4 | 其他 | 是 | - |
-| `pyroscope-io` | 1.2.1 | 其他 | 是 | 2026-08-25 |
-| `pyroscope-otel` | 1.1.0 | 其他 | 否 | 2026-09-09 |
-| `PyroTgCrypto` | 1.2.7 | 其他 | 是 | - |
-| `pyrotgfork` | 2.2.24 | 其他 | 否 | 2026-09-10 |
-| `pyrr` | 0.10.3 | 其他 | 否 | 2026-07-08 |
-| `pyrsdameraulevenshtein` | 1.2.0 | 其他 | 是 | 2026-08-24 |
-| `pyrsistent` | 0.14.11 | 其他 | 是 | 2026-08-29 |
-| `pyrsistent` | 0.16.0 | 其他 | 是 | 2026-08-29 |
-| `pyrsistent` | 0.16.1 | 其他 | 是 | 2026-08-29 |
-| `pyrsistent` | 0.17.3 | 其他 | 是 | 2026-09-09 |
-| `pyrsistent` | 0.18.1 | 其他 | 是 | - |
-| `pyrsistent` | 0.20.0 | 其他 | 否 | 2026-07-11 |
-| `pyrsmi` | 1.1.0 | 其他 | 否 | - |
-| `pyrsolace` | 0.3.13 | 其他 | 是 | - |
-| `pyrss2gen` | 1.1 | 其他 | 否 | 2026-07-24 |
-| `pyrsult` | 0.5.0 | 其他 | 否 | - |
-| `pyrsx` | 0.2.6 | 其他 | 是 | - |
-| `pyrtcm` | 1.2.0 | 其他 | 否 | 2026-09-09 |
-| `pyrtl` | 1.0.3 | 其他 | 否 | - |
-| `PyRubikaBotAPI` | 1.0.2 | 其他 | 否 | - |
-| `pyruff` | 0.15.1rc5 | 开发工具与测试 | 是 | 2026-08-17 |
-| `pyrust_task_id` | 0.1.5 | 其他 | 是 | 2026-08-28 |
-| `pyruvate` | 1.6.1 | 其他 | 是 | 2026-09-09 |
-| `pyrvl` | 0.0.1 | 其他 | 是 | 2026-08-24 |
-| `pyRVtest` | 0.4.0b7 | 其他 | 否 | - |
-| `pyrx-nlt` | 1.1.7 | 其他 | 否 | - |
-| `pyrxing` | 0.6.1 | 其他 | 是 | 2026-08-24 |
-| `pyRXP` | 3.0.1 | 其他 | 是 | 2026-09-09 |
-| `pyrympro` | 0.0.10 | 其他 | 否 | 2026-08-25 |
-| `pys7` | 3.1.0 | 其他 | 否 | 2026-08-29 |
-| `pysad` | 0.5.0 | 其他 | 否 | - |
-| `pysafeguard` | 8.1.0 | 其他 | 否 | - |
-| `pysalesforceutils` | 1.1.0 | 其他 | 否 | - |
-| `pysam` | 0.22.1 | 其他 | 是 | 2026-08-16 |
-| `pysam` | 0.23.3 | 其他 | 是 | - |
-| `pysam` | 0.24.0 | 其他 | 是 | 2026-08-18 |
-| `pysaml2` | 7.5.4 | 其他 | 否 | 2026-08-08 |
-| `pysampling` | 0.2.0 | 其他 | 否 | - |
-| `pysap` | 0.2.0 | 其他 | 否 | - |
-| `PySAR` | 2.5.6 | 其他 | 否 | - |
-| `pysastrawi` | 1.2.1 | 其他 | 否 | - |
-| `pysatgeo` | 1.0.0 | 其他 | 否 | - |
-| `pysaunum` | 0.7.0 | 其他 | 否 | 2026-09-13 |
-| `PyScaffold` | 4.6 | 其他 | 否 | - |
-| `PyScaffolder` | 1.5.4 | 其他 | 是 | 2026-08-24 |
-| `pyscal2` | 2.10.21 | 其他 | 是 | - |
-| `pyscal3` | 3.3.2 | 其他 | 是 | 2026-08-24 |
-| `pyscamp` | 4.0.3 | 其他 | 是 | - |
-| `pyscan-rs` | 2.1.3 | 其他 | 是 | 2026-08-25 |
-| `pyscard` | 2.3.1 | 其他 | 是 | 2026-09-15 |
-| `pyscenario` | 1.0.1 | 其他 | 否 | - |
-| `pyschematron` | 1.2.1 | 其他 | 否 | 2026-08-29 |
-| `pyschlage` | 2026.7.0 | 其他 | 否 | 2026-09-13 |
-| `PySCIPOpt` | 5.4.1 | 其他 | 是 | 2026-06-06 |
-| `pyscramble` | 0.1.1 | 其他 | 是 | 2026-09-03 |
-| `PyScreeze` | 1.0.0 | 其他 | 是 | 2026-06-08 |
-| `pyscript-programming-language` | 1.13.3 | 其他 | 否 | - |
-| `pyScss` | 1.4.0 | 其他 | 是 | 2026-08-29 |
-| `PySDD` | 1.0.6 | 其他 | 是 | 2026-08-25 |
-| `pysddp` | 0.0.86 | 其他 | 否 | - |
-| `pysdfgen` | 0.2.6 | 其他 | 是 | 2026-09-15 |
-| `pysdif3` | 1.0.1 | 其他 | 是 | - |
-| `PySDKit` | 0.4.42 | 其他 | 否 | - |
-| `pysdl2-dll` | 2.32.10 | 其他 | 是 | - |
-| `pysdmx` | 1.19.0 | 其他 | 否 | 2026-09-15 |
-| `pysdrlib` | 0.1.3 | 其他 | 是 | 2026-08-31 |
-| `pysdt` | 0.1.2 | 其他 | 是 | 2026-08-25 |
-| `pysealer` | 1.0.4 | 其他 | 是 | 2026-09-09 |
-| `pysecop` | 1.4.4 | 其他 | 否 | - |
-| `pysegmenters-blingfire` | 1.8.60 | 其他 | 否 | - |
-| `pysegmenters-md_splitter` | 0.7.7 | 其他 | 否 | - |
-| `pysegmenters-pysdb` | 1.8.47 | 其他 | 否 | - |
-| `pysegmenters-rules_segmenter` | 1.8.66 | 其他 | 否 | - |
-| `pysegmenters-syntok` | 1.8.60 | 其他 | 否 | - |
-| `pysegmenttree` | 0.2.0 | 其他 | 是 | 2026-07-28 |
-| `pysegul` | 0.4.1 | 其他 | 是 | 2026-07-28 |
-| `pyseldonlib` | 1.0.0 | 其他 | 是 | 2026-07-28 |
-| `pysen` | 0.12.1 | 其他 | 否 | 2026-08-10~08-11 |
-| `pysen-plugins` | 2026.7.21 | 其他 | 否 | 2026-08-25 |
-| `pysensorlinx` | 0.5.6 | 其他 | 否 | - |
-| `pysentry-rs` | 0.4.7 | 基础设施与云服务 | 是 | 2026-08-01 |
-| `pysentry-rs` | 0.4.9 | 基础设施与云服务 | 是 | 2026-08-01 |
-| `pysepal-api` | 0.3.0 | Web 与网络 | 否 | - |
-| `pyseq` | 0.9.3 | 其他 | 否 | 2026-08-25 |
-| `pysequoia` | 0.1.34 | 其他 | 是 | 2026-07-29 |
-| `pysequoia` | 0.1.35 | 其他 | 是 | 2026-09-09 |
-| `pyserde` | 0.33.1 | 其他 | 否 | - |
-| `pyserial-asyncio` | 0.6 | 其他 | 否 | 2026-07-04 |
-| `pyserial-asyncio-fast` | 0.16 | 其他 | 否 | 2026-08-27 |
-| `pysettrie` | 1.0.3 | 其他 | 是 | 2026-07-28 |
-| `pysftp` | 0.2.9 | Web 与网络 | 否 | 2026-07-24 |
-| `pysha3` | 1.0.2 | 其他 | 是 | 2026-07-29 |
-| `pyshacl` | 0.40.1 | 其他 | 否 | - |
-| `pyshamir` | 1.1.0 | 其他 | 否 | - |
-| `pyshex` | 0.9.0 | 其他 | 否 | 2026-09-10 |
-| `PyShexC` | 0.10.3.post1 | 其他 | 否 | 2026-08-27 |
-| `pyshifty` | 0.3.0 | 其他 | 是 | 2026-08-25 |
-| `pyshortcuts` | 1.9.9 | 其他 | 否 | 2026-08-07 |
-| `pyshorteners` | 1.0.1 | 其他 | 否 | 2026-07-13 |
-| `pyshp` | 3.1.4 | 其他 | 否 | - |
-| `pyshp-stubs` | 0.0.2 | 开发工具与测试 | 否 | - |
-| `pyshtools` | 4.14.1 | 其他 | 是 | - |
-| `pysiaf` | 0.28.0 | 其他 | 否 | 2026-08-25 |
-| `pysicgl` | 0.1.0 | 其他 | 是 | - |
-| `pysigma` | 1.5.0 | 其他 | 否 | 2026-08-10~08-11 |
-| `pysigma-backend-elasticsearch` | 2.1.0 | 数据库与存储 | 否 | 2026-08-04 |
-| `pysigma-backend-logpoint` | 1.0.2 | 其他 | 否 | - |
-| `pySigma-backend-opensearch` | 2.0.3 | 数据库与存储 | 否 | 2026-08-25 |
-| `pySigma-backend-panther` | 0.3.1 | 其他 | 否 | - |
-| `pysigma-backend-splunk` | 2.1.0 | 其他 | 否 | 2026-08-04 |
-| `pysigma-backend-sumologic` | 0.2.3 | 其他 | 否 | - |
-| `pySigma-backend-uberAgent` | 0.3.72 | 其他 | 否 | - |
-| `pySigma-pipeline-ocsf` | 0.1.2 | 其他 | 否 | - |
-| `pySigma-validators-sigmahq` | 0.21.0 | 其他 | 否 | - |
-| `pysignalr` | 1.3.2 | 其他 | 否 | 2026-07-06 |
-| `pysigned` | 0.2.8 | 其他 | 否 | - |
-| `pysilero-vad` | 3.4.0 | 其他 | 是 | - |
-| `pysilk-mod` | 1.6.4 | 其他 | 是 | 2026-08-25 |
-| `pysills` | 1.0.105 | 其他 | 否 | - |
-| `pysilverline` | 0.5.6 | 其他 | 否 | - |
-| `pysimdjson` | 7.0.2 | 其他 | 是 | 2026-08-27 |
-| `pysimmmulator` | 0.6.2 | 其他 | 否 | - |
-| `pysimstring` | 1.3.0 | 其他 | 是 | 2026-08-25 |
-| `pysingleton` | 0.2.1 | 其他 | 否 | 2026-07-14 |
-| `pysjef` | 1.45.31 | 其他 | 是 | - |
-| `pyskills` | 0.0.27 | 其他 | 否 | 2026-08-31 |
-| `pyslalib` | 1.0.10 | 其他 | 是 | - |
-| `pyslurmutils` | 1.7.0 | 其他 | 否 | - |
-| `pysm` | 0.4.1 | 其他 | 否 | - |
-| `pysma` | 1.1.6 | 其他 | 否 | 2026-09-14 |
-| `pySMART` | 1.4.4.dev2 | 其他 | 否 | 2026-08-25 |
-| `pySmartHashtag` | 0.12.2 | 其他 | 否 | 2026-08-27 |
-| `pysmaz2` | 0.0.3 | 其他 | 是 | 2026-07-31 |
-| `pysmi` | 2.0.0 | 其他 | 否 | 2026-07-04 |
-| `pysmi-lextudio` | 1.4.3 | 其他 | 否 | 2026-07-07 |
-| `pysml` | 0.1.8 | 其他 | 否 | 2026-08-25 |
-| `pysmlight` | 0.5.3 | 其他 | 否 | 2026-08-25 |
-| `pysmsboxnet` | 2024.6.2 | 其他 | 否 | - |
-| `pysmspp` | 0.0.13 | 其他 | 否 | - |
-| `pysnappy` | 0.8.2 | 其他 | 是 | 2026-08-16 |
-| `pysnaptest` | 0.6.3 | 其他 | 是 | 2026-08-29 |
-| `pysnc` | 1.2.1 | 其他 | 否 | 2026-07-17 |
-| `pysndlib` | 0.7.0 | 其他 | 是 | 2026-08-19 |
-| `pysnmp-lextudio` | 6.3.0 | 其他 | 否 | - |
-| `pysnmpcrypto` | 0.1.0 | 其他 | 否 | - |
-| `pySNOM` | 0.3.1 | 其他 | 否 | - |
-| `pysnooper` | 1.2.3 | 其他 | 否 | 2026-07-04 |
-| `pysnow` | 0.7.17 | 其他 | 否 | 2026-07-17 |
-| `pysnowflake` | 0.1.3 | 其他 | 否 | 2026-07-06 |
-| `pysnyk` | 0.9.19 | 其他 | 否 | - |
-| `pysocks` | 1.7.1 | 其他 | 否 | 2026-07-14 |
-| `pysodafair` | 1.0.3 | 其他 | 否 | - |
-| `pysodium` | 0.7.18 | 其他 | 否 | 2026-07-23 |
-| `pysoem` | 1.1.13 | 其他 | 是 | - |
-| `pysofra` | 0.1.0a17 | 其他 | 否 | - |
-| `pysolarcell` | 1.5.3 | 其他 | 否 | - |
-| `pysolarmanv5` | 3.0.6 | 其他 | 否 | 2026-08-18 |
-| `pysolid` | 0.3.4 | 其他 | 是 | - |
-| `pysolnp` | 2025.10.17 | 其他 | 是 | 2026-08-19 |
-| `pysomfymylink` | 1.1.0 | 其他 | 否 | - |
-| `pysomneo` | 5.0.6 | 其他 | 否 | 2026-09-14 |
-| `pysonar` | 1.7.0.5143 | 其他 | 否 | 2026-08-06 |
-| `pysonic-channel` | 0.1.2 | 其他 | 是 | 2026-07-31 |
-| `pysorteddict` | 0.14.0 | 其他 | 是 | 2026-08-19 |
-| `pysp2` | 1.8.0 | 其他 | 否 | - |
-| `pyspacemouse` | 2.1.0 | 其他 | 否 | 2026-09-13 |
-| `pyspamsum` | 1.0.8 | 其他 | 是 | 2026-07-31 |
-| `pyspark` | 3.1.1 | 数据科学与计算 | 否 | 2026-08-25 |
-| `pyspark` | 3.5.9 | 数据科学与计算 | 否 | 2026-08-19 |
-| `pyspark` | 4.2.0 | 数据科学与计算 | 否 | 2026-08-19 |
-| `pyspark-client` | 4.2.0 | 数据科学与计算 | 否 | 2026-08-05 |
-| `pyspark-data-sources` | 0.1.11 | 数据科学与计算 | 否 | 2026-07-21 |
-| `pyspark-data-toolkit` | 0.3.10.3 | 数据科学与计算 | 否 | 2026-09-16 |
-| `pyspark-huggingface` | 2.1.0 | 数据科学与计算 | 否 | 2026-09-14 |
-| `pyspark-regression` | 4.2.4 | 数据科学与计算 | 否 | 2026-07-27 |
-| `pyspark-stubs` | 3.0.0.post3 | 开发工具与测试 | 否 | 2026-08-31 |
-| `pyspark_nested_functions` | 0.1.8 | 数据科学与计算 | 否 | - |
-| `pysparkling` | 0.6.2 | 数据科学与计算 | 否 | 2026-08-29 |
-| `pysparq` | 0.1.1 | 其他 | 是 | 2026-08-31 |
-| `pyspartn` | 1.1.0 | 其他 | 否 | 2026-08-26 |
-| `pyspatialstats` | 0.1.2 | 其他 | 是 | 2026-09-04 |
-| `pyspellchecker` | 0.9.0 | 其他 | 否 | 2026-09-09 |
-| `pyspelling` | 2.12.1 | 其他 | 否 | 2026-07-08 |
-| `pyspike` | 0.9.0 | 其他 | 是 | 2026-07-22 |
-| `pyspiro` | 0.9.1 | 其他 | 否 | - |
-| `pyspk` | 2.0.1 | 其他 | 否 | - |
-| `pyspng` | 0.1.4 | 其他 | 是 | 2026-07-28 |
-| `pyspng-seunglab` | 1.1.3 | 其他 | 是 | - |
-| `pyspoa` | 0.3.2 | 其他 | 是 | - |
-| `pyspqr` | 0.2.0 | 其他 | 是 | 2026-08-25 |
-| `pysqa` | 0.4.4 | 其他 | 否 | - |
-| `pysqlite-binary` | 0.5.1.3380300 | 数据库与存储 | 是 | 2026-08-25 |
-| `pysqlite3` | 0.6.0 | 数据库与存储 | 是 | 2026-07-09 |
-| `pysqlite3-binary` | 0.5.4.post2 | 数据库与存储 | 是 | 2026-07-22 |
-| `pysqlitefs` | 1.6.2 | 数据库与存储 | 是 | 2026-09-09 |
-| `pysqlscribe` | 0.13.0 | 其他 | 否 | - |
-| `pysqlsync` | 1.0.0 | 其他 | 否 | 2026-09-10 |
-| `pysqlx-core` | 0.2.3 | 其他 | 是 | 2026-08-25 |
-| `pysrt` | 1.1.2 | 其他 | 否 | 2026-07-05 |
-| `pyssertive` | 0.10.1 | 其他 | 否 | - |
-| `pySSTV` | 0.5.9 | 其他 | 否 | 2026-08-29 |
-| `pystac` | 1.15.2 | 其他 | 否 | - |
-| `pystac-client` | 0.9.0 | 其他 | 否 | - |
-| `pystac-core` | 1.15.2 | 其他 | 否 | 2026-09-14 |
-| `pystache` | 0.6.0 | 其他 | 否 | 2026-08-25 |
-| `pystache` | 0.6.8 | 其他 | 否 | - |
-| `pystackreg` | 0.2.8 | 其他 | 是 | 2026-08-25 |
-| `pystalk` | 0.9.1 | 其他 | 否 | 2026-08-26 |
-| `pystand` | 2.34 | 其他 | 否 | - |
-| `pystandards` | 0.0.18 | 其他 | 否 | - |
-| `pystaticconfiguration` | 0.11.1 | 其他 | 否 | 2026-07-16 |
-| `PyStats` | 0.1.2 | 其他 | 是 | - |
-| `pystdf` | 1.4.0 | 其他 | 否 | - |
-| `pysted` | 0.0.4 | 其他 | 是 | 2026-07-28 |
-| `pystemd` | 0.15.3 | 其他 | 是 | - |
-| `pystemmer` | 2.2.0.3 | 其他 | 是 | 2026-07-26 |
-| `PyStemmer` | 3.1.0 | 其他 | 是 | 2026-07-27 |
-| `pystencils` | 2.0 | 其他 | 否 | - |
-| `pystow` | 0.10.0 | 其他 | 否 | - |
-| `pystray` | 0.19.5 | 数据科学与计算 | 是 | 2026-06-08 |
-| `pystreed` | 1.4.0 | 其他 | 是 | - |
-| `pyStrich` | 0.20 | 其他 | 否 | 2026-09-09 |
-| `pystrip` | 1.3.2 | 其他 | 否 | - |
-| `pysttl` | 0.1.4 | 其他 | 否 | - |
-| `pystyle` | - | 其他 | 否 | 2026-06-30 |
-| `pysubconverter` | 0.2.0 | 其他 | 是 | 2026-09-09 |
-| `pysubs2` | 1.8.1 | 其他 | 否 | 2026-07-06 |
-| `pysulfsat` | 1.0.13 | 其他 | 否 | - |
-| `pysunspec2` | 1.3.6 | 其他 | 否 | 2026-08-25 |
-| `pysunsynkweb` | 0.0.15 | 其他 | 否 | - |
-| `pysurgery` | 2.4.4 | 其他 | 否 | 2026-09-17 |
-| `pysuricata` | 0.2.0 | 其他 | 否 | - |
-| `pysurprise` | 1.2.0 | 其他 | 是 | 2026-08-25 |
-| `pySVModel` | 0.5.11 | 其他 | 否 | - |
-| `pyswarm` | 1.0.1 | 其他 | 是 | - |
-| `pysweph` | 2.10.3.6 | 其他 | 是 | - |
-| `pyswisseph` | 2.10.3.2 | 其他 | 是 | 2026-07-09 |
-| `pysyringe` | 3.0.0 | 其他 | 否 | 2026-08-26 |
-| `pysysctllib` | 0.3.0 | 其他 | 否 | - |
-| `pySystemRDLModel` | 0.3.10 | 其他 | 否 | - |
-| `pytabix` | 0.1 | 其他 | 是 | - |
-| `pytabkit` | 1.7.3 | 其他 | 否 | - |
-| `pytablewriter` | 1.2.1 | 其他 | 否 | 2026-07-03 |
-| `pytafast` | 0.5.3 | 其他 | 是 | 2026-09-10 |
-| `pytaglib` | 3.2.0 | 其他 | 是 | 2026-08-25 |
-| `pytailwindcss` | 0.3.1 | 其他 | 否 | 2026-09-10 |
-| `pytak` | 7.5.2 | 其他 | 否 | 2026-09-15 |
-| `pytantan` | 0.1.4 | 其他 | 是 | - |
-| `pytask` | 0.6.0 | 其他 | 否 | 2026-09-16 |
-| `pytask_parallel` | 0.5.4 | 其他 | 否 | - |
-| `pytaskwarrior` | 3.0.2 | 其他 | 否 | - |
-| `pytastic` | 0.6.0 | 其他 | 否 | - |
-| `PyTAT` | 0.3.17 | 其他 | 是 | 2026-08-31 |
-| `pytaxonomies` | 2.1.2 | 其他 | 否 | - |
-| `pytboss` | 2026.8.6 | 其他 | 否 | 2026-08-28 |
-| `pytconf` | 0.1.22 | 其他 | 否 | - |
-| `pytd` | 2.4.0 | 其他 | 否 | - |
-| `Pytdbot` | 0.10.2.dev2 | 其他 | 否 | 2026-08-28 |
-| `pytdi` | 2.2.1 | 其他 | 否 | - |
-| `pytdigest` | 0.1.4 | 其他 | 是 | - |
-| `pytdx` | 1.72 | 其他 | 否 | - |
-| `pytdxfeed` | 1.0.6 | 其他 | 否 | - |
-| `pyte` | 0.8.2 | 其他 | 否 | 2026-08-19 |
-| `pyteamtv` | 0.41.1 | 其他 | 否 | - |
-| `pytech-django-emails` | 0.0.7 | Web 与网络 | 否 | - |
-| `pytech-django-tools` | 2.1.0 | Web 与网络 | 否 | - |
-| `pytech-sqlalchemy-tools` | 2.3.1 | 数据库与存储 | 否 | - |
-| `pytector` | 0.4.0 | 其他 | 否 | 2026-08-31 |
-| `pyteet` | 0.0.37 | 其他 | 否 | - |
-| `pytelegrambotapi` | 4.36.1 | 其他 | 否 | 2026-09-10 |
-| `pytelepath` | 1.2.5 | 其他 | 否 | - |
-| `pyTenable` | 26.8.1 | 其他 | 否 | 2026-09-09 |
-| `pyteomics.biolccc` | 1.6.1 | 其他 | 是 | 2026-08-25 |
-| `pytera` | 0.1.2 | 其他 | 是 | 2026-08-25 |
-| `pyTermTk` | 0.50.0a0 | 其他 | 否 | 2026-08-28 |
-| `pytero` | 0.1.0 | 其他 | 否 | - |
-| `pyterp` | 1.3.0 | 其他 | 是 | - |
-| `pyterrier-adaptive` | 0.2.1 | 其他 | 否 | - |
-| `pyterrier-alpha` | 0.16.5 | 其他 | 否 | 2026-09-17 |
-| `pyterrier-caching` | 0.5.8 | 其他 | 否 | - |
-| `pytessel` | 1.3.0 | 其他 | 是 | 2026-09-08 |
-| `pytesseract` | 0.3.13 | 其他 | 否 | 2026-07-15 |
-| `pytest` | 9.1.1 | 开发工具与测试 | 否 | - |
-| `pytest-accept` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest-adbc-replay` | 1.1.1 | 开发工具与测试 | 否 | - |
-| `pytest-adk` | 0.0.7 | 开发工具与测试 | 否 | - |
-| `pytest-agent-digest` | 0.3.2 | 开发工具与测试 | 否 | - |
-| `pytest-agent-saga` | 0.6.0 | 开发工具与测试 | 否 | - |
-| `pytest-agents` | 1.1.3 | 开发工具与测试 | 否 | - |
-| `pytest-aio` | 2.1.7 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-aiohttp` | 1.1.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-amgi` | 0.46.0 | 开发工具与测试 | 否 | - |
-| `pytest-ansible` | 26.9.0 | 开发工具与测试 | 否 | - |
-| `pytest-antilru` | 2.0.1 | 开发工具与测试 | 否 | 2026-09-11 |
-| `pytest-anyio` | 0.0.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-api-cov` | 1.4.0 | 开发工具与测试 | 否 | - |
-| `pytest-approval` | 0.17.0 | 开发工具与测试 | 否 | - |
-| `pytest-archon` | 0.0.7 | 开发工具与测试 | 否 | - |
-| `pytest-argus-reporter` | 0.16.3 | 开发工具与测试 | 否 | - |
-| `pytest-arrakis` | 0.6.0 | 开发工具与测试 | 否 | - |
-| `pytest-arraydiff` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-arraydiff` | 0.7.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-astropy` | 0.12.0 | 开发工具与测试 | 否 | - |
-| `pytest-asyncio` | 1.4.0 | 开发工具与测试 | 否 | - |
-| `pytest-asyncio-cooperative` | 0.40.0 | 开发工具与测试 | 否 | 2026-07-15 |
-| `pytest-autoprofile` | 0.19.2 | 开发工具与测试 | 否 | - |
-| `pytest-azurepipelines` | 1.0.5 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-balance` | 0.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-base-url` | 2.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-bdd` | 8.1.0 | 开发工具与测试 | 否 | 2026-09-11 |
-| `pytest-beacon` | 0.6.0 | 开发工具与测试 | 否 | - |
-| `pytest-beartype-tests` | 2026.4.26 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-benchmark` | 5.3.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-black` | 0.3.12 | 开发工具与测试 | 否 | - |
-| `pytest-cache` | 1.0 | 开发工具与测试 | 否 | 2026-08-28 |
-| `pytest-cdist` | 0.5.2 | 开发工具与测试 | 否 | - |
-| `pytest-celery` | 1.3.0 | 开发工具与测试 | 否 | - |
-| `pytest-chdir` | 0.2.3 | 开发工具与测试 | 否 | - |
-| `pytest-clarity` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-19 |
-| `pytest-clerk-mock` | 0.5.0 | 开发工具与测试 | 否 | - |
-| `pytest-click` | - | 开发工具与测试 | 否 | 2026-07-01 |
-| `pytest-cloudreport` | 0.3.0 | 开发工具与测试 | 否 | - |
-| `pytest-cmake` | 1.3.0 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pytest-codeblock` | 0.5.9 | 开发工具与测试 | 否 | 2026-09-15 |
-| `pytest-codeblocks` | 0.18.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-codecov` | 0.7.0 | 开发工具与测试 | 否 | - |
-| `pytest-codspeed` | 5.0.3 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pytest-console-scripts` | 1.4.1 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-container` | 0.4.4 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-cookies` | 0.7.0 | 开发工具与测试 | 否 | 2026-06-30 |
-| `pytest-cov` | 7.1.0 | 开发工具与测试 | 否 | 2026-08-05 |
-| `pytest-cpp` | 2.6.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-custom-exit-code` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-custom-report` | 1.0.1 | 开发工具与测试 | 否 | 2026-07-13 |
-| `pytest-databases` | 0.19.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-datadir` | 1.8.0 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-datafiles` | 3.0.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-deadfixtures` | 3.1.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-deepassert` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-28 |
-| `pytest-dependency` | 0.6.1 | 开发工具与测试 | 否 | 2026-08-14 |
-| `pytest-depends` | 1.0.1 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-describe` | 3.2.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-devtools` | 1.3.0 | 开发工具与测试 | 否 | - |
-| `pytest-django` | 4.12.0 | 开发工具与测试 | 否 | - |
-| `pytest-djangoapp` | 1.8.0 | 开发工具与测试 | 否 | 2026-09-16 |
-| `pytest-docker` | 3.2.5 | 开发工具与测试 | 否 | - |
-| `pytest-docker-fixtures` | 1.4.4 | 开发工具与测试 | 否 | 2026-09-13 |
-| `pytest-doctestplus` | 1.7.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-dotenv` | 0.5.2 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pytest-dryci` | 0.1.1 | 开发工具与测试 | 是 | - |
-| `pytest-durations` | 1.6.3 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-durations` | 1.9.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-embedded` | 2.9.3 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pytest-embedded-jtag` | 2.8.1 | 开发工具与测试 | 否 | 2026-07-13 |
-| `pytest-emoji` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-enabler` | 3.4.0 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-env` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-12 |
-| `pytest-examples` | 0.0.18 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-exasol-backend` | 1.5.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-exasol-extension` | 1.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-exasol-slc` | 1.1.1 | 开发工具与测试 | 否 | - |
-| `pytest-excel` | 1.8.1 | 开发工具与测试 | 否 | - |
-| `pytest-expect-test` | 0.1.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-expecter` | 3.1 | 开发工具与测试 | 否 | - |
-| `pytest-extra-durations` | 0.1.3 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-factoryboy` | 2.8.1 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pytest-fail-slow` | 0.6.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-faker` | 2.0.0 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-fast` | 0.16.0 | 开发工具与测试 | 否 | - |
-| `pytest-fastcollect` | 0.5.2 | 开发工具与测试 | 是 | 2026-07-28 |
-| `pytest-faulthandler` | 2.0.1 | 开发工具与测试 | 否 | 2026-07-23 |
-| `pytest-filter-subpackage` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-find-dependencies` | 0.6.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-fixkit` | 2.0.2 | 开发工具与测试 | 否 | - |
-| `pytest-fixture-config` | 1.8.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-flakefinder` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-flakes` | 4.0.5 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-flakiness` | 1.2.0 | 开发工具与测试 | 否 | 2026-09-13 |
-| `pytest-flask` | 1.3.0 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-flask-ligand` | 0.3.0 | 开发工具与测试 | 否 | - |
-| `pytest-forked` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-02 |
-| `pytest-freezer` | 0.4.9 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-fusesoc` | 0.1.9 | 开发工具与测试 | 否 | - |
-| `pytest-girder` | 5.0.17.dev2 | 开发工具与测试 | 否 | 2026-09-15 |
-| `pytest-github-actions-annotate-failures` | 0.4.2 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pytest-glaze` | 0.3.3.1 | 开发工具与测试 | 否 | - |
-| `pytest-gremlins` | 1.9.0 | 开发工具与测试 | 否 | 2026-09-15 |
-| `pytest-grpc` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-harvest` | 1.10.5 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-helpers-namespace` | 2021.12.29 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-html-merger` | 0.1.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-html-reporter` | 0.4.3 | 开发工具与测试 | 否 | - |
-| `pytest-httpbin` | 2.1.0 | 开发工具与测试 | 否 | 2026-08-18 |
-| `pytest-httpdbg` | 0.10.3 | 开发工具与测试 | 否 | - |
-| `pytest-httpx` | 0.36.2 | 开发工具与测试 | 否 | 2026-08-11 |
-| `pytest-httpx2` | 1.0.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest-hypothesis` | 10.0.3 | 开发工具与测试 | 否 | 2026-08-11 |
-| `pytest-iam` | 0.2.6 | 开发工具与测试 | 否 | - |
-| `pytest-icdiff` | 0.9 | 开发工具与测试 | 否 | 2026-07-02 |
-| `pytest-ignore-flaky` | 2.2.1 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-ignore-test-results` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-image-snapshot` | 0.5.3 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest-impacted` | 0.28.0 | 开发工具与测试 | 否 | 2026-08-26 |
-| `pytest-incremental` | 0.6.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-infrahouse` | 0.25.0 | 开发工具与测试 | 否 | - |
-| `pytest-inmanta-extensions` | 15.5.6 | 开发工具与测试 | 否 | - |
-| `pytest-instafail` | 0.5.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-integration` | 0.2.3 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-integration-mark` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-16 |
-| `pytest-isolate` | 0.0.14 | 开发工具与测试 | 否 | - |
-| `pytest-isort` | 4.0.0 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-issues` | 1.0.3 | 开发工具与测试 | 否 | - |
-| `pytest-item-dict` | 1.3.7 | 开发工具与测试 | 否 | 2026-08-06 |
-| `pytest-iters` | 0.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-jinja-check` | 1.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-jira` | 0.4.0 | 开发工具与测试 | 否 | - |
-| `pytest-jira-xfail` | 1.4.2 | 开发工具与测试 | 否 | 2026-09-15 |
-| `pytest-jira-xray` | 0.9.4 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-json-ctrf` | 0.5.3 | 开发工具与测试 | 否 | - |
-| `pytest-jupyter-deploy` | 0.2.10 | 开发工具与测试 | 否 | - |
-| `pytest-language-server` | 0.24.0 | 开发工具与测试 | 是 | 2026-09-09 |
-| `pytest-lazy-fixture` | 0.6.3 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-lazy-fixtures` | 1.4.1 | 开发工具与测试 | 否 | - |
-| `pytest-leela` | 0.8.0 | 开发工具与测试 | 否 | - |
-| `pytest-libiio` | 0.2.0 | 开发工具与测试 | 否 | 2026-09-17 |
-| `pytest-local-badge` | 1.3.1 | 开发工具与测试 | 否 | - |
-| `pytest-localserver` | 0.10.0 | 开发工具与测试 | 否 | - |
-| `pytest-logger` | 1.1.1 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-logging` | 2015.11.4 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-logikal` | 6.5.1 | 开发工具与测试 | 否 | - |
-| `pytest-loguru` | 0.4.1 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-loop` | 1.0.13 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-lsp` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-26 |
-| `pytest-markdown-docs` | 0.9.2 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-mask-secrets` | 1.7.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest-matchers` | 0.3.6 | 开发工具与测试 | 否 | - |
-| `pytest-max-warnings` | 0.1.0.post1 | 开发工具与测试 | 否 | - |
-| `pytest-mcp-tools` | 0.2.1 | 开发工具与测试 | 否 | - |
-| `pytest-md` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-md-report` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-mergify` | 2026.8.5.3 | 开发工具与测试 | 是 | 2026-09-09 |
-| `pytest-mock` | 3.15.1 | 开发工具与测试 | 否 | 2026-07-10 |
-| `pytest-mock-resources` | 2.12.4 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-modern` | 0.7.5 | 开发工具与测试 | 是 | - |
-| `pytest-mongo` | 5.0.0 | 开发工具与测试 | 否 | - |
-| `pytest-monitor` | 1.6.6 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-mypy` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-mypy-plugins` | 4.0.3 | 开发工具与测试 | 否 | - |
-| `pytest-mysql` | 4.0.0 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pytest-openapi` | 0.3.2.dev202604211722 | 开发工具与测试 | 否 | - |
-| `pytest-opentelemetry` | 1.1.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-operator` | 0.43.2 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-order` | 1.5.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-ordering` | 0.6 | 开发工具与测试 | 否 | 2026-08-28 |
-| `pytest-otel` | 2.4.0 | 开发工具与测试 | 否 | 2026-08-06 |
-| `pytest-parallel` | 0.1.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-parallex` | 0.2.2 | 开发工具与测试 | 否 | - |
-| `pytest-parametrization` | 2022.2.1 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-parametrized` | 1.8 | 开发工具与测试 | 否 | 2026-09-17 |
-| `pytest-partition-check` | 2026.8.10.1 | 开发工具与测试 | 否 | - |
-| `pytest-patches` | 0.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-perf` | 1.0.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-pg` | 0.0.29 | 开发工具与测试 | 否 | - |
-| `pytest-picked` | 0.5.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-playwright-axe` | 4.13.0 | 开发工具与测试 | 否 | - |
-| `pytest-plone` | 1.1.0 | 开发工具与测试 | 否 | 2026-09-14 |
-| `pytest-plugin-utils` | 0.4.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest-plus` | 0.8.1 | 开发工具与测试 | 否 | - |
-| `pytest-pretty` | 1.3.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-print` | 1.2.2 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-probatio` | 0.11.1 | 开发工具与测试 | 否 | - |
-| `pytest-profiling` | 1.8.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-pspec` | - | 开发工具与测试 | 否 | 2026-06-30 |
-| `pytest-pylint` | 0.21.0 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-pyodide` | 0.59.2 | 开发工具与测试 | 否 | - |
-| `pytest-pythonpath` | 0.7.4 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-qaseio` | 2.8.0 | 开发工具与测试 | 否 | - |
-| `pytest-race` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-raises` | - | 开发工具与测试 | 否 | 2026-06-30 |
-| `pytest-random-order` | 1.2.0 | 开发工具与测试 | 否 | - |
-| `pytest-randomly` | 4.1.0 | 开发工具与测试 | 否 | 2026-07-02 |
-| `pytest-recording` | 0.13.4 | 开发工具与测试 | 否 | 2026-07-03 |
-| `pytest-regex` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-regressions` | 2.11.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-regtest` | 2.7.0 | 开发工具与测试 | 否 | 2026-09-13 |
-| `pytest-remotedata` | - | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-remotedata` | 0.4.2 | 开发工具与测试 | 否 | - |
-| `pytest-repeat` | 0.9.4 | 开发工具与测试 | 否 | 2026-07-02 |
-| `pytest-repo-health` | 4.0.0 | 开发工具与测试 | 否 | - |
-| `pytest-reporter` | 0.5.3 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-reporter-html1` | 0.9.5 | 开发工具与测试 | 否 | - |
-| `pytest-reportlog` | 1.0.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-reportportal` | 5.6.9 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-req` | 0.7.0 | 开发工具与测试 | 否 | - |
-| `pytest-requirements` | 0.3.1rc1 | 开发工具与测试 | 否 | - |
-| `pytest-reraise` | 2.1.2 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-rerunfailures` | 16.4 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-resource-path` | - | 开发工具与测试 | 否 | 2026-07-01 |
-| `pytest-responses` | 0.6.0 | 开发工具与测试 | 否 | 2026-08-10~08-11 |
-| `pytest-result-log` | 1.2.2 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-retry` | 1.7.0 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-reverse` | 1.9.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-rich` | 0.2.0 | 开发工具与测试 | 否 | 2026-08-28 |
-| `pytest-ruff` | 0.5 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-run-parallel` | 0.10.0 | 开发工具与测试 | 否 | 2026-08-10~08-11 |
-| `pytest-runtime-xfail` | 1.1.1 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-schema` | 0.1.2 | 开发工具与测试 | 否 | 2026-07-09 |
-| `pytest-selenium` | 4.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-sentry` | 0.5.1 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-servers` | 0.5.14 | 开发工具与测试 | 否 | 2026-09-10 |
-| `pytest-shard` | 0.1.2 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-shutil` | 1.8.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-skip-markers` | 1.5.2 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-skip-slow` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-snapshot` | 0.9.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-socket` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-02 |
-| `pytest-spark` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-spec` | 6.1.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-split` | 0.11.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-splunk-addon` | 7.0.2 | 开发工具与测试 | 否 | - |
-| `pytest-splunk-addon-ui-smartx` | 7.0.0 | 开发工具与测试 | 否 | - |
-| `pytest-subprocess` | 1.6.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-subtests` | 0.15.0 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-sugar` | 1.1.1 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-suite-timeout` | 0.1.0 | 开发工具与测试 | 否 | 2026-08-18 |
-| `pytest-tagging` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-tap` | 3.5 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-test-groups` | 1.2.1 | 开发工具与测试 | 否 | 2026-08-08 |
-| `pytest-testcontainers-django` | 0.3.2 | 开发工具与测试 | 否 | - |
-| `pytest-testdox` | - | 开发工具与测试 | 否 | 2026-07-01 |
-| `pytest-testinel` | 0.8.5 | 开发工具与测试 | 否 | - |
-| `pytest-testmon` | 2.2.0 | 开发工具与测试 | 否 | - |
-| `pytest-testrail` | 3.1.1 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-textual-snapshot` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-08 |
-| `pytest-threadleak` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-timeout` | 2.4.0 | 开发工具与测试 | 否 | - |
-| `pytest-timeouts` | 1.2.1 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-timer` | 1.0.0 | 开发工具与测试 | 否 | - |
-| `pytest-timestamper` | 0.0.10 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-tinybird` | 0.5.0 | 开发工具与测试 | 否 | - |
-| `pytest-tldr` | 0.2.6 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-tornasync` | 0.6.0.post2 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-tqdm` | 0.4.0 | 开发工具与测试 | 否 | - |
-| `pytest-twisted` | 1.14.3 | 开发工具与测试 | 否 | - |
-| `pytest-ty` | 0.2.1 | 开发工具与测试 | 否 | 2026-08-26 |
-| `pytest-unmagic` | 1.1.0 | 开发工具与测试 | 否 | - |
-| `pytest-unordered` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-09 |
-| `pytest-unused-fixtures` | 0.3.1 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-variables` | 3.1.0 | 开发工具与测试 | 否 | 2026-07-05 |
-| `pytest-vivarium` | 0.1.2 | 开发工具与测试 | 否 | - |
-| `pytest-wake` | 0.4.3 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-warnings` | 0.3.1 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest-watch` | 4.2.0 | 开发工具与测试 | 否 | - |
-| `pytest-watcher` | 0.6.3 | 开发工具与测试 | 否 | 2026-07-04 |
-| `pytest-web` | 1.0.0 | 开发工具与测试 | 否 | - |
-| `pytest-xdist` | 3.8.0 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest-xdist-worker-stats` | 0.4.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `pytest-xdocker` | 0.2.9 | 开发工具与测试 | 否 | 2026-08-31 |
-| `pytest-xvfb` | 3.1.1 | 开发工具与测试 | 否 | 2026-07-07 |
-| `pytest-yaml-sanmu` | 1.1.3 | 开发工具与测试 | 是 | - |
-| `pytest_bazel` | 0.1.6 | 开发工具与测试 | 否 | - |
-| `pytest_docker_tools` | 3.1.9 | 开发工具与测试 | 否 | 2026-08-27 |
-| `pytest_httpserver` | 1.1.5 | 开发工具与测试 | 否 | 2026-08-29 |
-| `pytest_localftpserver` | 1.6.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest_notebook` | 0.11.0 | 开发工具与测试 | 否 | 2026-08-25 |
-| `pytest_pg` | 0.0.27 | 开发工具与测试 | 否 | - |
-| `pytest_robotframework` | 4.6.3 | 开发工具与测试 | 否 | 2026-09-17 |
-| `pytestarch` | 4.0.1 | 开发工具与测试 | 否 | 2026-07-16 |
-| `pytestify` | 1.5.0 | 开发工具与测试 | 否 | 2026-07-06 |
-| `PyTestLog2DB` | 0.4.2 | 开发工具与测试 | 否 | - |
-| `pytewke` | 0.7.1 | 其他 | 否 | - |
-| `pytextrank` | 3.3.0 | 其他 | 否 | 2026-09-10 |
-| `pytezos` | 3.19.0 | 其他 | 否 | - |
-| `pytgcrypto` | 1.2.12 | 其他 | 是 | 2026-07-31 |
-| `pythemo` | 0.3.2 | 其他 | 否 | - |
-| `pythena` | 1.6.0 | 其他 | 否 | 2026-07-08 |
-| `pytheory` | 0.57.13 | 其他 | 否 | 2026-08-26 |
-| `pythermalcomfort` | 4.4.2 | 其他 | 否 | 2026-09-15 |
-| `pythermite` | 0.5.5 | 其他 | 是 | 2026-08-25 |
-| `pythermo` | 0.3.3 | 其他 | 否 | - |
-| `pythermocalcdb` | 0.12.1 | 其他 | 否 | - |
-| `pythermodb-settings` | 0.6.0 | 其他 | 否 | - |
-| `pyThermoModels` | 1.8.0 | 其他 | 否 | - |
-| `pythia-oracle-mcp` | 0.10.0 | 数据库与存储 | 否 | - |
-| `pythinker-core` | 1.2.0 | 其他 | 否 | - |
-| `Python-3xui` | 0.1.3 | 其他 | 否 | - |
-| `python-a2s` | 1.4.2 | 其他 | 否 | 2026-09-13 |
-| `python-aidot-cameras` | 1.0.0b18 | 其他 | 否 | 2026-09-16 |
-| `python-alfresco-api` | 1.2.2 | Web 与网络 | 否 | - |
-| `python-amazon-ad-api` | - | Web 与网络 | 否 | 2026-06-30 |
-| `python-amazon-paapi` | 6.3.0 | 其他 | 否 | 2026-07-13 |
-| `python-amazon-sp-api` | 2.1.20 | Web 与网络 | 否 | 2026-08-10~08-11 |
-| `python-amazon-sp-api` | 2.1.23 | Web 与网络 | 否 | - |
-| `python-amazon-sp-api` | 2.1.30 | Web 与网络 | 否 | - |
-| `python-anvil` | 5.1.2 | 其他 | 否 | 2026-08-08 |
-| `python-arango` | 8.3.3 | 其他 | 否 | 2026-07-14 |
-| `python-arango-async` | 1.2.3 | 其他 | 否 | - |
-| `python-argtools` | 0.0.4 | 其他 | 否 | 2026-08-25 |
-| `python-arptable` | 0.0.2 | 其他 | 否 | 2026-08-01 |
-| `python-asynctools` | 0.2.2 | 其他 | 否 | 2026-08-25 |
-| `python-avro-generator` | 1.3.6 | 其他 | 否 | - |
-| `python-backoff` | 3.0.0 | 其他 | 否 | - |
-| `python-backpack` | 2.0.4 | 其他 | 否 | - |
-| `python-ballchasing` | 0.5.0 | 其他 | 否 | - |
-| `python-barbicanclient` | 7.6.0 | 其他 | 否 | - |
-| `python-barcode` | 0.16.1 | 其他 | 否 | 2026-08-08 |
-| `python-bareos` | 25.1.0 | 其他 | 否 | - |
-| `python-baseconv` | 1.2.2 | 其他 | 否 | 2026-08-14 |
-| `python-bcb` | 0.4.0 | 其他 | 否 | 2026-09-09 |
-| `python-benedict` | 0.38.0 | 其他 | 否 | 2026-07-15 |
-| `python-bestbuy` | 0.2.4 | 其他 | 否 | - |
-| `python-bidi` | 0.6.11 | 其他 | 是 | 2026-07-25 |
-| `python-binance` | 1.0.37 | 其他 | 否 | 2026-09-10 |
-| `python-binary-memcached` | 0.32.0 | 其他 | 否 | 2026-07-16 |
-| `python-bitcoinrpc` | - | 其他 | 否 | 2026-06-30 |
-| `python-box` | 7.4.1 | 其他 | 否 | 2026-09-09 |
-| `python-bsblan` | 6.1.8 | 其他 | 否 | 2026-08-25 |
-| `python-bsonjs` | 0.7.0 | 其他 | 是 | 2026-07-28 |
-| `python-bunch` | 0.1.9 | 其他 | 否 | - |
-| `python-calamine` | 0.6.2 | 其他 | 是 | 2026-06-06 |
-| `python-can` | 4.6.1 | 其他 | 否 | - |
-| `python-cas` | 1.7.2 | 其他 | 否 | - |
-| `python-casacore` | 3.8.1 | 其他 | 是 | - |
-| `python-chi` | 1.2.10 | 其他 | 否 | - |
-| `python-cinderclient` | 9.10.0 | 其他 | 否 | - |
-| `python-claude` | 0.5.0 | 其他 | 否 | - |
-| `python-clu` | 0.12.24 | 其他 | 是 | - |
-| `python-cmr` | 0.13.0 | 其他 | 否 | 2026-07-09 |
-| `python-cnb` | 1.25.8 | 其他 | 否 | - |
-| `python-code-quality` | 0.2.3 | 其他 | 否 | - |
-| `python-codicefiscale` | 0.12.1 | 其他 | 否 | 2026-09-09 |
-| `python-codon-tables` | 0.1.18 | 其他 | 否 | 2026-07-16 |
-| `python-concurrenttools` | 0.1.8 | 其他 | 否 | 2026-08-25 |
-| `python-constraint` | 1.4.0 | 其他 | 否 | 2026-08-14 |
-| `python-constraint2` | 2.7.3 | 其他 | 是 | 2026-09-11 |
-| `python-cookietools` | 0.1.5 | 其他 | 否 | 2026-08-25 |
-| `python-coveralls` | 2.9.3 | 其他 | 否 | 2026-07-08 |
-| `python-cptv` | 0.0.11 | 其他 | 是 | - |
-| `python-cqrs` | 4.12.0 | 其他 | 否 | - |
-| `python-crfsuite` | 0.9.12 | 其他 | 是 | 2026-07-22 |
-| `python-crimes` | 0.0.11 | 其他 | 否 | - |
-| `python-crontab` | 3.4.0 | 基础设施与云服务 | 否 | - |
-| `python-csv` | 0.0.14 | 其他 | 否 | 2026-07-24 |
-| `python-cyborgclient` | 2.8.0 | 其他 | 否 | 2026-08-25 |
-| `python-daemon` | 3.1.2 | 其他 | 否 | 2026-07-12 |
-| `python-datamodel` | 0.10.21 | 其他 | 是 | 2026-08-25 |
-| `python-datauri` | 3.0.2 | 其他 | 否 | 2026-07-06 |
-| `python-dateutil` | 2.9.0.post0 | 其他 | 否 | 2026-07-16 |
-| `python-dateutil-rs` | 0.1.4 | 其他 | 是 | - |
-| `python-debian` | 1.1.1 | 其他 | 否 | 2026-07-04 |
-| `python-decouple` | 3.8 | 其他 | 否 | 2026-07-05 |
-| `python-didl-lite` | 1.5.0 | 其他 | 否 | 2026-07-08 |
-| `python-digitalocean` | 1.17.0 | 其他 | 否 | 2026-07-06 |
-| `python-discovery` | 1.4.4 | 其他 | 否 | 2026-07-10 |
-| `python-docs-mcp-server` | 0.3.1 | 开发工具与测试 | 否 | - |
-| `python-docs-theme` | 2026.4 | 开发工具与测试 | 否 | 2026-07-07 |
-| `python-doctor` | 2026.5.11 | 其他 | 否 | 2026-08-27 |
-| `python-documentcloud` | 4.8.1 | 其他 | 否 | 2026-09-10 |
-| `python-docx` | 1.2.0 | 通用办公 | 否 | 2026-08-18 |
-| `python-docx-ml6` | 1.0.2 | 通用办公 | 否 | - |
-| `python-docx-ng` | 2.1.0 | 通用办公 | 否 | 2026-08-25 |
-| `python-dotenv` | 1.2.2 | 其他 | 否 | 2026-07-10 |
-| `python-doxx` | 0.1.0 | 其他 | 是 | 2026-07-31 |
-| `python-dp` | 1.1.5 | 其他 | 是 | - |
-| `python-dwca-reader` | 0.17.1 | 其他 | 否 | - |
-| `python-dxf` | 12.1.1 | 其他 | 否 | 2026-08-08 |
-| `python-dynamodb-lock` | 0.9.1 | 数据库与存储 | 否 | 2026-07-05 |
-| `python-easyverein` | 2.5.0 | 其他 | 否 | - |
-| `python-ecobee-api` | 0.4.1 | Web 与网络 | 否 | 2026-08-25 |
-| `python-editor` | 1.0.4 | 其他 | 否 | 2026-07-14 |
-| `python-eia` | 0.3.2 | 其他 | 否 | - |
-| `python-eigen-ingenuity-nocli` | 0.5.33 | 其他 | 否 | - |
-| `python-ember-mug` | 1.4.0b3 | 其他 | 否 | 2026-09-15 |
-| `python-engineio` | 4.13.5 | 其他 | 否 | - |
-| `python-entsoe` | 0.6.1 | 其他 | 否 | - |
-| `python-envcfg` | 0.2.0 | 其他 | 否 | 2026-07-16 |
-| `python-esios` | 2.4.2 | 其他 | 否 | - |
-| `python-evtx` | 0.8.1 | 其他 | 否 | 2026-07-06 |
-| `python-fastllm` | 0.0.41 | 其他 | 否 | 2026-08-31 |
-| `python-fcl` | 0.7.0.11 | 其他 | 是 | 2026-09-02 |
-| `python-filewrap` | 0.3.1.1 | 其他 | 否 | 2026-08-25 |
-| `python-fitparse` | 2.4.0 | 其他 | 否 | - |
-| `python-flint` | 0.9.0 | 其他 | 是 | 2026-08-26 |
-| `python-flirt` | 0.10.0 | 其他 | 是 | 2026-09-09 |
-| `python-fma` | 1.0.0 | 其他 | 是 | - |
-| `python-fmc` | 1.6.2 | 其他 | 否 | - |
-| `python-for-android` | 2026.5.9 | 其他 | 否 | - |
-| `python-for-fluss` | 0.1.1 | 其他 | 是 | 2026-09-10 |
-| `python-forge` | 18.6.0 | 其他 | 否 | 2026-07-06 |
-| `python-freeipa` | 1.0.10 | 其他 | 否 | - |
-| `python-freezerclient` | 6.4.0 | 其他 | 否 | 2026-09-13 |
-| `python-frontmatter` | 1.3.0 | 其他 | 否 | 2026-09-09 |
-| `python-fsutil` | 0.17.0 | 其他 | 否 | 2026-07-15 |
-| `python-gdcm` | 3.0.24.1 | 其他 | 是 | - |
-| `python-gdcm` | 3.2.6 | 其他 | 是 | - |
-| `python-general-be-lib` | 0.8.0 | 其他 | 否 | - |
-| `python-generics` | 0.2.5 | 其他 | 否 | - |
-| `python-geohash` | 0.8.5 | 其他 | 是 | 2026-08-09 |
-| `python-geohash` | 0.9.2 | 其他 | 是 | 2026-08-01 |
-| `python-geotiepoints` | 1.9.0 | 其他 | 是 | 2026-08-25 |
-| `python-gerrit-api` | 3.1.0 | Web 与网络 | 否 | 2026-07-05 |
-| `python-getpaid-core` | 3.2.0 | 其他 | 否 | - |
-| `python-getpaid-paynow` | 3.2.0 | 其他 | 否 | - |
-| `python-getpaid-payu` | 3.2.0 | 其他 | 否 | - |
-| `python-getpaid-przelewy24` | 3.2.0 | 其他 | 否 | - |
-| `python-gettext` | 5 | 其他 | 否 | - |
-| `python-gettext` | 5.0 | 其他 | 否 | 2026-07-07 |
-| `python-gfm` | 0.1.19 | 其他 | 否 | - |
-| `python-gitea` | 0.10.0 | 其他 | 否 | - |
-| `python-graphql-client` | 0.4.3 | Web 与网络 | 否 | 2026-07-05 |
-| `python-gvm` | 27.7.0 | 其他 | 否 | 2026-09-13 |
-| `python-hcl2` | 8.1.2 | 其他 | 否 | 2026-08-27 |
-| `python-heatclient` | 5.3.0 | 其他 | 否 | 2026-09-10 |
-| `python-hostlist` | 2.3.0 | 其他 | 否 | 2026-07-15 |
-| `python-hosts` | 1.1.3 | 其他 | 否 | - |
-| `python-hotspring` | 1.3.0 | 其他 | 否 | - |
-| `python-http-client` | 3.3.7 | Web 与网络 | 否 | 2026-07-14 |
-| `python-httpfile` | 0.0.6.1 | 其他 | 否 | 2026-08-25 |
-| `python-i18n` | 0.3.9 | 其他 | 否 | 2026-07-05 |
-| `python-incidentio-client` | 0.56.4 | 其他 | 否 | - |
-| `python-inspector` | 0.15.2 | 其他 | 否 | - |
-| `python-intercom` | 5.0.1 | 其他 | 否 | 2026-07-08 |
-| `python-interface` | 1.6.1 | 其他 | 否 | 2026-07-05 |
-| `python-introspect` | 0.1.8 | 其他 | 否 | 2026-08-26 |
-| `python-ipmi` | 0.5.8 | 其他 | 否 | 2026-07-05 |
-| `python-ipware` | 3.0.0 | 其他 | 否 | 2026-07-03 |
-| `python-ironicclient` | 6.3.0 | 其他 | 否 | 2026-09-09 |
-| `python-iso639` | 2026.7.23 | 其他 | 否 | 2026-09-09 |
-| `python-iterutils` | 0.3.1.1 | 其他 | 否 | 2026-08-25 |
-| `python-jamf` | 0.10.2b1 | 其他 | 否 | - |
-| `python-janus` | 0.3.1 | 其他 | 是 | - |
-| `python-jenkins` | 1.8.3 | 其他 | 否 | 2026-07-14 |
-| `python-jobspy` | 1.3.0 | 其他 | 否 | - |
-| `python-join-api` | 0.1.1 | Web 与网络 | 否 | 2026-08-25 |
-| `python-jose` | 3.5.0 | 其他 | 否 | 2026-07-14 |
-| `python-json-logger` | 0.1.11 | 其他 | 否 | 2026-08-25 |
-| `python-json-logger` | 4.1.0 | 其他 | 否 | 2026-07-10 |
-| `python-jsonpath` | 2.2.1 | 其他 | 否 | - |
-| `python-jsonschema-objects` | 0.5.7 | 其他 | 否 | 2026-07-15 |
-| `python-jwt` | 4.1.0 | Web 与网络 | 否 | - |
-| `python-kacl` | 0.7.3 | 其他 | 否 | 2026-09-15 |
-| `python-kadmin-rs` | 0.7.4 | 其他 | 是 | - |
-| `python-keycloak` | 7.1.1 | 其他 | 否 | 2026-07-02 |
-| `python-keystoneclient` | 6.0.0 | 其他 | 否 | - |
-| `python-kraken-sdk` | 3.3.0 | 其他 | 否 | 2026-07-24 |
-| `python-lancelot` | 0.10.0 | 其他 | 否 | 2026-07-31 |
-| `python-lcms2` | 0.1.1 | 其他 | 是 | - |
-| `python-ldap` | 3.4.7 | 其他 | 否 | 2026-07-09 |
-| `python-Levenshtein-wheels` | 0.13.1 | 其他 | 是 | 2026-09-09 |
-| `python-Levenshtein-wheels` | 0.13.2 | 其他 | 是 | 2026-09-09 |
-| `python-libarchive` | 4.2.1 | 其他 | 是 | 2026-07-31 |
-| `python-libcombine` | 0.2.20 | 其他 | 是 | 2026-09-10 |
-| `python-libdiscid` | 2.1 | 其他 | 是 | - |
-| `python-libnuml` | 1.1.7 | 其他 | 是 | - |
-| `python-libphash` | 1.4.1 | 其他 | 是 | 2026-07-28 |
-| `python-libsbml-experimental` | 5.21.1 | 其他 | 是 | 2026-09-10 |
-| `python-ligo-lw` | 1.8.4 | 其他 | 是 | 2026-08-18 |
-| `python-linstor` | 1.29.0 | 其他 | 否 | 2026-09-16 |
-| `python-linux-keyutils` | 0.2.1 | 基础设施与云服务 | 是 | 2026-07-31 |
-| `python-liquid` | 2.3.0 | 其他 | 否 | 2026-07-16 |
-| `python-liquid2` | 0.4.0 | 其他 | 否 | 2026-09-15 |
-| `python-logging-loki` | 0.3.1 | 其他 | 否 | 2026-07-04 |
-| `python-logstash` | 0.4.8 | 其他 | 否 | 2026-08-18 |
-| `python-logstash-async` | 4.1.0 | 其他 | 否 | 2026-08-29 |
-| `python-lokalise-api` | 4.0.6 | Web 与网络 | 否 | 2026-07-08 |
-| `python-lolhtml` | 0.1.0 | 其他 | 是 | 2026-07-31 |
-| `python-louvain` | 0.16 | 其他 | 否 | 2026-07-05 |
-| `python-lsp-black` | 2.0.0 | 开发工具与测试 | 否 | - |
-| `python-lsp-jsonrpc` | 1.1.2 | 其他 | 否 | 2026-09-09 |
-| `python-lsp-ruff` | 2.3.1 | 开发工具与测试 | 否 | 2026-08-06 |
-| `python-lzf` | 0.2.6 | 其他 | 是 | 2026-08-18 |
-| `python-magic-standalone` | 0.4.28 | 其他 | 是 | - |
-| `python-magnumclient` | 5.0.0 | 其他 | 否 | - |
-| `python-manilaclient` | 6.3.0 | 其他 | 否 | 2026-09-09 |
-| `python-markdown-math` | 0.9 | 数据科学与计算 | 否 | 2026-07-05 |
-| `python-matchit` | 0.4.0 | 其他 | 是 | 2026-07-31 |
-| `python-matrix-runner` | 1.3.0 | 其他 | 否 | - |
-| `python-matter-server` | 8.1.2 | 其他 | 否 | 2026-07-23 |
-| `python-memcached` | 1.62 | 其他 | 否 | 2026-07-04 |
-| `python-mimeparse` | 2.0.0 | 其他 | 否 | 2026-07-04 |
-| `python-minifier` | 3.2.0 | 其他 | 否 | 2026-07-08 |
-| `python-mistralclient` | 6.3.0 | 其他 | 否 | - |
-| `python-mlb-statsapi` | 1.0.1 | 其他 | 否 | 2026-08-30 |
-| `python-modelo` | 0.9.0 | 其他 | 是 | - |
-| `python-monkey-business` | 1.1.0 | 其他 | 否 | 2026-07-04 |
-| `python-mpd2` | 3.1.1 | 其他 | 否 | 2026-08-28 |
-| `python-mpv-jsonipc` | 1.3.0 | 其他 | 否 | - |
-| `python-msi` | 0.0.0rc0 | 其他 | 否 | - |
-| `python-msp430-tools` | 0.10.0 | 其他 | 否 | - |
-| `python-multipart` | 0.0.32 | 其他 | 否 | 2026-08-18 |
-| `python-multipart` | 0.0.5 | 其他 | 否 | 2026-08-20 |
-| `python-navitia-client` | 3.0.1 | 其他 | 否 | - |
-| `python-neo-lzf` | 0.3.5 | 其他 | 是 | 2026-07-06 |
-| `python-netgear-switch-library` | 0.0.post405 | 其他 | 否 | - |
-| `python-novaclient` | 18.13.1 | 其他 | 否 | 2026-09-09 |
-| `python-nso-client` | 0.2.0 | 其他 | 否 | - |
-| `python-ntfy` | 0.11.2 | 其他 | 否 | - |
-| `python-nvd3` | 0.15.0 | 其他 | 否 | - |
-| `python-nvd3` | 0.16.0 | 其他 | 否 | 2026-07-03 |
-| `python-octaviaclient` | 3.14.0 | 其他 | 否 | 2026-08-06 |
-| `python-odata` | 0.8.1 | 其他 | 否 | 2026-08-25 |
-| `python-okx` | 0.4.4 | 其他 | 否 | - |
-| `python-openctm` | 1.0.12 | 其他 | 是 | 2026-07-31 |
-| `python-openobserve` | 0.5.2 | 其他 | 否 | - |
-| `python-osc` | 1.10.2 | 其他 | 否 | 2026-07-13 |
-| `python-otbr-api` | 2.10.0 | Web 与网络 | 否 | 2026-08-25 |
-| `python-oxmsg` | 0.0.2 | 其他 | 否 | 2026-09-17 |
-| `python-package-template-pypi` | 0.5.4 | 其他 | 否 | - |
-| `python-path` | 0.1.3 | 其他 | 否 | 2026-07-07 |
-| `python-payway` | 0.0.10 | 其他 | 否 | - |
-| `python-pcapng` | 2.1.1 | 其他 | 否 | 2026-07-05 |
-| `python-pcre` | 0.7 | 其他 | 是 | - |
-| `python-pkcs11` | 0.9.4 | 其他 | 是 | - |
-| `python-pooldose` | 0.9.9 | 其他 | 否 | 2026-08-25 |
-| `python-printr` | 2026.4.15 | 其他 | 否 | 2026-07-14 |
-| `python-prtree` | 0.7.0 | 其他 | 是 | 2026-07-31 |
-| `python-pycg` | 1.0.3 | 其他 | 否 | - |
-| `python-qpid-proton` | 0.40.0 | 其他 | 是 | 2026-08-16 |
-| `python-qpid-proton-wheel` | 0.40.0.dev20240808 | 其他 | 是 | - |
-| `python-qube-heatpump` | 1.13.0 | 其他 | 否 | 2026-08-25 |
-| `python-quickbooks` | 0.9.12 | 其他 | 否 | 2026-07-05 |
-| `python-quickjs-ng` | 0.15.1.1 | 其他 | 是 | - |
-| `python-rapidjson` | 0.9.4 | 其他 | 是 | - |
-| `python-rapidjson` | 1.23 | 其他 | 是 | 2026-07-22 |
-| `python-redis-cache` | 4.0.2 | 数据库与存储 | 否 | - |
-| `python-redis-lock` | 4.0.1 | 数据库与存储 | 否 | - |
-| `python-redis-rate-limit` | 0.0.10 | 数据库与存储 | 否 | 2026-07-06 |
-| `python-redmine` | 2.5.0 | 其他 | 否 | 2026-07-08 |
-| `python-redux` | 0.25.4 | 其他 | 是 | 2026-07-28 |
-| `python-registry` | 1.3.1 | 其他 | 否 | 2026-07-14 |
-| `python-ripgrep` | 0.0.9 | 其他 | 是 | 2026-07-29 |
-| `python-roborock` | 6.2.1 | 其他 | 否 | 2026-08-06 |
-| `python-ron` | 0.2.7 | 其他 | 否 | 2026-07-31 |
-| `python-rpm-spec` | 0.17.0 | 其他 | 否 | 2026-08-25 |
-| `python-rrmngmnt` | 0.2.3 | 其他 | 否 | 2026-09-09 |
-| `python-rsync` | 0.1.2 | 其他 | 是 | 2026-09-16 |
-| `python-rtmidi` | 1.5.8 | 其他 | 是 | 2026-09-12 |
-| `python-rucaptcha` | 6.8.0 | 其他 | 否 | - |
-| `python-rundeck` | 1.1.0 | 其他 | 否 | - |
-| `python-sage-imap` | 2.1.0b1 | Web 与网络 | 否 | - |
-| `python-samsung-mdc` | 1.18.0 | 其他 | 否 | - |
-| `python-sat` | 1.9.dev7 | 其他 | 是 | 2026-08-16 |
-| `python-schema-registry-client` | 2.6.1 | 其他 | 否 | 2026-08-08 |
-| `python-sdk-remote` | 0.0.182 | 其他 | 否 | 2026-08-30 |
-| `python-seedwork` | 1.1.1 | 其他 | 否 | - |
-| `python-selve-new` | 2.5.17 | 其他 | 否 | - |
-| `python-serialmonitor` | 1.4.0 | 其他 | 否 | - |
-| `python-shinkansen` | 0.8.6 | 其他 | 否 | 2026-08-31 |
-| `python-shout` | 0.2.8 | 其他 | 是 | - |
-| `python-simple-logger` | 2.0.19 | 其他 | 否 | 2026-07-07 |
-| `python-simpleconf` | 0.9.5 | 其他 | 否 | 2026-08-25 |
-| `python-slack-agents` | 0.9.3 | AI 与机器学习 | 否 | - |
-| `python-slugify` | 4.0.1 | 其他 | 否 | 2026-08-20 |
-| `python-slugify` | 8.0.4 | 其他 | 否 | 2026-07-07 |
-| `python-smaz` | 0.1.2 | 其他 | 是 | 2026-07-31 |
-| `python-snap7` | 3.0.0 | 其他 | 否 | 2026-07-06 |
-| `python-snappy` | 0.7.3 | 其他 | 否 | 2026-08-18 |
-| `python-socketio` | 5.16.4 | Web 与网络 | 否 | 2026-08-25 |
-| `python-socketio-stubs` | 5.16.3.0.20260618 | 开发工具与测试 | 否 | 2026-08-25 |
-| `python-socks` | 3.0.0 | 其他 | 否 | 2026-09-09 |
-| `python-som` | 0.8.0 | 其他 | 否 | - |
-| `python-sonarqube-api` | 2.0.5 | Web 与网络 | 否 | 2026-08-29 |
-| `python-splunk-logging` | 1.2.0 | 其他 | 否 | - |
-| `python-sql` | 1.8.1 | 数据库与存储 | 否 | 2026-09-09 |
-| `python-squarelet` | 0.3.1 | 其他 | 否 | 2026-07-16 |
-| `python-ssdb` | 1.0.5 | 其他 | 是 | 2026-08-19 |
-| `python-status` | 1.0.1 | 其他 | 否 | 2026-08-03 |
-| `python-stdnum` | 2.2 | 其他 | 否 | 2026-07-03 |
-| `python-stopwatch2` | 2.0.0 | 其他 | 否 | - |
-| `python-stretch` | 0.3.1 | 其他 | 是 | 2026-07-10 |
-| `python-string-utils` | 1.0.0 | 其他 | 否 | 2026-07-04 |
-| `python-substack` | 0.3.0 | 其他 | 是 | 2026-09-17 |
-| `python-subunit` | 1.4.6 | 其他 | 否 | 2026-09-09 |
-| `python-swiftclient` | 4.11.0 | 其他 | 否 | 2026-09-09 |
-| `python-ta` | 2.13.1 | 其他 | 否 | 2026-08-29 |
-| `python-technove` | 2.1.3 | 其他 | 否 | 2026-08-25 |
-| `python-telegram-bot` | 22.8 | 其他 | 否 | - |
-| `python-tempestconf` | 3.5.4 | 其他 | 否 | 2026-08-31 |
-| `python-terraform` | 0.10.1 | 基础设施与云服务 | 否 | 2026-07-06 |
-| `python-thingsdb` | 1.4.1 | 其他 | 否 | - |
-| `python-tiktok` | 0.1.12 | 其他 | 否 | 2026-08-28 |
-| `python-timeout` | 2026.6.30 | 其他 | 否 | 2026-07-14 |
-| `python-toon` | 0.1.3 | 其他 | 否 | 2026-08-27 |
-| `python-translator` | 1.0.3 | 其他 | 否 | 2026-08-20 |
-| `python-troveclient` | 8.10.0 | 其他 | 否 | 2026-07-21 |
-| `python-tss-sdk` | 2.0.1 | 其他 | 否 | 2026-08-27 |
-| `python-ulid` | 3.1.0 | 其他 | 否 | 2026-07-02 |
-| `python-ulid-django` | 1.6.0 | Web 与网络 | 否 | - |
-| `python-units` | 0.5.0 | 其他 | 否 | - |
-| `python-upwork-oauth2` | 3.2.0 | 其他 | 否 | 2026-07-08 |
-| `python-utils` | 4.0.0 | 其他 | 否 | 2026-08-25 |
-| `python-uuidv47` | 1.0.9 | 其他 | 是 | 2026-07-31 |
-| `python-vagrant` | 1.0.0 | 其他 | 否 | 2026-07-03 |
-| `python-vaultwarden` | 1.1.2 | 其他 | 否 | - |
-| `python-veracrypt` | 0.2.0 | 其他 | 否 | - |
-| `python-whois` | 0.9.6 | 其他 | 否 | 2026-08-27 |
-| `python-xiaomi-miwifi` | 0.6.0 | 其他 | 否 | - |
-| `python-xlib` | 0.33 | 其他 | 否 | 2026-07-07 |
-| `python-xmp-toolkit` | 2.1.0+ohos | 其他 | 是 | 2026-07-18 |
-| `python-yama` | 0.10.7 | 其他 | 否 | - |
-| `python-youtube` | 0.9.9 | 其他 | 否 | 2026-09-09 |
-| `python-zaqarclient` | 4.7.0 | 其他 | 否 | 2026-09-10 |
-| `python-zatobox` | 0.3.5 | 其他 | 否 | - |
-| `python-zunclient` | 5.5.0 | 其他 | 否 | 2026-09-09 |
-| `python3-core-api-client` | 9.1 | Web 与网络 | 否 | - |
-| `python3-cyberfusion-ferm-support` | 1.3.2 | 其他 | 否 | - |
-| `python3-cyberfusion-rpc-client` | 1.2 | Web 与网络 | 否 | - |
-| `python3-cyberfusion-systemd-support` | 2.5.0 | 基础设施与云服务 | 否 | - |
-| `python3-discogs-client` | 2.9 | 其他 | 否 | 2026-08-25 |
-| `python3-indy` | 1.16.0 | 其他 | 否 | 2026-08-25 |
-| `python3-logstash` | 0.4.80 | 其他 | 否 | 2026-07-04 |
-| `python3-nmap` | 1.9.1 | 其他 | 否 | 2026-07-07 |
-| `python3-olm` | 3.2.20 | 其他 | 是 | - |
-| `python3-saml` | 1.16.0 | 其他 | 否 | - |
-| `python3-xlib` | 0.15 | 其他 | 否 | 2026-07-03 |
-| `python4yahdlc` | 1.3.5 | 其他 | 是 | 2026-08-25 |
-| `python_json_log_formatter` | 3.7.1 | 其他 | 否 | - |
-| `python_open_router` | 0.4.0 | 其他 | 否 | 2026-08-25 |
-| `python_openblas_build` | 0.3.28rc1 | 开发工具与测试 | 是 | 2026-09-09 |
-| `python_openei` | 0.3.0 | 其他 | 否 | - |
-| `python_redis` | 0.4.1 | 数据库与存储 | 否 | 2026-08-25 |
-| `python_undef` | 1.3.1 | 其他 | 否 | - |
-| `python_workflow_definition` | 0.1.5 | 其他 | 否 | - |
-| `pythonaibrain` | 1.1.9 | 其他 | 否 | - |
-| `PythonBasicTools` | 0.0.4 | 其他 | 否 | - |
-| `pythonbundle` | 1.3.4 | 其他 | 否 | - |
-| `pythonCFS` | 0.1.2 | 其他 | 是 | 2026-09-09 |
-| `PythonExtensionsCollection` | 0.17.1 | 其他 | 否 | - |
-| `pythonfinder` | 3.0.4 | 其他 | 否 | 2026-08-30 |
-| `pythonflex` | 0.4 | 其他 | 是 | - |
-| `PythonicDISORT` | 1.8 | 开发工具与测试 | 否 | - |
-| `pythonkuma` | 0.5.2 | 其他 | 否 | 2026-08-25 |
-| `pythonlogs` | 7.0.2 | 其他 | 否 | - |
-| `pythonodejs` | 1.4.6 | 其他 | 是 | - |
-| `pythonwrench` | 0.6.6 | 其他 | 否 | - |
-| `pyThorlabsPM100x` | 0.30 | 其他 | 否 | - |
-| `pythran-openblas` | 0.3.6 | 其他 | 是 | 2026-08-18 |
-| `pythtb` | 2.0.2 | 其他 | 否 | 2026-08-31 |
-| `pyti` | 0.3.0 | 其他 | 否 | - |
-| `pyTibber` | 0.38.0 | 其他 | 否 | 2026-08-25 |
-| `pytidyhtml5` | 2024.10.24 | 其他 | 是 | 2026-07-28 |
-| `pytigon-lib` | 0.260906 | 其他 | 否 | - |
-| `pytigon-standard-prj` | 0.260813 | 其他 | 否 | - |
-| `pytiled_parser` | 2.2.9 | 其他 | 否 | - |
-| `pytilpack` | 1.49.0 | 其他 | 否 | - |
-| `PyTimbre` | 1.0.3.2 | 其他 | 否 | 2026-08-30 |
-| `pytimeparse` | 1.1.8 | 其他 | 否 | 2026-07-11 |
-| `pytimeparse2` | 1.7.1 | 其他 | 否 | 2026-07-03 |
-| `pytimetk` | 2.5.1 | 其他 | 否 | - |
-| `pytims` | 0.1.3 | 其他 | 否 | - |
-| `pytkdocs` | 0.16.5 | 其他 | 否 | 2026-07-08 |
-| `pytlsd` | 0.0.2 | 其他 | 是 | 2026-07-28 |
-| `pytm` | 1.4.0 | 其他 | 否 | 2026-08-28 |
-| `pytmat` | 0.2.0 | 其他 | 是 | 2026-07-31 |
-| `pytmatrixc` | 0.3.4.dev0 | 其他 | 是 | - |
-| `pyTMHMM-binaries` | 1.3.6 | 其他 | 是 | 2026-09-16 |
-| `pytmpinv` | 4.0.0 | 其他 | 否 | - |
-| `pytokei` | 1.0.1 | 其他 | 是 | 2026-08-25 |
-| `pytokens` | 0.4.1 | 其他 | 否 | 2026-09-09 |
-| `pytoml` | 0.1.21 | 其他 | 否 | 2026-07-05 |
-| `pytoml11` | 0.0.5 | 其他 | 是 | 2026-07-31 |
-| `pytomlpp` | 1.1.0 | 其他 | 是 | 2026-08-25 |
-| `pytonconnect` | 0.4.0 | 其他 | 否 | - |
-| `pytoniq` | 0.1.43 | 其他 | 否 | - |
-| `pytoniq-core` | 0.2.1 | 其他 | 否 | - |
-| `pytoniq-core-fork` | 0.1.48 | 其他 | 否 | 2026-08-06 |
-| `pytoolbox` | 14.11.5 | 其他 | 否 | - |
-| `pytoolconfig` | 1.3.1 | 其他 | 否 | 2026-07-04 |
-| `pyTooling` | 9.0.0 | 其他 | 否 | 2026-09-16 |
-| `pytools` | 2026.1.1 | 其他 | 否 | 2026-09-09 |
-| `pytorch-kito` | 0.2.16 | AI 与机器学习 | 否 | - |
-| `pytorch-lightning` | 2.6.6 | AI 与机器学习 | 否 | - |
-| `pytorch-sphinx-theme2` | 0.4.11 | 开发工具与测试 | 否 | 2026-07-13 |
-| `pytorch-symbolic` | 1.2.4 | AI 与机器学习 | 否 | - |
-| `pytorch-tabnet` | 4.1.0 | AI 与机器学习 | 否 | 2026-07-24 |
-| `pytorch-tokenizers` | 1.4.1 | AI 与机器学习 | 是 | - |
-| `pytorch2sklearn` | 0.3.17 | AI 与机器学习 | 否 | - |
-| `pytorch_cka` | 1.1.3 | AI 与机器学习 | 否 | - |
-| `pytorchcv` | 0.0.74 | AI 与机器学习 | 否 | - |
-| `pytorchfire` | 1.1.1 | AI 与机器学习 | 否 | - |
-| `pytoshop` | 1.2.1 | 其他 | 否 | 2026-07-08 |
-| `pytoyoda` | 5.2.0 | 其他 | 否 | 2026-08-25 |
-| `pytqshacl` | 143 | 其他 | 否 | - |
-| `pytr` | 0.4.10 | 其他 | 否 | 2026-08-27 |
-| `PyTradingBot` | 0.1.2 | 其他 | 否 | - |
-| `pytrajlib` | 1.0.0a6 | 其他 | 是 | 2026-07-31 |
-| `pytrakt` | 4.4.5 | 其他 | 否 | 2026-09-14 |
-| `pytransform3d` | 3.17.0 | 其他 | 否 | - |
-| `pytransportnswv2` | 3.3.0b6 | 其他 | 否 | - |
-| `pytrash` | 0.4.0 | 其他 | 否 | - |
-| `pytrec-eval` | 0.5 | 其他 | 是 | 2026-07-29 |
-| `pytrec_eval-terrier` | 0.5.10 | 其他 | 是 | 2026-08-18 |
-| `pytree2` | 0.5.4 | 其他 | 否 | - |
-| `pytreebank` | 0.2.7 | 其他 | 否 | - |
-| `pytreesearch` | 1.1.1 | 其他 | 否 | - |
-| `pytrf` | 1.5.0 | 其他 | 是 | 2026-07-28 |
-| `pytricia` | 1.3.0 | 其他 | 是 | 2026-07-09 |
-| `pytrie` | 0.4.0 | 其他 | 否 | 2026-07-13 |
-| `pytrilogy` | 0.3.310 | 其他 | 是 | 2026-08-02 |
-| `pytrinamic` | 0.2.25 | 其他 | 否 | - |
-| `pytrip98` | 3.11.0 | 其他 | 是 | 2026-08-02 |
-| `pytroll-collectors` | 0.21.0 | 其他 | 否 | - |
-| `pytrovich` | 0.2.0 | 其他 | 否 | - |
-| `pytryagain` | 0.2.0 | 其他 | 否 | - |
-| `pytsa-ais` | 2.3.15 | 其他 | 是 | - |
-| `pytsk3` | 20260715 | 其他 | 是 | 2026-08-29 |
-| `pytspclient` | 0.2.9 | 其他 | 否 | - |
-| `pytsql` | 1.5.2 | 其他 | 是 | 2026-09-10 |
-| `pyttsx3` | 2.99 | 其他 | 否 | - |
-| `pytube` | 15.0.0 | 其他 | 否 | 2026-09-09 |
-| `pytun-pmd3` | 3.0.3 | 其他 | 否 | 2026-08-27 |
-| `pytups` | 1.0.5 | 其他 | 否 | 2026-08-28 |
-| `pyturbojpeg` | 2.4.0 | 其他 | 否 | 2026-07-06 |
-| `pytweening` | 1.2.0 | 其他 | 否 | 2026-07-03 |
-| `pytype` | 2024.10.11 | 其他 | 是 | - |
-| `pytz` | 2026.2 | 其他 | 否 | 2026-07-08 |
-| `pytz-deprecation-shim` | 0.1.0.post0 | 其他 | 否 | 2026-07-03 |
-| `pytzdata` | 2020.1 | 其他 | 否 | 2026-07-13 |
-| `pyu2f` | 0.1.5 | 其他 | 否 | 2026-08-05 |
-| `pyubx2` | 1.3.5 | 其他 | 否 | 2026-07-13 |
-| `pyuca` | 1.2 | 其他 | 否 | 2026-07-07 |
-| `pyucalgarysrs` | 1.26.4 | 其他 | 否 | - |
-| `pyudev` | 0.24.5 | 其他 | 否 | - |
-| `pyudorandom` | 1.0.0 | 其他 | 否 | 2026-08-18 |
-| `pyufunc` | 0.5.1 | 其他 | 否 | - |
-| `pyulog` | 1.2.4 | 其他 | 否 | 2026-09-09 |
-| `pyunfoldedcircleremote` | 0.16.2 | 其他 | 否 | - |
-| `pyunigen` | 2.5.8 | 其他 | 是 | - |
-| `pyunormalize` | 15.0.0 | 其他 | 否 | 2026-08-19 |
-| `pyunormalize` | 17.0.0 | 其他 | 否 | 2026-07-03 |
-| `pyunpack` | 0.3 | 其他 | 否 | 2026-08-29 |
-| `pyunwrap` | 0.0.4 | 其他 | 是 | 2026-07-28 |
-| `pyupgrade` | 3.21.2 | 其他 | 否 | 2026-07-04 |
-| `pyuri` | 0.3.1 | 其他 | 否 | 2026-07-09 |
-| `pyusb` | 1.3.1 | 其他 | 是 | - |
-| `pyuspto` | 0.5.5 | 其他 | 否 | 2026-08-10~08-11 |
-| `pyUSPTO` | 0.5.7 | 其他 | 否 | - |
-| `pyutil` | 3.4.1 | 其他 | 否 | 2026-08-31 |
-| `pyutilkit` | 0.13.0 | 其他 | 否 | 2026-08-28 |
-| `pyutils_hep` | 0.2.2 | 其他 | 否 | - |
-| `pyUTSAlgorithms` | 0.2.1 | 其他 | 否 | - |
-| `pyutube` | 1.6.21 | 其他 | 否 | - |
-| `pyuutils` | 0.0.1 | 其他 | 是 | 2026-07-28 |
-| `pyuwsgi` | 2.0.30.post1 | 其他 | 是 | - |
-| `pyvalon` | 0.1.1 | 其他 | 否 | - |
-| `PyVantagePro_MarcoGos` | 0.3.28 | 其他 | 否 | - |
-| `pyvariot` | 0.2.3 | 其他 | 否 | - |
-| `pyvcd` | 0.4.1 | 其他 | 否 | 2026-07-09 |
-| `pyvcell` | 0.4.0 | 其他 | 否 | - |
-| `pyvcg` | 1.0.12 | 其他 | 否 | - |
-| `pyvearch` | 3.5.6 | 其他 | 否 | - |
-| `pyvelociraptor` | 0.1.14 | 其他 | 否 | 2026-09-13 |
-| `pyvelocity` | 0.9.1 | 其他 | 否 | - |
-| `pyvenezuela` | 0.0.5 | 其他 | 否 | - |
-| `pyventus` | 0.8.0 | 其他 | 否 | 2026-07-05 |
-| `pyvenvmerge` | 1.0.0 | 其他 | 是 | - |
-| `pyvergeos` | 1.2.3 | 其他 | 否 | - |
-| `pyvers` | 0.2.3 | 其他 | 否 | 2026-07-15 |
-| `pyvespa` | 1.2.7 | 其他 | 否 | - |
-| `pyvex` | 10.0.4 | 其他 | 是 | - |
-| `pyvex` | 9.2.46 | 其他 | 是 | 2026-06-17 |
-| `pyvex` | 9.3.3 | 其他 | 是 | - |
-| `pyvex` | 9.3.4 | 其他 | 是 | 2026-09-11 |
-| `pyvgx` | 3.8.0 | 其他 | 是 | - |
-| `pyvhacd` | 0.0.2 | 其他 | 是 | 2026-08-18 |
-| `pyVHDLModel` | 0.39.0 | 其他 | 否 | 2026-09-14 |
-| `pyvi` | 0.1.1 | 其他 | 否 | 2026-09-09 |
-| `PyViCare` | 2.61.0 | 其他 | 否 | 2026-09-14 |
-| `pyvider` | 0.5.0 | 其他 | 否 | - |
-| `pyvider-components` | 0.4.0 | 其他 | 否 | - |
-| `pyvider-cty` | 0.5.0 | 其他 | 否 | - |
-| `pyvider-rpcplugin` | 0.4.1 | 其他 | 否 | - |
-| `pyview-web` | 0.9.0 | Web 与网络 | 否 | - |
-| `pyviewfactor` | 1.1.0 | 其他 | 否 | - |
-| `pyvinecopulib` | 0.7.6 | 其他 | 是 | 2026-08-18 |
-| `pyvips-binary` | 8.18.5 | 其他 | 是 | 2026-09-09 |
-| `pyvisa` | 1.16.2 | 其他 | 否 | 2026-09-10 |
-| `PyVISA-py` | 0.8.1 | 其他 | 否 | - |
-| `pyvisa-sim` | 0.7.1 | 其他 | 否 | 2026-07-08 |
-| `pyvisca` | 0.1.9 | 其他 | 否 | - |
-| `pyvista-cad` | 0.0.5 | 其他 | 否 | - |
-| `pyvista-js` | 0.15.1 | 其他 | 否 | - |
-| `pyvista-trimesh` | 0.1.0 | 其他 | 否 | - |
-| `pyvista-tui` | 0.1.7 | 其他 | 否 | - |
-| `pyvista-validation` | 0.2.2 | 其他 | 是 | 2026-09-08 |
-| `pyvista-wasm` | 0.11.0 | 其他 | 否 | - |
-| `pyvista-zstd` | 0.3.1 | 其他 | 是 | - |
-| `pyVisualCrossing` | 1.0.2 | 其他 | 否 | - |
-| `PyVisualFields` | 2.0.9 | 其他 | 否 | - |
-| `pyvium` | 0.3.0rc3 | 其他 | 是 | - |
-| `pyviz-comms` | 3.0.6 | 其他 | 否 | 2026-08-08 |
-| `pyviz3d` | 0.5.2 | 其他 | 否 | - |
-| `PyVLCB` | 0.2.8 | 其他 | 否 | - |
-| `pyvlx` | 0.2.36 | 其他 | 否 | 2026-09-13 |
-| `pyvmaf` | 1.0.0a1 | 其他 | 否 | 2026-07-31 |
-| `PyVMCON` | 2.4.2 | 其他 | 否 | 2026-08-30 |
-| `pyvmomi` | 2014.1.1 | 其他 | 否 | 2026-07-17 |
-| `pyvmomi` | 9.1.1.0 | 其他 | 否 | - |
-| `pyvo` | 1.9.1 | 其他 | 否 | 2026-09-09 |
-| `pyvolca` | 0.9.2 | 其他 | 否 | - |
-| `pyvoro-bazan` | 1.0.5 | 其他 | 是 | 2026-07-31 |
-| `pyvoronoi` | 1.2.8 | 其他 | 是 | 2026-07-31 |
-| `pyvpmr` | 260322 | 其他 | 是 | 2026-09-08 |
-| `pyvrl` | 0.0.2 | 其他 | 是 | 2026-08-04 |
-| `PyVRML97-accelerate` | 2.3.4b3 | 其他 | 是 | - |
-| `pyvroom` | 1.15.2 | 其他 | 是 | 2026-09-04 |
-| `pyvulnerabilitylookup` | 4.4.0 | 其他 | 否 | - |
-| `pyvulscan` | 0.1.11 | 其他 | 否 | - |
-| `pyvyos` | 0.4.1 | 其他 | 否 | - |
-| `pywa` | 4.2.1 | 其他 | 否 | 2026-08-28 |
-| `pywaclient` | 1.7.0 | 其他 | 否 | - |
-| `pywalfox` | 2.9.0 | 其他 | 否 | 2026-08-25 |
-| `pywander` | 0.12.2 | 其他 | 否 | - |
-| `pywander-text` | 0.3.2 | 其他 | 否 | - |
-| `pywasm` | 2.2.3 | 其他 | 否 | - |
-| `pywatchman-unofficial` | 1.5.0 | 其他 | 是 | 2026-09-09 |
-| `pywaterflood` | 0.3.4 | 其他 | 是 | 2026-07-31 |
-| `pywaterinfo` | 0.9.0 | 其他 | 否 | - |
-| `PyWavelets` | 1.9.0 | 其他 | 是 | 2026-07-22 |
-| `PyWaves-Curve25519` | 1.0.4 | 其他 | 是 | 2026-08-16 |
-| `pywayne` | 1.0.1.6.7 | 其他 | 否 | - |
-| `pywbemtools` | 1.4.0 | 其他 | 否 | - |
-| `pywcmp` | 0.14.4 | 其他 | 否 | - |
-| `pyweatherflow-forecast` | 1.2.1 | 其他 | 否 | - |
-| `pywebapp-native` | 2.4.0 | 其他 | 否 | - |
-| `pywebasto` | 3.0.0 | 其他 | 否 | - |
-| `pyweber` | 1.6.4 | 其他 | 否 | 2026-08-30 |
-| `pywebio` | 1.8.4 | 其他 | 否 | - |
-| `pywebpack` | 2.3.0 | 其他 | 否 | 2026-09-13 |
-| `pywebpush` | 2.3.0 | 其他 | 否 | 2026-08-27 |
-| `pywebview` | 6.2.1 | 其他 | 是 | - |
-| `PyWebWinUI3` | 1.2.5 | 其他 | 否 | 2026-08-31 |
-| `pywfa` | 0.5.1 | 其他 | 是 | - |
-| `pywhispercpp` | 1.5.1 | 其他 | 是 | - |
-| `pywidevine` | 1.9.0 | 其他 | 否 | 2026-08-08 |
-| `pywiim` | 2.3.6 | 其他 | 否 | 2026-09-14 |
-| `PyWinBox` | 0.7 | 其他 | 是 | - |
-| `pywincalc` | 3.3.1 | 其他 | 是 | - |
-| `pywincode` | 0.1.0 | 其他 | 是 | 2026-07-28 |
-| `pywinmake` | 0.5.11 | 其他 | 否 | - |
-| `pywinrm` | 0.5.0 | 其他 | 否 | 2026-08-27 |
-| `pywire` | 0.14.4 | 其他 | 否 | 2026-07-31 |
-| `pywire-language-server` | 0.7.2 | 其他 | 是 | - |
-| `pywis-pubsub` | 0.13.0 | 其他 | 否 | - |
-| `pywisetransfer` | 0.3.4.3 | 其他 | 否 | - |
-| `pywizlight` | 0.6.6 | 其他 | 否 | 2026-08-25 |
-| `pywmspro` | 0.4.2 | 其他 | 否 | 2026-09-13 |
-| `pyworld` | 0.3.5 | 其他 | 否 | 2026-08-06 |
-| `pyworld` | 0.3.6 | 其他 | 是 | 2026-08-31 |
-| `pyworxcloud` | 6.4.2 | 其他 | 否 | 2026-07-15 |
-| `pywr` | 1.31.1 | 其他 | 是 | 2026-08-25 |
-| `PyWSGIRef` | 1.1.19 | 其他 | 否 | - |
-| `pywttr` | 4.0.2 | 其他 | 否 | - |
-| `pywttr-models` | 2.0.7 | 其他 | 否 | - |
-| `pyx` | 0.17 | 其他 | 否 | 2026-07-13 |
-| `pyx-poetry` | 1.31.1.post1 | 开发工具与测试 | 否 | - |
-| `pyx-webservice` | 1.31.1 | 其他 | 否 | - |
-| `pyx12` | 4.0.0 | 其他 | 否 | 2026-07-07 |
-| `pyx3270` | 0.1.23 | 其他 | 否 | - |
-| `pyxai` | 2.0.1 | 其他 | 是 | - |
-| `pyxarr` | 0.5.1 | 其他 | 否 | - |
-| `pyxattr` | 0.8.1 | 其他 | 是 | 2026-09-09 |
-| `PyXB-X` | 1.2.6.4 | 其他 | 否 | - |
-| `pyxcc` | 0.1.1 | 其他 | 是 | 2026-07-28 |
-| `pyxcp` | 0.29.17 | 其他 | 是 | - |
-| `pyxdameraulevenshtein` | 1.10.0 | 其他 | 是 | 2026-08-02 |
-| `pyxdelta` | 0.2.3 | 其他 | 是 | 2026-07-28 |
-| `pyxdf` | 1.17.5 | 其他 | 否 | - |
-| `pyxdg` | 0.28 | 其他 | 否 | 2026-08-27 |
-| `pyxdia` | 0.1.1 | 其他 | 是 | - |
-| `pyxel` | 2.9.9 | 其他 | 是 | - |
-| `pyxel_sim` | 3.0.2 | 其他 | 否 | - |
-| `pyxero` | 0.9.5 | 其他 | 否 | 2026-07-17 |
-| `pyxform` | 4.5.0 | 其他 | 否 | 2026-09-15 |
-| `pyxirr` | 0.10.8 | 其他 | 是 | 2026-07-09 |
-| `pyxle-framework` | 0.8.0 | 其他 | 否 | - |
-| `pyxle-langkit` | 0.3.5 | 其他 | 否 | - |
-| `pyxll` | 5.12.4 | 其他 | 否 | 2026-08-25 |
-| `pyxllib` | 4.53 | 其他 | 是 | - |
-| `pyxlsb` | 1.0.10 | 其他 | 否 | 2026-07-05 |
-| `pyxmipp3` | 0.4.0 | 其他 | 是 | - |
-| `pyxorfilter` | 1.1.2 | 其他 | 是 | 2026-08-01 |
-| `pyxpg` | 0.4.0 | 其他 | 是 | - |
-| `pyxsim` | 4.5.0 | 其他 | 是 | - |
-| `pyxsql` | 1.21.0 | 其他 | 是 | 2026-09-09 |
-| `pyxtabond2` | 0.0.1 | 其他 | 否 | - |
-| `pyxxl` | 0.4.8 | 其他 | 否 | - |
-| `PyYAML` | 5.3 | 其他 | 是 | - |
-| `PyYAML` | 5.3.1 | 其他 | 是 | - |
-| `PyYAML` | 5.4.1 | 其他 | 否 | 2026-09-09 |
-| `PyYAML` | 6.0 | 其他 | 是 | 2026-08-16 |
-| `PyYAML` | 6.0.1 | 其他 | 是 | 2026-08-16 |
-| `PyYAML` | 6.0.2 | 其他 | 是 | 2026-09-09 |
-| `PyYAML` | 6.0.3 | 其他 | 是 | 2026-07-21 |
-| `pyyaml-env-tag` | 1.1 | 其他 | 否 | 2026-07-01 |
-| `PyYAML-ft` | 8.0.0 | 其他 | 是 | 2026-08-16 |
-| `pyyardian` | 1.4.1 | 其他 | 否 | 2026-08-25 |
-| `pyytlounge` | 3.4.0 | 其他 | 否 | 2026-08-25 |
-| `pyzabbix` | 1.3.1 | 其他 | 否 | 2026-07-05 |
-| `pyzag` | 2.0.0 | 其他 | 否 | 2026-09-09 |
-| `pyzbc2014` | 0.0.2 | 其他 | 是 | 2026-08-16 |
-| `pyzenkit` | 0.67 | 其他 | 否 | - |
-| `pyzeo` | 0.2.0 | 其他 | 是 | 2026-08-16 |
-| `pyzint` | 0.1.10 | 其他 | 是 | - |
-| `pyzipper` | 0.4.0 | 其他 | 否 | - |
-| `pyzk` | 0.9 | 其他 | 否 | 2026-07-16 |
-| `pyzlc` | 2.2.4 | 其他 | 否 | - |
-| `pyzm` | 2.5.1 | 其他 | 否 | - |
-| `pyzmq` | 26.2.0 | 其他 | 是 | - |
-| `pyzmq` | 26.4.0 | 其他 | 是 | 2026-06-06 |
-| `pyzmq` | 27.1.0 | 其他 | 是 | 2026-06-06 |
-| `pyzmq` | 27.2.0 | 其他 | 是 | 2026-09-09 |
-| `pyzotero` | 1.15.1 | 其他 | 否 | 2026-09-09 |
-| `pyzstd` | 0.16.2 | 其他 | 是 | - |
-| `pyzstd` | 0.19.1 | 其他 | 否 | 2026-08-11 |
-| `pyzx` | 0.10.5 | 其他 | 否 | 2026-08-25 |
-| `pyzxing` | 1.2.2 | 其他 | 否 | - |
-| `pyzzle` | 2024.1.4 | 其他 | 是 | 2026-08-25 |
-| `pz-rail-cmnn` | 2.0.2 | 其他 | 否 | - |
-| `pz-rail-pipelines` | 2.0.2 | 其他 | 否 | - |
-| `pz-rail-sklearn` | 2.0.3 | AI 与机器学习 | 否 | - |
-| `pz-rail-tpz` | 2.1.2 | 其他 | 否 | - |
-| `pzflow` | 4.0.0 | 其他 | 否 | - |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `p-brain` | 3.1.7 | 其他 | 否 | - | 3.12 |
+| `p-template-generator` | 1.2.21 | 其他 | 否 | - | 3.12 |
+| `p115center-sdk` | 0.0.17 | 其他 | 是 | - | 3.12 |
+| `p115cipher` | 0.0.5.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `p115client` | 0.0.9.6.5.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `p115oss` | 0.1.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `p115tinydav` | 0.0.5.5.1 | 其他 | 否 | - | 3.12 |
+| `p123api` | 3.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `p123client` | 0.0.9.4 | 其他 | 否 | - | 3.12 |
+| `p2api` | 1.1.9 | 其他 | 否 | - | 3.12 |
+| `p2bit` | 0.1.62 | 其他 | 否 | - | 3.12 |
+| `p2pclient` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `p3lib` | 1.1.169 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `p4cmd` | 2.11.2 | 其他 | 否 | - | 3.12 |
+| `p4p` | 4.2.2 | 其他 | 是 | - | 3.12 |
+| `p4tools` | 0.23.0 | 其他 | 否 | - | 3.12 |
+| `p95` | 0.15.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `p_tqdm` | 1.4.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `paas_service` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `pabo` | 0.1.3 | 其他 | 是 | 2026-09-02 | 3.12, 3.13, 3.14, 3.15 |
+| `pabulib-checker` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `pacifico` | 0.0.9.43 | 其他 | 否 | - | 3.12 |
+| `package-alert` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `package-events-bus` | 0.1.45 | 其他 | 否 | - | 3.12 |
+| `package-scripts` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `package-utils` | 0.8.5 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `packagediscovery` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `packageurl-python` | 0.17.6 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `packaging` | 26.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `packaging-legacy` | 23.0.post0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `packbits` | 0.6 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `packet-framing` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `Packet_isp` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `packflow` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `packify` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `packingcubes` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `packmol` | 21.2.3 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `packmol-memgen-minimal` | 1.1.24 | 其他 | 否 | - | 3.12 |
+| `packt` | 1.10.8 | 其他 | 否 | - | 3.12 |
+| `pacs008` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `pacs008-mcp` | 0.0.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `pact-agents` | 1.2.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pact-passport` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pact-python-cli` | 2.6.0.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pact-python-ffi` | 0.5.4.1 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `pactown` | 0.1.173 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pactus-grpc` | 1.16.0 | Web 与网络 | 否 | - | 3.12 |
+| `padacioso` | 2.2.6a1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `paddle-python-sdk` | 1.15.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `paddle_bfloat` | 0.1.7 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `paddleocr` | 3.7.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `paddlepaddle` | 3.5.0 | 其他 | 是 | 2026-07-21 | 3.12 |
+| `paddlex` | 3.7.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `padmy` | 0.29.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pafy` | 0.5.5 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `page-dewarp` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `page_book_generator` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `pagebar` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `pagefind` | 1.5.2 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pagefind-bin` | 1.5.2 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pagefind-bin-extended` | 1.5.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pagent` | 0.7.24 | 其他 | 否 | - | 3.12 |
+| `pagerduty` | - | 其他 | 否 | - | 3.12 |
+| `pagerduty` | 7.0.1 | 其他 | 否 | - | 3.12 |
+| `pagerduty-mcp` | 1.1.0 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `pagetomd` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `pageviewapi` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `paginate` | 0.5.7 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `paho-mqtt` | 1.6.1 | 基础设施与云服务 | 否 | 2026-08-18 | 3.12 |
+| `paho-mqtt` | 2.1.0 | 基础设施与云服务 | 否 | 2026-08-18 | 3.12 |
+| `paicorelib` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pain001` | 0.0.60 | 其他 | 否 | - | 3.12 |
+| `painted` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `paircode` | 0.14.3 | 其他 | 否 | - | 3.12 |
+| `pait` | 1.2 | 其他 | 否 | - | 3.12 |
+| `pajgps-api` | 0.4.0 | Web 与网络 | 否 | 2026-09-15 | 3.12 |
+| `paka.breadcrumbs` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `paka.cmark` | 2.4.1 | 其他 | 是 | - | 3.12 |
+| `paka.feedgenerator` | 1.5.2 | 其他 | 否 | - | 3.12 |
+| `paka.webstatic` | 3.3.2 | 其他 | 否 | - | 3.12 |
+| `paker` | 2.0.0 | 其他 | 是 | 2026-09-15 | 3.12, 3.13, 3.14, 3.15 |
+| `pakgender` | 0.1.61 | 其他 | 否 | - | 3.12 |
+| `palace-opds` | 45.3.0 | 其他 | 否 | - | 3.12 |
+| `palaia` | 2.8.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `palb-py` | 0.1.2 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `palfrey` | 0.2.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `Palima` | 1.15.6 | 其他 | 否 | - | 3.12 |
+| `palinex` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `palinode` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `palisade` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `pallets-sphinx-themes` | 2.5.0 | 开发工具与测试 | 否 | 2026-07-27 | 3.12 |
+| `PaLM-rlhf-pytorch` | 0.7.5 | AI 与机器学习 | 否 | 2026-08-28 | 3.12 |
+| `palmerpenguins` | 0.1.6 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `palmwtc` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `pals_schema` | 0.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pam-python` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pamda` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `pami` | 2026.7.29.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pamqp` | 4.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pan-airs-api-mgmt-sdk` | 0.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `pan-aisecurity` | 0.11.0 | 基础设施与云服务 | 否 | 2026-08-28 | 3.12 |
+| `pan-os-python` | 1.13.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pan-scm-cli` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pan-scm-sdk` | 0.15.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `panasonic_ac_models` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `pancake-framework` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `pancakes-orm` | 6.2.10 | 数据库与存储 | 否 | - | 3.12 |
+| `pancalc-tools` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `pancharts` | 0.1.8.2 | 其他 | 否 | - | 3.12 |
+| `panchi` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `panda-client-light` | 2.0.6 | 其他 | 否 | - | 3.12 |
+| `panda-pytest-assertions` | 0.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `panda-ronin` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `panda3d-interrogate` | 0.11.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pandadock` | 4.1.1 | 其他 | 否 | - | 3.12 |
+| `pandamap` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `pandapipes` | 0.14.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pandapower` | 3.5.6 | 其他 | 否 | - | 3.12 |
+| `pandaprobe` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pandare` | 1.8.85 | 其他 | 否 | - | 3.12 |
+| `pandas` | 1.5.3 | 数据科学与计算 | 是 | 2026-08-19 | 3.12 |
+| `pandas` | 2.1.4 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `pandas` | 2.2.2 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `pandas` | 2.2.3 | 数据科学与计算 | 是 | 2026-08-05 | 3.12 |
+| `pandas` | 2.3.1 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `pandas` | 2.3.3 | 数据科学与计算 | 是 | 2026-08-05 | 3.12, 3.13, 3.14, 3.15 |
+| `pandas` | 3.0.0 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `pandas` | 3.0.2 | 数据科学与计算 | 是 | 2026-06-09 | 3.12 |
+| `pandas` | 3.0.3 | 数据科学与计算 | 是 | 2026-07-23 | 3.12 |
+| `pandas` | 3.0.5 | 数据科学与计算 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `pandas` | 3.1.1 | 数据科学与计算 | 是 | - | 3.13, 3.14, 3.15 |
+| `pandas-access` | 0.0.1 | 数据科学与计算 | 否 | 2026-07-09 | 3.12 |
+| `pandas-checks` | 2.0.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-contract` | 0.11.5 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-flavor` | 0.8.1 | 数据科学与计算 | 否 | 2026-07-04 | 3.12 |
+| `pandas-gbq` | 0.35.1 | 数据科学与计算 | 否 | 2026-09-14 | 3.12 |
+| `pandas-openscm` | 0.9.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-plink` | 2.3.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `pandas-sns-2-part1` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-sns-2-part3` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-sns-2-part4` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-sns-2-part5` | 0.9.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-summary` | 0.2.0 | 数据科学与计算 | 否 | 2026-07-09 | 3.12 |
+| `pandas-ta` | 0.4.71b0 | 数据科学与计算 | 否 | 2026-08-08 | 3.12 |
+| `pandas-ta-classic` | 0.8.32 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandas-vet` | 2023.8.2 | 数据科学与计算 | 否 | 2026-07-16 | 3.12 |
+| `pandas_market_calendars` | 5.4.0 | 数据科学与计算 | 否 | 2026-08-27 | 3.12 |
+| `pandasv2` | 2.4.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `pandavro` | 1.9.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pandm` | 0.23.0 | 其他 | 否 | - | 3.12 |
+| `pandoc` | 2.4 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pandoc-cli-ohos` | 3.9 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `pandoc-include` | 1.4.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pandoc-numbering` | 3.6.0.0 | 其他 | 否 | - | 3.12 |
+| `pandoc-tex-numbering` | 1.3.4 | 其他 | 否 | - | 3.12 |
+| `pandocfilters` | 1.4.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pandocfilters` | 1.5.1 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pandora` | 1.8.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pandora-tiktoken` | 0.3.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pandora_plugin_libsgm` | 1.5.8 | 其他 | 否 | - | 3.12 |
+| `pandoraPlugintools-basic` | 1.1.1 | 其他 | 是 | - | 3.12 |
+| `panel-compiler` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `panel-flowdash` | 0.1.0b5 | 其他 | 否 | - | 3.12 |
+| `panel-live-server` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `panel-material-ui` | 0.14.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `panel-tiles` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `panelsplit` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `panen-tweet` | 7.10.2026.2 | 其他 | 否 | - | 3.12 |
+| `panflute` | 2.3.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pangaeapy` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pangram-sdk` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pangres` | 4.2.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pangu` | 5.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `panmetis` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `panoptes-ui` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `panoptes-utils` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `panopticas` | 0.0.19 | 其他 | 否 | - | 3.12 |
+| `panorama-super-cli` | 1.12.1 | 其他 | 否 | - | 3.12 |
+| `panphon` | 0.22.2 | 其他 | 否 | - | 3.12 |
+| `pansi` | 2024.11.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `panta-sim` | 1.6.0 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `panther` | 5.5.0 | 其他 | 否 | - | 3.12 |
+| `panxpress` | 0.2.2.2 | 其他 | 是 | - | 3.12 |
+| `panzi-json-logic` | 1.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `PAOFLOW` | 2.9.3 | 其他 | 否 | - | 3.12 |
+| `paper-distiller` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `paper-docx` | 0.1.2 | 通用办公 | 否 | - | 3.12 |
+| `paper-mcp` | 0.7.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `paper-plane-x-cli` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `paper-pptx` | 0.1.2 | 通用办公 | 否 | - | 3.12 |
+| `paper-qa` | 2026.8.12 | 其他 | 否 | - | 3.12 |
+| `paper-xlsx` | 0.2.0 | 通用办公 | 否 | - | 3.12 |
+| `paperless-asn-qr-codes` | 0.6.1.dev6 | 其他 | 否 | - | 3.12 |
+| `papermill` | 2.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `paperproof-mcp` | 0.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `papers-cli` | 2.17.2 | 其他 | 否 | - | 3.12 |
+| `papis` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `papr_memory` | 2.28.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `papycli` | 0.18.1 | 其他 | 否 | - | 3.12 |
+| `par-cli-tts` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `par-sieve` | 1.5.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `par2-circadian` | 1.1.8 | 其他 | 否 | - | 3.12 |
+| `par_ai_core` | 0.5.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `par_infini_sweeper` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `paracelsus` | 0.15.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `paraclient` | 1.37.5 | 其他 | 否 | - | 3.12 |
+| `parad` | 2.2.3 | 其他 | 否 | - | 3.12 |
+| `paradex-py` | 0.6.3 | 其他 | 是 | - | 3.12 |
+| `paradict` | 0.0.16 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `paradigma` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `paradoxmachines-dlt-sources` | 0.1.0a9 | 其他 | 否 | - | 3.12 |
+| `paragraphs` | 1.0.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `parajax` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `parallel-pandas` | 0.8 | 数据科学与计算 | 否 | 2026-08-29 | 3.12 |
+| `parallel-sparse-tools` | 0.2.5 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14 |
+| `parallel-web-tools` | 0.9.2 | Web 与网络 | 否 | 2026-09-15 | 3.12 |
+| `parallelhours-mcp` | 0.2.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `parallelworkloads` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `parallelworks-client` | 7.91.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `param` | 2.4.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `parameter-decorators` | 0.0.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `parameter-expansion-patched` | 0.3.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `parameterized` | 0.9.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `parametrix` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `parametrize` | 0.1.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `parametrize-from-file` | 0.21.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `paramiko` | 5.0.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `paramiko` | 5.1.0 | 其他 | 是 | - | 3.12 |
+| `paramiko-cloud` | 2.0.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `paramrf` | 0.32.0 | 其他 | 是 | - | 3.12 |
+| `paramsx` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `paramz` | 0.10.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `parao` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `parasail` | 1.3.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `paraug` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `parax` | 0.10.6 | 其他 | 否 | - | 3.12 |
+| `parcllabs` | 1.18.0 | 其他 | 否 | - | 3.12 |
+| `parfive` | 2.3.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `parfor` | 2026.5.0 | 其他 | 否 | - | 3.12 |
+| `parglare` | 0.21.1 | 其他 | 否 | - | 3.12 |
+| `parityos` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `parkapi_sources` | 0.38.5 | 其他 | 否 | - | 3.12 |
+| `parllama` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `ParmEd` | 4.3.1 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `parody-web` | 0.68.0 | Web 与网络 | 否 | 2026-08-28 | 3.12 |
+| `PAROS` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `parproc` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `parq-cli` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `parq-tools` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `parquet-py` | 0.2.1b0 | 数据科学与计算 | 是 | 2026-07-31 | 3.12 |
+| `parrygg` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `parsable` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `parse` | 1.22.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `parse-1c-build` | 7.0.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `parse-accept-language` | 0.1.2 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `parse-changelog` | 1.0.11 | 其他 | 否 | - | 3.12 |
+| `parse-sdk` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `parse-trial-labs` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `parse-type` | 0.6.6 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `parse_qwantz` | 2026.5.3 | 其他 | 否 | - | 3.12 |
+| `parse_qwantz` | 2026.8.0 | 其他 | 否 | - | 3.12 |
+| `parsec` | 3.17 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `parsedatetime` | 2.6 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `parsedmarc` | 11.0.3 | 其他 | 否 | - | 3.12 |
+| `parseforge` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `parsehub` | 2.1.11 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `parsel` | 1.11.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `parsel_text` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `parsely-dip` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `parseur-py` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `parsimoney` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `parsimonious` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `parsimonious` | 0.9.0 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `parsimony-sec-edgar` | 0.0.2 | 其他 | 否 | - | 3.12 |
+| `parsley` | 1.3 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `parsnip-cif` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `parso` | 0.8.7 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `parsy` | 2.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `partd` | 1.4.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `partest` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `parth-dl` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `partial-injector` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `partial-json-fixer` | 0.5.3 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `partial-json-parser` | 0.2.1.1.post7 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `partialjson` | 1.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `particle` | 1.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `partition_igraph` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `partnermax` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `PartSegCore_compiled_backend` | 0.15.14 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `parutils` | 1.3.7 | 其他 | 否 | - | 3.12 |
+| `parver` | 1 | 其他 | 否 | - | 3.12 |
+| `parver` | 1.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `parxy` | 0.12.4 | 其他 | 否 | - | 3.12 |
+| `pashudhan_ai` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `passacre` | 1.0.0 | 其他 | 是 | 2026-08-29 | 3.12, 3.13, 3.14, 3.15 |
+| `passagemath-benzene` | 10.8.9 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `passagemath-bliss` | 10.8.9 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `passagemath-bootstrap` | 10.8.10rc1 | 其他 | 是 | - | 3.12 |
+| `passagemath-brial` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-buckygen` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-categories` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-categories` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14 |
+| `passagemath-categories` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-cddlib` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-cddlib` | 10.8.9 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `passagemath-cliquer` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-cmr` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-combinat` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14 |
+| `passagemath-conf` | 10.8.7 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `passagemath-conf` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-coxeter3` | 10.8.9 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-database-cunningham` | 10.8.10rc1 | 数据库与存储 | 否 | - | 3.12 |
+| `passagemath-database-kohel` | 10.8.10rc1 | 数据库与存储 | 否 | - | 3.12 |
+| `passagemath-database-mutation-class` | 10.8.10rc1 | 数据库与存储 | 否 | - | 3.12 |
+| `passagemath-database-odlyzko-zeta` | 10.8.10rc1 | 数据库与存储 | 是 | - | 3.12 |
+| `passagemath-database-stein-watkins-mini` | 10.8.10rc1 | 数据库与存储 | 是 | - | 3.12 |
+| `passagemath-database-symbolic-data` | 10.8.10rc1 | 数据库与存储 | 否 | - | 3.12 |
+| `passagemath-ecl` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-ecl` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-eclib` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-environment` | 10.8.10rc1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `passagemath-flint` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-frobby` | 10.8.7 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `passagemath-gap` | 10.5.49 | 其他 | 是 | - | 3.12 |
+| `passagemath-gap` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-gap-pkg-agt-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - | 3.12 |
+| `passagemath-gap-pkg-caratinterface` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-gap-pkg-cddinterface` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-gap-pkg-ctbllib-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-ctbllib-data` | 10.8.7 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-curlinterface` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-difsets-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - | 3.12 |
+| `passagemath-gap-pkg-factint-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 | 3.12 |
+| `passagemath-gap-pkg-float` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-irredsol-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - | 3.12 |
+| `passagemath-gap-pkg-normalizinterface` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-numericalsgps-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-primgrp-data` | 10.8.10rc1 | 数据科学与计算 | 是 | 2026-09-18 | 3.12 |
+| `passagemath-gap-pkg-primgrp-data` | 10.8.7 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-rcwa-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-semigroups` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-sglppow-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - | 3.12 |
+| `passagemath-gap-pkg-simpcomp-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-smallgrp-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 | 3.12 |
+| `passagemath-gap-pkg-smallsemi-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-sonata-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-tomlib-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 | 3.12 |
+| `passagemath-gap-pkg-transgrp-data` | 10.8.10rc1 | 数据科学与计算 | 否 | 2026-08-30 | 3.12 |
+| `passagemath-gap-pkg-unitlib-data` | 10.8.10rc1 | 数据科学与计算 | 是 | - | 3.12 |
+| `passagemath-gap-pkg-yangbaxter-data` | 10.8.10rc1 | 数据科学与计算 | 否 | - | 3.12 |
+| `passagemath-gfan` | 10.8.9 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-giac` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-glpk` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-glucose` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-graphs` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-graphs` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-groups` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-gsl` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-highs` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-homfly` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-iml` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-kenzo` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-kissat` | 10.8.11 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `passagemath-latte-4ti2` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-lcalc` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-libbraiding` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-libbraiding` | 10.8.9 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-libecm` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-linbox` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-lrslib` | 10.8.9 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `passagemath-m4ri-m4rie` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-macaulay2-doc` | 10.8.10rc1 | 其他 | 是 | - | 3.12 |
+| `passagemath-maxima` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-mcqd` | 10.8.7 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `passagemath-meataxe` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-modules` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-modules` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-modules` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-msolve` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-msolve` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-nauty` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-ntl` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14 |
+| `passagemath-objects` | 10.8.10 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `passagemath-objects` | 10.8.11 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `passagemath-objects` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-objects` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14 |
+| `passagemath-objects` | 10.8.9 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-palp` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-pari` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-pari-elldata` | 10.8.10rc1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `passagemath-pari-galdata` | 10.8.10rc1 | 其他 | 否 | - | 3.12 |
+| `passagemath-pari-galpol` | 10.8.10rc1 | 其他 | 是 | - | 3.12 |
+| `passagemath-pari-nflistdata` | 10.8.10rc1 | 其他 | 否 | - | 3.12 |
+| `passagemath-pari-nftables` | 10.8.10rc1 | 其他 | 否 | - | 3.12 |
+| `passagemath-pari-seadata` | 10.8.10rc1 | 其他 | 是 | - | 3.12 |
+| `passagemath-pari-seadata-big` | 10.8.10rc1 | 其他 | 否 | - | 3.12 |
+| `passagemath-pari-seadata-small` | 10.8.10rc1 | 其他 | 否 | - | 3.12 |
+| `passagemath-planarity` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-plantri` | 10.8.11 | 其他 | 是 | - | 3.12 |
+| `passagemath-plot` | 10.8.7 | 数据科学与计算 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-polyhedra` | 10.8.13 | 其他 | 是 | - | 3.12 |
+| `passagemath-polyhedra` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-ppl` | 0.8.10.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `passagemath-ppl` | 0.8.10.3 | 其他 | 是 | - | 3.13, 3.14 |
+| `passagemath-primesieve-primecount` | 0.1.1.2 | 其他 | 是 | 2026-08-16 | 3.12, 3.14, 3.15 |
+| `passagemath-qepcad` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-rankwidth` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-rubiks` | 10.8.9 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `passagemath-schemes` | 10.8.7 | 其他 | 是 | - | 3.12 |
+| `passagemath-setup` | 10.8.10rc1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `passagemath-singular` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-sirocco` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-standard-no-symbolics` | 10.8.7 | 其他 | 是 | - | 3.12 |
+| `passagemath-sws2rst` | 10.8.10rc1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `passagemath-symbolics` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-sympow` | 10.8.9 | 其他 | 是 | - | 3.12 |
+| `passagemath-tachyon` | 10.8.7 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passagemath-tdlib` | 10.8.9 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `passagemath-topcom` | 10.8.6 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `passes-rs-py` | 4.0.2 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `passlib` | 1.7.4 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `passninja` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `passuth` | 0.3.3 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `password-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `password-gl` | 2.2.4 | 其他 | 否 | - | 3.12 |
+| `pastaq` | 0.11.5 | 其他 | 是 | - | 3.12 |
+| `Paste` | 3.10.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `PasteDeploy` | 3.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pastel` | 0.2.1 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `pastescript` | 3.7.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pastream` | 0.2.0.post2 | 其他 | 是 | - | 3.12 |
+| `patatt` | 0.8.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `patch` | 1.16 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `patch-cc` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `patch-manager` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `patch-ng` | 1.19.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `patch-package` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `patch-package-py` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `patchdiff` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `patchelf` | 0.18.0.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `patchelf` | 0.19.1.0 | 其他 | 是 | - | 3.12 |
+| `patcherctl` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `patcherly-connector` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `patchman` | 4.0.21 | 其他 | 否 | - | 3.12 |
+| `patchmatch-cython` | 0.1.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `patchradar` | 2026.8.30 | 其他 | 否 | - | 3.12 |
+| `patchright` | 1.64.1 | 其他 | 是 | - | 3.12 |
+| `patchvec` | 0.5.9.1 | 其他 | 否 | - | 3.12 |
+| `patchworks` | 2.6.2 | 其他 | 否 | - | 3.12 |
+| `patchy` | 2.10.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `patent-client-agents` | 0.26.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `path` | 17.1.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `path-and-address` | 2.0.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pathable` | 0.6.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pathbase` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `pathfinding-py` | 0.1.9 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pathlib` | 1.0.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pathlib-abc` | 0.5.2 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pathlib-artifactory` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `pathlib-mate` | 1.3.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pathlib2` | 2.3.7.post1 | 其他 | 否 | - | 3.12 |
+| `pathlib3x` | 2.0.3 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pathlibutil` | 0.3.8 | 其他 | 否 | - | 3.12 |
+| `pathling` | 9.8.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pathogen-embed` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pathsim` | 0.25.0 | 其他 | 否 | - | 3.12 |
+| `pathspec` | 1.1.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pathway-subtyping` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pathy` | 0.14.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pathy-svg` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `patiencediff` | 0.2.19 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `patient-safety-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `patito` | 0.8.6 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `patool` | 4.0.5 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `patroni` | 4.1.5 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `patsy` | 1.0.2 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pattern_agentic_messaging` | 1.5.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pawagent` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pawnlogic` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `paybridge-np` | 3.2.1 | 其他 | 否 | - | 3.12 |
+| `paybybot3` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `paygent` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `paygent-sdk` | 4.9.7 | 其他 | 否 | - | 3.12 |
+| `payi` | 0.1.0a183 | 其他 | 否 | - | 3.12 |
+| `payjpv2` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `payla-utils` | 0.3.26 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `paylinker-django` | 0.1.6 | Web 与网络 | 否 | - | 3.12 |
+| `payloop` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `paymcp` | 0.8.4 | 其他 | 否 | - | 3.12 |
+| `payment_infra` | 1.0.7 | 其他 | 否 | - | 3.12 |
+| `payments-py` | 1.15.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `paymentus-auth` | 1.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `paymentus-core` | 1.0.4 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `paynode-sdk-python` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `paypack-langchain` | 0.1.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `paypal-checkout-serversdk` | 1.0.3 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `paypalrestsdk` | 1.13.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `paypayopa` | 1.0.9 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `PayPaython-mobile` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `payrex-python` | 1.8.1 | 其他 | 否 | - | 3.12 |
+| `paytechuz` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `paytmchecksum` | 1.7.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `Payton` | 1.6.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `payu` | 1.3.4 | 其他 | 否 | - | 3.12 |
+| `pb_tool` | 3.5.2 | 其他 | 是 | - | 3.12 |
+| `pbat` | 0.0.28 | 其他 | 否 | - | 3.12 |
+| `pbi-enterprise-cli` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pbipandas` | 1.0.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `pbirb-mcp` | 0.4.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `pbkdf2` | 1.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pbpk-lite` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `PBQA` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pbr` | 7.1.0 | 其他 | 否 | - | 3.12 |
+| `pbreflect` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pbs-installer` | 2026.6.10 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pbspark` | 0.9.0 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `pbtools` | 0.47.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pbu` | 1.1.24 | 其他 | 否 | - | 3.12 |
+| `pbxproj` | 4.3.3 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `pca` | 2.10.2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `pca-b-stream` | 2026.1 | 其他 | 否 | - | 3.12 |
+| `pcaspy` | 0.8.1 | 其他 | 是 | - | 3.12 |
+| `pcbdraw` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pccm` | 0.4.16 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pcdl` | 4.1.6 | 其他 | 否 | - | 3.12 |
+| `pcell-mcp` | 0.5.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `pcell-sdk` | 0.1.19 | 其他 | 否 | - | 3.12 |
+| `pcg-springer-features` | 0.4 | 其他 | 否 | - | 3.12 |
+| `pchemlibrary` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `pci-dss-mcp` | 1.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `pcmflux` | 2.2.0 | 其他 | 是 | - | 3.12 |
+| `pcodec` | 1.0.2 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `pcodedmp` | 1.2.6 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pcons` | 0.27.0 | 其他 | 是 | - | 3.12 |
+| `pcrm-book` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `pcse` | 6.0.13 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pcst_fast` | 1.0.10 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pctheory` | 0.0.45 | 其他 | 否 | - | 3.12 |
+| `pctx-client` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `pcw_regrs_py` | 1.10.2 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `pd-code-connected-sum` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `pd-code-delete-nugatory` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pd-code-sanity` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `pd-code-to-diagram` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `pd-lfs` | 0.1.33 | 其他 | 否 | - | 3.12 |
+| `pdb-attach` | 3.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pdb-cpp` | 0.2.3 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `pdb-tools` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `pdb2pqr` | 3.7.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pdbe-mcp-server` | 1.1.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `pdbe-mmcif-validator` | 0.1.94 | 其他 | 否 | - | 3.12 |
+| `pdbp` | 1.8.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pdbr` | 0.9.7 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pddiktipy` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pddl` | 0.4.8 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pddlpy` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pdetransformer-ttt` | 0.0.1rc5 | AI 与机器学习 | 否 | - | 3.12 |
+| `pdex` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pdf-autofillr-mapper` | 1.0.11 | 通用办公 | 否 | - | 3.12 |
+| `pdf-helper` | 0.4.0 | 通用办公 | 否 | - | 3.12 |
+| `pdf-inspector` | 0.2.6 | 通用办公 | 是 | 2026-08-25 | 3.12 |
+| `pdf-inspector` | 1.24.0 | 通用办公 | 是 | - | 3.12 |
+| `pdf-maker` | 0.62.3 | 通用办公 | 否 | - | 3.12 |
+| `pdf-modifier-mcp` | 1.6.0 | 通用办公 | 否 | - | 3.12 |
+| `pdf-tools-ai-mcp` | 1.0.9 | 通用办公 | 否 | - | 3.12 |
+| `pdf-tools-mcp` | 0.1.4 | 通用办公 | 否 | 2026-07-04 | 3.12 |
+| `pdf-watermark` | 3.1.0 | 通用办公 | 否 | - | 3.12 |
+| `pdf2` | 0.1.8 | 通用办公 | 是 | - | 3.12 |
+| `pdf2` | 0.2.1 | 通用办公 | 是 | - | 3.12 |
+| `pdf2dcm` | 0.7.2 | 通用办公 | 否 | - | 3.12 |
+| `pdf2html-engine` | 1.0.6 | 通用办公 | 否 | - | 3.12 |
+| `pdf2image` | 1.17.0 | 通用办公 | 否 | 2026-07-05 | 3.12 |
+| `pdf2md-claude` | 0.5.0 | 通用办公 | 否 | - | 3.12 |
+| `pdf417gen` | 0.8.1 | 通用办公 | 否 | 2026-07-16 | 3.12 |
+| `pdf_oxide` | 0.3.77 | 通用办公 | 是 | - | 3.12 |
+| `pdfanalysis` | 0.1.24 | 通用办公 | 是 | - | 3.12 |
+| `pdfcrowd` | 6.7.0 | 通用办公 | 否 | 2026-08-25 | 3.12 |
+| `pdfdancer-client-python` | 3.0.2 | 通用办公 | 否 | - | 3.12 |
+| `pdfid` | 1.1.3 | 通用办公 | 否 | 2026-08-19 | 3.12 |
+| `pdfitdown` | 4.2.0 | 通用办公 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `PDFknife` | 2026.8.14.0 | 通用办公 | 否 | - | 3.12 |
+| `pdflinkcheck` | 1.5.16 | 通用办公 | 否 | 2026-08-28 | 3.12 |
+| `pdfluent` | 1.0.0b17.post5 | 通用办公 | 是 | - | 3.12 |
+| `PDFManagers` | 1.0.5 | 通用办公 | 否 | - | 3.12 |
+| `pdfminer-six` | 20260107 | 通用办公 | 否 | 2026-08-19 | 3.12 |
+| `pdfminer2` | 20151206 | 通用办公 | 否 | 2026-07-16 | 3.12 |
+| `pdfo` | 2.2.0 | 通用办公 | 是 | 2026-08-20 | 3.12 |
+| `pdfprep` | 0.2.2 | 通用办公 | 否 | - | 3.12 |
+| `PDFSentinel` | 3.0.1 | 通用办公 | 否 | - | 3.12 |
+| `pdfservices-sdk` | 4.2.0 | 通用办公 | 否 | 2026-08-08 | 3.12 |
+| `pdftopng` | 0.2.4 | 通用办公 | 是 | 2026-08-16 | 3.12 |
+| `pdftotext` | 2.2.2 | 通用办公 | 是 | - | 3.12 |
+| `pdftotext` | 4.0.0 | 通用办公 | 是 | 2026-08-02 | 3.12 |
+| `pdfxtmd` | 1.0.1 | 通用办公 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pdg` | 2026 | 其他 | 否 | - | 3.12 |
+| `pdg` | 2026.0 | 其他 | 否 | - | 3.12 |
+| `pdiff` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `pdip` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pdm` | 2.29.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pdm-backend` | 2.4.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pdm-bin-dir` | 1.0.7 | 其他 | 否 | - | 3.12 |
+| `pdm-build-locked` | 0.3.7 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pdm-datareader` | 2.5.5 | 其他 | 否 | - | 3.12 |
+| `pdm-dockerize` | 0.8.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pdm-pep517` | 1.1.4 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pdmt5` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `pdnsbackup` | 1.0.11 | Web 与网络 | 否 | - | 3.12 |
+| `pdoc3` | 0.11.6 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pdpyras` | 5.4.1 | 其他 | 否 | - | 3.12 |
+| `pdqhash` | 0.2.8 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pdr` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `pdstools` | 5.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pdsx` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `pe` | 0.6.0 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `peacepie` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `peachpayments-partner` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `peachpayments-partner-marshmallow` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `peagen` | 0.2.1.dev11 | 其他 | 否 | - | 3.12 |
+| `peagen_templset_vue` | 0.1.1.dev30 | 其他 | 否 | - | 3.12 |
+| `peak-sdk` | 1.27.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `peakrdl` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `peakrdl-cli` | 1.5.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `peakrdl-html` | 2.12.2 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `peakrdl-regblock` | 1.3.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `peakrdl-svd` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `peakrdl-systemrdl` | 1.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `peakrdl-uvm` | 2.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `peaks2utr` | 1.5.2 | 其他 | 否 | - | 3.12 |
+| `peaky-peek` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `peaky-peek-server` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `peaq-os-sdk` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pearmut` | 1.1.5 | 其他 | 是 | - | 3.12 |
+| `pebble` | 5.2.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pecan` | 1.8.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `peclet` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `peclet-dem` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `peclet-flow` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `peclet-morton` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `peclet-pnm` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `pedal` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `pedalboard` | 0.9.19 | 其他 | 是 | - | 3.12 |
+| `pedantic` | 3.0.5 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pedon` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `peebee` | 1.3.5 | 其他 | 否 | - | 3.12 |
+| `peek-python` | 26.1.6 | 其他 | 否 | - | 3.12 |
+| `peeler` | 0.11.4 | 其他 | 否 | - | 3.12 |
+| `peeringdb` | 2.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `peewee` | 3.13.3 | 数据库与存储 | 否 | 2026-08-03 | 3.12 |
+| `peewee` | 3.17.0 | 数据库与存储 | 是 | - | 3.12 |
+| `peewee` | 3.17.3 | 数据库与存储 | 否 | 2026-08-20 | 3.12 |
+| `peewee` | 3.17.8 | 数据库与存储 | 是 | - | 3.12 |
+| `peewee` | 3.17.9 | 数据库与存储 | 否 | 2026-06-09 | 3.12 |
+| `peewee-aio` | 3.1.6 | 数据库与存储 | 否 | - | 3.12 |
+| `peewee-async` | 2.1.0 | 数据库与存储 | 否 | - | 3.12 |
+| `peewee-migrate` | 1.15.0 | 数据库与存储 | 否 | 2026-08-05 | 3.12 |
+| `pefile` | 2021.5.13 | 其他 | 否 | - | 3.12 |
+| `pefile` | 2022.5.30 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `pefile` | 2024.8.26 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pegamoid` | 2.13.0 | 其他 | 是 | - | 3.12 |
+| `peh-dataguard` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `peh-model` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `peid` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `pelican` | 4.12.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `pelican-feed-planet` | 0.25.0 | 其他 | 否 | - | 3.12 |
+| `pelican-heatmap` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pelican-image-process` | 3.4.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pelican-katex` | 1.8.8 | 其他 | 否 | - | 3.12 |
+| `pelican-on-this-day` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pelican-osm` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `pelican-random-article` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pelican-summary-link` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pelican-tabular` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pelicun` | 3.10.0 | 其他 | 否 | - | 3.12 |
+| `pelorus` | 0.0.5 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pelorus-cli` | 0.0.5 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pem` | 23.1.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pemja` | 0.5.7 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `penaltyblog` | 1.11.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pendra` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pendulum` | 1.4.4 | 其他 | 是 | - | 3.12 |
+| `pendulum` | 1.5.1 | 其他 | 是 | - | 3.12 |
+| `pendulum` | 2.1.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pendulum` | 3.0.0 | 其他 | 是 | 2026-08-08 | 3.12 |
+| `pendulum` | 3.2.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pendulum` | 3.3.0 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `penelope-shell-handler` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `penguin-aaa` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `penguin-dal` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pengwann` | 0.5.2 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pentapy` | 1.4.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pentesttools` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pentool` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `penwings` | 0.3.0.dev3 | 其他 | 否 | - | 3.12 |
+| `peopledatalabs` | 6.4.13 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `pep440-rs` | 0.6.5 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pep508-rs` | 0.3.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pep562` | 1.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pep723-loader` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `pep8-naming` | 0.15.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pepcluster` | 0.1.7 | 其他 | 是 | - | 3.12 |
+| `pepe-cli` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `pephubclient` | 0.5.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pepip` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `pepper_c1` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `peppercompiler` | 0.1.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `peppercorn` | 0.6 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `peppermint-lang` | 0.4.0a2 | 其他 | 否 | - | 3.12 |
+| `peppy` | 0.40.8 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `peprock` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `peprs` | 0.2.5 | 其他 | 是 | - | 3.12 |
+| `perago` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `perceiver-pytorch` | 0.9.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `percemon` | 1.0.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `percentify` | 1.0.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `Perception` | 0.9.2 | 其他 | 是 | - | 3.12 |
+| `perceptron` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `perceptron-rust` | 0.1.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `percy-appium-app` | 2.0.8 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `percy-playwright` | 1.0.3 | 通用办公 | 否 | 2026-09-15 | 3.12 |
+| `percy-selenium` | 2.2.1 | 通用办公 | 否 | - | 3.12 |
+| `perf-analyzer` | 2.60.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `perfact-api-app-model` | 0.5 | Web 与网络 | 否 | - | 3.12 |
+| `perfact-zodbsync` | 26.5.0 | 其他 | 否 | - | 3.12 |
+| `perfect-strangers` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `perfetto` | 0.57.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `perfetto` | 0.57.2 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `perfmetrics` | 4.3.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `periodictable` | 2.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `perky` | 0.9.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `perl5` | 5.41.13 | 其他 | 是 | - | 3.12 |
+| `perlcompat` | 1.2 | 其他 | 否 | - | 3.12 |
+| `perm-test-rust` | 0.3.3 | 开发工具与测试 | 是 | 2026-07-27 | 3.12 |
+| `permanentbis` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `permetrics` | 2.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `permi` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `permify` | 1.7.2 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `permisapi-client` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `permisapi-mcp` | 0.5.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `permitstack` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `PermutiveAPI` | 6.7.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `perplexityai` | 0.40.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `perseo-core` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `perseo-perturbations` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `perseo-quality` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `perseus-client` | 1.0.0rc19 | 其他 | 否 | - | 3.12 |
+| `perseus-ctx` | 1.0.26 | 其他 | 否 | - | 3.12 |
+| `persian` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `persiantools` | 6.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `persim` | 0.3.8 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `persist-queue` | 1.1.0 | 基础设施与云服务 | 否 | 2026-08-08 | 3.12 |
+| `persista` | 0.0.3 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `persistedstate` | 26.1 | 其他 | 否 | - | 3.12 |
+| `Persistence` | 5.4 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `persistent` | 6.7 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `persisting-theory` | 1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `personakit` | 0.4.1a3 | 其他 | 否 | - | 3.12 |
+| `personal-finance-ai-mcp` | 1.0.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `personal-slack-agent` | 0.1.18 | AI 与机器学习 | 否 | - | 3.12 |
+| `personal_knowledge_library` | 4.4.1 | 其他 | 否 | - | 3.12 |
+| `personalitygen` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `perspective-cli` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `perturbopy` | 0.7.2 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pescheck-client` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `peshbeen` | 0.0.42 | 其他 | 否 | - | 3.12 |
+| `pestifer` | 3.19.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pet-care-ai-mcp` | 1.0.8 | AI 与机器学习 | 否 | - | 3.12 |
+| `petal-app-manager` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `petbox-dca` | 2.2.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `petekio` | 0.3.15 | 其他 | 是 | - | 3.12 |
+| `petfishframework` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `petl` | 1.7.24 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `petljadoc` | 1.4.10 | 其他 | 否 | - | 3.12 |
+| `petljapub` | 3.0.3 | 其他 | 否 | - | 3.12 |
+| `petname` | 2.9 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `petro-mcp` | 1.1.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `petropt` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `petrosa-otel` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `petrus` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `petsc` | 3.25.3 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `petsird` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `petthermotools` | 1.1.6 | 其他 | 否 | - | 3.12 |
+| `peutils` | 0.0.134 | 其他 | 否 | - | 3.12 |
+| `peyeeye` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pfb-imaging` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `pfc-mcp` | 0.5.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `PFCSchemas` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `pfix` | 0.1.79 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pfsense-vshell` | 2.2.4 | 其他 | 否 | - | 3.12 |
+| `pftools` | 1.3.15 | 其他 | 否 | - | 3.12 |
+| `pfund-kit` | 0.1.17 | 其他 | 否 | - | 3.12 |
+| `pfzy` | 0.3.4 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `pg-channel` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `pg-diag` | 0.10.8 | 其他 | 否 | - | 3.12 |
+| `pg-export` | 3.13.1 | 其他 | 否 | - | 3.12 |
+| `pg-migration` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `pg-mnemosyne-mcp` | 0.1.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `pg0-embedded` | 0.15.2 | 其他 | 是 | - | 3.12 |
+| `pg_idx_manager` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `pg_statviz` | 1.2 | 其他 | 否 | - | 3.12 |
+| `pg_upsert` | 1.24.0 | 其他 | 否 | - | 3.12 |
+| `pganonymize` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pgcli` | 4.7.1 | 其他 | 否 | - | 3.12 |
+| `pgconnect` | 0.7.8 | 其他 | 否 | - | 3.12 |
+| `pgcooldown` | 0.3.14 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pgcopy` | 1.6.2 | 其他 | 否 | - | 3.12 |
+| `pgedr` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pgembed` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `pgenlib` | 0.94.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pgenlib` | 2.0.1 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `pgenlib` | 4.0.0 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `pgeocode` | 0.5.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pgeof` | 0.3.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pgf` | 2.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pghstore` | 2.0.2 | 其他 | 是 | 2026-08-30 | 3.12 |
+| `pglast` | 6.16 | 其他 | 是 | - | 3.12 |
+| `pglast` | 6.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pglast` | 7.11 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pglast` | 7.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pglast` | 8.4 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `pglift_cli` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `pglite` | 1.0.14 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pgm-build-deps` | 2026.8.17.65 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `pgmock` | 1.3.7 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pgmq` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pgn-read` | 2.7 | 其他 | 否 | - | 3.12 |
+| `pgparse` | 1.0.3 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pgpq` | 0.12.0 | 其他 | 是 | 2026-08-25 | 3.13, 3.14, 3.15 |
+| `pgpy` | 0.6.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `PGPy13` | 0.6.1rc1 | 其他 | 否 | - | 3.12 |
+| `pgqueuer` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pgraph-python` | 0.6.5 | 其他 | 否 | - | 3.12 |
+| `pgrecon` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pgsanity` | 0.3.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pgscatalog.core` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `PgsFile` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `pgslim` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `pgsqlasync2fast-fastapi` | 0.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `pgstacrs` | 0.1.1 | 其他 | 是 | - | 3.12, 3.13 |
+| `pgvector` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pgvector-template` | 0.5 | 其他 | 否 | - | 3.12 |
+| `pgzip` | 0.4.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `PH-ADORB` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `PH-units` | 1.5.38 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `ph-utils` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `phable` | 0.1.29 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `phani-aura-inspector` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `phantasma-sdk-py` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `phanterpwa` | 14.4.5 | 其他 | 否 | - | 3.12 |
+| `phantom-types` | 3.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pharia-skill-cli` | 0.4.9 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pharm0-contracts` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `pharmpy-core` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `phase1api` | 0.0.3 | 其他 | 否 | - | 3.12 |
+| `phased-array-modeling` | 1.4.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `phasedm` | 1.2.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `phaseportrait` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `phawd` | 0.3 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `phc-ingestion` | 1.0.8 | 其他 | 否 | - | 3.12 |
+| `phcl` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `phd-deepread-workflow` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pheme` | 21.13.2 | 其他 | 否 | - | 3.12 |
+| `phenom-api-management` | 0.0.22 | Web 与网络 | 否 | - | 3.12 |
+| `phenospy` | 0.278 | 其他 | 否 | - | 3.12 |
+| `phi-gateway` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `phial-slack` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `phidata` | 2.7.10 | 其他 | 否 | - | 3.12 |
+| `phidget22` | 1.26.20260821 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `phidown` | 0.1.29 | 其他 | 否 | - | 3.12 |
+| `phik` | 0.12.5 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `phileas` | 0.5 | 其他 | 是 | - | 3.12 |
+| `philips-airctrl` | 1.2.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `philter-lite` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `phimaker` | 0.3.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `phiml` | 1.16.1 | 其他 | 否 | - | 3.12 |
+| `phionyx-core` | 0.9.1 | 其他 | 是 | - | 3.12 |
+| `phitodeep` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `phlite-grpph` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.13, 3.14, 3.15 |
+| `phlo-core-plugins` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `phlo-dagster` | 0.6.0 | 其他 | 是 | - | 3.12 |
+| `phlo-lineage` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `phlo-nessie` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `phlo-observatory` | 0.7.0 | 其他 | 是 | - | 3.12 |
+| `phlo-openmetadata` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `phlo-trino` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `phoebusgen` | 3.3.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `phoenix-os` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `phone-iso3166` | 0.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `phone_gen` | 3.0.33 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `phonemizer` | 3.3.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `phonenumbers` | 9.0.34 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `phonenumbers` | 9.0.37 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `phonenumberslite` | 9.0.38 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `phonetics` | 1.0.5 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `phonexia-deepfake-detection-client` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `phonexia-grpc` | 2.31.1 | Web 与网络 | 否 | - | 3.12 |
+| `phonexia-voice-activity-detection-client` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `phonexia-voiceprint-extraction-client` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `phonic` | 0.32.16 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `phonikud` | 0.4.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `phonikud-onnx` | 1.0.6 | AI 与机器学习 | 否 | 2026-08-09 | 3.12 |
+| `phonopy` | 2.47.1 | 其他 | 是 | - | 3.12 |
+| `phonopy` | 3.5.1 | 其他 | 是 | - | 3.12 |
+| `phonors` | 0.3.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `phonors` | 5.15.2.2.3 | 其他 | 否 | 2026-07-30 | 3.12 |
+| `PhoPro` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `photerr` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `photo-cat` | 3.0.0 | 其他 | 是 | - | 3.12 |
+| `photo-metadata` | 0.3.2 | 其他 | 是 | - | 3.12 |
+| `photography-ai-mcp` | 1.0.8 | AI 与机器学习 | 是 | - | 3.12 |
+| `photokan` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `photomapai` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `photoncube` | 0.3.17 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `photovault` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `photutils` | 2.3.0 | 其他 | 是 | - | 3.12 |
+| `photutils` | 3.0.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `php2json` | 0.2 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `phply` | 1.2.6 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `phpypam` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `phrase-api` | 3.25.0 | Web 与网络 | 否 | 2026-07-08 | 3.12 |
+| `phrasplit` | 0.3.4 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `phreeqc` | 1.1.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `phreeqcrm` | 0.0.20 | 其他 | 是 | - | 3.12 |
+| `phronedge` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `phub` | 5.1.2 | 其他 | 是 | - | 3.12 |
+| `phuker-music` | 1.6.2 | 其他 | 否 | - | 3.12 |
+| `PHX` | 1.56.88 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `phx-class-registry` | 5.2.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `phx-filters` | 3.7.0 | 其他 | 否 | - | 3.12 |
+| `phx-paddock` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `phy-std-base-toknzer` | 0.1.17 | 其他 | 是 | - | 3.12, 3.13, 3.14 |
+| `phyelds` | 7.1.0 | 其他 | 否 | - | 3.12 |
+| `phykit` | 2.6.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `phylo-treetime` | 0.12.1 | 其他 | 否 | - | 3.12 |
+| `phylo_utils` | 0.0.10 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `phylodm` | 3.2.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `phylopypruner` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `phylotrackpy` | 0.2.4 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `phylotypy` | 0.3.3 | 其他 | 是 | - | 3.12 |
+| `phylozoo` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `phylustrator` | 0.2.15 | 其他 | 否 | - | 3.12 |
+| `PhyREC` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `physbox-mcp` | 0.7.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `physfs.py` | 0.2.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `physfs.py` | 0.3.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `physicar` | 1.8.5 | 其他 | 否 | - | 3.12 |
+| `physicell-settings` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `physicsworks` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `physrisk-lib` | 1.9.22 | 其他 | 否 | - | 3.12 |
+| `phystack-hub-client` | 6.8.0 | 其他 | 否 | - | 3.12 |
+| `pi` | 0.1.2 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `pi-heif` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `pi-metaboqc` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `pi-tokenize` | 0.0.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pi_heif` | 1.4.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `piazza` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `piboufilings` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `picarta` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `picblobs` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `piccolo` | 1.36.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `piccolo-api` | 1.11.0 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `picho` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `pick` | 2.6.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `picked_group_fdr` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `picklescan` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `pickleshare` | 0.7.5 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `pickley` | 4.6.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pico-boot` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pico-client-auth` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pico-fastapi` | 0.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `pico-ioc` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `pico-kafka` | 0.1.5 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pico-testing` | 0.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pico_sync` | 1.1.4 | 其他 | 是 | - | 3.12 |
+| `picoapp` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `picoapp` | 0.2.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `picobox` | 4.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `picocrypto` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `picodev` | 0.1.12 | 其他 | 否 | - | 3.12 |
+| `picoid` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `picologging` | 0.9.3 | 其他 | 是 | - | 3.12 |
+| `picopod` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `picopyn` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `picosvg` | 0.23.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `picows` | 2.3.1 | 其他 | 是 | - | 3.12 |
+| `picsellia` | 6.34.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `picsellia-pipelines-cli` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `picteus_ws_client` | 0.18.0 | 其他 | 否 | - | 3.12 |
+| `pictograph` | 1.69.68 | 其他 | 否 | - | 3.12 |
+| `pictologics` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pid4cat-model` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pidcalib2` | 1.5.6 | 其他 | 否 | - | 3.12 |
+| `pidibble` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `pidlockfile` | 0.3 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pidng` | 4.0.9 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `piec` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `piecad` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `piecewise-rational` | 1.0.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `piecewise-regression` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `piercloud-mcp` | 0.3.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `pierre-storage` | 1.17.1 | 其他 | 否 | - | 3.12 |
+| `pieui` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `piexif` | 1.1.3 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `piezo` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `piffle` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pig-t3` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pigment64` | 0.6.3 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `PiHardwareInfo` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `piholelongtermstats` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pii-protector` | 2.2.5 | 其他 | 否 | - | 3.12 |
+| `piilot-pack-compta-esms` | 0.27.0 | 其他 | 否 | - | 3.12 |
+| `piilot-pack-microsoft-365` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `piilot-pack-supabase` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `piilot-sdk` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pika` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `pika-stubs` | 0.1.3 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `PikaBus` | 2.0.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pikepdf` | 10.10.0 | 通用办公 | 是 | 2026-08-19 | 3.12 |
+| `pikepdf` | 10.11.0 | 通用办公 | 是 | - | 3.12, 3.13 |
+| `piki_rag` | 0.1.24 | 其他 | 否 | - | 3.12 |
+| `piki_rag_scrapper` | 0.1.16 | 其他 | 否 | - | 3.12 |
+| `pikpak-fuse` | 0.1.14 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pikpak-webdav` | 0.0.3 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `PILasOPENCV` | 2.7 | 基础设施与云服务 | 否 | 2026-08-19 | 3.12 |
+| `pileup-aadr` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pilfer` | 2.25.2 | 其他 | 否 | - | 3.12 |
+| `pilgram` | 2.0.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pilk-nogil` | 0.4.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pilkit` | 3 | 其他 | 否 | - | 3.12 |
+| `pilkit` | 3.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `Pillow` | 10.1.0 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `pillow` | 10.4.0 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12 |
+| `pillow` | 11.2.1 | 基础设施与云服务 | 是 | 2026-09-12 | 3.12 |
+| `pillow` | 11.3.0 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `Pillow` | 12.2.0 | 基础设施与云服务 | 是 | 2026-06-30 | 3.12 |
+| `Pillow` | 12.3.0 | 基础设施与云服务 | 是 | 2026-08-19 | 3.12 |
+| `pillow` | 13.0.0 | 基础设施与云服务 | 是 | - | 3.13, 3.14, 3.15 |
+| `pillow-avif-plugin` | 1.5.2 | 基础设施与云服务 | 是 | 2026-09-09 | 3.12 |
+| `pillow-heif` | 1.4.0 | 基础设施与云服务 | 是 | 2026-07-09 | 3.12 |
+| `pillow-jxl-plugin` | 1.3.7 | 基础设施与云服务 | 是 | 2026-09-15 | 3.12 |
+| `pillow-jxl-plugin` | 1.3.8 | 基础设施与云服务 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pilmoji` | 2.0.5 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `pilot-platform-common` | 2.19.0 | 其他 | 否 | - | 3.12 |
+| `pilot.linkstec` | 1.0.73 | 其他 | 否 | - | 3.12 |
+| `pilotspace-add` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `pims` | 0.7 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pina-mathlab` | 0.3.2.post2608 | 其他 | 否 | - | 3.12 |
+| `pinax-invitations` | 8.0.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pinax-referrals` | 4.4.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pinax-teams` | 3.0.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pinax-templates` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `pindakaas` | 0.5.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pineappl` | 1.5.0 | 其他 | 是 | - | 3.12 |
+| `pineapple-pine` | 0.9.7 | 其他 | 否 | - | 3.12 |
+| `pinecone` | 10.0.0 | 其他 | 是 | - | 3.12 |
+| `pinecone` | 9.1.0 | 其他 | 是 | - | 3.12 |
+| `pinecone-client` | 6.0.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pinecone-plugin-assistant` | 3.0.3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pinecone-plugin-inference` | 3.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pinecone-plugin-interface` | 0.0.7 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pinecone-text` | 0.11.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pinecone_haystack` | 6.3.0 | 其他 | 否 | - | 3.12 |
+| `pineforge-codegen` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `ping-rs` | 2.1.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `ping3` | 5.1.6 | 其他 | 否 | - | 3.12 |
+| `pinginstaller` | 2.1.13 | 其他 | 否 | - | 3.12 |
+| `pingintel-api` | 1.4.11 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `pingouin` | 0.6.1 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `pingparsing` | 1.4.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pingrabber` | 2.2 | 其他 | 否 | - | 3.12 |
+| `pingtile` | 1.1.7 | 其他 | 是 | - | 3.12 |
+| `pingverter` | 2.1.6 | 其他 | 否 | - | 3.12 |
+| `pingwizard` | 1.0.26 | 其他 | 否 | - | 3.12 |
+| `pingx` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `PinInPy` | 1.0.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pinject` | 0.14.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pinotdb` | 9.1.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pinpointPy` | 1.4.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pinpointPy-canary` | 1.3.3.3 | 其他 | 是 | - | 3.12 |
+| `pins` | 0.9.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pinstall` | 1.27 | 其他 | 否 | - | 3.12 |
+| `Pint` | 0.25.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pint-pandas` | 0.8.0 | 数据科学与计算 | 否 | 2026-07-06 | 3.12 |
+| `pint-xarray` | 0.6.1 | 数据科学与计算 | 否 | 2026-07-27 | 3.12 |
+| `pinterest-dl` | 1.3.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pinviz` | 0.19.0 | 其他 | 否 | - | 3.12 |
+| `Pinyiniser` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `pioarduino` | 6.1.19 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pionsdk` | 0.0.12 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `piot-fixture-zzz-python` | 0.0.1784497453 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `piot-fixture-zzz-python` | 0.0.1785871644 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `piot-fixture-zzz-python-maturin` | 0.0.1784308286 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `piou` | 0.37.0 | 其他 | 否 | - | 3.12 |
+| `pip` | 26.1.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pip-api` | 0.0.34 | Web 与网络 | 否 | 2026-08-29 | 3.12 |
+| `pip-check` | 3.2.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pip-check-reqs` | 2.5.6 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pip-check-updates` | 0.29.0 | 其他 | 否 | - | 3.12 |
+| `pip-chill` | 1.0.5 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pip-conf-mirror` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `pip-hello-world` | 0.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pip-install-test` | 0.5 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pip-licenses` | 5.5.5 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pip-licenses-cli` | 4.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pip-licenses-lib` | 1.2.2 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `pip-pkg-info` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pip-review` | 1.3.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pip-search-ex` | 2.0.9 | 其他 | 否 | - | 3.12 |
+| `pip-tools` | 7.5.3 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pip-tools` | 7.6.1 | 其他 | 否 | - | 3.12 |
+| `pip-upgrader` | 2.4.5 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pip-uv` | 0.1.14 | 其他 | 是 | - | 3.12 |
+| `pip2pi` | 0.8.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pip_api` | 0.0.35 | Web 与网络 | 否 | - | 3.12 |
+| `pip_compile_multi` | 3.3.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pip_system_certs` | 5.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pipcanary` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `pipcl` | 12 | 其他 | 否 | - | 3.12 |
+| `pipda` | 0.14.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pipdeptree` | 3.1.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pipdeptree` | 4.2.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pipe` | 2.2 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pipe21` | 1.24.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pipebio` | 5.7.0 | 其他 | 否 | - | 3.12 |
+| `pipecat-ai-small-webrtc-prebuilt` | 2.5.0 | AI 与机器学习 | 否 | 2026-08-03 | 3.12 |
+| `pipecatcloud` | 1.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pipedream` | 2.1.14 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `pipedream` | 2.1.15 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `pipefyUts` | 1.3.4 | 其他 | 否 | - | 3.12 |
+| `pipekit-sdk` | 7.4.9 | 其他 | 否 | - | 3.12 |
+| `pipelex-tools-py` | 0.2.0 | 其他 | 是 | 2026-08-26 | 3.12 |
+| `pipeline-dp` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pipeline_csv` | 1.26 | 其他 | 否 | - | 3.12 |
+| `pipeline_labs` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pipelinehub` | 0.1.25 | 其他 | 否 | - | 3.12 |
+| `pipelinewise-singer-python` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `pipelock-verify` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pipen` | 1.2.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pipen-annotate` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `pipen-args` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pipen-board` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pipen-cli-gbatch` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pipen-cli-init` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pipen-cli-run` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `pipen-deprecated` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `pipen-diagram` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pipen-dry` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pipen-filters` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pipen-lock` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pipen-log2file` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `pipen-poplog` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `pipen-runinfo` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `pipen-verbose` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `pipenv` | 2026.8.0 | 开发工具与测试 | 否 | 2026-09-14 | 3.12 |
+| `piper` | 0.15.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `piper-tts-plus` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `pipescript` | 0.0.27 | 其他 | 否 | - | 3.12 |
+| `pipestat` | 0.13.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pipetasks` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `pipfile` | 0.0.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pipguard` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `piphi-runtime-kit-python` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pipmaster` | 1.1.13 | 其他 | 否 | - | 3.12 |
+| `pipreqs` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pipreqs-fivetran` | 1.1.2 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `piprints` | 4.1.12 | 其他 | 否 | - | 3.12 |
+| `pipu-cli` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `pipx` | 1.17.8 | 其他 | 否 | - | 3.12 |
+| `PIPython` | 2.13.0.2 | 数据科学与计算 | 否 | 2026-09-16 | 3.12 |
+| `piqp` | 0.6.3 | 其他 | 是 | 2026-08-18 | 3.12, 3.13, 3.14, 3.15 |
+| `piqueserver` | 1.4.2 | 其他 | 是 | - | 3.12 |
+| `pisa-analysis` | 3.3.2 | 其他 | 否 | - | 3.12 |
+| `pisama-agent-sdk` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pisama-core` | 1.10.2 | 其他 | 否 | - | 3.12 |
+| `pisama-detectors` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `pisces` | 0.4.5.3 | 其他 | 否 | - | 3.12 |
+| `pismosendlogs` | 0.2.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `piso` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `piston-rspy` | 0.4.3 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pitct` | 1.0.8 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `pithosdb` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `piuma` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `piviz-3d` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `piwave` | 2.1.14 | 其他 | 否 | - | 3.12 |
+| `piwik-pro-mcp` | 0.8.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pix-of-a-feather` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `pixbridge` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pixelarraycloudstorage` | 1.1.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `pixelarrayllm` | 1.1.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `pixelarraythirdparty` | 1.5.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `pixelart-modules` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pixelgen-pixelator-core` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `pixelhog` | 1.2.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `pixelmatch` | 0.4.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pixeloe` | 0.1.4 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pixeltable-new` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pixhomology` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pixie-lab` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pixiu` | 0.182.0 | 其他 | 否 | - | 3.12 |
+| `pixivd` | 3.3.1 | 其他 | 是 | - | 3.12 |
+| `pixpick` | 0.2.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pjdev-armis-sdk` | 5.1.13 | 其他 | 否 | - | 3.12 |
+| `pjdev-excel` | 5.1.13 | 通用办公 | 否 | 2026-08-31 | 3.12 |
+| `pjdev-gitlab` | 5.1.13 | 其他 | 否 | - | 3.12 |
+| `pjdev-message-broker` | 5.1.13 | 其他 | 否 | - | 3.12 |
+| `pjdev-sn-sdk` | 5.1.13 | 其他 | 否 | - | 3.12 |
+| `pjdev-sqlmodel` | 5.1.13 | 数据库与存储 | 否 | 2026-08-30 | 3.12 |
+| `pjrpc` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `PJYSDK` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `pkg-about` | 2.4.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pkg-deploy` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pkg-exporter` | 0.2.8.dev151 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pkgconf` | 3.0.1.post0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `pkgconfig` | 1.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pkgcore` | 0.12.40 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pkgcore` | 0.12.48 | 其他 | 是 | - | 3.12 |
+| `pkgdb` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pkgdev` | 0.2.17 | 其他 | 否 | - | 3.12 |
+| `pkginfo` | 1.13 | 其他 | 否 | - | 3.12 |
+| `pkginfo2` | 30.1.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pkglts` | 7.13.0 | 其他 | 否 | - | 3.12 |
+| `pkgq` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `pkgutil-resolve-name` | 1.3.10 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pki-tools` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `pkilint` | 0.13.3 | 其他 | 否 | - | 3.12 |
+| `pkn` | 0.5.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pkood` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pkpass-olcf` | 2.9.6 | 其他 | 否 | - | 3.12 |
+| `pkrbot` | 1.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pktsplit` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pl-horizontal` | 0.1.6 | 其他 | 是 | - | 3.12 |
+| `pl-python-sdk-full` | 0.5a1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pl_build` | 1.5.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `place-integration-api` | 0.2.4 | Web 与网络 | 否 | - | 3.12 |
+| `placebo` | 0.10.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `placeholder` | 1.6 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `plaidcloud-config` | 0.1.67 | 其他 | 否 | - | 3.12 |
+| `plaidcloud-rpc` | 1.15.0 | Web 与网络 | 否 | 2026-09-17 | 3.12 |
+| `plaidcloud-utilities` | 1.31.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `plainbook` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `plaknit` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `planarity` | 1.0.0 | 其他 | 是 | 2026-07-08 | 3.12 |
+| `plane-agent` | 1.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `plane-compose` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `plane-mcp-server` | 0.3.0 | AI 与机器学习 | 否 | 2026-08-25 | 3.12 |
+| `plane-mcp-server` | 0.3.1 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `plane-partitions` | 0.3.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `plane-sdk` | 0.2.23 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `planegcs` | 0.9.6 | 其他 | 是 | - | 3.12 |
+| `planet-auth` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `planetarypy` | 0.82.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `planfile` | 0.1.123 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `PlanQ` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `plansolve` | 0.27.0 | 其他 | 否 | - | 3.12 |
+| `plant-genomics-mcp` | 1.21.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `planthire-ai-mcp` | 1.0.8 | AI 与机器学习 | 是 | - | 3.12 |
+| `plantod` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `plantstar-shared` | 2.0.3.0.2.41 | 其他 | 否 | - | 3.12 |
+| `plantuml-markdown` | 3.11.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `planx-sdk` | 2.17.0 | 其他 | 否 | - | 3.12 |
+| `PlasmaCalcs` | 2026.6.0 | 其他 | 否 | - | 3.12 |
+| `plaster` | 1.1.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plaster-pastedeploy` | 1.0.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `plastron-client` | 4.8.1 | 其他 | 否 | - | 3.12 |
+| `plastron-jobs` | 4.8.1 | 其他 | 否 | - | 3.12 |
+| `plastron-messaging` | 4.8.1 | 其他 | 否 | - | 3.12 |
+| `plastron-rdf` | 4.8.1 | 其他 | 否 | - | 3.12 |
+| `platform-api-python-client` | 4.25.0 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `platform-plugin-aspects` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `platform_utils` | 1.6.3 | 其他 | 是 | 2026-09-14 | 3.12 |
+| `plating` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `plattli` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `platypus-graph` | 0.1.6 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `playa-pdf` | 1.1.0 | 通用办公 | 否 | 2026-08-26 | 3.12 |
+| `playback-studio` | 0.3.36 | 其他 | 否 | - | 3.12 |
+| `playerdatapy` | 1.21.1 | 其他 | 否 | - | 3.12 |
+| `playlist2podcast` | 2026.6.18 | 其他 | 否 | - | 3.12 |
+| `playmaker-cli` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `playmolecule` | 2.7.13 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `playsound` | 1.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `playsound3` | 3.3.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `playwright` | 1.60.0 | 通用办公 | 否 | - | 3.12 |
+| `playwright` | 1.60.1 | 通用办公 | 是 | - | 3.12 |
+| `playwright` | 1.62.0 | 通用办公 | 否 | 2026-09-09 | 3.12 |
+| `playwright` | 1.64.1 | 通用办公 | 是 | - | 3.12 |
+| `playwright-captcha` | 0.1.5 | 通用办公 | 否 | 2026-09-14 | 3.12 |
+| `PlaywrightCapture` | 1.40.9 | 通用办公 | 否 | 2026-09-15 | 3.12 |
+| `plcc-ng` | 2.0.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pleasant-loggers` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `plentymarkets-api-client` | 0.5.1.dev15 | Web 与网络 | 否 | - | 3.12 |
+| `pleonasty` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `pleque` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `plesty-lib` | 0.3.5.dev3 | 其他 | 否 | - | 3.12 |
+| `plette` | 2.2.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `plexapi` | - | 其他 | 否 | 2026-07-06 | 3.12 |
+| `PlexAPI` | 4.18.2 | 其他 | 否 | - | 3.12 |
+| `plexbar` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `plexus-python` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `plibflac` | 1.0.1 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `plink` | 2.4.9 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `plinkformatter` | 0.1.83 | 其他 | 否 | - | 3.12 |
+| `plinxore-tap-instagram-user` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `plistsync` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `plivo` | 4.63.0 | 其他 | 否 | - | 3.12 |
+| `plone.alterego` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.api` | 3.0.2 | Web 与网络 | 否 | 2026-09-15 | 3.12 |
+| `plone.app.caching` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.content` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.contentlisting` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.contenttypes` | 3.0.12 | 其他 | 否 | - | 3.12 |
+| `plone.app.customerize` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.app.debugtoolbar` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.i18n` | 6.0.0a2 | 其他 | 否 | - | 3.12 |
+| `plone.app.intid` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.iterate` | 7.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.linkintegrity` | 6.0.0a1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.app.locales` | 7.0.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.app.lockingbehavior` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.multilingual` | 9.0.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `plone.app.portlets` | 7.0.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `plone.app.querystring` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.redirector` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.registry` | 4.0.0a1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.app.relationfield` | 5.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.testing` | 8.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `plone.app.textfield` | 2.0.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.theming` | 7.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.upgrade` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.users` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.uuid` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.app.versioningbehavior` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.viewletmanager` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.app.widgets` | 6.0.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `plone.app.workflow` | 7.0.0a1 | 其他 | 否 | - | 3.12 |
+| `plone.app.z3cform` | 5.0.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.autoform` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.autoinclude` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.base` | 4.0.2 | 其他 | 否 | - | 3.12 |
+| `plone.batching` | 3.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `plone.behavior` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.browserlayer` | 4.0.0 | 通用办公 | 否 | 2026-08-25 | 3.12 |
+| `plone.cachepurging` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.caching` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.classicui` | 2.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.contentrules` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.dexterity` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.distribution` | 4.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.event` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.exportimport` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `plone.folder` | 4.0.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.formwidget.autocomplete` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.formwidget.namedfile` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.formwidget.recurrence` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.indexer` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.intelligenttext` | 5.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.jsonserializer` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.keyring` | 5.0.0 | 基础设施与云服务 | 否 | 2026-08-25 | 3.12 |
+| `plone.locking` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.memoize` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.meta` | 2.11.1 | 其他 | 否 | - | 3.12 |
+| `plone.namedfile` | 8.1.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.outputfilters` | 6.0.1 | 其他 | 否 | - | 3.12 |
+| `plone.patternslib` | 9.10.6 | 其他 | 否 | - | 3.12 |
+| `plone.portlet.collection` | 5.0.1 | 其他 | 否 | - | 3.12 |
+| `plone.portlets` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.recipe.varnish` | 6.0.18 | 其他 | 否 | - | 3.12 |
+| `plone.recipe.zeoserver` | 4.0.1 | 其他 | 否 | - | 3.12 |
+| `plone.recipe.zope2instance` | 9.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `plone.registry` | 3.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.releaser` | 3.1.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `plone.resource` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.resourceeditor` | 5.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.rest` | 6.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.rfc822` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.scale` | 5.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.schema` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.schemaeditor` | 5.0.1 | 其他 | 否 | - | 3.12 |
+| `plone.session` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.staticresources` | 3.1.0a2 | 其他 | 否 | - | 3.12 |
+| `plone.stringinterp` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `plone.subrequest` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.supermodel` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.testing` | 10.0.1 | 开发工具与测试 | 否 | 2026-09-13 | 3.12 |
+| `plone.theme` | 5.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `plone.tiles` | 4.0.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `plone.transformchain` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `plone.uuid` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plone.z3cform` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plonecli` | 7.0.0b15 | 其他 | 否 | - | 3.12 |
+| `plonetheme.barceloneta` | 4.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plonetheme.imioapps` | 2.65 | 其他 | 否 | - | 3.12 |
+| `ploomber-core` | 0.2.27 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `ploston-core` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `plot-misc` | 2.3.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `plot3d` | 1.10.1 | 其他 | 否 | - | 3.12 |
+| `plotbin` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `plotext` | 5.3.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `plotext` | 6.0.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `plotext` | 6.1.0 | 其他 | 是 | - | 3.12 |
+| `plotez` | 0.3.3.post1 | 其他 | 否 | - | 3.12 |
+| `plotfig` | 1.22.1 | 其他 | 否 | - | 3.12 |
+| `plothist` | 1.10.1 | 其他 | 否 | - | 3.12 |
+| `plotille` | 5.0.0 | 其他 | 否 | 2026-08-09 | 3.12 |
+| `plotille` | 6.0.5 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `plotive` | 0.3.0 | 其他 | 是 | 2026-07-31 | 3.13, 3.14 |
+| `plotly` | 6.9.0 | 数据科学与计算 | 否 | 2026-07-11 | 3.12 |
+| `plotsrv` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `plottoolbox` | 105.2.4 | 其他 | 否 | - | 3.12 |
+| `plover-stroke` | 1.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `plover_spanish_mqd` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `plowman` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `plpygis` | 0.6.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pls` | 6.0.0.post1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pltr-cli` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `PltStyler` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `pluau` | 0.1.2 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `plucky` | 0.4.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `plugadvpl` | 0.44.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `plugantic` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `plugboard-schemas` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pluggable-namespace` | 2.2.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pluggy` | 1.6.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pluggy_sdk` | 1.0.0.post65 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `plugin_jm_server` | 0.2.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pluginbase` | 1.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pluginforge` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pluginlib` | 0.11.0 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `plugllm` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `plugmem` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `plugp100` | 6.0.1 | 其他 | 否 | - | 3.12 |
+| `pluk` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `plum` | 2.9.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `plum-dispatch` | 2.9.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `plum-py` | 0.8.7 | 其他 | 否 | - | 3.12 |
+| `plum_tools` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `plumber-agent` | 1.1.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `plumbing` | 2.11.4 | 其他 | 否 | - | 3.12 |
+| `plumbum` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `PlumedToHTML` | 0.126 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `plumlang` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `plur-hermes` | 0.18.1 | 其他 | 否 | - | 3.12 |
+| `pluralio` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pluralize` | 20260519.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pluralizer` | 2.0.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `plush-fabric` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `plux` | 1.16.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `ply` | 3.11 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `plyara` | 2.2.8 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `plyer` | 2.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `plyfile` | 1.1.4 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `plyrfm` | 0.0.1a21 | 其他 | 否 | - | 3.12 |
+| `plyvel` | 1.5.1 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `plyvel-ci` | 1.5.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `plzplz` | 0.0.20 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `plzplz` | 0.0.21 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `pm-implicit` | 0.7.3 | 其他 | 是 | 2026-09-14 | 3.12 |
+| `pm4pyminimal` | 2.7.23.6 | 其他 | 否 | - | 3.12 |
+| `pma_python` | 2.0.0.184 | 其他 | 否 | - | 3.12 |
+| `pmcgrab` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `pmcp` | 2.2.0 | 其他 | 是 | - | 3.12 |
+| `pmd-net-addr` | 0.0.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pmd-net-proto` | 0.0.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pmd-pytcp` | 0.3.7 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pmdarima` | 2.1.1 | 其他 | 是 | - | 3.12 |
+| `pmdsky-debug-py` | 10.5.2 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `pmedien` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pmef` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `pmi-clang-format` | 19.1.0.2 | 其他 | 是 | - | 3.12 |
+| `pmoired` | 1.3.16 | 其他 | 否 | - | 3.12 |
+| `pmsec` | 2026.8.6 | 其他 | 否 | - | 3.12 |
+| `pmtiles` | 3.7.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pmu_tools` | 2026.7.24.0 | 其他 | 否 | - | 3.12 |
+| `pnap_bmc_api` | 2.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `pnap_ip_api` | 2.2.1 | Web 与网络 | 否 | - | 3.12 |
+| `pnap_network_api` | 3.1.1 | Web 与网络 | 否 | - | 3.12 |
+| `pnap_network_storage_api` | 2.0.6 | Web 与网络 | 否 | - | 3.12 |
+| `pnap_rancher_solution_api` | 2.0.6 | Web 与网络 | 否 | - | 3.12 |
+| `pnap_tag_api` | 2.0.6 | Web 与网络 | 否 | - | 3.12 |
+| `pngquant-cli` | 3.0.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pngquant-py` | 0.1.1 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pnpl` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pntx` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pnutmap` | 0.8.4 | 其他 | 否 | - | 3.12 |
+| `pochi-verifier` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pocket-desk-agent` | 3.5.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `pocket-protector` | 26.4.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pocketbase` | 0.17.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pocketbase-bin` | 0.39.11 | 其他 | 是 | - | 3.12 |
+| `pocketeer` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pockets` | 0.9.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pocketsearch` | 0.42.0 | 其他 | 否 | - | 3.12 |
+| `pocketsphinx` | 5.1.1 | 开发工具与测试 | 是 | 2026-08-25 | 3.12 |
+| `podcast-helper` | 1.1.4 | 其他 | 否 | - | 3.12 |
+| `podcastgen` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `podflare` | 0.0.22 | 其他 | 否 | - | 3.12 |
+| `podflow` | 20260602 | 其他 | 否 | - | 3.12 |
+| `podman` | 5.8.0 | 基础设施与云服务 | 否 | 2026-07-05 | 3.12 |
+| `podman-compose` | 1.6.0 | 基础设施与云服务 | 否 | 2026-07-17 | 3.12 |
+| `podojo-cli` | 1.19.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `podstack` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `podtrack` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `poe2-mcp` | 1.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `poelis-sdk` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `poemai-utils` | 3.2.9 | 其他 | 否 | - | 3.12 |
+| `poethepoet` | 0.48.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `poetry-bumpversion` | 0.3.3 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `poetry-core` | 2.4.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `poetry-dynamic-versioning` | 1.10.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `poetry-multiproject-plugin` | 2.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `poetry-plugin-dotenv` | 3.3.2 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `poetry-plugin-export` | 1.10.0 | 开发工具与测试 | 否 | 2026-07-11 | 3.12 |
+| `poetry-plugin-pypi-mirror` | 0.6.4 | 开发工具与测试 | 否 | 2026-08-05 | 3.12 |
+| `poetry-plugin-shell` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `poetry-pyinstaller-plugin` | 2.0.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pogo-migrate` | 0.4.6 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `poi` | 1.2.8 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `poincare` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `point-in-geojson` | 0.0.10 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `point-topic-mcp` | 0.2.7 | AI 与机器学习 | 否 | 2026-09-17 | 3.12 |
+| `pointcloud-sax-reader` | 0.1.2 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pointcloud2` | 0.6.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pointers.py` | 3.0.1 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `pointless` | 1.0.36 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pointpats` | 2.6.0 | 其他 | 否 | - | 3.12 |
+| `pointr-cloud-common` | 0.1.43 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pokelance` | 0.2.17 | 其他 | 否 | - | 3.12 |
+| `pokercraft-local` | 2.3.0 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pokercraft-local-bankroll` | 0.4.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pokerkit` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `pokrok` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `polako-finance` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `polar-high` | 3.7.0 | 其他 | 否 | - | 3.12 |
+| `polar-python` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `polar-sdk` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `polargrid-sdk` | 0.10.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `polars` | 0.16.18 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars` | 1.40.0 | 数据科学与计算 | 是 | 2026-06-09 | 3.12 |
+| `polars` | 1.40.1 | 数据科学与计算 | 是 | 2026-06-15 | 3.12 |
+| `polars` | 1.9.0 | 数据科学与计算 | 是 | 2026-09-12 | 3.12 |
+| `polars-ab-utils` | 0.0.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-deltalake` | 1.2.3 | 数据科学与计算 | 是 | 2026-09-10 | 3.12 |
+| `polars-distance` | 0.5.3 | 数据科学与计算 | 是 | 2026-08-18 | 3.12 |
+| `polars-geojson` | 0.3.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-grouper` | 0.5.0 | 数据科学与计算 | 是 | 2026-09-13 | 3.12 |
+| `polars-h3` | 0.7.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-hash` | 0.9.1 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `polars-iptools` | 0.2.1 | 数据科学与计算 | 是 | 2026-07-31 | 3.12 |
+| `polars-list-utils` | 1.0.0 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `polars-lts-cpu` | 1.33.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-network` | 0.0.3 | 数据科学与计算 | 是 | 2026-08-19 | 3.12 |
+| `polars-normal-stats` | 0.3.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-ols` | 0.3.5 | 数据科学与计算 | 是 | 2026-08-13 | 3.12 |
+| `polars-phonetics` | 0.2.0 | 数据科学与计算 | 是 | 2026-07-31 | 3.12 |
+| `polars-qf` | 0.1.0 | 数据科学与计算 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `polars-random` | 0.5.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-refkit` | 0.0.4rc5 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-runtime-32` | 1.35.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-runtime-32` | 1.40.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-runtime-32` | 1.40.1 | 数据科学与计算 | 是 | 2026-06-15 | 3.12 |
+| `polars-runtime-32` | 1.42.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-runtime-32` | 1.43.0 | 数据科学与计算 | 是 | 2026-07-27 | 3.12 |
+| `polars-runtime-32` | 1.44.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-runtime-32` | 1.44.2 | 数据科学与计算 | 是 | - | 3.13, 3.14, 3.15 |
+| `polars-simed` | 0.4.0 | 数据科学与计算 | 是 | 2026-09-13 | 3.12 |
+| `polars-splines` | 0.1.2 | 数据科学与计算 | 是 | 2026-07-27 | 3.12 |
+| `polars-statistics` | 0.6.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `polars-strsim` | 0.2.5 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `polars_ds` | 0.12.1 | 数据科学与计算 | 是 | 2026-09-09 | 3.12 |
+| `polars_expr_transformer` | 0.5.7 | 数据科学与计算 | 否 | - | 3.12 |
+| `polarticks` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `polartox` | 0.5.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `poli-sci-kit` | 2.0.3 | 其他 | 否 | - | 3.12 |
+| `polib` | 1.2.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `policy_sentry` | 0.15.2 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `policyengine` | 5.0.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `policyengine-core` | 3.33.12 | 其他 | 否 | - | 3.12 |
+| `policyengine-household-common` | 0.32.0 | 其他 | 否 | - | 3.12 |
+| `policyengine-il` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `policyengine-observability` | 1.4.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `policyengine-uk` | 2.95.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `policyuniverse` | 1.5.1.20231109 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `polily` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `polish-inflection` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `polite-http` | 0.1.0 | Web 与网络 | 否 | 2026-08-27 | 3.12 |
+| `poliwrap` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `pollard` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pollination-dragonfly-energy` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `pollination-dsl` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pollination-honeybee-radiance` | 0.22.76 | 其他 | 否 | - | 3.12 |
+| `polling2` | 0.5.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pollux-ai` | 2.0.0rc3 | AI 与机器学习 | 否 | - | 3.12 |
+| `pollyxt_pipelines` | 1.16.2 | 其他 | 否 | - | 3.12 |
+| `polnor` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `poly-attention` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `poly-cpg` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `poly-hammer-utils` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `poly_eip712_structs` | 0.0.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `polyagamma` | 2.0.2 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `polyanalyst6api` | 0.38.0 | 其他 | 否 | - | 3.12 |
+| `polyapi-python` | 0.3.20.dev3 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `polyaxon` | 2.16.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `polydep` | 0.1.16 | 其他 | 否 | - | 3.12 |
+| `polydown` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `polyfactory` | 3.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `polyfile-weave` | 0.5.9 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `polygenic` | 2.5.2 | 其他 | 否 | - | 3.12 |
+| `polygenic-pgx` | 2.5.31 | 其他 | 否 | - | 3.12 |
+| `polygit` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `polyglotdb` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `polygon-api-client` | 1.16.3 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `polygon3` | 3.0.9.1 | 其他 | 是 | 2026-07-25 | 3.12 |
+| `polygon_api` | 1.1.0 | Web 与网络 | 否 | - | 3.12 |
+| `polygraphy` | 0.50.3 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `polyhedral-gravity` | 3.3.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `polyleven` | 0.11.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `polyleven` | 0.9.0 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `polyline` | 2.0.4 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `polyline-rs` | 1.5.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `polylint` | 0.8.0 | 其他 | 是 | - | 3.12 |
+| `polylith-cli` | 1.48.3 | 其他 | 否 | 2026-07-27 | 3.12 |
+| `polymarket-apis` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `polymarket-client` | 0.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `polymarket-pandas` | 0.13.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `polymatch` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `polynode` | 0.14.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `polyscope` | 2.6.1 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `polysimulator` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `polystar` | 0.4.5 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `polystore` | 0.1.30 | 其他 | 否 | - | 3.12 |
+| `polyswarm` | 4.3.0 | 其他 | 否 | - | 3.12 |
+| `polyswarm_api` | 4.3.0 | Web 与网络 | 否 | 2026-08-26 | 3.12 |
+| `polytomic` | 25.9.10 | 其他 | 否 | - | 3.12 |
+| `polytope-client` | 0.7.10 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `poma` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `poma-memory` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pomodoro-ai-mcp` | 1.0.9 | AI 与机器学习 | 否 | - | 3.12 |
+| `pomoxis` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `pondpond` | 1.4.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `ponens` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `pongogo` | 0.3.90 | 其他 | 否 | - | 3.12 |
+| `pontem` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pontos` | 26.5.1.dev1 | 其他 | 否 | - | 3.12 |
+| `pony` | 0.7.20 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pooch` | 1.9.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `poodle_async_mini` | 5.1.5.post1 | 其他 | 否 | - | 3.12 |
+| `pook` | 2.1.6 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `poola` | 0.0.21 | 其他 | 否 | - | 3.12 |
+| `poorman_handshake` | 2.0.0a3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `poorwsgi` | 2.8.1 | 其他 | 否 | - | 3.12 |
+| `popbill` | 1.64.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `PoPE-pytorch` | 0.2.1 | AI 与机器学习 | 否 | 2026-08-30 | 3.12 |
+| `popoto` | 1.8.2 | 其他 | 否 | - | 3.12 |
+| `popoto-api` | 0.7.1 | Web 与网络 | 否 | 2026-08-26 | 3.12 |
+| `popoto-shell` | 0.2.2 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `poppler-utils` | 0.1.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `poppy-py` | 0.2.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `population-synthesis-toolkit` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `population_trend` | 5.12.0 | 其他 | 否 | - | 3.12 |
+| `populora` | 0.1.28 | 其他 | 否 | - | 3.12 |
+| `porespy` | 3.1.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pori` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `porkbun_ddns` | 2.0.0 | Web 与网络 | 否 | - | 3.12 |
+| `porosdata-designer` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `porosdata-processor` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `port-for` | 1.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `port70` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `port79` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `portable-ffmpeg` | 0.3.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `portacode` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `portal` | 3.8.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `portalocker` | 4.4.0 | 其他 | 否 | - | 3.12 |
+| `portend` | 3.2.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `porter-sandbox` | 0.1.41 | 其他 | 否 | - | 3.12 |
+| `portforward` | 0.7.6 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `portico-cli` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `portion` | 2.6.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `portone-server-sdk` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `portover` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `portpicker` | 1.6.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `portprobe` | 2.5.2 | 其他 | 否 | - | 3.12 |
+| `portulong.ptg` | 1.0.74 | 其他 | 否 | - | 3.12 |
+| `pos3` | 0.3.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `posco-lp` | 1.2.6 | 其他 | 否 | - | 3.12 |
+| `poseidon-py` | 0.2.0 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `poseidon_py` | 0.1.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `poselib` | 2.0.5 | 其他 | 是 | - | 3.12 |
+| `positional-defaults` | 2023.4.19 | 其他 | 是 | 2026-08-18 | 3.13, 3.14, 3.15 |
+| `posix_ipc` | 1.3.2 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `post-graph` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `post_for_me` | 1.16.0 | 其他 | 否 | - | 3.12 |
+| `postcode-to-timezone` | 2026.7.15 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `postcraftin` | 2.35.0 | 其他 | 否 | - | 3.12 |
+| `postern-client` | 1.4.5 | 其他 | 否 | - | 3.12 |
+| `postgast` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `PostgresLite` | 1.0.0 | 数据库与存储 | 否 | - | 3.12 |
+| `postgresql-17` | 17.5 | 数据库与存储 | 否 | 2026-07-27 | 3.12 |
+| `postgresql-charms-single-kernel` | 16.3.5 | 数据库与存储 | 否 | 2026-08-26 | 3.12 |
+| `postgrest` | 2.31.0 | 数据库与存储 | 否 | 2026-09-13 | 3.12 |
+| `postgrid-python` | 2.3.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `posthog` | 7.39.2 | 其他 | 否 | - | 3.12 |
+| `postman2pytest` | 1.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `postmark-python` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `postmarker` | 1.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `postprocessing_seismo_lib` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `posttroll` | 1.16.0 | 其他 | 否 | - | 3.12 |
+| `postulator` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `posture` | 0.13.3 | 其他 | 否 | - | 3.12 |
+| `postwing` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `posuto` | 2026.8.0 | 其他 | 否 | - | 3.12 |
+| `posym` | 1.3.2 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `POT` | 0.9.7.post1 | 其他 | 是 | - | 3.12 |
+| `potato-head` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `potato_util` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `potent` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `potentials` | 0.4.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `potpourri3d` | 1.4.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pottery` | 3.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pounce-solver` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `poutyne` | 1.19.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `power-grid-model` | 1.13.144 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `power-loop` | 5.2.2 | 其他 | 否 | - | 3.12 |
+| `power-pptx` | 2.10.0 | 通用办公 | 否 | - | 3.12 |
+| `powerbi-measure-tool` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `powerbot-client` | 2.32.9 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `powerbot_asyncio_client` | 2.34.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `powerboxes` | 0.3.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14 |
+| `powercli` | 0.4.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `powerlaw` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `powerlawrs` | 0.0.15 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `powerline-shell` | 0.7.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `powersensor-local` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `powertrace` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `powertrace-hooks` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `powertrain-build` | 1.17.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `powerwalk` | 1.0.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `powfacpy` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `powl` | 2.3.7 | 其他 | 否 | - | 3.12 |
+| `pox` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `poxy` | 0.25.1 | 其他 | 否 | - | 3.12 |
+| `poyo` | 0.5.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `PPanGGOLiN` | 2.3.1 | 其他 | 是 | - | 3.12 |
+| `PPClaw` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `ppft` | 1.7.8 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `ppk2-api` | 0.9.2 | Web 与网络 | 否 | 2026-07-13 | 3.12 |
+| `pplitepy` | 0.0.57 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pplpy` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `pplx-cli` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pproxy` | 2.7.9 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `ppsim` | 1.0.2 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pptree` | 3.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pptx-mcp-server` | 0.5.1 | 通用办公 | 否 | - | 3.12 |
+| `pptx-slide-copier` | 0.1.5 | 通用办公 | 否 | - | 3.12 |
+| `pptx-templatex` | 0.3.0 | 通用办公 | 否 | - | 3.12 |
+| `pptx2md` | 2.0.6 | 通用办公 | 否 | - | 3.12 |
+| `ppussh` | 0.3.4 | Web 与网络 | 否 | - | 3.12 |
+| `ppxf` | 9.4.8 | 其他 | 否 | - | 3.12 |
+| `ppxf-sew` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `pqcrypto` | 0.4.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pqdict` | 1.5.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pqdm` | 0.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pr-commenter` | 0.2.4 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pr-decorator` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `pr-sentinel` | 2.3.0a1 | 其他 | 否 | - | 3.12 |
+| `praasper` | 0.8.2a1 | 其他 | 否 | - | 3.12 |
+| `pradvion` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `praetorian-cli` | 2.4.8 | 其他 | 是 | - | 3.12 |
+| `PRAGMAR` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `pragzip` | 0.6.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `praiselul` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `praw` | 8.0.3 | 其他 | 否 | - | 3.12 |
+| `prawcore` | 4.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `prc-client` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `prc.api` | 0.20.2 | Web 与网络 | 否 | - | 3.12 |
+| `pre-commit-uv` | 4.3.0 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pre_commit` | 4.6.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pre_commit_hooks` | 6.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pre_commit_mirror_maker` | 1.13.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `precise` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `predev-api` | 1.1.0 | Web 与网络 | 否 | - | 3.12 |
+| `predicthq` | 5.3.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `predictionguard` | 2.11.2 | 其他 | 否 | - | 3.12 |
+| `predictorsdk` | 0.13.1 | 其他 | 否 | - | 3.12 |
+| `predictr` | 0.1.36 | 其他 | 否 | - | 3.12 |
+| `predikit` | 0.6.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pref` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `prefab-ui` | 0.20.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `preface-spearnet` | 2.0.0b8 | 其他 | 否 | - | 3.12 |
+| `prefact` | 0.1.68 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `prefactor-core` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `prefactor-http` | 0.4.3 | Web 与网络 | 否 | - | 3.12 |
+| `prefect-cloud` | 0.1.13 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `prefect-dask` | 0.3.7 | 数据科学与计算 | 否 | 2026-09-10 | 3.12 |
+| `prefect-databricks` | 0.4.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `prefect-email` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `prefect-redis` | 0.2.14 | 数据库与存储 | 否 | 2026-09-09 | 3.12 |
+| `prefect-shell` | 0.3.6 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `prefect-slack` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `prefect-snowflake` | 0.28.9 | 其他 | 否 | - | 3.12 |
+| `prefect-sqlalchemy` | 0.6.1 | 数据库与存储 | 否 | - | 3.12 |
+| `prefig` | 0.7.5.dev20260820054915 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `prefixcommons` | 0.1.12 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `prefixdate` | 0.5.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `prefixed` | 0.9.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `prefixfuzz` | 0.1.1 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `prefixmaps` | 0.2.6 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `prefixtrie` | 1.1.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `prefpicker` | 2.25.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `prefpicker` | 2.26.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `prehook` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `prek` | 0.4.14 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `prek` | 0.4.9 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `prelims-cli` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `preling` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `prellm` | 0.4.27 | 其他 | 否 | - | 3.12 |
+| `prelude-cli` | 2.6.15 | 其他 | 否 | - | 3.12 |
+| `prelude-cli-beta` | 1494 | 其他 | 否 | - | 3.12 |
+| `prelude-python-sdk` | 0.12.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `premailer` | 3.10.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `premise` | 2.4.9.1 | 其他 | 否 | - | 3.12 |
+| `premise_gwp` | 0.9.10 | 其他 | 否 | - | 3.12 |
+| `preparse` | 1.1.12 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `preppy` | 5.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `preset-cli` | 0.3.12 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `preshed` | 2.0.1 | 其他 | 是 | - | 3.12 |
+| `preshed` | 3.0.13 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `preshed` | 3.0.9 | 其他 | 是 | 2026-06-12 | 3.12 |
+| `presidio` | 2.2.364 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `presidio-haystack` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `presidio_anonymizer` | 2.2.363 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `presidio_structured` | 0.0.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `presto-python-client` | 0.8.4 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `presto-types-parser` | 0.0.2 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `prestool` | 1.1.6 | 其他 | 否 | - | 3.12 |
+| `pretalx-downstream` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pretalx-public-voting` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `pretalx-venueless` | 1.9.0 | 其他 | 是 | - | 3.12 |
+| `pretalx-vimeo` | 2.8.0 | 其他 | 否 | - | 3.12 |
+| `pretalx-youtube` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pretend` | 1.0.9 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pretext` | 2.49.2.dev20260818064122 | 其他 | 否 | - | 3.12 |
+| `pretia` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `pretix-bitpay` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `pretix-fattura-elettronica` | 0.2.17 | 其他 | 否 | - | 3.12 |
+| `pretix-fontpack-free` | 1.11.1 | 其他 | 否 | - | 3.12 |
+| `pretix-fzbackend-utils` | 2.0.20260730.1 | 其他 | 否 | - | 3.12 |
+| `pretix-gpwebpay` | 7.0.17 | 其他 | 否 | - | 3.12 |
+| `pretix-mailchimp` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `pretix-mollie` | 2.5.8 | 其他 | 否 | - | 3.12 |
+| `pretix-oppwa` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `pretix-pages` | 1.6.4 | 其他 | 否 | - | 3.12 |
+| `pretix-plugin-build` | 1.0.2 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pretix-servicefees` | 1.15.1 | 其他 | 否 | - | 3.12 |
+| `pretix-sofort` | 1.4.2 | 其他 | 否 | - | 3.12 |
+| `pretix-thepay` | 9.0.23 | 其他 | 否 | - | 3.12 |
+| `pretix-uic-barcode` | 1.8.4 | 其他 | 否 | - | 3.12 |
+| `pretix-xpay` | 1.0.20260705.6 | 其他 | 否 | - | 3.12 |
+| `pretorin` | 0.28.6 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `prettierfier` | 1.0.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pretty-confusion-matrix` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pretty-html-table` | 0.9.16 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pretty-mod` | 0.2.3 | 其他 | 是 | - | 3.12, 3.13 |
+| `pretty_midi` | 0.2.11 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `prettyconf` | 3.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `prettypretty` | 0.12.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `prettyprinter` | 0.18.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `PrettyPrintTree` | 2.0.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `prettytable` | 3.18.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `prezmanifest` | 1.2.12 | 其他 | 否 | - | 3.12 |
+| `price-parser` | 0.5.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `price-tracker-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - | 3.12 |
+| `pricehist` | 1.4.16 | 其他 | 否 | - | 3.12 |
+| `pricehub` | 0.0.13 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `prices` | 1.1.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pridepy` | 0.0.16 | 其他 | 否 | - | 3.12 |
+| `prim-batch` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `prim-ctrl` | 0.8.6 | 其他 | 否 | - | 3.12 |
+| `primal-page` | 1.13.2 | 其他 | 否 | - | 3.12 |
+| `primalschemers` | 0.1.13 | 其他 | 是 | 2026-08-27 | 3.12, 3.13, 3.14, 3.15 |
+| `primary-api-models` | 0.4.8 | Web 与网络 | 否 | - | 3.12 |
+| `prime` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `prime-evals` | 0.2.3 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `prime-pydantic-config` | 0.4.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `prime-sandboxes` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `prime-tunnel` | 0.1.10 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `primecountpy` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `primer-x402` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `primer3-py` | 2.3.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `primestg` | 1.62.0 | 其他 | 否 | - | 3.12 |
+| `primfunctions` | 0.1.103 | 其他 | 否 | - | 3.12 |
+| `primitive-pal` | 0.1.4 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `primitivedotdev` | 1.22.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `primp` | 0.15.0 | 其他 | 是 | - | 3.12 |
+| `primp` | 1.3.1 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `primust-artifact-core` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `prinpy` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `print-color` | 0.4.7 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `printer-core` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `printo` | 0.0.29 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `PrintTolCalc` | 0.4.0.0 | 其他 | 否 | - | 3.12 |
+| `prior-lang` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `priority` | 2.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `priorityprefix` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `priorrun-mcp` | 0.13.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `prism-eda` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `prism-imageproc` | 0.0.4 | 其他 | 否 | - | 3.12 |
+| `prism-verify` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `prism_pruner` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `prisma` | 0.15.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `prisma-flow` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `prisma-sase` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `prisma_api` | 0.3.7 | Web 与网络 | 否 | - | 3.12 |
+| `prismaa` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `prismadata` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `prismatoid` | 0.17.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `prismer` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `prismguard` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `prismhr-mcp` | 0.1.0.dev57 | AI 与机器学习 | 否 | - | 3.12 |
+| `prismlang` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `prison` | 0.2.1 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `pristan` | 0.0.24 | 其他 | 否 | - | 3.12 |
+| `privacyIDEA` | 3.13.3 | 其他 | 否 | - | 3.12 |
+| `private-attribute-cpp` | 1.4.11 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `privy-client` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `proadv` | 2.1.8 | 其他 | 否 | - | 3.12 |
+| `probableparsing` | 0.0.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `probablepeople` | 0.5.6 | 其他 | 否 | 2026-08-03 | 3.12 |
+| `probatio` | 0.11.1 | 其他 | 否 | - | 3.12 |
+| `probdiffeq` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `probe-search` | 0.4.10 | 其他 | 否 | - | 3.12 |
+| `probely` | 0.0.1a16 | 其他 | 否 | - | 3.12 |
+| `probmetrics` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `probotanki-lib` | 2.3.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `probstructs` | 0.2.8 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `proby` | 0.0.13 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `proc-tap` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `procaaso-eip` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `proceed` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `proces` | 0.1.7 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `process-gpt-mcp` | 0.3.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `process-inspector` | 0.2.8 | 其他 | 是 | - | 3.12 |
+| `process-pilot` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `processes` | 7.0.4 | 其他 | 否 | - | 3.12 |
+| `processforge` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `processingtools` | 0.5.2b3 | 其他 | 否 | - | 3.12 |
+| `processor_tools` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `processtitle` | 1.3 | 其他 | 是 | - | 3.12 |
+| `procodile` | 0.2.1.dev1 | 其他 | 否 | - | 3.12 |
+| `Procpath` | 1.15.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `procustodibus_agent` | 1.10.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `prodcycle` | 0.6.17 | 其他 | 否 | - | 3.12 |
+| `prodec` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `prodigy-plus-schedule-free` | 2.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `prodigyopt` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `prodimopy` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `product-key-memory` | 0.3.0 | 其他 | 否 | 2026-08-09 | 3.12 |
+| `product-manager-agent` | 0.3.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `productcategorizationapi` | 1.8.1 | 其他 | 否 | - | 3.12 |
+| `production-request` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `products-mailhost` | 6.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `Products.BTreeFolder2` | 6.0 | 其他 | 否 | - | 3.12 |
+| `Products.CMFCore` | 3.9 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `Products.CMFDynamicViewFTI` | 8.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `Products.CMFEditions` | 5.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `Products.CMFPlacefulWorkflow` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `Products.DateRecurringIndex` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `Products.EasyNewsletter` | 6.0.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `Products.ExtendedPathIndex` | 6.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `Products.GenericSetup` | 5.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `Products.MimetypesRegistry` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `Products.PlonePAS` | 9.0.0 | 其他 | 否 | - | 3.12 |
+| `Products.PluggableAuthService` | 4.2.2 | 其他 | 否 | - | 3.12 |
+| `Products.PortalTransforms` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `Products.StandardCacheManagers` | 6.1 | 其他 | 否 | - | 3.12 |
+| `Products.statusmessages` | 6.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `Products.ZCatalog` | 7.4 | 其他 | 否 | - | 3.12 |
+| `ProDy` | 2.6.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `profiling-explorer` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `profitspot-mcp` | 1.1.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `ProfiWiki` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `proglog` | 0.1.12 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `programbench` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `programgarden` | 1.33.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `programgarden-community` | 1.15.0 | 其他 | 否 | - | 3.12 |
+| `programgarden-core` | 1.25.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `programgarden-finance` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `progress` | 1.6.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `progress-session` | 0.30.5 | 其他 | 否 | - | 3.12 |
+| `progress-table` | 3.3.4 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `progressbar` | 2.5 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `progressbar2` | 4.6.0 | 其他 | 否 | - | 3.12 |
+| `progressbar33` | 2.4 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `progtc` | 0.1.22 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `proj-flow` | 0.32.0 | 其他 | 否 | - | 3.12 |
+| `project-aes` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `project-git-release-core` | 0.0.1.post10 | 其他 | 是 | - | 3.12 |
+| `project-guide` | 2.21.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `project-hub` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `project-markers` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `project-vault` | 15.0.0 | 其他 | 否 | - | 3.12 |
+| `project_llm_model` | 0.11.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `ProjectAssessment` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `projectdavid` | 1.104.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `projectdavid-platform` | 1.43.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `projectdavid_common` | 0.72.1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `projectintel` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `ProjectiveGeometry23` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `ProjectManagerSdk` | 2026.160.203 | 其他 | 是 | - | 3.12 |
+| `projectpulsewire` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `projectreadmegen` | 8.0.1 | 其他 | 否 | - | 3.12 |
+| `projectwrap` | 202604.6.0 | 其他 | 否 | - | 3.12 |
+| `proker` | 4.16.11 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `prollytree` | 0.4.1 | 其他 | 是 | - | 3.12 |
+| `promcp` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `prometheus-api-client` | 0.7.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheus-async` | 26.1.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `prometheus-client` | 0.25.0 | 基础设施与云服务 | 否 | 2026-07-10 | 3.12 |
+| `prometheus-client-python-speedups` | 0.1.0 | 基础设施与云服务 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `prometheus-ebm` | 1.1.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheus-fastapi-instrumentator` | - | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheus-pve-exporter` | 3.10.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheus-pve-sd` | 5.1.10 | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheus-remote-writer` | 1.1.3 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `prometheus_flask_exporter` | 0.23.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `prometheux-mcp` | 0.1.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `prometheux_chain` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `promise` | 2.3 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `prompt-decorators` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `prompt-injection-defense` | 0.10.7 | 其他 | 否 | - | 3.12 |
+| `promptflow-core` | 1.18.5 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `promptflow-tracing` | 1.18.5 | 其他 | 否 | - | 3.12 |
+| `promptguard-sdk` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `promptimus` | 0.1.26 | 其他 | 否 | - | 3.12 |
+| `promptlayer` | 1.5.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `promptolian` | 2.3.5 | 其他 | 否 | - | 3.12 |
+| `promptrails` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `promptshields` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `promptukit` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `promptuna` | 1.35.3 | 其他 | 否 | - | 3.12 |
+| `promptuna-cli` | 1.35.3 | 其他 | 否 | - | 3.12 |
+| `promptuna-server` | 1.35.3 | 其他 | 否 | - | 3.12 |
+| `prompture` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `promptvc-sdk` | 1.0.0b6 | 其他 | 否 | - | 3.12 |
+| `prompty` | 0.1.50 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `promql-parser` | 0.10.0 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `promtext-cli` | 0.2.1.dev20 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pronouncing` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pronto` | 2.7.3 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `proof-citations` | 1.45.0 | 其他 | 否 | - | 3.12 |
+| `proof-engine-registry` | 1.45.0 | 其他 | 否 | - | 3.12 |
+| `proof-scaffold` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `proof_frog` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `proofagent-harness` | 0.12.1 | 其他 | 否 | - | 3.12 |
+| `proofof-ai-mcp` | 1.0.9 | AI 与机器学习 | 是 | - | 3.12 |
+| `proofrag` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `propcache` | 0.5.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `propelauth-byo` | 1.0.12 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `propelauth-django-rest-framework` | 4.4.0 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `propelauth-fastapi` | 4.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `propelauth-flask` | 4.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `propelauth-py` | 4.4.0 | 其他 | 否 | - | 3.12 |
+| `proper-cli` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `properdocs` | 1.6.7 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `property-cached` | 1.6.4 | 其他 | 否 | - | 3.12 |
+| `prophecy-libs` | 2.1.17 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `prophy` | 1.2.5 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `propka` | 3.5.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `propkatraj` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `propline` | 0.38.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `propp-fr` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `prospector` | 1.19.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `prosperity4btest` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `prosperity4btx` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `prosperity4t` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `prospr` | 1.2.19 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `protarrow` | 0.16.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `protego` | 0.6.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `protein-turnover` | 0.9.3 | 其他 | 否 | - | 3.12 |
+| `protein-turnover-website` | 0.9.3 | 其他 | 否 | - | 3.12 |
+| `protein_mood` | 1.0.13 | 其他 | 否 | - | 3.12 |
+| `ProteinClusterTools` | 1.0.18 | 其他 | 否 | - | 3.12 |
+| `proteobench` | 0.18.3 | 其他 | 否 | - | 3.12 |
+| `proteus` | 8.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `protfasta` | 0.1.23 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `protlabel` | 4.12.0 | 其他 | 否 | - | 3.12 |
+| `proto-plus` | 1.28.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `proto-schema-parser` | 2.1.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `protobuf` | 3.20.3 | 其他 | 是 | - | 3.12 |
+| `protobuf` | 4.25.9 | 其他 | 是 | - | 3.12 |
+| `protobuf` | 5.27.4 | 其他 | 是 | - | 3.12 |
+| `protobuf` | 6.33.6 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `protobuf` | 7.34.1 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `protobuf` | 7.35.1 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `protobuf-decoder` | 0.4.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `protobuf-py-ext` | 0.1.1 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `protobuf-py-ext` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `protobuf-py-ext` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `protobuf-py-ext` | 0.6.0 | 其他 | 是 | - | 3.12 |
+| `protobuf-py-ext` | 0.7.0 | 其他 | 是 | - | 3.12 |
+| `protobuf-to-pydantic` | 0.3.3.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `protobuf-uml-diagram` | 0.16 | 其他 | 否 | - | 3.12 |
+| `protobuf3-to-dict` | 0.1.5 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `protoc-gen-connecpy` | 2.3.0 | 其他 | 是 | - | 3.12 |
+| `protoc-gen-connect-python` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `protoc-gen-openapiv2` | 0.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `protoc-gen-validate` | 1.3.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `protoc-wheel-0` | 30.2 | 其他 | 是 | - | 3.12 |
+| `protodantic-py` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `protogate` | 0.1.25 | 其他 | 否 | - | 3.12 |
+| `protolink` | 0.6.8 | 其他 | 否 | - | 3.12 |
+| `ProtoLLM` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `proton-driver` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `protoprimer` | 0.13.0.dev3 | 其他 | 否 | - | 3.12 |
+| `protopunica` | 0.14.8.post2 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `protosaurus` | 0.4.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `protostar` | 0.8.3 | 其他 | 否 | - | 3.12 |
+| `prototyyppi` | 2026.8.20 | 其他 | 否 | - | 3.12 |
+| `protovalidate` | 1.2.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `protovalidate` | 2.1.0 | 其他 | 是 | - | 3.12 |
+| `protoxy` | 0.7.2 | 开发工具与测试 | 是 | - | 3.12 |
+| `prov` | 3.2.2 | 其他 | 否 | - | 3.12 |
+| `provablyfine` | 0.7.3 | 其他 | 否 | - | 3.12 |
+| `provael` | 0.35.0 | 其他 | 否 | - | 3.12 |
+| `provenant` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `provenex_core` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `provide-dir` | 0.1.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `provide-telemetry` | 0.8.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `provide-testkit` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `providerkit` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `providify` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `provo` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `prowler` | 5.37.1 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `prowpt-mcp-server` | 0.3.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `proxcli` | 0.16.2 | 其他 | 否 | - | 3.12 |
+| `proxima-cli` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `proxima-sdk` | 1.0.7 | 其他 | 否 | - | 3.12 |
+| `proxlb` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `proxmox-aiops` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `proxmox-info` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `proxmox-mcp-server` | 1.4.1 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `proxmox_srvbackup` | 1.9.5 | 其他 | 否 | - | 3.12 |
+| `proxmoxer` | 2.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `proxpi` | 1.4.0a0 | 其他 | 否 | - | 3.12 |
+| `proxsuite` | 0.7.3 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `proxy-protocol` | 0.11.3 | 其他 | 否 | - | 3.12 |
+| `proxy-relay` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `proxy-tools` | 0.1.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `proxy.py` | 2.4.10 | 其他 | 否 | - | 3.12 |
+| `proxyagent` | 0.62.1 | 其他 | 否 | - | 3.12 |
+| `proxyctl` | 0.5.13 | 其他 | 否 | - | 3.12 |
+| `proxycurl-py` | 0.1.0.post2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `proxyhat` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `proxyml` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `proxyproviders` | 0.2.2 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `proxystore` | 1.1.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `prrev` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `prs_connector_core` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `prstools` | 0.0.71 | 其他 | 否 | - | 3.12 |
+| `prufa-mcp` | 0.2.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `prylint` | 0.4.2 | 其他 | 是 | - | 3.12 |
+| `ps-mem` | 3.14 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `ps2ff` | 1.5.9 | 其他 | 否 | - | 3.12 |
+| `psa-car-controller` | 3.7.7 | 其他 | 否 | - | 3.12 |
+| `psat-api` | 4.2.0 | Web 与网络 | 否 | - | 3.12 |
+| `pscript` | 0.8.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `psd-export` | 1.0.35 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `psd-tools` | 1.10.7 | 其他 | 是 | 2026-09-08 | 3.12 |
+| `psd-tools` | 1.17.4 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `psdb` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pseek` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `psengine` | 2.11.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `psfmodels` | 0.3.3 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `psgscoring` | 0.22.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `psi-io` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `psiaudio` | 0.4.7 | 其他 | 否 | - | 3.12 |
+| `psic` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `psiemu` | 0.17.2 | 其他 | 否 | - | 3.12 |
+| `psiqdk-visualize` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `psiutils` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `psleigh` | 0.5.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `psm-utils` | 1.5.5 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `psmpy` | 0.3.16 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `psn_monitor` | 1.8.4 | 其他 | 否 | - | 3.12 |
+| `psnfamily` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `psqlparse2` | 0.0.17 | 其他 | 是 | - | 3.12 |
+| `pst-search` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pStar-cli` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `psutil` | 5.9.5 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12 |
+| `psutil` | 6.0.0 | 基础设施与云服务 | 是 | 2026-08-16 | 3.12 |
+| `psutil` | 7.2.2 | 基础设施与云服务 | 是 | 2026-06-06 | 3.12 |
+| `psutil-home-assistant` | 0.0.1 | 基础设施与云服务 | 否 | 2026-07-12 | 3.12 |
+| `psutils` | 3.3.16 | 基础设施与云服务 | 否 | 2026-09-15 | 3.12 |
+| `psuuas-lingo` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `psy-taliro` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `psychopy-sphinx-theme` | 1.0.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `psychosnd` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `psycopg-binary` | 3.2.1 | 数据库与存储 | 是 | - | 3.12 |
+| `psycopg-binary` | 3.3.4 | 数据库与存储 | 是 | 2026-08-26 | 3.12 |
+| `psycopg-binary` | 3.3.6 | 数据库与存储 | 是 | - | 3.12 |
+| `psycopg-c` | 3.3.4 | 数据库与存储 | 是 | 2026-06-17 | 3.12 |
+| `psycopg-c` | 3.3.6 | 数据库与存储 | 是 | - | 3.12 |
+| `psycopg2` | 2.9.12 | 数据库与存储 | 是 | 2026-08-16 | 3.12 |
+| `psycopg2-binary` | 2.9.10 | 数据库与存储 | 是 | 2026-09-17 | 3.12 |
+| `psycopg2-binary` | 2.9.11 | 数据库与存储 | 是 | - | 3.12 |
+| `psycopg2-binary` | 2.9.12 | 数据库与存储 | 是 | 2026-07-17 | 3.12 |
+| `psycopg2-binary` | 2.9.9 | 数据库与存储 | 是 | 2026-09-10 | 3.12 |
+| `psycopg2-pool` | 1.2 | 数据库与存储 | 否 | - | 3.12 |
+| `psycopg2cffi` | 2.9.0 | 数据库与存储 | 是 | 2026-09-09 | 3.12 |
+| `psygnal` | 0.15.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `psymple` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `psyquartz` | 0.2.3 | Web 与网络 | 是 | 2026-07-27 | 3.12 |
+| `psytricks` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `pt403bypass` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `pta_reload` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `ptable` | 0.9.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `ptal-api` | 0.18.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `ptapitester` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `ptars` | 0.0.22 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `ptcolors` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `ptcookiechecker` | 0.0.33 | 其他 | 否 | - | 3.12 |
+| `pted` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `ptemcee_for_orbitize` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pter` | 3.23.1 | 其他 | 否 | - | 3.12 |
+| `ptf` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `ptfkit` | 0.1.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `ptgp` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `pthost` | 1.0.17 | 其他 | 否 | - | 3.12 |
+| `ptiistild` | 1.0.13 | 其他 | 否 | - | 3.12 |
+| `ptinjector` | 0.0.21 | 其他 | 否 | - | 3.12 |
+| `ptinsearcher` | 1.0.42 | 其他 | 否 | - | 3.12 |
+| `ptipython-metapackage` | 2.16.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `ptlibs` | 1.0.70 | 其他 | 否 | - | 3.12 |
+| `ptmanager` | 0.0.52 | 其他 | 否 | - | 3.12 |
+| `ptmethods` | 1.0.12 | 其他 | 否 | - | 3.12 |
+| `ptnmap` | 0.0.14 | 其他 | 否 | - | 3.12 |
+| `ptodnes` | 1.11.14 | 其他 | 否 | - | 3.12 |
+| `ptpyrs` | 0.1.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `ptpython` | 3.0.32 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `ptresheaders` | 0.0.28 | 其他 | 否 | - | 3.12 |
+| `ptsrvtester` | 1.3.6 | 其他 | 否 | - | 3.12 |
+| `ptssl` | 0.0.39 | 其他 | 否 | - | 3.12 |
+| `pttechnologies` | 0.0.46 | 其他 | 否 | - | 3.12 |
+| `ptuploader` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `ptvulns` | 0.0.18 | 其他 | 否 | - | 3.12 |
+| `ptwebdiscover` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `ptwordpress` | 0.0.42 | 其他 | 否 | - | 3.12 |
+| `ptyprocess` | 0.7.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `ptyrad` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pu4c` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `pub-ready-plots` | 1.4 | 其他 | 否 | - | 3.12 |
+| `pubby` | 0.2.21 | 其他 | 否 | - | 3.12 |
+| `pubchem-compounds` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pubchempy` | 1.0.4 | 其他 | 否 | 2026-08-10 | 3.12 |
+| `public` | 2020.12.3 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `publication` | 0.0.3 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `publicdotcom-cli` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `publicdotcom-mcp-server` | 0.6.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `publicdotcom-py` | 0.1.22 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `publicsuffix2` | 2.20191221 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `publicsuffixlist` | 1.0.2.20260710 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `publiplots` | 0.15.3 | 其他 | 否 | - | 3.12 |
+| `publish-event-sns` | 0.0.3 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pubmed-search-mcp` | 0.6.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `pubmlp` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pubnub` | 10.7.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pubpypack-first-package` | 0.0.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pubpypack-harmony-b-drs` | 0.0.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pubpypack-harmony-bill-melvin` | 0.0.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pubpypack-harmony-cindytsai` | 0.0.2 | 其他 | 是 | - | 3.12 |
+| `pubpypack-harmony-dane-hillard` | 0.0.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pubpypack-harmony-david-tozer` | 0.0.3 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pubpypack-harmony-edward-cheu` | 0.0.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pubpypack-harmony-jan-vium` | 0.0.4 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pubpypack-harmony-ricardo-zambrano` | 0.0.5 | 其他 | 是 | 2026-07-28 | 3.12, 3.13 |
+| `pubpypack-harmony-shivam` | 0.0.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pubpypack-harmony-sourcedelica` | 0.0.6 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pubpypack-harmony-william-blackerby` | 0.0.3 | 开发工具与测试 | 是 | 2026-08-16 | 3.12 |
+| `pubpypack-package-test-package-albert-nanda` | 0.0.2 | 开发工具与测试 | 是 | 2026-08-25 | 3.12 |
+| `pubpypack_harmony_sreekanth_r` | 0.0.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pubsublib` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `pucas` | 0.11 | 其他 | 否 | - | 3.12 |
+| `puccinialin` | 0.1.13 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pucktrick` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `puda-comms` | 0.0.14 | 其他 | 否 | - | 3.12 |
+| `pudb` | 2025.1.5 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `puffin-alpha` | 0.0.4 | 其他 | 是 | - | 3.12 |
+| `pull-cli` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pullapprove` | 5.14.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pully` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `PuLP` | 3.3.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `PuLP` | 4.2.0 | 其他 | 是 | - | 3.12 |
+| `pulp-cli` | 0.40.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pulp-cli-deb` | 0.5.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pulp-cli-gem` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pulp-cli-maven` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pulp-cli-ostree` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `pulp-gem` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pulp-glue` | 0.40.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pulp-glue-deb` | 0.5.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pulp-glue-gem` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pulp-glue-maven` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pulp-maven` | 0.25.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pulp_ansible-client` | 0.21.17 | 基础设施与云服务 | 否 | 2026-08-31 | 3.12 |
+| `pulp_certguard-client` | 3.116.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pulp_container-client` | 2.29.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pulp_deb-client` | 3.10.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pulp_file-client` | 3.116.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pulp_maven-client` | 0.25.1 | 其他 | 否 | - | 3.12 |
+| `pulp_npm-client` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pulp_python-client` | 3.34.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pulp_rpm-client` | 3.38.5 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pulpcore-client` | 3.116.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pulsar-client` | 3.13.0 | 其他 | 是 | - | 3.12 |
+| `pulsar-relay` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pulsar-relay-client` | 0.2.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pulse-mantine` | 0.1.45 | 其他 | 否 | - | 3.12 |
+| `pulse-railway` | 0.3.13 | 其他 | 否 | - | 3.12 |
+| `pulse8-ai-cortex-knowledge-vault` | 1.6.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pulseqzero` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `pulsestreamer` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `pulumi-aws` | 7.40.0 | 基础设施与云服务 | 否 | 2026-08-05 | 3.12 |
+| `pulumi-command` | 4.5.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pulumi-datadog` | 5.8.0 | 基础设施与云服务 | 否 | 2026-07-17 | 3.12 |
+| `pulumi-docker-build` | 0.0.21 | 开发工具与测试 | 否 | 2026-08-04 | 3.12 |
+| `pulumi-docker-build` | 0.0.22 | 开发工具与测试 | 否 | 2026-08-04 | 3.12 |
+| `pulumi-esc-sdk` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `pulumi-gcp` | 9.30.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pulumi-kubernetes` | 4.33.0 | 基础设施与云服务 | 否 | 2026-07-17 | 3.12 |
+| `pulumi-policy` | 1.21.0 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `pulumi-random` | 4.21.1 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pulumi-std` | 2.3.2 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pulumi-tls` | 5.5.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pulumi_archive` | 0.5.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pulumi_auth0` | 3.49.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pulumi_aws_native` | 1.81.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pulumi_awsx` | 3.10.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pulumi_azure` | 6.39.0 | 基础设施与云服务 | 否 | 2026-08-29 | 3.12 |
+| `pulumi_azure_native` | 3.28.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pulumi_azuread` | 6.10.1 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pulumi_cloudflare` | 6.18.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pulumi_databricks` | 1.113.0 | 其他 | 否 | - | 3.12 |
+| `pulumi_docker` | 5.2.0 | 基础设施与云服务 | 否 | 2026-09-09 | 3.12 |
+| `pulumi_eks` | 4.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pulumi_github` | 6.14.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pulumi_hcloud` | 1.39.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pulumi_lagoon` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `pulumi_oci` | 5.2.0 | 其他 | 否 | - | 3.12 |
+| `pulumi_postgresql` | 3.18.2 | 数据库与存储 | 否 | - | 3.12 |
+| `pulumi_pulumiservice` | 1.3.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pulumi_snowflake` | 2.18.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pulumi_tailscale` | 0.29.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pulumi_xyz` | 1.1.376 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pulumiverse-time` | 0.1.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pulze-renderflow` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pumpkin-solver` | 0.5.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pumpup-hermes-plugin` | 0.0.0 | 其他 | 否 | - | 3.12 |
+| `pumpup-sdk` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `pumpwood-communication` | 2.4.50 | 其他 | 否 | - | 3.12 |
+| `puncover` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pUnit` | 1.13.9 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `punq` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `punwrap` | 0.3.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `punyecs` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pupil-labs-neon-usb-imu` | 1.0.3 | 其他 | 是 | - | 3.12 |
+| `pupil_labs_uvc` | 1.0.4 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pur` | 7.4.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `purdy` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `pure-cdb` | 4.0.0 | 其他 | 是 | 2026-09-13 | 3.12 |
+| `pure-checker` | 2.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pure-interface` | 8.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pure-magic-rs` | 0.4.3 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `pure-pcapy3` | 1.0.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pure-python-git` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `pure-sasl` | 0.6.2 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `pure-transport` | 0.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pure25519` | 0.0.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pureauth-pysdk` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `purecloudplatformclientv2` | 263.0.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pureini` | 0.10.0 | 其他 | 是 | - | 3.12 |
+| `puremagic` | 2.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `purepython-aes` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `pureskillgg-csgo-dsdk` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `pureskillgg-dsdk` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `puresnmp_olt` | 0.0.22 | 其他 | 否 | - | 3.12 |
+| `purgatory` | 3.0.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `purify` | 0.3.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `purl` | 1.6 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `purl-tools` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `purpleair_api` | 1.5.0 | Web 与网络 | 否 | - | 3.12 |
+| `purpleair_data_logger` | 1.5.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `purreal` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pushable` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pushary` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `pusher` | 3.3.4 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pushi` | 0.6.10 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pushi-service` | 0.6.10 | 其他 | 否 | - | 3.12 |
+| `puslib` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `putfs` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `puup` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `puvinoise-sdk` | 0.3.74 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `puzpy` | 0.6.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `puzzle-generator` | 0.20.2 | 其他 | 否 | - | 3.12 |
+| `puzzle-rs` | 0.2.0 | 其他 | 是 | 2026-08-29 | 3.12, 3.13 |
+| `puzzle-widget` | 0.1.18 | 其他 | 否 | - | 3.12 |
+| `puzzlekit` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `pve-cloud-schemas` | 3.2.4 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pvevti` | 2026.5.5.0 | 其他 | 否 | - | 3.12 |
+| `pvi` | 0.13.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pvirie-utils` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pviz-parser` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pvlib` | 0.16.1 | 其他 | 否 | - | 3.12 |
+| `pvo` | 3.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pvtlib` | 1.15.1 | 其他 | 否 | - | 3.12 |
+| `pvtool` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `pvw-cli` | 1.15.5 | 其他 | 否 | - | 3.12 |
+| `pvxslibs` | 1.5.2 | 其他 | 是 | - | 3.12 |
+| `pw-agent` | 1.57.0 | AI 与机器学习 | 否 | 2026-08-25 | 3.12 |
+| `pwdlib` | 0.3.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pwdlib` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pwinput` | 1.0.3 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pwned-passwords-django` | 5.2.0 | Web 与网络 | 否 | 2026-08-08 | 3.12 |
+| `pwntools` | 4.15.0 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `pwpush` | 0.16.6 | 其他 | 否 | - | 3.12 |
+| `px-utils` | 1.1.4 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `px7-music` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `px7-radio` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `pxcli` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pxgrid_util` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pxr-ar` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-ar-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-arch` | 25.8 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pxr-arch` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-arch-dev` | 25.8 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pxr-arch-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-boost` | 25.8 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pxr-boost` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-boost-dev` | 25.8 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pxr-boost-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-gf` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-gf-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-js` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-js-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-kind` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-kind-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-pegtl-dev` | 25.8 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pxr-plug` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-plug-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-sdf` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-sdf-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-tbb` | 2023.1.0 | 其他 | 是 | - | 3.12 |
+| `pxr-tbb-dev` | 2023.1.0 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `pxr-tf` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-tf-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-trace` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-trace-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-ts` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-ts-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-vt` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-vt-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-work` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxr-work-dev` | 26.8 | 其他 | 是 | - | 3.12 |
+| `pxtx` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pxutil` | 0.0.52 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pxv` | 1.0.6 | 其他 | 是 | - | 3.12 |
+| `pxwebpy` | 0.6.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `py-3rdparty-mediawiki` | 0.19.6 | 其他 | 否 | - | 3.12 |
+| `py-a2lfile` | 0.0.8 | 其他 | 是 | - | 3.12 |
+| `py-acs-sdk` | 1.0.12 | 其他 | 否 | - | 3.12 |
+| `py-algorand-sdk` | 2.12.0 | 其他 | 否 | - | 3.12 |
+| `py-allspice` | 4.2.0 | 其他 | 否 | - | 3.12 |
+| `py-altdns` | 1.0.2 | Web 与网络 | 否 | 2026-09-09 | 3.12 |
+| `py-anycase` | 0.1.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13 |
+| `py-aosmith` | 1.0.18 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `py-appsheet` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `py-arkworks-bls12381` | 0.5.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `py-arwen` | 0.0.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `py-asyncutils` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `py-atc-ble-oepl` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `py-automapper` | 2.2.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `py-ballisticcalc.exts` | 2.3.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `py-bcrypt` | 0.4 | 基础设施与云服务 | 是 | 2026-07-06 | 3.12 |
+| `py-bip39-bindings` | 0.1.12 | 其他 | 是 | - | 3.12 |
+| `py-bip39-bindings` | 0.3.0 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14, 3.15 |
+| `py-builder-signing-sdk` | 0.0.2 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `py-clob-client` | 0.34.6 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `py-cluster-api` | 0.8.0 | Web 与网络 | 否 | - | 3.12 |
+| `py-code-visualizer` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `py-collect-kao` | 0.0.3 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `py-combinator` | 0.2.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `py-consul` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `py-conventional-semver` | 1.3.4 | 其他 | 否 | - | 3.12 |
+| `py-cord` | 2.8.1 | 其他 | 否 | - | 3.12 |
+| `py-cpuinfo` | 9.0.0 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `py-dactyl` | 2.1.3 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `py-device-detector` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `py-deviceid` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `py-docx-creator` | 0.2.0.14 | 通用办公 | 否 | - | 3.12 |
+| `Py-DOS-B1` | 1.6 | 其他 | 否 | - | 3.12 |
+| `py-doubly-linked-list` | 0.1.4 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `py-draughts` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `py-ecc` | 8.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `py-ed25519-bindings` | 1.0.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `py-ed25519-zebra-bindings` | 1.3.0 | 其他 | 是 | 2026-08-04 | 3.12, 3.13, 3.14, 3.15 |
+| `py-encase` | 0.0.35 | 其他 | 否 | - | 3.12 |
+| `py-evalexpr` | 1.1.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `py-evm` | 0.12.1b1 | 其他 | 否 | - | 3.12 |
+| `py-excel-rs` | 1.0.2 | 通用办公 | 是 | 2026-08-25 | 3.12 |
+| `py-ezmail` | 2.6.0 | 其他 | 否 | - | 3.12 |
+| `py-fast-rsync` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `py-flare-common` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `py-flink-sql-gateway` | 0.1.6 | 数据库与存储 | 否 | - | 3.12 |
+| `py-framels` | 0.7.7 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `py-grpc-prometheus` | 0.8.0 | 基础设施与云服务 | 否 | 2026-07-04 | 3.12 |
+| `py-healthcheck` | 1.10.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `py-helper-mod` | 0.0.65 | 其他 | 否 | - | 3.12 |
+| `py-hikvision` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `py-horned-owl` | 1.4.1 | 其他 | 是 | 2026-08-20 | 3.12 |
+| `py-horned-owl-certus` | 0.5.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `py-httpx-toolkit` | 1.0.9 | Web 与网络 | 否 | - | 3.12 |
+| `py-hydra` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `py-hydroweb` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `py-iam-expand` | 0.3.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `py-identity-model` | 3.11.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `py-indicatif` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `py-irclib` | 0.8.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `py-isaac` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `py-itree` | 0.0.21 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `py-jsonl` | 1.4.2 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `py-key-value-aio` | 0.4.5 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `py-key-value-shared` | 0.3.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `py-lets-be-rational` | 1.1.2 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `py-lmd` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `py-machineid` | 1.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `py-markdown-table` | 1.3.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py-memoize` | 3.1.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `py-minisign` | 0.21.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `py-modelrunner` | 0.20.1 | 其他 | 否 | - | 3.12 |
+| `py-mon` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `py-money` | 0.5.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py-moneyed` | 3 | 其他 | 否 | - | 3.12 |
+| `py-moneyed` | 3.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py-multibase` | 2.0.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `py-multicodec` | 1.0.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `py-multihash` | 3.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `py-nabla` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `py-near-primitives` | 0.2.12 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `py-netgear-plus` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `py-netty` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `py-nfi` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `py-nickel` | 1.17.0 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `py-nissan-leaf-obd-ble` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `py-nucflag` | 0.1.12 | 其他 | 是 | - | 3.12 |
+| `py-nusantara` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `py-ocsf-models` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `py-oidc-auth` | 2606.0.0 | 其他 | 否 | - | 3.12 |
+| `py-openapi-schema-to-json-schema` | 0.0.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py-opensonic` | 10.3.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `py-pane` | 0.11.7 | 其他 | 否 | - | 3.12 |
+| `py-parry3d` | 0.0.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `py-partiql-parser` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `py-pcapplusplus` | 1.0.12 | 其他 | 是 | - | 3.12 |
+| `py-pglite` | 0.5.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `py-pluto` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `py-radix` | 1.1.0 | 其他 | 是 | 2026-07-07 | 3.12 |
+| `py-radix-sr` | 1.0.2 | 其他 | 是 | - | 3.12 |
+| `py-rattler` | 0.25.0 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `py-rattler-build` | 0.73.0 | 开发工具与测试 | 是 | 2026-09-11 | 3.12 |
+| `py-replay-bg` | 2.0.0b1 | 其他 | 否 | - | 3.12 |
+| `py-rust-stemmers` | 0.1.8 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `py-serializable` | 2.1.0 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `py-sg` | 0.17 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `py-simple-go-icp-interface` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `py-simple-sshd` | 0.1.9 | Web 与网络 | 否 | - | 3.12 |
+| `py-spdx-license` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `py-sphviewer2` | 2.0.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `py-spy` | 0.4.2 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `py-sr25519-bindings` | 0.2 | 其他 | 是 | - | 3.12 |
+| `py-sr25519-bindings` | 0.2.4 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `py-star-tsp` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `py-ste` | 1.1.1 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `py-stringmatching` | 0.4.7 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `py-tes` | 1.1.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `py-tgb` | 2.3.0 | 其他 | 是 | - | 3.12 |
+| `py-tlsh` | 5.0.0 | 其他 | 是 | - | 3.12 |
+| `py-transgpt` | 2.4 | 其他 | 是 | - | 3.12 |
+| `py-tree-sitter-spthy` | 1.2.2 | 开发工具与测试 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `py-tree-sitter-swift` | 0.0.1 | 开发工具与测试 | 是 | 2026-07-28 | 3.12 |
+| `py-trees` | 2.5.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `py-ubjson` | 0.16.1 | 其他 | 是 | 2026-07-16 | 3.12 |
+| `py-uconnect` | 0.4.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `py-uds` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `py-vapid` | 1.9.4 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `py-walk` | 0.3.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py-webrtcrnnvad` | 0.0.1 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `py-wecom-toolkit` | 1.0.11 | 其他 | 否 | - | 3.12 |
+| `py-whelk` | 0.4.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `py-win-x86-64-gcc` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `py-wisharetec-toolkit` | 1.0.14 | 其他 | 否 | - | 3.12 |
+| `py-yaml12` | 0.1.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `py-yfinance` | 0.1.18 | 其他 | 否 | - | 3.12 |
+| `py-yonder` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `py-yt-search` | 0.7.4 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `py-zipkin` | 1.2.8 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `py010parser` | 0.1.18 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `py2app` | 0.28.10 | 其他 | 否 | - | 3.12 |
+| `py2appsigner` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `py2binmod` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `py2bit` | 0.3.3 | 其他 | 是 | - | 3.12 |
+| `py2dmath` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `py2Dmol` | 1.6.5 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `py2hackCraft2` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `py2max` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `py2neo` | 2021.2.4 | 其他 | 否 | - | 3.12 |
+| `py2opsin` | 1.2.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `py3-pinterest` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `py3-tts` | 4.1 | 其他 | 否 | - | 3.12 |
+| `py3-validate-email` | 1.0.5.post1 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `py3-validate-email` | 1.0.5.post2 | 其他 | 否 | - | 3.12 |
+| `Py3AMF` | 0.9.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `py3createtorrent` | 1.2.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `py3d` | 0.1.92 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `py3dbp` | 1.1.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `py3dmol` | 2.5.5 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `py3dns` | 4.0.2 | Web 与网络 | 否 | 2026-07-28 | 3.12 |
+| `py3langid` | 0.3.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `py3nvml` | 0.2.7 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `py3rijndael` | 0.3.3 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `py3status` | 3.64 | 其他 | 否 | - | 3.12 |
+| `py3xui` | 0.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `Py4HEAppE` | 2.8.0 | 其他 | 是 | - | 3.12 |
+| `py4hw` | 2026.2 | 其他 | 是 | - | 3.12 |
+| `py4swiss` | 0.3.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `Py4ti2` | 0.5.1 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `py4vasp-core` | 0.11.3 | 其他 | 否 | - | 3.12 |
+| `py4web` | 1.20260805.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `py4web-debug-tools` | 1.3.4 | 开发工具与测试 | 否 | - | 3.12 |
+| `py50` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `py7zr` | 1.1.3 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `py_abu` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `py_aide` | 0.60.5 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `py_ballisticcalc` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `py_bandcamp` | 0.12.0a3 | 其他 | 否 | - | 3.12 |
+| `py_bash_wrapper` | 0.3.10 | 其他 | 否 | - | 3.12 |
+| `py_builder_relayer_client` | 0.0.2 | 其他 | 否 | - | 3.12 |
+| `py_capio_cl` | 1.5.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `py_ccm15` | 1.1.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `py_ce_forms_api` | 0.1.18 | Web 与网络 | 否 | - | 3.12 |
+| `py_clob_client_v2` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `py_ctln` | 0.4.10 | 其他 | 否 | - | 3.12 |
+| `py_did_multiplegt_dyn` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `py_dto` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `py_eb_model` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `py_ewr` | 2.4.9 | 其他 | 否 | - | 3.12 |
+| `py_ez_wikidata` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `py_fatigue` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `py_import_cycles` | 0.6.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `py_ios_device` | 2.4.25 | 其他 | 否 | - | 3.12 |
+| `py_jwt_cpp` | 0.1.0 | Web 与网络 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `py_launch_blueprint` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `py_ppi_arg` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `py_sas_studio_custom_steps` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `py_sc_fermi` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `py_slvs` | 1.0.6 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `py_spring_core` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `py_svg_hush` | 0.3.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `py_wlcommands` | 0.6.11 | 其他 | 是 | - | 3.12 |
+| `pyaaf2` | 1.7.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyaarlo` | 0.8.0.23 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyab3p` | 0.1.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyabpoa` | 1.5.6 | 其他 | 是 | - | 3.12 |
+| `pyabpoa` | 1.5.7.1 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `pyaccelsx` | 0.2.5 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14 |
+| `pyacrcloud` | 1.0.12 | 其他 | 是 | - | 3.12 |
+| `pyacvd` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `pyadf` | 0.5.2 | 其他 | 是 | - | 3.12 |
+| `pyadi-iio` | 0.0.21 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pyadi-jif` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `pyado` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `pyaedt` | 1.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyaerial` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyaes` | 1.6.1 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `pyaesa` | 1.2.6 | 其他 | 否 | - | 3.12 |
+| `pyAesCrypt` | 6.1.1 | 其他 | 否 | - | 3.12 |
+| `pyaether` | 0.4.26 | 其他 | 否 | - | 3.12 |
+| `pyafv` | 0.4.16 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `pyaga8` | 0.1.18 | 其他 | 是 | - | 3.12 |
+| `pyagent-patterns` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyahmia` | 0.11.4 | 其他 | 否 | - | 3.12 |
+| `pyahocorasick` | 2.1.0 | 其他 | 是 | 2026-06-09 | 3.12 |
+| `pyahocorasick` | 2.3.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyahotts` | 0.1.1a2 | 其他 | 否 | - | 3.12 |
+| `pyairbnb` | 2.2.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyairnow` | 1.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyairobotrest` | 0.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyairstage` | 3.2.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyairtable` | 3.5.0.post1 | 其他 | 否 | - | 3.12 |
+| `pyairtouch` | 4.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyais` | 3.1.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyakamai` | 3.62 | 其他 | 否 | - | 3.12 |
+| `pyalex` | 0.21 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyalexatodo` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `pyALF` | 2.6.post40 | 其他 | 否 | - | 3.12 |
+| `pyallel` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pyaltar-icons` | 0.4.10 | 其他 | 否 | - | 3.12 |
+| `pyaltiumlib` | 0.7 | 其他 | 否 | - | 3.12 |
+| `pyamapping` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pyamg` | 5.3.0 | 其他 | 是 | 2026-09-15 | 3.12, 3.13, 3.14, 3.15 |
+| `pyaml` | 26.7.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyaml-env` | 1.2.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyams-app-msc` | 2.8.7 | 其他 | 否 | - | 3.12 |
+| `pyams-content` | 2.10.1 | 其他 | 否 | - | 3.12 |
+| `pyams-content-themes` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pyams-utils` | 2.10.0 | 其他 | 否 | - | 3.12 |
+| `pyams-zmi` | 2.7.2 | 其他 | 否 | - | 3.12 |
+| `pyams_thesaurus` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `pyan3` | 2.7.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyang` | 2.7.1 | 其他 | 否 | - | 3.12 |
+| `pyangbind` | 0.8.7 | 其他 | 否 | - | 3.12 |
+| `pyannotate` | 1.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyannotators-acronyms` | 1.8.123 | 基础设施与云服务 | 否 | 2026-08-29 | 3.12 |
+| `pyannotators-entityfishing` | 1.6.49 | 其他 | 否 | - | 3.12 |
+| `pyannotators-patterns` | 1.8.39 | 其他 | 否 | - | 3.12 |
+| `pyannotators-spacymatcher` | 1.8.37 | AI 与机器学习 | 否 | - | 3.12 |
+| `pyannote-core` | 6.0.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyannote-database` | 5.1.0 | 数据库与存储 | 否 | 2026-08-08 | 3.12 |
+| `pyannote-database` | 6.1.1 | 数据库与存储 | 否 | 2026-08-08 | 3.12 |
+| `pyannote-metrics` | 4.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyannote-pipeline` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pyannoteai-sdk` | 0.4.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyanova-nano` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `pyansys-tools-variableinterop` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `pyant` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `pyanty` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `pyany-serde` | 0.1.10 | 其他 | 是 | - | 3.12 |
+| `pyanylist` | 0.0.6 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyaogmaneo` | 2.14.4 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pyap` | 0.3.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyap2` | 0.2.17 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyapacheatlas` | 0.16.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyappdist` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `pyappstoreconnect` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `pyapriltags` | 3.4.3.1 | 其他 | 是 | - | 3.12 |
+| `PyArabic` | 0.6.15 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyarallel` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `pyarcscripts` | 0.0.12 | 其他 | 是 | - | 3.12 |
+| `PyAres` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pyarmips` | 0.11.4 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pyarmor-cli-core-alpine` | 8.1.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyarmor.cli` | 9.2.6 | 其他 | 否 | - | 3.12 |
+| `pyarmor.cli.core` | 8.1.2 | 其他 | 是 | - | 3.12 |
+| `pyaro` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyarr` | 6.7.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyarrow` | 19.0.1 | 数据科学与计算 | 是 | 2026-06-09 | 3.12 |
+| `pyarrow` | 20.0.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyarrow` | 21.0.0 | 数据科学与计算 | 是 | 2026-09-15 | 3.12 |
+| `pyarrow` | 22.0.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyarrow` | 23.0.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyarrow` | 24.0.0 | 数据科学与计算 | 是 | 2026-08-16 | 3.12 |
+| `pyarrow` | 25.0.0 | 数据科学与计算 | 是 | 2026-08-15 | 3.12 |
+| `pyarrow` | 25.0.1 | 数据科学与计算 | 是 | 2026-09-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pyarrow` | 5.0.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyarrow-client` | 1.7.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyarrow-hotfix` | 0.7 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyarrow-message` | 0.1.5 | 数据科学与计算 | 是 | 2026-07-27 | 3.12, 3.13 |
+| `PyArtifactory` | 2.11.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyartifin` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyarud` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pyasic` | 0.79.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyasic-rs` | 0.7.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyasic-umhost` | 0.3.0.dev4 | 其他 | 否 | - | 3.12 |
+| `pyaskalono` | 0.2.0 | 其他 | 是 | 2026-07-10 | 3.12, 3.13, 3.14 |
+| `pyasn` | 1.6.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyasn1` | 0.6.4 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pyasn1-fasder` | 0.1.3 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `pyasn1-modules` | 0.4.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pyastar2d` | 1.1.4 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `PyAstroSALT` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pyasynchat` | 1.0.5 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pyasyncore` | 1.0.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyatf` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `PyAthena` | 3.35.4 | 其他 | 否 | - | 3.12 |
+| `pyatmo` | 9.9.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyats-connections` | 26.6 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `pyats-image-builder` | 26.7 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pyats-log` | 26.6 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `pyattimo` | 0.8.1 | 其他 | 是 | 2026-08-25 | 3.14, 3.15 |
+| `pyatv` | 0.18.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `PyAudio` | 0.2.14 | 基础设施与云服务 | 是 | 2026-06-13 | 3.12 |
+| `pyaudiotoolslib` | 0.0.2 | 基础设施与云服务 | 是 | 2026-08-25 | 3.12 |
+| `pyaugmecon` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `pyautogen` | 0.10.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `PyAutoGUI` | 0.9.54 | 其他 | 是 | - | 3.12 |
+| `pyautotrace` | 0.0.7 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyaux` | 5.1.0 | 其他 | 否 | - | 3.12 |
+| `pyauxlib` | 0.16.2 | 其他 | 否 | - | 3.12 |
+| `pyavd` | 6.4.0.dev1 | 其他 | 否 | - | 3.12 |
+| `pyavd-utils` | 0.0.6 | 其他 | 是 | - | 3.12 |
+| `pyavd-utils` | 0.0.7 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyavm` | 0.9.9 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `pyawaitable` | 2.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyawscron` | 1.0.7 | 基础设施与云服务 | 否 | 2026-07-04 | 3.12 |
+| `pyaxencoapi` | 1.0.9 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyaxml` | 0.1.1 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pyaxmlparser` | 0.3.31 | 其他 | 否 | - | 3.12 |
+| `pyaxp` | 0.2.4 | 其他 | 是 | 2026-09-15 | 3.12, 3.13, 3.14, 3.15 |
+| `pyayay` | 0.1.2 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pyazo_cli` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `pyazul` | 3.2.1 | 其他 | 否 | - | 3.12 |
+| `PYB11Generator` | 2026.5.0 | 其他 | 否 | - | 3.12 |
+| `pyb2d3` | 0.11.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pyBADA` | 0.1.14 | 其他 | 否 | - | 3.12 |
+| `pyballistic.exts` | 2.2.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pyballistics` | 1.2.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pybanquo` | 0.1.1 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `pybarb` | 0.5.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pybarcodes` | 1.2.4 | 其他 | 否 | - | 3.12 |
+| `pybare` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pybars3` | 0.9.7 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pybars4` | 0.9.13 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pybase16384` | 0.3.9 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pybase62` | 1.0.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pybase64` | 1.0.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pybase64` | 1.4.3 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `pybaseballstats` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `pybasedb-json` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pybaselines` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pybasemkit` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `pybaseutils` | 2.4.34 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pybass-emu` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pybatchexecute` | 1.0.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pybbi` | 0.4.2 | 其他 | 是 | - | 3.12 |
+| `pybboxes` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pybcf` | 1.3.7 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pybcj` | 1.0.7 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pybcj` | 1.0.8 | 其他 | 是 | 2026-09-10 | 3.12, 3.13, 3.14, 3.15 |
+| `pybcl` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pybcsv` | 1.5.14 | 其他 | 是 | - | 3.12 |
+| `pybdsim` | 3.8.0 | 其他 | 否 | - | 3.12 |
+| `pybedlite` | 1.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pybedrock` | 0.0.7 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pybedtools` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `pybeepop-plus` | 0.3.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pybeerxml` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pybencher` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `pybenutils` | 7.12.0 | 其他 | 是 | - | 3.12 |
+| `pybgcode_jneilliii` | 0.2.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pybgpkit-parser` | 0.18.0 | 其他 | 是 | - | 3.12 |
+| `pybibtexer` | 0.3.45 | 其他 | 否 | - | 3.12 |
+| `pybids` | 0.22.0 | 其他 | 否 | - | 3.12 |
+| `pybiginteger` | 1.3.5 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pybigtools` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `pyBigWig` | 0.3.24 | 其他 | 是 | - | 3.12 |
+| `pyBigWig` | 0.3.26 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pybinbot` | 1.12.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pybind11` | 3.1.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pybind11-coordtransform` | 0.1.3 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pybind11-fmm` | 0.0.4 | 其他 | 是 | - | 3.12 |
+| `pybind11-jsoncons` | 0.1.4 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pybind11-mkdoc` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pybind11-numpy-example` | 1.0.1 | 数据科学与计算 | 是 | 2026-07-27 | 3.12 |
+| `pybind11-pixelmatch` | 0.1.6 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pybind11-rdp` | 0.1.5 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pybind11-stubgen` | 2.5.5 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pybioclip` | 2.1.6 | 其他 | 否 | - | 3.12 |
+| `pybiogsp` | 2.1.3 | 其他 | 否 | - | 3.12 |
+| `pybiolib` | 1.4.363 | 其他 | 否 | - | 3.12 |
+| `pybip39` | 0.1.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pybirdbuddy` | 0.1.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pybispectra` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `pybit` | 5.17.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pybit7z` | 0.4.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pybitset` | 0.0.2 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pyBKT` | 1.4.3 | 其他 | 是 | - | 3.12 |
+| `pybktree` | 1.1 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pybliss` | 2025.5 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyblu` | 2.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pybluecurrent` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pybluemonday` | 0.0.14 | 其他 | 是 | - | 3.12 |
+| `pybmd` | 2026.2.0 | 其他 | 否 | - | 3.12 |
+| `pybmodes` | 1.18.0 | 其他 | 否 | - | 3.12 |
+| `pybmoore` | 2.2.0 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pybondmachine` | 1.1.85 | 其他 | 否 | - | 3.12 |
+| `PyBoolector` | 3.2.4.38488416565 | 其他 | 是 | - | 3.12 |
+| `pyboomi-cli` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `pybotchi` | 4.1.4 | 其他 | 否 | - | 3.12 |
+| `pybotx` | 0.76.5 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyboxen` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pyboy` | 2.7.1 | 其他 | 是 | - | 3.12 |
+| `pybrary` | 0.2631.4 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pybreaker` | 1.4.1 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pybricks` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pybrid-computing-native` | 0.12.10 | 其他 | 是 | - | 3.12 |
+| `pybritive` | 2.4.0rc1 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pyBROTlib` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pybsm` | 0.16.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pybtex` | 0.26.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pybtex-docutils` | 1.0.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pybtexnbib` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pybtexris` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pybtrfs` | 0.6.4 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `PyBugReporter` | 1.0.15 | 其他 | 否 | - | 3.12 |
+| `pybuild-exe` | 1.15.4 | 其他 | 否 | - | 3.12 |
+| `pybuildkite` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pybump` | 1.14.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyBunniApi` | 2.1 | 其他 | 否 | - | 3.12 |
+| `pybuoy` | 0.5.10 | 其他 | 否 | - | 3.12 |
+| `pyburn` | 0.1.7 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pybvh` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `pybwa` | 2.3.2 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyc-wheel` | 2.4.3 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyca_epics` | 3.3.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pycachy` | 0.0.19 | 其他 | 否 | - | 3.12 |
+| `pycactus` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pycadf` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `pycafe-server` | 0.13.2 | 其他 | 否 | - | 3.12 |
+| `pycairo` | 1.27.0 | 其他 | 是 | - | 3.12 |
+| `pycairo` | 1.29.1 | 其他 | 是 | 2026-06-09 | 3.12 |
+| `pycalendar_api` | 0.7.0 | Web 与网络 | 否 | - | 3.12 |
+| `pycalverter` | 1.6.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pycambia` | 0.2.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pycameleon` | 0.2.11 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pycampbellcr1000` | 0.4 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `pycamt` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pycandlemab` | 1.6.2 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pycapi` | 0.82.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pycapnp` | 2.1.0 | 其他 | 是 | - | 3.12 |
+| `pycapnp` | 2.2.4 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pycaption` | 2.3.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pycares` | 4.11.0 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pycares` | 5.0.1 | 其他 | 是 | 2026-07-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pycargoebuild` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `pycarlo` | 0.12.579 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pycarlo` | 0.15.124 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pycarlo` | 0.15.77 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pycarta` | 0.3.12 | 其他 | 否 | - | 3.12 |
+| `pycasbin` | - | 其他 | 否 | - | 3.12 |
+| `pycasbin` | 2.8.0 | 其他 | 否 | - | 3.12 |
+| `pycascadeui` | 3.11.0 | 其他 | 否 | - | 3.12 |
+| `pycatalyst` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `pycatima` | 1.981 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `PyCBA` | 1.0.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `PyCBC` | 2.11.0 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `pycbf` | 0.9.6.7 | 其他 | 是 | - | 3.12 |
+| `pyccolo` | 0.0.95 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pycdc` | 0.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pycddl` | 0.6.4 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pycddlib` | 2.1.8.post1 | 其他 | 是 | - | 3.12 |
+| `pycddlib` | 3.0.2 | 其他 | 是 | - | 3.12 |
+| `pycdfpp` | 0.11.0 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pycdlib` | 1.16.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pycdstar` | 1.2.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pycego` | 1.3.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pycelest` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pycentral` | 2.0a24 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pycep-parser` | 0.7.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pycextensions` | 0.2.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pycfmodel` | 2.1.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pycft` | 1.0.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `PyCG` | 0.0.8 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pycgdescent` | 0.11.0 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pych-client` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `pyChainable` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pychallonge` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pychemist` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `pychlorinator` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pychnosz` | 1.5.2 | 其他 | 是 | - | 3.12 |
+| `pychnosz` | 1.5.3 | 其他 | 是 | - | 3.12 |
+| `pychomp2` | 1.1.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pychonet` | 2.8.1 | 其他 | 否 | - | 3.12 |
+| `pychoosealicense` | 2026.5.19 | 其他 | 否 | - | 3.12 |
+| `pychop` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `pychord` | 1.4.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pychrome` | 0.2.4 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pychromecast` | 14.0.10 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `pychrony` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `pychum` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `pyci-check` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `PyCifRW` | 4.4 | 其他 | 是 | - | 3.12 |
+| `pycinante` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `pycircdb` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `pycirclemedianfilter` | 1.0.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyckett` | 0.1.35 | 其他 | 否 | - | 3.12 |
+| `Pyckles` | 0.7.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyClamd` | 0.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyclang` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pyclasp` | 0.8.12 | 其他 | 否 | - | 3.12 |
+| `pyclassparser` | 0.8.4 | 其他 | 否 | - | 3.12 |
+| `pycld2` | 0.42 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pycld3` | 0.22 | 其他 | 是 | - | 3.12 |
+| `pycldf` | 2.1.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyclean` | 3.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyclesperanto-opencl` | 0.24.0 | 其他 | 是 | - | 3.12 |
+| `pycliarr` | 1.0.28 | 其他 | 否 | - | 3.12 |
+| `pyclibrary` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyclipper` | 1.3.0.post4 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pyclipper` | 1.4.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pycln` | 2.6.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pyclothoids` | 0.2.0 | 其他 | 是 | 2026-07-10 | 3.12, 3.13, 3.14, 3.15 |
+| `pyCloudy` | 0.9.19 | 其他 | 否 | - | 3.12 |
+| `pyclsp` | 4.0.1 | 其他 | 否 | - | 3.12 |
+| `pyclts` | 4.0.2 | 其他 | 否 | - | 3.12 |
+| `pyclustering` | 0.10.1.2 | 其他 | 是 | 2026-09-07 | 3.12 |
+| `pycmap` | 0.2.20 | 其他 | 否 | - | 3.12 |
+| `pycmarkgfm` | 1.2.1 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pycmox` | 0.2.4 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pycmplot` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pycmsgen` | 6.1.1 | 其他 | 是 | - | 3.12 |
+| `pycnite` | 2024.7.31 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pycoare` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `pycobertura` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `pycocotools` | 2.0.11 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pycocotools` | 2.0.6 | 其他 | 是 | - | 3.12 |
+| `pycocotools` | 2.0.8 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pycocotools-killeen` | 2 | 其他 | 否 | - | 3.12 |
+| `pycocotools-killeen` | 2.0 | 其他 | 是 | 2026-08-04 | 3.12, 3.13, 3.14, 3.15 |
+| `pycodb` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pycodcif` | 3.0.1 | 其他 | 是 | - | 3.12 |
+| `pycode-kg` | 0.23.1 | 其他 | 否 | - | 3.12 |
+| `pycodebox` | 1.0.0.7 | 其他 | 否 | - | 3.12 |
+| `pycodec2` | 4.1.1 | 其他 | 是 | 2026-08-01 | 3.13, 3.14, 3.15 |
+| `pycodeloop` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `pycodestyle` | 2.14.0 | 其他 | 否 | - | 3.12 |
+| `pycodify` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pycognito` | 2024.5.1 | 其他 | 否 | - | 3.12 |
+| `pycoin` | 0.92718.20260405 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pycoin_rs` | 0.1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pycoingecko` | 3.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pycollada` | 0.9 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `pycolorutils` | 1.2.9 | 其他 | 否 | - | 3.12 |
+| `pycombinatorial` | 2.2.7 | 其他 | 否 | - | 3.12 |
+| `pycomcigan` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `pycomex` | 0.29.0 | 其他 | 否 | - | 3.12 |
+| `pycommons` | 0.8.103 | 其他 | 否 | - | 3.12 |
+| `pycomposefile` | 0.0.34 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyconarr` | 0.4.88 | 其他 | 否 | - | 3.12 |
+| `pyconcepticon` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pyconfigurator` | 0.4.19 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pyconfind` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pyconfix` | 0.20.0 | 其他 | 否 | - | 3.12 |
+| `pyconify` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pycons3rt3` | 0.0.31 | 其他 | 否 | - | 3.12 |
+| `PyContactFile` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `pycontree` | 1.0.8 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `pyconvert` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `pyconverters-cairn_xml` | 1.6.106 | 其他 | 否 | - | 3.12 |
+| `pyconverters-inscriptis` | 1.8.50 | 其他 | 否 | - | 3.12 |
+| `pyconverters-mistralocr` | 1.6.129 | 其他 | 否 | - | 3.12 |
+| `pyconverters-newsml` | 1.8.37 | 其他 | 否 | - | 3.12 |
+| `pyconverters-openai_audio` | 1.8.41 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pyconverters-openai_vision` | 1.6.92 | 其他 | 否 | - | 3.12 |
+| `pyconverters-paddleocr` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyconverters-pyexcel` | 1.8.53 | 通用办公 | 否 | - | 3.12 |
+| `pyconverters-pyword` | 1.6.48 | 其他 | 否 | - | 3.12 |
+| `pyconverters-whisperx` | 1.8.47 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pycooldown` | 0.1.0b11 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pycooltext-api` | 0.1.2 | Web 与网络 | 否 | - | 3.12 |
+| `pycord-rest-bot` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pycorex` | 1.0.38 | 其他 | 否 | - | 3.12 |
+| `pycorpdiff` | 0.1.0a27 | 其他 | 否 | - | 3.12 |
+| `pycosat` | 0.6.6 | 其他 | 是 | 2026-06-11 | 3.12 |
+| `pycotovia` | 0.6.0a1 | 其他 | 否 | - | 3.12 |
+| `pycouchdb` | 1.17.1 | 数据库与存储 | 否 | 2026-09-15 | 3.12 |
+| `pycountry` | 26.2.16 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pycountry-convert` | 0.7.2 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pycoverm` | 0.6.2 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `pycowsay` | 0.0.0.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pycpack` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pycparser` | 3 | 其他 | 否 | - | 3.12 |
+| `pycparser` | 3.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pycparserext` | 2026.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pycpfcnpj` | 1.9 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pycraft-tools` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pycrashreport` | 2.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pycrate` | 0.8.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pycrc32` | 0.3.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13 |
+| `pycrdfcli` | 1.7 | 其他 | 否 | - | 3.12 |
+| `pycrdt` | 0.13.1 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `pycrdt` | 0.14.1 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pycrdt` | 0.14.3 | 其他 | 是 | - | 3.12 |
+| `pycrdt` | 0.14.4 | 其他 | 是 | - | 3.12 |
+| `pycrdt-store` | 0.1.5 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pycrdt-websocket` | 0.16.4 | Web 与网络 | 否 | 2026-09-10 | 3.12 |
+| `pycreditools` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pycredoai` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pycrfpp` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `PyCriCodecsEx` | 0.0.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pycrome` | 1.4.6 | 其他 | 否 | - | 3.12 |
+| `pycron` | 3.2.0 | 基础设施与云服务 | 否 | 2026-07-04 | 3.12 |
+| `pycronado` | 1.0.6 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pycronofy` | 2.1.0 | 基础设施与云服务 | 否 | 2026-08-06 | 3.12 |
+| `pycroscope` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pycryptodome` | 3.10.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pycryptodome` | 3.15.0 | 其他 | 是 | - | 3.12 |
+| `pycryptodome` | 3.16.0 | 其他 | 是 | 2026-08-30 | 3.12 |
+| `pycryptodome` | 3.17 | 其他 | 是 | - | 3.12 |
+| `pycryptodome` | 3.19.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pycryptodome` | 3.20.0 | 其他 | 是 | 2026-08-30 | 3.12 |
+| `pycryptodome` | 3.21 | 其他 | 是 | - | 3.12 |
+| `pycryptodome` | 3.21.0 | 其他 | 是 | - | 3.12 |
+| `pycryptodome` | 3.23.0 | 其他 | 是 | 2026-07-28 | 3.13, 3.14, 3.15 |
+| `pycryptodome-test-vectors` | 1.0.8 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pycryptodomex` | 3.14.1 | 其他 | 是 | - | 3.12 |
+| `pycryptodomex` | 3.15.0 | 其他 | 是 | - | 3.12 |
+| `pycryptodomex` | 3.22.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pycryptodomex` | 3.23.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pycse` | 2.11.2 | 其他 | 否 | - | 3.12 |
+| `pycsemri` | 0.2.4 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pyCSM` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `pycstruct` | 0.12.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pycsvschema` | 0.0.6 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyct` | 0.6.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyctcdecode` | 0.5.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pycti` | 7.260722.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pycti` | 7.260803.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pycubrid` | 1.6.2 | 其他 | 否 | - | 3.12 |
+| `pycuc` | 2.9.0 | 其他 | 否 | - | 3.12 |
+| `pycufsm` | 0.2.0 | 其他 | 是 | 2026-08-19 | 3.12, 3.13, 3.14, 3.15 |
+| `pycups` | 2.0.4 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pycurl` | 7.45.6 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pycut-pursuit` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `pycvcqv` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `pycvi-lib` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pycvt` | 0.1.0.post202607181215 | 其他 | 否 | - | 3.12 |
+| `pycw_fn` | 0.1.2 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `pycxxfilt` | 1.0.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pycycles` | 1.0.10 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pycyphal` | 1.27.1 | 其他 | 否 | - | 3.12 |
+| `pycyphal2` | 2.0.0.dev9 | 其他 | 否 | - | 3.12 |
+| `pycyto` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `pydabpumps` | 2.0.7 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pydae` | 1.6.0 | 其他 | 是 | 2026-09-18 | 3.12 |
+| `pydaikin` | 2.19.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pydal` | 3.20260526.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydal2sql` | 1.3.5 | 其他 | 否 | - | 3.12 |
+| `pydantable` | 1.19.2 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pydantable-native` | 1.19.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pydantic` | 2.14.0a1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pydantic-ai-absurd` | 0.8.0 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `pydantic-ai-backend` | 0.2.29 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-ai-cloudflare` | 0.2.5 | AI 与机器学习 | 否 | - | 3.12 |
+| `pydantic-ai-guardrails` | 2.0.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pydantic-ai-harness` | 0.29.0 | AI 与机器学习 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-ai-just-bash` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pydantic-ai-kernel` | 1.5.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `pydantic-ai-litellm` | 0.2.8 | AI 与机器学习 | 否 | 2026-08-25 | 3.12 |
+| `pydantic-ai-middleware` | 0.2.4 | AI 与机器学习 | 否 | 2026-07-23 | 3.12 |
+| `pydantic-ai-shields` | 0.3.4 | AI 与机器学习 | 否 | 2026-08-28 | 3.12 |
+| `pydantic-ai-skills` | 1.1.0 | AI 与机器学习 | 否 | 2026-07-05 | 3.12 |
+| `pydantic-ai-todo` | 0.2.7 | AI 与机器学习 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pydantic-apply` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-argparse` | 0.10.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-async-validation` | 0.5.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pydantic-asyncapi` | 0.3.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydantic-avro` | 0.10.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pydantic-changedetect` | 0.11.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydantic-cli` | 10.0.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pydantic-collections` | 0.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-core` | 2.1.2 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.16.1 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.16.3 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.20.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `pydantic-core` | 2.27.0 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.33.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pydantic-core` | 2.41.5 | 其他 | 是 | 2026-08-16 | 3.12, 3.13 |
+| `pydantic-core` | 2.46.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `pydantic-core` | 2.46.4 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pydantic-core` | 2.47.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pydantic-core` | 2.50.0 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.50.1 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.50.2 | 其他 | 是 | - | 3.12 |
+| `pydantic-core` | 2.50.4 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pydantic-core` | 2.50.5 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pydantic-di` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-espresso` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-evals` | 2.32.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-extra` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `pydantic-extra-types` | 2.11.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-fixedwidth` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-forms` | 2.6.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pydantic-function-models` | 0.1.12 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pydantic-geojson` | 0.3.2 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `pydantic-gitlab-webhooks` | 0.3.53 | 其他 | 否 | - | 3.12 |
+| `pydantic-graph` | 2.7.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pydantic-handlebars` | 0.2.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-jsonschema` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `pydantic-market-data` | 0.4.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `pydantic-modelable` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pydantic-mongo` | 3.1.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pydantic-monty` | 0.0.17 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pydantic-monty` | 0.0.18 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pydantic-monty-client` | 0.0.21 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `pydantic-monty-client` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `pydantic-monty-runtime` | 0.0.21 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pydantic-monty-runtime` | 0.0.23 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pydantic-numpy` | 9.0.2 | 数据科学与计算 | 否 | 2026-08-08 | 3.12 |
+| `pydantic-ocsf` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pydantic-openapi-helper` | 1.0.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydantic-partial` | 0.11.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pydantic-partials` | 4.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydantic-pint` | 0.5.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pydantic-settings` | 2.14.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pydantic-settings-enhanced` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pydantic-settings-export` | 1.1.3 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pydantic-settings-manager` | 3.8.0 | 其他 | 否 | - | 3.12 |
+| `pydantic-spark` | 1.0.1 | 数据科学与计算 | 否 | 2026-07-08 | 3.12 |
+| `pydantic-sqlalchemy` | 0.0.10 | 数据库与存储 | 否 | - | 3.12 |
+| `pydantic-string-url` | 1.0.2 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `pydantic-super-model` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `pydantic-tes` | 0.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pydantic-to-html` | 0.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pydantic-to-pyarrow` | 0.1.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `pydantic-to-typescript` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pydantic-xml` | 2.21.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pydantic-yaml` | 1.7.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pydantic-zarr` | 0.10.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pydantic2-settings-vault` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pydantic_core` | 2.10.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pydantic_core` | 2.27.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pydantic_core` | 2.33.0 | 其他 | 是 | - | 3.12 |
+| `pydantic_core` | 2.33.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pydantic_core` | 2.41.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pydantic_core` | 2.41.4 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pydantic_core` | 2.46.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pydantic_core` | 2.46.5 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pydantic_encryption` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `pydantic_json_patch` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pydantic_logger` | 0.1.21 | 其他 | 否 | - | 3.12 |
+| `pydapter` | 1.3.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pydartdiags` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pydash` | 8.0.6 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pydash` | 8.1.0 | 其他 | 否 | - | 3.12 |
+| `pydataframer` | 0.12.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `pydatagraphs` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `pyDatalog` | 0.22.4 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pydataxm` | 0.3.18 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `PyDbLite3` | 3.2.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pydbml` | 1.2.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pydbsp` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pydbtools` | 5.9.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyddm` | 0.9.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pydds` | 0.0.8 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pydeb-s3` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `pydecision` | 5.1.1 | 其他 | 否 | - | 3.12 |
+| `pydeck` | 0.9.3 | 其他 | 否 | - | 3.12 |
+| `pydecs` | 2026.7.10 | 其他 | 否 | - | 3.12 |
+| `pydeflate` | 2.6.1 | 其他 | 否 | - | 3.12 |
+| `pydelatin` | 0.3.0 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `pydelfini` | 1.23.1 | 其他 | 否 | - | 3.12 |
+| `pydelijn` | 2.0.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pydeltacode` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyDeltaRCM` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `pydemumble` | 0.1.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pydemumble` | 0.1.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pydepgate` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pydeprecate` | 0.10.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pydeps` | 3.0.7 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pydeseq2` | 0.5.4 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pydevd` | 3.5.0 | 其他 | 是 | - | 3.12 |
+| `pydevd-pycharm` | 261.26222.68 | 其他 | 是 | - | 3.12 |
+| `pydevd-pycharm` | 262.8665.186 | 其他 | 否 | 2026-08-02 | 3.12 |
+| `pydevd-pycharm` | 263.6259.38 | 其他 | 是 | - | 3.12 |
+| `pydevicetree` | 0.0.13 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pydeye` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pydftracer` | 2.0.4 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pydfuutil` | 0.11.2 | 其他 | 否 | - | 3.12 |
+| `pydgq` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `pydgraph` | 25.2.0 | 其他 | 否 | - | 3.12 |
+| `pydicom` | 3.0.2 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pydicom-jpeg-decoder` | 0.2.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pydicts` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `PyDIET` | 0.9.9 | 其他 | 是 | - | 3.12 |
+| `pydifact` | 0.2.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `PyDiffGame` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `pydiggs` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pydis_core` | 11.10.0 | 其他 | 否 | - | 3.12 |
+| `pydiscodb` | 0.9.5 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pydispatcher` | 2.0.7 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pydisseqt` | 0.2.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `PyDistintoX` | 0.3.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pydivert` | 3.1.3 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pydivkit` | 32.61.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pydivsufsort` | 0.0.20 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pydk` | 0.0.55 | 其他 | 否 | - | 3.12 |
+| `pydlt` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `pydma` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `pydmt` | 0.3.35 | 其他 | 否 | - | 3.12 |
+| `pydna` | 5.5.16 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pydo` | 0.39.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pydocket` | 0.24.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pydocstringformatter` | 1.0.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pydocstyle` | 6.3.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pydoctor` | 25.10.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pydoe` | 1.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pydoge_api` | 0.3.2 | Web 与网络 | 否 | - | 3.12 |
+| `pydoll-python` | 2.23.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pydomo` | 0.3.0.16 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pydoover` | 1.14.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pydorado` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `pydoris` | 1.2.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pydoris-custom` | 1.1.0 | 其他 | 否 | 2026-09-11 | 3.12 |
+| `pydot` | 4.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pydot-ng` | 2.0.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pydotplus` | 2.0.2 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `Pydowndoc` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `pydpc` | 0.2.1 | 其他 | 是 | - | 3.12 |
+| `pydpf` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pydra2app` | 0.20.7 | 其他 | 否 | - | 3.12 |
+| `pydrawise` | 2026.7.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pydreamplet` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `pydriller` | 2.1 | 其他 | 否 | - | 3.12 |
+| `pydriller` | 2.10 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `PyDriller` | 2.12 | 其他 | 否 | - | 3.12 |
+| `pydriosm` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `pyDRMetrics` | 0.0.8 | 其他 | 否 | - | 3.12 |
+| `pydro` | 0.1.2 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pydrobert-kaldi` | 0.6.4 | 其他 | 是 | 2026-09-03 | 3.12, 3.13, 3.14, 3.15 |
+| `pydroplet` | 2.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydruid` | 0.6.9 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pydsdl` | 1.25.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pydseamslib` | 2.6.0 | 其他 | 是 | 2026-09-03 | 3.12 |
+| `pydsmc` | 0.3.9 | 其他 | 否 | - | 3.12 |
+| `pydssp` | 0.9.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `PyDTMC` | 9.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pydub-stubs` | 0.25.1.6 | 开发工具与测试 | 否 | 2026-07-24 | 3.12 |
+| `pyduktape2` | 0.5.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyduktape3` | 0.1.2 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pydustmasker` | 3.2.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pydvdcss` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `pydvma` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `pydy` | 0.9.4 | 其他 | 否 | - | 3.12 |
+| `pydyf` | 0.12.1 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pydynamodb` | 0.8.2 | 数据库与存储 | 否 | 2026-09-09 | 3.12 |
+| `pyeapi` | 1.0.4 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyease-grpc` | 1.8.0 | Web 与网络 | 否 | - | 3.12 |
+| `pyeasee` | 0.8.18 | 其他 | 否 | - | 3.12 |
+| `pyEasyMatrixDb` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `pyeasyphd` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `PyEasyUtils` | 0.3.7 | 其他 | 是 | - | 3.12 |
+| `pyeauidf` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pyeboot` | 0.2.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyebur128` | 0.1.1 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pyecharts` | 2.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pyechorobotics` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pyeclib` | 1.8.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyecm` | 0.0.3 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `pyecm-tools` | 1.0.2 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pyecobee` | 2.0.0b1 | 其他 | 否 | - | 3.12 |
+| `pyEDAA.CLITool` | 0.4.4 | 其他 | 否 | - | 3.12 |
+| `pyEDAA.IPXACT` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `pyEDAA.OutputFilter` | 0.16.0 | 其他 | 否 | - | 3.12 |
+| `pyEDAA.Reports` | 0.18.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyedb` | 0.83.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyedflib` | 0.1.42 | 其他 | 是 | 2026-07-08 | 3.12, 3.13, 3.14, 3.15 |
+| `pyedsdk` | 0.2.16 | 其他 | 否 | - | 3.12 |
+| `pyee` | 13.0.1 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pyeebls` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `pyEELSMODEL` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `pyefd` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `pyegui` | 0.5.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyehm` | 2.2 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `PyEIS_CEFIM` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pyelastica` | 1.0.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyeldom` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pyelftools` | 0.33 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pyelink` | 1.2.0 | 其他 | 是 | - | 3.12 |
+| `pyElli` | 0.23.1 | 其他 | 否 | - | 3.12 |
+| `pyellispeed` | 0.1.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pyembive` | 0.7.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyemd-rs` | 0.1.4 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14 |
+| `pyemu` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `pyenet` | 1.3.14 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyenet` | 1.3.17 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pyenet-vladfi` | 1.3.19 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyEnigma` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pyenphase` | 3.2.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyenphase` | 4.0.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyensembl` | 2.10.4 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pyenv-native` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyenvisalink` | 4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyepo` | 2.2.7 | 其他 | 否 | - | 3.12 |
+| `pyepp` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pyequate` | 0.1.2.3 | 其他 | 否 | - | 3.12 |
+| `pyerfa` | 2.0.1.5 | 其他 | 是 | 2026-07-05 | 3.12 |
+| `pyerlc-v2` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pyeryx` | 0.6.0 | 其他 | 是 | - | 3.12 |
+| `pyesasky` | 2.0.6 | 其他 | 是 | - | 3.12 |
+| `pyescrypt` | 0.1.0 | 其他 | 是 | 2026-08-03 | 3.12 |
+| `pyESDL` | 26.7.1 | 其他 | 否 | - | 3.12 |
+| `pyet` | 1.5.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyetm` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `pyetp` | 0.0.56 | 其他 | 否 | - | 3.12 |
+| `pyettj` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pyevaljs3` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `pyevaljs4` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `pyeventsystem` | 0.1.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyevermizer` | 0.50.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyevspace` | 0.16.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyevtk` | 1.7.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyexasol` | 2.2.3 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyexcel` | 0.7.6 | 通用办公 | 否 | - | 3.12 |
+| `pyexcel-io` | 0.6.8 | 通用办公 | 否 | 2026-07-03 | 3.12 |
+| `pyexcel-xls` | 0.7.1 | 通用办公 | 否 | 2026-07-04 | 3.12 |
+| `pyexcel-xlsx` | 0.6.1 | 通用办公 | 否 | 2026-07-04 | 3.12 |
+| `PyExcelerate` | 0.13.0 | 通用办公 | 否 | - | 3.12 |
+| `PyExecJS` | 1.5.1+ohos1 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `PyExifTool` | 0.5.6 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyexiv2` | 2.16.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyExpireBackups` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pyextrasafe` | 0.1.0a1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyextremes` | 2.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyezvizapi` | 1.0.5.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyfabric` | 0.1.14 | 其他 | 否 | - | 3.12 |
+| `pyfabricops` | 0.6.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyfacer` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `pyFAI` | 2026.5.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `pyfaidx` | 0.9.0.4 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pyfake` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `pyfaktory` | 0.2.13 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyfamsa` | 0.6.2 | 其他 | 是 | - | 3.12 |
+| `pyfanedit` | 0.3.1a2 | 其他 | 否 | - | 3.12 |
+| `pyfar` | 0.8.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyfarmhash` | 0.3.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyfarmhash` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `pyfastatools` | 2.5.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfastcdc` | 0.3.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfastchem` | 4.0.3 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfastcms` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `pyfastlz` | 0.0.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfastlz-infernitydev` | 0.0.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyfastmask` | 1.2.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfastnet` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `pyfastnoiselite` | 0.0.7 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfastpfor` | 1.4.0 | 其他 | 是 | - | 3.12 |
+| `pyfastx` | 2.2.0 | 其他 | 是 | - | 3.12 |
+| `pyfastx` | 2.3.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfatx` | 0.0.8 | 其他 | 是 | - | 3.12 |
+| `pyfaup-rs` | 0.4.16 | 其他 | 是 | 2026-08-01 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfcm` | 2.1.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pyfebio` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyfedic` | 26.4.0 | 其他 | 否 | - | 3.12 |
+| `pyfemtet` | 1.10.0 | 其他 | 否 | - | 3.12 |
+| `pyfend` | 0.1.2 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyferris` | 0.5.2 | 其他 | 是 | 2026-08-30 | 3.12 |
+| `pyfers` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pyffish` | 0.0.89 | 其他 | 是 | - | 3.12 |
+| `pyffx` | 0.3.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyfgs` | 0.0.3 | 其他 | 是 | - | 3.12 |
+| `pyfhiaims` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pyficache` | 2.6.0 | 其他 | 否 | - | 3.12 |
+| `pyfiglet` | 0.7.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyfiglet` | 1.0.4 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyfigma-types` | 0.1.11 | 开发工具与测试 | 否 | - | 3.12 |
+| `pyfileindex` | 0.2.2 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pyfileserv` | 0.14.2 | 其他 | 否 | - | 3.12 |
+| `pyfim` | 6.28 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pyfindmaxima` | 0.1.5 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfinite` | 1.9.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyfirefly` | 0.1.16 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyfireservicerota` | 0.0.49 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyfis` | 1.15.0 | 其他 | 否 | - | 3.12 |
+| `pyfish` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pyfitparsernative` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfixest` | 0.60.0 | 其他 | 是 | - | 3.12 |
+| `PyFJCore` | 1.0.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyflagsercount` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `pyflakes` | 3.4.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pyflapjack` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pyflared` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `PyFLASH-analysis` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `pyflatbush` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyflexfloat` | 0.1.2 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyflic-ble` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pyflind` | 0.4.6 | 其他 | 否 | - | 3.12 |
+| `pyflipper` | 0.22 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyflowcl` | 2026.5.0 | 其他 | 否 | - | 3.12 |
+| `pyflowlauncher` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyfluids` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyflux` | 0.4.15 | 其他 | 是 | 2026-09-01 | 3.12 |
+| `pyflwdir` | 0.5.12 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyfmma` | 0.1.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfoam` | 2026.6 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pyfoci` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pyfock` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `pyfolioanalytics` | 0.3.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyfonts` | 1.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyformance` | 0.4 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyformatjson` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyformatters-afp_quality` | 1.8.33 | 其他 | 否 | - | 3.12 |
+| `pyformatters-json` | 1.6.25 | 其他 | 否 | - | 3.12 |
+| `pyformatters-tabular` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyformlang` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pyfortool` | 0.2.19 | 其他 | 否 | - | 3.12 |
+| `pyfqmr` | 0.5.0 | 其他 | 是 | 2026-08-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pyfracturedjson` | 2.2.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyframe_eval` | 0.0.3.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyfrctc` | 0.15 | 其他 | 否 | - | 3.12 |
+| `pyfreeproxy` | 0.5.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyfreerdp` | 0.0.2 | 其他 | 是 | - | 3.12 |
+| `pyfreerdp` | 0.0.4 | 其他 | 是 | - | 3.12 |
+| `pyFRF` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `pyfrpc` | 0.2.13 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyfsr` | 0.19.0 | 其他 | 否 | - | 3.12 |
+| `PyFT8` | 3.7.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyftdi` | 0.57.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyftpkit` | 0.1.2 | Web 与网络 | 是 | 2026-07-28 | 3.12 |
+| `pyfuga` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyfunceble-dev` | 4.4.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `pyfunceble-process-manager` | 1.0.11 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyfunctional` | 1.5.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyfunkyheatmap` | 0.1.8 | 其他 | 否 | - | 3.12 |
+| `pyfurnace` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pyfusefilter` | 1.2.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyfusion` | 1.0.5 | 其他 | 否 | - | 3.12 |
+| `pyfuzon` | 0.4.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyfva` | 0.0.46 | 其他 | 否 | - | 3.12 |
+| `pyfxr` | 0.3.0 | 其他 | 是 | - | 3.12 |
+| `pyfxtran` | 0.1.5 | 其他 | 是 | - | 3.12 |
+| `pyfzf` | 0.3.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyg-engine` | 1.3.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyg90alarm` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `pygad` | 3.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pygafro` | 1.3.5 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pygaljs` | 1.0.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pygam` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `pygame` | 2.6.1 | 基础设施与云服务 | 是 | 2026-06-11 | 3.12 |
+| `pygame-ce` | 2.5.8 | 基础设施与云服务 | 是 | - | 3.13, 3.14, 3.15 |
+| `pygame-screen-record` | 0.1.2 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pyganak` | 2.6.3 | 其他 | 是 | - | 3.12 |
+| `pygaposa` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pygarble` | 0.8.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pygarden` | 0.3.35 | 其他 | 否 | - | 3.12 |
+| `pygcc` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `pygdbmi` | 0.11.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pygearman` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `pygelf` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pygenetic_code` | 0.21.3 | 其他 | 是 | - | 3.12 |
+| `PyGenStability` | 0.2.7 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pygensuggestions` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `pygent` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pygeocodio` | 2.0.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pygeoda` | 0.1.2 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `pygeoda` | 0.1.3 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pygeodesic` | 0.1.11 | 其他 | 是 | - | 3.12 |
+| `pygeodesy` | 26.6.24 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pygeodetics` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pygeodiff` | 2.3.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pygeofilter` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pygeohash` | 3.3.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pygeoif` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pygeometa` | 0.21.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pygeotile` | 1.0.6 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pygerduty` | 0.38.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pygerrit2` | 2.0.15 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pygfc` | 1.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pygfxd` | 1.0.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyghidra` | 3.1.0 | 其他 | 否 | 2026-08-13 | 3.12 |
+| `pyghidra-lite` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pyghidra-mcp` | 0.2.5 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `pyghmi` | 1.6.19 | 其他 | 否 | - | 3.12 |
+| `pygifsicle` | 1.1.0 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `pygismeteo` | 8.0.2 | 其他 | 否 | - | 3.12 |
+| `pygit2` | 1.18.2 | 其他 | 是 | - | 3.12 |
+| `pygit2` | 1.20.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pygitguardian` | 1.34.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pygithub` | 2.9.1 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pygixml` | 0.12.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyglam` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pyglenn` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `pyglet` | 2.1.15 | 其他 | 是 | - | 3.12 |
+| `pyglm` | 2.8.3 | 其他 | 是 | 2026-08-18 | 3.12, 3.13, 3.14, 3.15 |
+| `pyglobalsearch` | 0.6.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyglossary` | 5.4.2 | 其他 | 否 | - | 3.12 |
+| `pyglottolog` | 4.0.1 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyglove` | 0.4.5 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pygls` | 2.1.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pygltflib` | 1.16.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pygm` | 1.0.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pygmars` | 1.0.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pygments-ansi-color` | 0.3.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pygments-lexer-ursa` | 1.0.14 | 其他 | 否 | - | 3.12 |
+| `pygments-markdown-lexer` | 0.1.0.dev39 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `pygments-openssl` | 2.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pygments-rzk` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `pygments-styles` | 0.3.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pygnmi` | 0.8.15 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pygnss` | 2.1.3 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pygnss-tec` | 0.4.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pygnssutils` | 1.2.6 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pygobuildinfo` | 0.1.30 | 其他 | 是 | - | 3.12 |
+| `pygodide` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pygogo` | - | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pygogo` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pygorpmrustinfo` | 0.1.0.post1 | 其他 | 是 | - | 3.12 |
+| `pygoruut` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pygoslin` | 2.2.4 | 其他 | 否 | - | 3.12 |
+| `pygount` | 3.2.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pygpgme` | 0.6 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pygptj` | 2.0.3 | 其他 | 是 | 2026-09-03 | 3.12 |
+| `pygqlc` | 3.8.7 | 其他 | 否 | - | 3.12 |
+| `pygram11` | 0.15.0 | 其他 | 是 | 2026-09-02 | 3.12, 3.13, 3.14, 3.15 |
+| `pygraph-mcp` | 0.8.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pygraph-tool` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pygraphviz` | 1.14 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pygreat` | 2026.0.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-agpl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-agpl-1-0-only` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-agpl-3-0-only` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-apsl` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-arphic-1999` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-busl-1-1` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-c-uda-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cal-1-0-combined-work-exception` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-nc-sa-3-0-igo` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-sa-2-0-uk` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-sa-2-1-jp` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-sa-3-0-at` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-sa-3-0-de` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cc-by-sa-4-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cddl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cdla-sharing-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cern-ohl-w-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-copyleft-next-0-3-1` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-cpol-1-02` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-ecos-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-epl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-epl-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-eupl-1-1` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-eupl-1-2` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-eupl-3-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-fdk-aac` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-gpl-3-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-lgpl-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-lgpl-3-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-linux-man-pages-copyleft` | 2.1.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pygremlinbox-mpl-1-1` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-mpl-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-ms-lpl` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-osl-3-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-polyform-noncommercial-1-0-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-polyform-small-business-1-0-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-qpl-1-0-inria-2004` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-simpl-2-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-tapr-ohl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-tpl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-ucl-1-0` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pygremlinbox-wxwindows` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `PyGreSQL` | 6.2.3 | 其他 | 是 | - | 3.12 |
+| `pygrib` | 2.1.8 | 其他 | 是 | - | 3.12 |
+| `pygridsio` | 2.1 | 其他 | 否 | - | 3.12 |
+| `pygrinder` | 0.7 | 其他 | 否 | - | 3.12 |
+| `pygrok` | 1.0.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pygros` | 0.3.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13 |
+| `pygryfsmart` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pygsti` | 0.10.2 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pygtail` | 0.14.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pygti` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pygtide` | 0.9.1 | 其他 | 是 | - | 3.12 |
+| `pygtrie` | 2.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pygubu-designer` | 0.45 | 其他 | 否 | - | 3.12 |
+| `pyguetzli` | 1.0.18 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `PyGuitarPro` | 0.11 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pygvas` | 0.9.7 | 其他 | 是 | - | 3.12 |
+| `pygwalk` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pyhabitat` | 1.3.9 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyhacrf-datamade` | 0.2.8 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `pyhail` | 3.4.2 | 其他 | 是 | - | 3.12 |
+| `pyhalo` | 1.4.9 | 其他 | 否 | - | 3.12 |
+| `pyhaloxml` | 3.1.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `PyHamcrest` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pyhamcrest` | 4.0.2 | 其他 | 否 | 2026-08-12 | 3.12 |
+| `pyHAMS` | 1.3.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyhana` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pyhanko-certvalidator` | 0.32.1 | 其他 | 否 | - | 3.12 |
+| `pyharm` | 0.4.9 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `pyhausbus` | 1.0.52 | 其他 | 是 | - | 3.12 |
+| `pyhcal` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pyhcl` | 0.4.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyhctsa` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `pyhdb` | 0.3.4 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyhdb_rs` | 0.3.13 | 其他 | 是 | - | 3.12 |
+| `pyhdbpp` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pyhdc` | 2.2.2 | 其他 | 否 | - | 3.12 |
+| `pyhdf` | 0.11.6 | 其他 | 是 | - | 3.12 |
+| `pyhdf` | 0.11.7 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `pyhdf5_handler` | 0.11 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyhead` | 6.1.1 | 其他 | 否 | - | 3.12 |
+| `pyheck` | 0.1.5 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pyhelm3` | 0.5.7 | 其他 | 否 | - | 3.12 |
+| `pyhelper-utils` | 2.0.3 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `pyhelty` | 0.2.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyhepmc` | 2.16.1 | 其他 | 是 | 2026-09-04 | 3.12, 3.14, 3.15 |
+| `pyhfst` | 1.4.1 | 其他 | 是 | - | 3.12 |
+| `pyhid-usb-relay` | 1.3.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pyhindsight` | 20260600 | 其他 | 否 | - | 3.12 |
+| `pyhipp` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyhive` | 0.7.0 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `PyHiveLMS` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pyhnsw` | 0.2.3 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `pyhocon` | 0.3.63 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyholdsport` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `pyholos` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pyhpke` | 0.6.5 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pyhscodes` | 2.0.5 | 其他 | 否 | - | 3.12 |
+| `pyhtml2md` | 1.8.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyhubblenetwork` | 0.13.0 | Web 与网络 | 否 | - | 3.12 |
+| `pyhud` | 0.1.3 | 其他 | 是 | - | 3.12 |
+| `pyhumps` | 3.8.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pyhvac` | 0.1.6 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyhyperminhash` | 0.2.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyibaby` | 0.1.10 | 其他 | 否 | - | 3.12 |
+| `pyicat-plus` | 2.3.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyicat-plus` | 3.0.0rc1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyiceberg` | 0.10.0 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pyiceberg-core` | 0.10.1 | 其他 | 是 | - | 3.12 |
+| `pyiceberg-core` | 0.8.0 | 其他 | 是 | - | 3.12 |
+| `pyicer` | 0.1.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyicu` | 2.16.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyicu-binary` | 2.7.4 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `pyicu-wheels` | 2.15.2 | 其他 | 是 | - | 3.12 |
+| `pyicumessageformat` | 1.0.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyield` | 0.55.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyiges` | 0.3.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyignite` | 0.6.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyigtl` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `Pyiiko` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyiks` | 0.7.0 | 其他 | 是 | 2026-07-28 | 3.13, 3.14, 3.15 |
+| `pyimagedl` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `pyimg4` | 0.8.8 | 其他 | 否 | - | 3.12 |
+| `pyimouapi` | 1.3.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyimporters-csv` | 1.6.462 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyimporters-json` | 1.6.161 | 其他 | 否 | - | 3.12 |
+| `pyimporters-mesh` | 1.6.228 | 其他 | 否 | - | 3.12 |
+| `pyimporters-obo` | 1.6.207 | 其他 | 否 | - | 3.12 |
+| `pyimporters-plugins` | 1.6.372 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pyimporters-skos` | 1.6.229 | 其他 | 否 | - | 3.12 |
+| `pyimporters-skos-rf` | 1.6.222 | 其他 | 否 | - | 3.12 |
+| `pyincusd` | 7.3.0 | 其他 | 否 | - | 3.12 |
+| `pyIndego` | 3.2.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyinfra` | 3.10.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyInjection` | 2026.6.4.0 | 其他 | 否 | - | 3.12 |
+| `pyinjector` | 1.3.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyink` | 26.5.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyinmean` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyinstaller` | 6.21.0 | 其他 | 是 | 2026-06-17 | 3.12 |
+| `pyinstaller-hooks-contrib` | 2026.6 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pyinstaller-hooks-contrib` | 2026.7 | 其他 | 否 | - | 3.12 |
+| `pyinstaller-hooks-contrib` | 2026.8 | 其他 | 否 | - | 3.12 |
+| `pyinstaller-versionfile` | 3.1.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `PyInstallerEx` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `pyinstantmeshes` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyinstrument` | 5.0.1 | 其他 | 是 | - | 3.12 |
+| `pyinstrument` | 5.1.2 | 其他 | 是 | 2026-06-06 | 3.12, 3.13, 3.14, 3.15 |
+| `pyinstrument-cext` | 0.2.4 | 其他 | 是 | 2026-08-03 | 3.12 |
+| `pyinsts` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pyintelliclima` | 0.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyinterfaces` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pyIntersecT` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pyintervals` | 1.6.3 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pyintesishome` | 2.3.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyIntradel` | 0.0.7 | 其他 | 否 | - | 3.12 |
+| `PyInventory` | 0.25.0 | 其他 | 否 | - | 3.12 |
+| `pyion2json` | 0.0.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyipma` | 3.0.10 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `PyiPNG` | 1.0.3 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `pyirena` | 1.1.0b8 | 其他 | 否 | - | 3.12 |
+| `pyirf` | 0.14.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `PyIRI` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `pyIRoGlass` | 0.6.7 | 其他 | 否 | - | 3.12 |
+| `pyiron_base` | 0.15.16 | 其他 | 否 | - | 3.12 |
+| `pyiron_dataclasses` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `pyiron_snippets` | 1.5.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyiron_workflow` | 0.19.2 | 其他 | 否 | - | 3.12 |
+| `pyirsdk` | 1.3.6 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyirx` | 1.24.1 | 其他 | 否 | - | 3.12 |
+| `pyisemail` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pyisg` | 0.1.8 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pyiso8583` | 4.0.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyistp` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `pyisy` | 3.7.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyisyox` | 6.0.0 | 其他 | 否 | - | 3.12 |
+| `pyit2fls` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pyitc` | 1.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14 |
+| `pyitt` | 1.7.6 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyivia` | 0.2.51 | 其他 | 否 | - | 3.12 |
+| `pyixapi` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyixx` | 0.1.0 | 其他 | 是 | - | 3.12 |
+| `pyjacket` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyjanitor` | 0.32.26 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pyjarowinkler` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pyjavaproperties3` | 0.6 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyjelly` | 0.8.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pyjelly` | 0.8.1 | 其他 | 是 | - | 3.12 |
+| `pyjerasure` | 1.0.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyjess` | 0.10.1 | 其他 | 是 | - | 3.12 |
+| `pyjevsim` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pyjexl-extended` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `PyJHora` | 4.8.7 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyjls` | 0.17.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyjokes` | 0.8.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyjon-utils` | 0.7 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pyjoulescope-driver` | 2.4.1 | 其他 | 是 | - | 3.12 |
+| `pyjpeg` | 0.9 | 其他 | 否 | - | 3.12 |
+| `pyjpegls` | 1.5.1 | 其他 | 是 | 2026-08-13 | 3.12 |
+| `pyjq` | 2.6.0 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `pyjsg` | 0.12.4 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyjslint` | 0.3.4 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyjson` | 1.4.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyjson5` | 1.6.9 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyjson5` | 2.0.0 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pyjson5` | 2.0.1 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pyjson5x` | 1.6.2.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyjsonpatch` | 0.1.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyjudilibre` | 0.14.6 | 其他 | 否 | - | 3.12 |
+| `pyjuris` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pyjust` | 1.18.1 | 其他 | 是 | - | 3.12 |
+| `pyjvcprojector` | 2.0.6 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyjwkest` | 1.4.4 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `PyJWT` | 2.12.1 | 其他 | 否 | 2026-06-09 | 3.12 |
+| `pyjwt-key-fetcher` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pykada` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pykalman` | 0.11.2 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pykalshi` | 2.0.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pykalshi-client` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pykaos` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `PyKaTeX` | 0.1.1 | 其他 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `pykdebugparser` | 1.2.8 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pykdeconnect` | 0.1.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pykdtree` | 1.4.3 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pyked` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pykefcontrol` | 0.9.3 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pykern` | 20260629.165311 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pykickoff` | 2.4.1 | 其他 | 否 | - | 3.12 |
+| `pykk` | 0.1.8 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14 |
+| `pykka` | 4.4.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pykmertools` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pykokoro` | 0.8.5 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pykolofinance` | 8.16.0 | 其他 | 否 | - | 3.12 |
+| `pyKOOH` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pykostal` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pykrige` | 1.7.3 | 其他 | 是 | 2026-08-13 | 3.12 |
+| `pykrx` | 1.2.8 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyks2` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pyksolve` | 0.0.11 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyktx` | 5.0.0rc1 | 其他 | 是 | - | 3.12 |
+| `pykube-ng` | 23.6.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pykumo` | 0.5.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pykunai` | 0.1.13 | 其他 | 否 | - | 3.12 |
+| `pyKVFinder` | 0.9.3 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pykwb` | 0.0.21 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pykwork` | 0.0.6 | 其他 | 否 | - | 3.12 |
+| `pykyber` | 1.0.5 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `pylabdd` | 1.2.13 | 其他 | 是 | - | 3.12 |
+| `pylabeador` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pylamarzocco` | 2.4.3 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pylammpsmpi` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pylarnitech` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyLasaDataset` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pylast` | 7.1.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pylatex` | 1.4.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pylatexenc` | 2.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pylatexenc` | 2.10 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `pylattica` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `pylazydocker` | 0.23.1 | 基础设施与云服务 | 是 | - | 3.12 |
+| `pylbfgs` | 0.2.0.16 | 其他 | 是 | 2026-08-13 | 3.12 |
+| `pylcs` | 0.1.1 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `pylcs-rs` | 0.1.2 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `PyLD` | 2.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyld` | 3.1.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyLDAvis` | 3.4.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyldraw3` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `pyleak` | 0.2.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pylearnspec` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pylegend` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `pylegifrance` | 1.7.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pylego` | 0.1.46 | 其他 | 是 | - | 3.12 |
+| `pylego-blocks` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `pylerc` | 4.2.0 | 其他 | 是 | - | 3.12 |
+| `pyleri` | 1.5.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pylertalertmanager` | 0.1.1 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pylev` | 1.4.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pylexibank` | 4.1.0 | 其他 | 否 | - | 3.12 |
+| `pylext` | 0.2.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pylibbpf` | 0.0.7 | 其他 | 是 | - | 3.12 |
+| `pylibcue` | 0.5.2 | 其他 | 是 | - | 3.12 |
+| `pylibCZIrw` | 6.1.0 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pylibdatachannel` | 0.2.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pylibfdt` | 1.7.2.post1 | 其他 | 是 | - | 3.12 |
+| `pylibfinder` | 0.2.4 | 其他 | 是 | - | 3.12 |
+| `pylibfst` | 0.2.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pylibftdi` | 0.24.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pylibgeohash` | 0.2.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pylibiio` | 0.25 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pylibjpeg` | 2.1.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pylibjpeg-libjpeg` | 2.4.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `pylibjpeg-openjpeg` | 2.5.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `pylibjpeg-rle` | 2.2.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pyliblinear` | 250 | 其他 | 否 | - | 3.12 |
+| `pyliblinear` | 250.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyliblo3` | 0.16.4 | 其他 | 是 | - | 3.12 |
+| `pyliblzfse` | 0.4.1 | 其他 | 是 | 2026-07-15 | 3.12 |
+| `pylibmagic` | 0.5.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pylibmc` | 1.8.0 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pylibmql` | 0.1.12 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pylibsparseir` | 0.9.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pylibsrtp` | 1.0.0 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pylibsufr` | 0.1.11 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pylibyear` | 0.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyliebherrhomeapi` | 0.5.1 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pylife` | 2.3.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pylife-odbclient` | 2.3.1 | 数据库与存储 | 否 | - | 3.12 |
+| `pylife-odbserver` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `pylinac` | 3.47.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pylinalg` | 0.6.8 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pylindol` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `pyline-core` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `pylinearfold` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pylink-square` | 2.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pylinkage` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pylint` | 4.0.6 | 开发工具与测试 | 否 | - | 3.12 |
+| `pylint-actions` | 0.6.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pylint-celery` | 0.3 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pylint-django` | 2.8.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pylint-exit` | 1.2.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pylint-flask` | 0.6 | 开发工具与测试 | 否 | 2026-07-15 | 3.12 |
+| `pylint-gitlab` | 2.1.1 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pylint-json2html` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pylint-junit` | 0.3.5 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pylint-nautobot` | 1.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pylint-odoo` | 10.0.11 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pylint-per-file-ignores` | 3.2.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pylint-plugin-utils` | 0.9.0 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pylint-pydantic` | 0.4.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pylint-pytest` | 1.1.8 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pylint-quotes` | 0.2.3 | 开发工具与测试 | 否 | 2026-07-23 | 3.12 |
+| `pylint-venv` | - | 开发工具与测试 | 否 | 2026-06-30 | 3.12 |
+| `pylite-orm` | 0.1.4 | 数据库与存储 | 否 | - | 3.12 |
+| `pylite3` | 0.0.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pylitterbot` | 2025.6.4 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pylizlib` | 0.6.5 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyllamacpp` | 2.4.3 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `pyllhttp` | 6.8.0 | 其他 | 是 | - | 3.12 |
+| `pylmcf` | 1.0.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pylmcf` | 1.1.0 | 其他 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `pyln-client` | 26.6.6 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyln-proto` | 26.6.6 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyln-testing` | 26.6.6 | 开发工具与测试 | 否 | 2026-09-16 | 3.12 |
+| `pyload-ng` | 0.5.0b3.dev101 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `PyLoadAPI` | 2.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pylocket` | 1.1.20 | 其他 | 否 | - | 3.12 |
+| `pylocres` | 0.2 | 其他 | 否 | - | 3.12 |
+| `pylocuszoom` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pylode` | 3.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pylogbeat` | 2.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pylogix` | 1.1.6 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pylogpy` | 1.6.2 | 其他 | 否 | - | 3.12 |
+| `pylogram` | 0.17.0 | 其他 | 否 | - | 3.12 |
+| `pylogshield` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pylogtracer` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `PyLOOBins` | 2.0.14 | 其他 | 否 | - | 3.12 |
+| `pylookyloo` | 1.41.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyloops` | 1.21.2.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pylotoncycle` | 0.9.5 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyloudnorm` | 0.2.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `pylpp_boards_pp` | 0.4.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pylppinv` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pylru` | 1.3.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pylsp-mypy` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pylspci` | 0.4.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pylsqpack` | 0.3.24 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pylsqpack-gcc49` | 0.3.1 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `pyLSV2` | 1.6.3 | 其他 | 否 | - | 3.12 |
+| `pylti1p3next` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `pyltp` | 0.4.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyltspice` | 6.0.1 | 其他 | 否 | - | 3.12 |
+| `pylu` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `pyluach` | 2.3.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyludusavi` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pylukeroberts` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pylunasvg` | 0.2.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pylutron` | 0.4.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyluwen` | 0.8.5 | 其他 | 是 | - | 3.12 |
+| `pyluwen` | 0.9.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pylxd` | 2.4.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pylxpweb` | 0.10.0b3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pylyzer` | 0.0.82 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pylzss` | 0.3.4 | 其他 | 是 | 2026-08-08 | 3.12 |
+| `pylzss` | 0.3.8 | 其他 | 是 | 2026-07-05 | 3.12, 3.13, 3.14, 3.15 |
+| `pylzss` | 0.3.9 | 其他 | 是 | - | 3.12 |
+| `pymadoka-ng` | 0.3.11 | 其他 | 否 | - | 3.12 |
+| `pymadx` | 3.2.1 | 其他 | 否 | - | 3.12 |
+| `pymafft` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `pymagba` | 0.5.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pymagento` | 2.14.0 | 其他 | 否 | - | 3.12 |
+| `pymahjong` | 1.1.2 | 其他 | 是 | - | 3.12 |
+| `pymainprocess` | 0.1.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pymaketool` | 3.0.0rc10 | 其他 | 否 | - | 3.12 |
+| `pymakeutils` | 1.5.0 | 其他 | 否 | - | 3.12 |
+| `pymantic` | 1.0.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pymanuf` | 2026.8.1 | 其他 | 否 | - | 3.12 |
+| `pymap3d` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `pymarc` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `PyMARE` | 0.0.11 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pymarkdownlnt` | 0.9.39 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pymartini` | 0.5.1 | 其他 | 是 | 2026-09-04 | 3.12, 3.13, 3.14, 3.15 |
+| `PyMatching` | 2.4.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pymatchit` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pymatgen` | 2025.10.7 | 其他 | 是 | - | 3.12 |
+| `pymatgen-analysis-alloys` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `pymatgen-analysis-defects` | 2026.10.16 | 其他 | 否 | - | 3.12 |
+| `pymatgen-core` | 0.0.post1.dev1+gdbd0954b9 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pymatgen-core` | 2026.8.13 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pymatgen-core` | 2026.9.23 | 其他 | 是 | - | 3.12 |
+| `pymatgen-io-aims` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pymatgen-io-validation` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `pymatreader` | 1.2.3 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `PyMatting` | 1.1.15 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pymatviz` | 0.18.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pymaven-patch` | 0.3.2 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `pymavlink` | 2.4.27 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pymavlink` | 2.4.49 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pymaybe` | 0.1.6 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pymbolic` | 2025.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pymbusparser` | 0.3.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pymc` | 6.2.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pymc_core` | 1.0.12 | 其他 | 否 | - | 3.12 |
+| `pymchelper` | 2.9.6 | 其他 | 否 | - | 3.12 |
+| `pymcp_cli` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `PyMCTranslate` | 1.2.47 | 其他 | 否 | - | 3.12 |
+| `PyMCubes` | 0.1.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pymd4c` | 1.3.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pymdm` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pymdoccbor` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `pymdown-extensions` | 11.0.1 | 其他 | 否 | - | 3.12 |
+| `pymediainfo` | 7.0.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pymediainfo-pyroblack` | 6.1.2 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pymediainfo-pyrofork` | 6.0.2 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pymediate` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pymeeus` | 0.5.12 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `Pymem` | 1.14.0 | 其他 | 否 | - | 3.12 |
+| `pymembar` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pymemesuite` | 0.1.0a4 | 其他 | 是 | - | 3.12 |
+| `pymemsim` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pymend` | 3.2.2 | 其他 | 否 | - | 3.12 |
+| `pymergetic-common` | 0.0.22 | 其他 | 否 | - | 3.12 |
+| `pymermaider` | 0.1.6 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pymes-api` | 0.2.5 | Web 与网络 | 否 | - | 3.12 |
+| `pymeshfix` | 0.18.1 | 其他 | 是 | - | 3.12 |
+| `pymesomb` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `pymeta3` | 0.5.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pymetadata` | 0.5.12 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pymetaheuristic` | 7.4.4 | 其他 | 否 | - | 3.12 |
+| `pymetallum` | 0.5.10 | 其他 | 否 | - | 3.12 |
+| `pyMetaModel` | 0.6.10 | 其他 | 否 | - | 3.12 |
+| `pymetdecoder` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pymeteobridgedata` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `pymetis` | 2025.2.2 | 其他 | 是 | 2026-08-06 | 3.12, 3.13, 3.14, 3.15 |
+| `pymetrica` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pymetropolis` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `pymgclient` | 1.6.0 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pymiele` | 0.4.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pymilvus-model` | 0.3.2 | 数据库与存储 | 否 | 2026-08-08 | 3.12 |
+| `pymimir` | 0.13.63 | 其他 | 是 | - | 3.12 |
+| `pymimir-rgnn` | 0.2.10 | 其他 | 否 | - | 3.12 |
+| `pymimir-rl` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pyminizip` | 0.2.6 | 其他 | 是 | 2026-07-05 | 3.12 |
+| `pymisp` | 2.5.34.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pymissive` | 1.3.11 | 其他 | 否 | - | 3.12 |
+| `pymitsubishi` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `pymitter` | 1.1.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pymkpsxiso` | 0.2.0 | 其他 | 是 | 2026-08-04 | 3.12, 3.13, 3.14, 3.15 |
+| `pymkv2` | 2.3.2 | 其他 | 否 | - | 3.12 |
+| `pymlconf` | 4.1.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pymmcore` | 12.5.1.75.0 | 其他 | 是 | - | 3.12 |
+| `pymmeans` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pymmg` | 1.0.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pymobiledetect` | 1.3.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pymochow` | 2.4.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pymodaq_data` | 5.2.8 | 数据科学与计算 | 否 | 2026-08-31 | 3.12 |
+| `pymodaq_utils` | 5.2.7 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pymodbus` | 3.14.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pymodbustcp` | 0.3.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pyModeS` | 3.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pymods` | 2.0.14 | 其他 | 否 | - | 3.12 |
+| `pymoebot` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pymonetdb` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `pymongo` | 4.12.0 | 数据库与存储 | 是 | 2026-06-06 | 3.12 |
+| `pymongo` | 4.15.1 | 数据库与存储 | 是 | 2026-09-17 | 3.12 |
+| `pymongo` | 4.3.3 | 数据库与存储 | 否 | 2026-09-10 | 3.12 |
+| `pymongo` | 4.6.3 | 数据库与存储 | 是 | 2026-08-16 | 3.12 |
+| `pymongo` | 4.8.0 | 数据库与存储 | 是 | 2026-08-16 | 3.12 |
+| `pymongo-auth-aws` | 1.3.0 | 数据库与存储 | 否 | 2026-07-03 | 3.12 |
+| `pymongo-inmemory` | 0.5.0 | 数据库与存储 | 否 | 2026-07-08 | 3.12 |
+| `pymongo-schema` | 0.4.2 | 数据库与存储 | 否 | - | 3.12 |
+| `pymongo-search-utils` | 0.3.0 | 数据库与存储 | 否 | 2026-07-10 | 3.12 |
+| `pymongoarrow` | 1.15.0 | 数据库与存储 | 是 | 2026-09-10 | 3.12 |
+| `pymongocrypt` | 1.18.1 | 数据库与存储 | 是 | - | 3.12 |
+| `pymonocypher` | 3.1.3.6 | 其他 | 否 | 2026-08-03 | 3.12 |
+| `pymonocypher` | 4.0.3.0 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pymonocypher` | 4.0.3.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pymonoprice` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `pymoo` | 0.6.1.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pymoo` | 0.6.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pymor` | 2025.2.2 | 其他 | 否 | - | 3.12 |
+| `pymorphy2` | 0.9.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pymorphy3` | 2.0.6 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pymorphy3-dicts-ru` | 2.4.417150.4580142 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pymoten` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pymousetracker` | 1.2.3 | 其他 | 是 | - | 3.12 |
+| `pymox` | 1.5.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pymp3` | 0.2.0 | 其他 | 是 | - | 3.12 |
+| `pymp305` | 0.5.3 | 其他 | 否 | - | 3.12 |
+| `pymp4` | 1.4.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `Pympler` | 1.1 | 其他 | 否 | - | 3.12 |
+| `pymqi` | 1.12.13 | 其他 | 是 | - | 3.12 |
+| `pymrm` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `pymscada-html` | 0.2.7b8 | 其他 | 否 | - | 3.12 |
+| `pymseed` | 0.9.5 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pymseed` | 1.0.1 | 其他 | 是 | - | 3.12, 3.13, 3.14 |
+| `PyMsgBox` | 2.0.1 | 其他 | 是 | 2026-06-08 | 3.12 |
+| `pymsgbus` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `pymsh` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `pymsis` | 0.12.0 | 其他 | 是 | - | 3.12 |
+| `pymsprog` | 1.0.7 | 其他 | 否 | - | 3.12 |
+| `pymss-core` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `pymssql` | 2.3.13 | 其他 | 是 | 2026-06-15 | 3.12 |
+| `pymssql` | 2.3.7 | 其他 | 是 | - | 3.12 |
+| `pymsteams` | 0.2.5 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pymsym` | 0.3.5 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pymud` | 0.22.8 | 其他 | 否 | - | 3.12 |
+| `pymulter` | 0.2.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14 |
+| `pymultirole-plugins` | 1.8.33 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pymunk` | 6.9.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyMuPDF` | 1.25.1 | 通用办公 | 是 | 2026-06-08 | 3.12 |
+| `PyMuPDF` | 1.28.0 | 通用办公 | 是 | 2026-07-16 | 3.12 |
+| `pymupdf` | 1.28.2 | 通用办公 | 是 | 2026-09-09 | 3.12 |
+| `pymupdf-layout` | 1.28.0 | 通用办公 | 是 | 2026-09-13 | 3.12 |
+| `pymupdf-layout` | 1.28.2 | 通用办公 | 是 | - | 3.12 |
+| `pymupdf-stubs` | 1.28.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pymusicxml` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `PyMutSpec` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `pymycobot` | 4.0.6 | 其他 | 否 | - | 3.12 |
+| `pymycorr` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pymyenergi` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `PyMyGekko` | 1.6.0 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pymysql` | 1.2.0 | 数据库与存储 | 否 | 2026-07-15 | 3.12 |
+| `pymysql-pool` | 0.5.0 | 数据库与存储 | 否 | 2026-07-06 | 3.12 |
+| `pymysqllock` | 0.2.0 | 数据库与存储 | 否 | 2026-07-07 | 3.12 |
+| `pymzml` | 2.6.1 | 其他 | 否 | 2026-07-22 | 3.12 |
+| `PyNaCl` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `PyNaCl` | 1.5.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `PyNaCl` | 1.6.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyNaCl` | 1.6.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyNAFF` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `pynamicalsys` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pynamodb` | 6.1.0 | 其他 | 否 | - | 3.12 |
+| `pynanalogue` | 0.1.7 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pynanoflann` | 0.10.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pynanoid` | 0.2.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pynapple` | 0.11.4 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pynautobot` | 3.1.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pynball` | 1.5.9 | 其他 | 否 | - | 3.12 |
+| `PyNBT` | 3.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pynds` | 0.0.4 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pynear` | 2.6.0 | 其他 | 是 | 2026-09-03 | 3.12, 3.13, 3.14, 3.15 |
+| `pyned2lla` | 0.1.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pynest-api` | 0.6.2 | Web 与网络 | 否 | - | 3.12 |
+| `pynet-ai` | 2.1.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `pynetbox` | 7.8.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pynetcor` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pynetdicom` | 3.0.4 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pynetim` | 0.5.5 | 其他 | 是 | - | 3.12 |
+| `pynetlink` | 1.6.0 | 其他 | 否 | - | 3.12 |
+| `pyNetSchoolApi` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `pynetsnmp-2` | 0.2.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pynexrad` | 0.0.33 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pynfse-nacional` | 0.9.5 | 其他 | 否 | - | 3.12 |
+| `pyngb` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pynguin` | 0.46.0.dev0 | 其他 | 否 | - | 3.12 |
+| `pynhl` | 0.6.9 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyniryo` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `PyNiteFEA` | 3.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `PyNJ` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pynliner` | 0.8.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pyNlple` | 0.10.7 | 其他 | 否 | - | 3.12 |
+| `pynlptool` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pynmea2` | 1.19.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pynmeagps` | 1.1.5 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pynmrstar` | 3.3.4 | 其他 | 是 | - | 3.12 |
+| `pynmrstar` | 3.3.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pynmrstar` | 3.5.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pynndescent` | 0.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pynng` | 0.9.0 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `PyNomadBBO` | 4.5.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `PyNomaly` | 0.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `PyNonpar` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `PyNormaliz` | 2.24 | 其他 | 是 | - | 3.12 |
+| `pynose` | 1.5.5 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pynpm` | - | 其他 | 否 | 2026-07-01 | 3.12 |
+| `pynput` | 1.8.2 | 其他 | 是 | - | 3.12 |
+| `pynrrd` | 1.1.3 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `Pyntb` | 2026.1.1 | 其他 | 否 | - | 3.12 |
+| `pyntbci` | 1.9.0 | 其他 | 否 | - | 3.12 |
+| `pyntc` | 3.2.3a0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pynucastro` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pynukez` | 4.0.24 | 其他 | 否 | - | 3.12 |
+| `pyNukiBT` | 0.0.20 | 其他 | 否 | - | 3.12 |
+| `pynurex` | 1.9.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pynusinov` | 3.0.4b0 | 其他 | 否 | - | 3.12 |
+| `pynvim` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pynwb` | 4.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pynyhtm` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pynzb` | 1.34.8 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `pyo3-h3` | 0.1.1 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pyo3-partition-tree` | 0.0.5 | 其他 | 是 | - | 3.12 |
+| `pyoaev` | 3.260818.1 | 其他 | 否 | - | 3.12 |
+| `pyobfus` | 0.5.15 | 其他 | 否 | - | 3.12 |
+| `pyobfus-mcp` | 0.3.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `pyobjcryst` | 2026.1.0 | 其他 | 是 | - | 3.12 |
+| `pyobjtojson` | 0.10.2 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pyobo` | 0.13.4 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pyobs-auth` | 2.0.0.dev7 | 其他 | 否 | - | 3.12 |
+| `pyobscenity` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `PyObservability` | 5.0.4 | 其他 | 否 | - | 3.12 |
+| `pyobservablejs` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `pyobvector` | 0.2.28 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyocat` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `pyocient` | 3.9.0 | 其他 | 否 | - | 3.12 |
+| `pyocse` | 0.1.3 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyocto` | 0.2.0 | 其他 | 是 | 2026-09-04 | 3.12, 3.13, 3.14, 3.15 |
+| `pyod` | 3.6.5 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyod` | 3.6.6 | 其他 | 否 | - | 3.12 |
+| `pyod` | 3.6.7 | 其他 | 否 | - | 3.12 |
+| `pyodata` | 1.12.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyodbc` | 4.0.39 | 数据库与存储 | 是 | - | 3.12 |
+| `pyodbc` | 5.1.0 | 数据库与存储 | 是 | - | 3.12 |
+| `pyodbc` | 5.2.0 | 数据库与存储 | 是 | 2026-06-06 | 3.12 |
+| `pyodbc-mi` | 1.1.25 | 数据库与存储 | 是 | - | 3.12 |
+| `pyodcs` | 0.9.1 | 其他 | 是 | - | 3.12 |
+| `pyodide-mkdocs-theme` | 5.6.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pyodide-py` | 0.27.7 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyodim` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `pyodk` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pyodps` | 0.13.0 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `pyodps_catalog` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyodr` | 6.9.0 | 其他 | 是 | - | 3.12 |
+| `pyoe2-craftpath` | 0.5.1 | Web 与网络 | 是 | 2026-08-25 | 3.12 |
+| `pyogrio` | 0.13.0 | 其他 | 是 | 2026-08-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pyOMA_2` | 1.4.2 | 其他 | 否 | - | 3.12 |
+| `pyomie` | 1.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyomo-cvp` | 0.7.2 | 其他 | 否 | - | 3.12 |
+| `pyomo-pounce` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pyomo-ripopt` | 0.8.2 | 其他 | 是 | - | 3.12 |
+| `pyone` | 7.3.80 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `pyonear` | 0.1.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyOngc` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `pyonir` | 0.0.96 | 其他 | 否 | - | 3.12 |
+| `pyontoenv` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `pyooz` | 0.0.8 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyop` | 3.5.0 | 其他 | 否 | - | 3.12 |
+| `pyopa` | 0.8.6 | 其他 | 是 | - | 3.12 |
+| `pyopal` | 0.7.3 | 其他 | 是 | - | 3.12 |
+| `pyopcode` | 0.4.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyopenapi-gen` | 5.1.8 | 其他 | 否 | - | 3.12 |
+| `pyopencl` | 2026.1.2 | 其他 | 是 | - | 3.12 |
+| `PyOpenGL` | 3.1.10 | 其他 | 是 | 2026-06-07 | 3.12 |
+| `PyOpenGL-accelerate` | 3.1.10 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyopenjtalk` | 0.4.1 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pyopenjtalk-plus` | 0.4.1.post9 | 其他 | 是 | - | 3.12 |
+| `pyOpenSSL` | 25.1.0 | 基础设施与云服务 | 否 | 2026-06-06 | 3.12 |
+| `pyOpenTTDAdmin` | 1.1.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyOpenVBA` | 3.4.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyopenxlsx` | 1.4.2 | 通用办公 | 是 | 2026-08-25 | 3.12 |
+| `PyOPL` | 2.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyOptik` | 3.0.0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyoptinterface` | 0.6.1 | 其他 | 是 | - | 3.12 |
+| `pyorbital` | 1.12.1 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pyorc` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `pyorcasdk` | 1.1.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyorthanc` | 1.23.0 | 其他 | 否 | - | 3.12 |
+| `pyoso` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `pyostrap` | 2026.6.29.1 | 其他 | 否 | - | 3.12 |
+| `pyoti` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `PyOTP` | 2.10.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyotrs` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `pyouro` | 1.2.7 | 其他 | 否 | - | 3.12 |
+| `pyoverkiz` | 2.1.1 | 其他 | 否 | - | 3.12 |
+| `pyoverseerrcontinued` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `pyowm` | 3.5.0 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pyown` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyoxigraph` | 0.5.13 | 其他 | 是 | - | 3.12 |
+| `pyoxigraph` | 0.5.9 | 其他 | 是 | 2026-07-10 | 3.12, 3.13, 3.14, 3.15 |
+| `pyoxipng` | 9.1.1 | 其他 | 是 | 2026-07-22 | 3.12, 3.13, 3.14, 3.15 |
+| `pyp2spec` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `PyPAC` | 0.19.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `PyPaf` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `pypagate` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pypaimon` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pypalp` | 0.2.0 | 其他 | 是 | 2026-07-30 | 3.12, 3.13, 3.14, 3.15 |
+| `pypandoc` | 1.17 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pypandoc-binary` | 1.17 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `pypandora` | 1.12.5 | 其他 | 否 | - | 3.12 |
+| `pypaq` | 1.18.6 | 其他 | 否 | - | 3.12 |
+| `pyparrot-sdk` | 1.5.25 | 其他 | 否 | - | 3.12 |
+| `pyparsing` | 3.3.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `pyparsing-rs` | 0.2.7 | 其他 | 是 | 2026-08-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pypatchworkpp` | 1.4.1 | 其他 | 是 | 2026-07-30 | 3.12, 3.13, 3.14, 3.15 |
+| `pypaystack2` | 3.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pypblib` | 0.0.4 | 其他 | 是 | - | 3.12 |
+| `pypcap` | 1.3.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pypcapkit` | 1.3.5.post42 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pypcaptools` | 2.6 | 其他 | 否 | - | 3.12 |
+| `pypcd4` | 1.4.3 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `pypcode` | 4.0.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pypd` | 1.1.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pypdb` | 2.11 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pypddl-datasets` | 0.0.12 | 其他 | 否 | - | 3.12 |
+| `pypdf` | 6.14.2 | 通用办公 | 否 | - | 3.12 |
+| `pypdf3` | 1.0.6 | 通用办公 | 否 | 2026-07-06 | 3.12 |
+| `pypdf4` | 1.27.0 | 通用办公 | 否 | 2026-07-06 | 3.12 |
+| `PyPDFForm` | 5.5.5 | 通用办公 | 否 | - | 3.12 |
+| `pypdfium2` | 4.30.0 | 通用办公 | 是 | 2026-09-09 | 3.12 |
+| `pypdfium2` | 5.10.1 | 通用办公 | 否 | 2026-08-02 | 3.12 |
+| `pypdfium2` | 5.12.1 | 通用办公 | 是 | 2026-08-19 | 3.12 |
+| `pypdfium2` | 5.12.1+dirty | 通用办公 | 否 | 2026-08-02 | 3.12 |
+| `pypdfium2` | 5.13.0 | 通用办公 | 是 | - | 3.12 |
+| `pypdfium2` | 5.14.0 | 通用办公 | 是 | - | 3.12 |
+| `pypdfium2` | 5.15.2 | 通用办公 | 是 | - | 3.12 |
+| `pypdftk` | 0.5 | 通用办公 | 否 | 2026-07-04 | 3.12 |
+| `pypdftotext` | 0.4.1 | 通用办公 | 否 | - | 3.12 |
+| `pypdu` | 0.1.10 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pypeeringmanager` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pypeg2` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pypeg2` | 2.15.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pypeline-runner` | 1.37.0 | 其他 | 否 | - | 3.12 |
+| `pypeline-semantic-release` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pypeman` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `pypentair` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pypepp` | 0.15.3 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pypercache` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pyperclip` | 1.11.0 | 其他 | 是 | 2026-06-11 | 3.12 |
+| `pyperformance` | 1.14.0 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `pyperscan` | 0.3.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pypestutils` | 0.3.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `pypet2bids` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `PyPetaKit5D` | 1.4.6.1 | 其他 | 否 | - | 3.12 |
+| `pypetb` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `pypetkitapi` | 1.28.0 | 其他 | 否 | - | 3.12 |
+| `pypeto` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `pypff` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `pypfmt` | 1.1.11 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pypgconfig` | 0.1.0a2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pypgstac` | 0.9.12 | 其他 | 否 | - | 3.12 |
+| `pypgx` | 0.27.0 | 其他 | 否 | - | 3.12 |
+| `pyPhases` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pyphen` | 0.17.2 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `pyphen` | 0.18.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyphonetics` | 0.5.3 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyphysio` | 4.8.0 | 其他 | 否 | - | 3.12 |
+| `pypi-attestations` | 0.0.30 | 其他 | 否 | - | 3.12 |
+| `pypi-demo-hello-aymg` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pypi-json` | 0.4.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pypi-jump-to` | 1.1.3 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pypi-simple` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `pypi_command_line` | 1.10.1 | 其他 | 否 | - | 3.12 |
+| `pypickle` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `pypicosdk` | 1.7.5 | 其他 | 否 | - | 3.12 |
+| `PyPika` | 0.48.9 | 其他 | 否 | - | 3.12 |
+| `pypika-tortoise` | 0.6.5 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pypikchr` | 0.2.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pypiles` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `pypinyin` | 0.55.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pypinyin-dict` | 0.9.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pypiron` | 0.0.14 | 其他 | 是 | - | 3.12 |
+| `pypiserver` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `pypistats` | 1.14.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pypitch` | 2 | 其他 | 否 | - | 3.12 |
+| `pypitch` | 2.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pypiwrap` | 2.1.0 | 其他 | 否 | - | 3.12 |
+| `pypkgkit` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pyplantsim` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `pyplayready` | 0.8.5 | 其他 | 否 | - | 3.12 |
+| `pypng` | 0.20220715.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `PyPNM` | 2.30.12.34.post1 | 其他 | 否 | - | 3.12 |
+| `pypointcloud` | 0.1.0 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pypoints2grid` | 0.2.2 | 其他 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `pypolestar` | 1.12.7 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pypolyline` | 0.5.8 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `pypoolstation` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pypop-genomics` | 1.4.2 | 其他 | 是 | - | 3.12 |
+| `pyportainer` | 1.0.44 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyportfolioopt` | 1.6.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyportion` | 1.11.0 | 其他 | 否 | - | 3.12 |
+| `PyPowder` | 0.0.0a5 | 其他 | 否 | - | 3.12 |
+| `PYPOWER` | 5.1.21 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pypowerstore` | 3.5.0.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pypowerwall-server` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pypowhegparse` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `pyppbox-torchreid` | 1.4.1.0 | AI 与机器学习 | 是 | - | 3.12 |
+| `pyppeteer` | 2.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyppmd` | 1.1.1 | 其他 | 是 | 2026-08-17 | 3.12 |
+| `pyppmd` | 1.3.1 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `pyppms` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pypptx-with-oxml` | 1.0.3 | 通用办公 | 否 | - | 3.12 |
+| `pyprefab` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `pyprep` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pypresence` | 4.6.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyPreservica` | 4.0.3 | 其他 | 否 | - | 3.12 |
+| `pyprind` | 2.11.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyprj` | 0.18.1 | 其他 | 否 | - | 3.12 |
+| `pyprobables` | 0.7.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyproc` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-afp_entities` | 1.6.290 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-afp_keywords` | 1.8.44 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-bel_entities` | 0.5.116 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-capitalizer` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-categories_from_annotations` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-chunk_sentences` | 1.8.84 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyprocessors-deepl` | 1.8.41 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-document_fingerprint` | 1.8.45 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-generative_augmenter` | 0.5.71 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-glotlid` | 1.6.16 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-iptc_mapper` | 1.8.51 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-nameparser` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-openai_completion` | 1.6.434 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyprocessors-pseudonimizer` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-reconciliation` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-rf_consolidate` | 1.8.43 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-segment_renseignor` | 1.8.43 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-standoff2inline` | 1.8.45 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-tag2segment` | 1.8.49 | 其他 | 否 | - | 3.12 |
+| `pyprocessors-xcago_reconciliation` | 0.5.52 | 其他 | 否 | - | 3.12 |
+| `pyprocore` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `pyprodrisk` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `pyprof2calltree` | 1.4.5 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyproforma` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `pyproj` | 3.4.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyproj` | 3.5.0 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyproj` | 3.6.1 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyproj` | 3.7.1 | 数据科学与计算 | 是 | 2026-06-06 | 3.12 |
+| `pyproj` | 3.7.2 | 数据科学与计算 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pyproject` | 1!0.1.3 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyproject-api` | 1.11.0 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `pyproject-appimage` | 4.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyproject-flake8` | 7.0.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pyproject-fmt` | 2.21.2 | 数据科学与计算 | 是 | - | 3.12 |
+| `pyproject-fmt` | 2.25.1 | 数据科学与计算 | 是 | 2026-07-09 | 3.12 |
+| `pyproject-fmt-rust` | 1.2.1 | 数据科学与计算 | 是 | 2026-08-24 | 3.12 |
+| `pyproject-hooks` | 1.2.0 | 数据科学与计算 | 否 | 2026-07-05 | 3.12 |
+| `pyproject-metadata` | 0.11.0 | 数据科学与计算 | 否 | 2026-07-01 | 3.12 |
+| `pyproject-metadata` | 0.12.1 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `pyproject-parser` | 0.14.0 | 数据科学与计算 | 否 | 2026-08-08 | 3.12 |
+| `pyproject-toml` | 0.1.0 | 数据科学与计算 | 否 | 2026-07-15 | 3.12 |
+| `pyproject2conda` | 0.23.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyprojectr` | 0.1.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyprojectx` | 4.0.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `pyprojroot` | 0.3.0 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `pyprotect-package` | 1.4.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyprusalink` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `pypsexec` | 0.3.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pypsrp` | 0.9.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pypst` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `PyPtt` | 2.3.7 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyPublicDecompWT` | 2.8.1.6 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pypubsub` | 4.0.7 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pypugjs` | 7.0.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pypulsepal` | 0.4.6 | 其他 | 否 | - | 3.12 |
+| `pypura` | 2.1.3 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pypureomapi` | 1.1 | 其他 | 否 | - | 3.12 |
+| `pypydispatcher` | 2.1.2 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `PyPyNum` | 1.19.0 | 其他 | 否 | - | 3.12 |
+| `pypyp` | 1.3.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pypytools` | 0.6.2 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `pypz-io-sniffer` | 0.10.2 | 其他 | 否 | - | 3.12 |
+| `pyqasm` | 1.0.4 | 其他 | 是 | - | 3.12 |
+| `pyqdt` | 0.9.3 | 其他 | 否 | - | 3.12 |
+| `pyqgc` | 1.0.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyqint` | 1.4.3 | 其他 | 是 | - | 3.12 |
+| `pyqir` | 0.10.9 | 其他 | 是 | - | 3.12 |
+| `pyqir` | 0.12.5 | 其他 | 是 | - | 3.12 |
+| `pyqmc-rust` | 0.1.9 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyqmh-tools` | 0.0.9 | 其他 | 否 | - | 3.12 |
+| `pyqqmusicdes` | 0.1.1 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyqrack` | 2.25.4 | 其他 | 是 | - | 3.12 |
+| `pyqrcode` | 1.2.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pyqrllib` | 1.2.6 | 其他 | 是 | - | 3.12 |
+| `pyqt-builder` | 1.19.1 | 基础设施与云服务 | 否 | 2026-07-09 | 3.12 |
+| `pyqt5-stubs` | 5.15.6.0 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `PyQt5_sip` | 12.18.0 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `PyQt5_sip` | 12.19.0 | 基础设施与云服务 | 是 | 2026-08-18 | 3.12 |
+| `PyQt6-sip` | 13.13.1 | 基础设施与云服务 | 是 | - | 3.12 |
+| `PyQt6_sip` | 13.10.3 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `PyQt6_sip` | 13.11.1 | 基础设施与云服务 | 是 | 2026-09-10 | 3.12 |
+| `PyQt6_sip` | 13.12.0 | 基础设施与云服务 | 是 | 2026-08-18 | 3.12 |
+| `pyqttier` | 0.2.9 | 基础设施与云服务 | 否 | - | 3.12 |
+| `pyquadkey2` | 0.3.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyqual` | 0.1.151 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `PyQuantimClient` | 2.0.83 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyquaternion` | 0.9.9 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyqueen` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `pyquery` | 2.0.1 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyqula` | 0.0.93 | 其他 | 否 | - | 3.12 |
+| `pyqwest` | 0.10.0 | 其他 | 是 | - | 3.12 |
+| `pyqwest` | 0.6.2 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pyqwest` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `pyqwikswitch` | 1.0.7 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyrabbit` | 1.1.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyrabbit2` | 1.0.7 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyrad` | 2.5.4 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pyrad2` | 3.2 | 其他 | 否 | - | 3.12 |
+| `pyrademacher` | 0.18.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyradiance` | 1.2.4 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyrage` | 1.3.0 | 其他 | 是 | 2026-08-08 | 3.12 |
+| `pyrage` | 1.4.0 | 其他 | 是 | - | 3.12 |
+| `pyraksamp` | 0.1.9 | 其他 | 是 | - | 3.12 |
+| `pyramid` | 2.1 | 其他 | 否 | - | 3.12 |
+| `pyramid-helpers` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `pyramid-mako` | 1.1.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyramid-retry` | 2.1.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyramid-tm` | 2.6 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyramid_jinja2` | 2.10.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyramid_multiauth` | 1.1.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyramid_openapi3` | 0.22.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyranges1` | 1.4.3 | 其他 | 否 | - | 3.12 |
+| `pyransac3d` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pyrate-limiter` | 4.5.0 | 其他 | 否 | - | 3.12 |
+| `pyrates` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `pyraymesh` | 0.2.6 | 数据科学与计算 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `pyrcdevs` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `pyrcel` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `pyrcelib` | 2026.0.9 | 其他 | 否 | - | 3.12 |
+| `pyrcn` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pyrct2` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pyrcv` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `pyrdfa3` | 3.6.5 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `pyrdnap` | 26.7.31 | 其他 | 否 | - | 3.12 |
+| `pyre-extensions` | 0.0.32 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pyre2` | 0.3.10 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyre_tools` | 1.6.6 | 其他 | 否 | - | 3.12 |
+| `pyreaddbc` | 2.0.4 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyreadline` | 2.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyreadline3` | 3.5.6 | 其他 | 是 | - | 3.12 |
+| `pyreadr` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `pyreadr` | 0.5.6 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `pyreadstat` | 1.3.4 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyrealm` | 3.0.0rc3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `Pyrebase4` | 4.9.0 | 其他 | 否 | - | 3.12 |
+| `pyrecap` | 0.0.1a10 | 其他 | 否 | - | 3.12 |
+| `pyrecracker` | 0.6.4 | 其他 | 否 | - | 3.12 |
+| `pyrefdev` | 2026.2 | 其他 | 否 | - | 3.12 |
+| `pyrefinery` | 0.1.0 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pyrefiqda` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pyrefly` | 0.39.4 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyrefly` | 1.3.2 | 其他 | 是 | - | 3.12 |
+| `pyregion` | 2.3.0 | 其他 | 是 | - | 3.12 |
+| `pyRegRep` | 14 | 其他 | 否 | - | 3.12 |
+| `pyregrws` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pyreinfolib` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pyRejseplan` | 1.0.9 | 其他 | 否 | - | 3.12 |
+| `pyrelatics2` | 1.0.0a1 | 其他 | 否 | - | 3.12 |
+| `pyrematch` | 1.2.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pyrepl` | 0.11.5 | 其他 | 否 | - | 3.12 |
+| `pyrepo-mcda` | 0.1.15 | 其他 | 是 | - | 3.12 |
+| `PyReprism` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pyreqwest` | 0.12.4 | 其他 | 是 | 2026-09-10 | 3.12, 3.13, 3.14, 3.15 |
+| `pyreqwest-impersonate` | 0.5.5 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyresample` | 1.35.0 | 其他 | 是 | 2026-08-05 | 3.12 |
+| `pyresidfp` | 0.17.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyresilience` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyresin` | 0.0.13 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyrestoolbox` | 3.7.5 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pyrestore` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `pyRestTable` | 2020.0.11 | 其他 | 否 | - | 3.12 |
+| `pyrex-rocksdb` | 0.4.1 | 数据库与存储 | 是 | - | 3.12 |
+| `pyrf24` | 0.6.0 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `pyrfc3339` | 2.1.0 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `pyrfc6266` | 1.0.2 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyrff` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `pyRFXtrx` | 0.34.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyric` | 0.1.6.3 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyriemann` | 0.12 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pyrig` | 18.59.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyrig-codecov` | 3.16.45 | 其他 | 否 | - | 3.12 |
+| `pyrig-containers` | 3.15.46 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyrig-executables` | 3.15.3 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyrig-overrides` | 4.20.29 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pyrig-pypi` | 3.19.4 | 其他 | 否 | - | 3.12 |
+| `pyrig-resources` | 3.13.46 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pyrig-runtime` | 3.23.11 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyrig-runtime-overrides` | 2.14.46 | 其他 | 否 | - | 3.12 |
+| `pyright` | 1.1.411 | 开发工具与测试 | 否 | 2026-07-11 | 3.12 |
+| `pyril` | 1.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyrime` | 0.2.3 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `Pyriod` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyrisco` | 0.8.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyrle` | 0.0.44 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyRMSD` | 4.2.1 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `Pyro` | 3.16 | 其他 | 是 | 2026-07-02 | 3.12 |
+| `pyro5` | 5.17 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pyroaring` | 1.0.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyroaring` | 1.1.0 | 其他 | 是 | 2026-07-15 | 3.12, 3.13, 3.14, 3.15 |
+| `pyrobale` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `pyroblack` | 3.0.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pyroblock` | 2.3.79 | 其他 | 否 | - | 3.12 |
+| `pyrobosim` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `pyrobuf` | 0.9.3 | 其他 | 是 | 2026-08-26 | 3.12 |
+| `pyrocko` | 2026.6.2 | 其他 | 是 | 2026-08-08 | 3.12 |
+| `pyrodigal` | 3.7.1 | 其他 | 是 | - | 3.12 |
+| `pyroflow` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyrofork` | 2.3.69 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyrofs` | 0.1.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `Pyrogram` | 2.0.106 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pyrogram-client` | 0.0.17 | 其他 | 否 | - | 3.12 |
+| `pyrogram-navy` | 2.0.211.dev0 | 其他 | 否 | - | 3.12 |
+| `pyroherd` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `pyroll-core` | 3.1.14 | 其他 | 否 | - | 3.12 |
+| `pyroll-pillar-model` | 3.0.4 | 其他 | 否 | - | 3.12 |
+| `pyroll-ring-model-thermal` | 3.0.6 | 其他 | 否 | - | 3.12 |
+| `pyroltrilinos` | 0.5.6 | 其他 | 是 | - | 3.12 |
+| `pyroma` | 5.0.1 | 其他 | 否 | - | 3.12 |
+| `pyromark` | 0.9.13 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pyromind-sdk` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `PyRoot` | 0.3.1 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pyroots` | 0.5.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyrootutils` | 1.0.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyroscope-io` | 0.8.4 | 其他 | 是 | - | 3.12 |
+| `pyroscope-io` | 1.2.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyroscope-otel` | 1.1.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyrosm` | 0.29.1 | 其他 | 是 | - | 3.12 |
+| `PyroTgCrypto` | 1.2.7 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyrotgfork` | 2.2.24 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pyrr` | 0.10.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyrsdameraulevenshtein` | 1.2.0 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pyrsistent` | 0.14.11 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pyrsistent` | 0.16.0 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pyrsistent` | 0.16.1 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pyrsistent` | 0.17.3 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyrsistent` | 0.18.1 | 其他 | 是 | - | 3.12 |
+| `pyrsistent` | 0.20.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pyrsmi` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyrsolace` | 0.3.13 | 其他 | 是 | - | 3.12 |
+| `pyrss2gen` | 1.1 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `pyrsult` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyrsx` | 0.2.6 | 其他 | 是 | - | 3.12 |
+| `pyrtcm` | 1.2.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyrtl` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `PyRubikaBotAPI` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `pyruff` | 0.15.1rc5 | 开发工具与测试 | 是 | 2026-08-17 | 3.12 |
+| `pyrust_task_id` | 0.1.5 | 其他 | 是 | 2026-08-28 | 3.12 |
+| `pyruvate` | 1.6.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyrvl` | 0.0.1 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pyRVtest` | 0.4.0b7 | 其他 | 否 | - | 3.12 |
+| `pyrx-nlt` | 1.1.7 | 其他 | 否 | - | 3.12 |
+| `pyrxing` | 0.6.1 | 其他 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `pyRXP` | 3.0.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyrympro` | 0.0.10 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pys7` | 3.1.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pysad` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pysafeguard` | 8.1.0 | 其他 | 否 | - | 3.12 |
+| `pysalesforceutils` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pysam` | 0.22.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pysam` | 0.23.3 | 其他 | 是 | - | 3.12 |
+| `pysam` | 0.24.0 | 其他 | 是 | 2026-08-18 | 3.12, 3.13, 3.14, 3.15 |
+| `pysaml2` | 7.5.4 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pysampling` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pysap` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `PySAR` | 2.5.6 | 其他 | 否 | - | 3.12 |
+| `pysastrawi` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pysatgeo` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `pysaunum` | 0.7.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `PyScaffold` | 4.6 | 其他 | 否 | - | 3.12 |
+| `PyScaffolder` | 1.5.4 | 其他 | 是 | 2026-08-24 | 3.12, 3.13, 3.14, 3.15 |
+| `pyscal2` | 2.10.21 | 其他 | 是 | - | 3.12 |
+| `pyscal3` | 3.3.2 | 其他 | 是 | 2026-08-24 | 3.12 |
+| `pyscamp` | 4.0.3 | 其他 | 是 | - | 3.12 |
+| `pyscan-rs` | 2.1.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyscard` | 2.3.1 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pyscenario` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `pyschematron` | 1.2.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyschlage` | 2026.7.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `PySCIPOpt` | 5.4.1 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `PySCIPOpt` | 6.3.0 | 其他 | 是 | - | 3.12 |
+| `pyscramble` | 0.1.1 | 其他 | 是 | 2026-09-03 | 3.12, 3.13, 3.14, 3.15 |
+| `PyScreeze` | 1.0.0 | 其他 | 是 | 2026-06-08 | 3.12 |
+| `pyscript-programming-language` | 1.13.3 | 其他 | 否 | - | 3.12 |
+| `pyScss` | 1.4.0 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `PySDD` | 1.0.6 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pysddp` | 0.0.86 | 其他 | 否 | - | 3.12 |
+| `pysdfgen` | 0.2.6 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `pysdif3` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `PySDKit` | 0.4.42 | 其他 | 否 | - | 3.12 |
+| `pysdl2-dll` | 2.32.10 | 其他 | 是 | - | 3.12 |
+| `pysdmx` | 1.19.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pysdrlib` | 0.1.3 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pysdt` | 0.1.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pysealer` | 1.0.4 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pysecop` | 1.4.4 | 其他 | 否 | - | 3.12 |
+| `pysegmenters-blingfire` | 1.8.60 | 其他 | 否 | - | 3.12 |
+| `pysegmenters-md_splitter` | 0.7.7 | 其他 | 否 | - | 3.12 |
+| `pysegmenters-pysdb` | 1.8.47 | 其他 | 否 | - | 3.12 |
+| `pysegmenters-rules_segmenter` | 1.8.66 | 其他 | 否 | - | 3.12 |
+| `pysegmenters-syntok` | 1.8.60 | 其他 | 否 | - | 3.12 |
+| `pysegmenttree` | 0.2.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pysegul` | 0.4.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyseldonlib` | 1.0.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pysem` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `pysen` | 0.12.1 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pysen-plugins` | 2026.7.21 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysensorlinx` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `pysentry-rs` | 0.4.7 | 基础设施与云服务 | 是 | 2026-08-01 | 3.12 |
+| `pysentry-rs` | 0.4.9 | 基础设施与云服务 | 是 | 2026-08-01 | 3.12 |
+| `pysepal-api` | 0.3.0 | Web 与网络 | 否 | - | 3.12 |
+| `pyseq` | 0.9.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysequoia` | 0.1.34 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `pysequoia` | 0.1.35 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pyserde` | 0.33.1 | 其他 | 否 | - | 3.12 |
+| `pyserial-asyncio` | 0.6 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pyserial-asyncio-fast` | 0.16 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pysettrie` | 1.0.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pysftp` | 0.2.9 | Web 与网络 | 否 | 2026-07-24 | 3.12 |
+| `pysha3` | 1.0.2 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `pyshacl` | 0.40.1 | 其他 | 否 | - | 3.12 |
+| `pyshamir` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyshex` | 0.9.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `PyShexC` | 0.10.3.post1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyshifty` | 0.3.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyshortcuts` | 1.9.9 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `pyshorteners` | 1.0.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyshp` | 3.1.4 | 其他 | 否 | - | 3.12 |
+| `pyshp-stubs` | 0.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pyshtools` | 4.14.1 | 其他 | 是 | - | 3.12 |
+| `pysiaf` | 0.28.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysicgl` | 0.1.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pysie-sdk` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pysigma` | 1.5.0 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pysigma-backend-elasticsearch` | 2.1.0 | 数据库与存储 | 否 | 2026-08-04 | 3.12 |
+| `pysigma-backend-logpoint` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `pySigma-backend-opensearch` | 2.0.3 | 数据库与存储 | 否 | 2026-08-25 | 3.12 |
+| `pySigma-backend-panther` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pysigma-backend-splunk` | 2.1.0 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `pysigma-backend-sumologic` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pySigma-backend-uberAgent` | 0.3.72 | 其他 | 否 | - | 3.12 |
+| `pySigma-pipeline-ocsf` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `pySigma-validators-sigmahq` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `pysignalr` | 1.3.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pysigned` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `pysilero-vad` | 3.4.0 | 其他 | 是 | - | 3.12 |
+| `pysilk-mod` | 1.6.4 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pysills` | 1.0.105 | 其他 | 否 | - | 3.12 |
+| `pysilverline` | 0.5.6 | 其他 | 否 | - | 3.12 |
+| `pysimdjson` | 7.0.2 | 其他 | 是 | 2026-08-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pysimmmulator` | 0.6.2 | 其他 | 否 | - | 3.12 |
+| `pysimstring` | 1.3.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pysingleton` | 0.2.1 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pysjef` | 1.45.31 | 其他 | 是 | - | 3.12 |
+| `pyskills` | 0.0.27 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyskylight` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pyslalib` | 1.0.10 | 其他 | 是 | - | 3.12 |
+| `pyslang` | 11.0.0 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pyslurmutils` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `pysm` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pysma` | 1.1.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pySMART` | 1.4.4.dev2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pySmartHashtag` | 0.12.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pysmaz2` | 0.0.3 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pysmi` | 2.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pysmi-lextudio` | 1.4.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pysml` | 0.1.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysmlight` | 0.5.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysmsboxnet` | 2024.6.2 | 其他 | 否 | - | 3.12 |
+| `pysmspp` | 0.0.13 | 其他 | 否 | - | 3.12 |
+| `pysnappy` | 0.8.2 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pysnaptest` | 0.6.3 | 其他 | 是 | 2026-08-29 | 3.12, 3.13, 3.14, 3.15 |
+| `pysnc` | 1.2.1 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pysndlib` | 0.7.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pysnmp-lextudio` | 6.3.0 | 其他 | 否 | - | 3.12 |
+| `pysnmpcrypto` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pySNOM` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `pysnooper` | 1.2.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pysnow` | 0.7.17 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pysnowflake` | 0.1.3 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pysnyk` | 0.9.19 | 其他 | 否 | - | 3.12 |
+| `pysocks` | 1.7.1 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `pysodafair` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `pysodium` | 0.7.18 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `pysoem` | 1.1.13 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pysofra` | 0.1.0a17 | 其他 | 否 | - | 3.12 |
+| `pysolarcell` | 1.5.3 | 其他 | 否 | - | 3.12 |
+| `pysolarmanv5` | 3.0.6 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pysolid` | 0.3.4 | 其他 | 是 | - | 3.12 |
+| `pysolnp` | 2025.10.17 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pysomfymylink` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pysomneo` | 5.0.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pysonar` | 1.7.0.5143 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pysonic-channel` | 0.1.2 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pysorteddict` | 0.14.0 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `pysp2` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `pyspacemouse` | 2.1.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyspamsum` | 1.0.8 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pyspark` | 3.1.1 | 数据科学与计算 | 否 | 2026-08-25 | 3.12 |
+| `pyspark` | 3.5.9 | 数据科学与计算 | 否 | 2026-08-19 | 3.12 |
+| `pyspark` | 4.2.0 | 数据科学与计算 | 否 | 2026-08-19 | 3.12 |
+| `pyspark-client` | 4.2.0 | 数据科学与计算 | 否 | 2026-08-05 | 3.12 |
+| `pyspark-data-sources` | 0.1.11 | 数据科学与计算 | 否 | 2026-07-21 | 3.12 |
+| `pyspark-data-toolkit` | 0.3.10.3 | 数据科学与计算 | 否 | 2026-09-16 | 3.12 |
+| `pyspark-huggingface` | 2.1.0 | 数据科学与计算 | 否 | 2026-09-14 | 3.12 |
+| `pyspark-regression` | 4.2.4 | 数据科学与计算 | 否 | 2026-07-27 | 3.12 |
+| `pyspark-stubs` | 3.0.0.post3 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `pyspark_nested_functions` | 0.1.8 | 数据科学与计算 | 否 | - | 3.12 |
+| `pysparkling` | 0.6.2 | 数据科学与计算 | 否 | 2026-08-29 | 3.12 |
+| `pysparq` | 0.1.1 | 其他 | 是 | 2026-08-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pyspartn` | 1.1.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pyspatialstats` | 0.1.2 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `pyspellchecker` | 0.9.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyspelling` | 2.12.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyspike` | 0.9.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `pyspiro` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `pyspk` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `pyspng` | 0.1.4 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyspng-seunglab` | 1.1.3 | 其他 | 是 | - | 3.12 |
+| `pyspoa` | 0.3.2 | 其他 | 是 | - | 3.12 |
+| `pyspqr` | 0.2.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pysqa` | 0.4.4 | 其他 | 否 | - | 3.12 |
+| `pysqlite` | 2.8.3 | 数据库与存储 | 是 | - | 3.12 |
+| `pysqlite-binary` | 0.5.1.3380300 | 数据库与存储 | 是 | 2026-08-25 | 3.12 |
+| `pysqlite3` | 0.6.0 | 数据库与存储 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pysqlite3-binary` | 0.5.4.post2 | 数据库与存储 | 是 | 2026-07-22 | 3.12 |
+| `pysqlitefs` | 1.6.2 | 数据库与存储 | 是 | 2026-09-09 | 3.12 |
+| `pysqlscribe` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pysqlsync` | 1.0.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pysqlx-core` | 0.2.3 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pysrt` | 1.1.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyssertive` | 0.10.1 | 其他 | 否 | - | 3.12 |
+| `pySSTV` | 0.5.9 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pystac` | 1.15.2 | 其他 | 否 | - | 3.12 |
+| `pystac-client` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `pystac-core` | 1.15.2 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pystache` | 0.6.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pystache` | 0.6.8 | 其他 | 否 | - | 3.12 |
+| `pystackreg` | 0.2.8 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pystalk` | 0.9.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pystand` | 2.34 | 其他 | 否 | - | 3.12 |
+| `pystandards` | 0.0.18 | 其他 | 否 | - | 3.12 |
+| `pystatacons` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `pystaticconfiguration` | 0.11.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `PyStats` | 0.1.2 | 其他 | 是 | - | 3.12 |
+| `pystdf` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `pysted` | 0.0.4 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pystemd` | 0.15.3 | 其他 | 是 | - | 3.12 |
+| `pystemmer` | 2.2.0.3 | 其他 | 是 | 2026-07-26 | 3.12 |
+| `PyStemmer` | 3.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `pystencils` | 2.0 | 其他 | 否 | - | 3.12 |
+| `pystow` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `pystray` | 0.19.5 | 数据科学与计算 | 是 | 2026-06-08 | 3.12 |
+| `pystreed` | 1.4.0 | 其他 | 是 | - | 3.12 |
+| `pyStrich` | 0.20 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pystrip` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `pysttl` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `pystyle` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `pysubconverter` | 0.2.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pysubs2` | 1.8.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pysulfsat` | 1.0.13 | 其他 | 否 | - | 3.12 |
+| `pysunspec2` | 1.3.6 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pysunsynkweb` | 0.0.15 | 其他 | 否 | - | 3.12 |
+| `pysurgery` | 2.4.4 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pysuricata` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pysurprise` | 1.2.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pySVModel` | 0.5.11 | 其他 | 否 | - | 3.12 |
+| `pyswarm` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `pysweph` | 2.10.3.6 | 其他 | 是 | - | 3.12 |
+| `pyswisseph` | 2.10.3.2 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pysyringe` | 3.0.0 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pysysctllib` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pySystemRDLModel` | 0.3.10 | 其他 | 否 | - | 3.12 |
+| `pytabix` | 0.1 | 其他 | 是 | - | 3.12 |
+| `pytabkit` | 1.7.3 | 其他 | 否 | - | 3.12 |
+| `pytablewriter` | 1.2.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pytafast` | 0.5.3 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pytaglib` | 3.2.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pytailwindcss` | 0.3.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pytak` | 7.5.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pytantan` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `pytask` | 0.6.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pytask_parallel` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `pytaskwarrior` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `pytastic` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `PyTAT` | 0.3.17 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pytaxonomies` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `pytboss` | 2026.8.6 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pytconf` | 0.1.22 | 其他 | 否 | - | 3.12 |
+| `pytd` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `Pytdbot` | 0.10.2.dev2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pytdi` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `pytdigest` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `pytdx` | 1.72 | 其他 | 否 | - | 3.12 |
+| `pytdxfeed` | 1.0.6 | 其他 | 否 | - | 3.12 |
+| `pyte` | 0.8.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pyteamtv` | 0.41.1 | 其他 | 否 | - | 3.12 |
+| `pytech-django-emails` | 0.0.7 | Web 与网络 | 否 | - | 3.12 |
+| `pytech-django-tools` | 2.1.0 | Web 与网络 | 否 | - | 3.12 |
+| `pytech-sqlalchemy-tools` | 2.3.1 | 数据库与存储 | 否 | - | 3.12 |
+| `pytector` | 0.4.0 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyteet` | 0.0.37 | 其他 | 否 | - | 3.12 |
+| `pytekukko` | 0.17.1 | 其他 | 否 | - | 3.12 |
+| `pytelegrambotapi` | 4.36.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pytelepath` | 1.2.5 | 其他 | 否 | - | 3.12 |
+| `pyTenable` | 26.8.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyteomics.biolccc` | 1.6.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pytera` | 0.1.2 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pyTermTk` | 0.50.0a0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pytero` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pyterp` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `pyterrier-adaptive` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyterrier-alpha` | 0.16.5 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `pyterrier-caching` | 0.5.8 | 其他 | 否 | - | 3.12 |
+| `pytessel` | 1.3.0 | 其他 | 是 | 2026-09-08 | 3.12, 3.13, 3.14, 3.15 |
+| `pytesseract` | 0.3.13 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pytest` | 9.1.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-accept` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest-adbc-replay` | 1.1.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-adk` | 0.0.7 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-agent-digest` | 0.3.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-agent-saga` | 0.6.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-agents` | 1.1.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-aio` | 2.1.7 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-aiohttp` | 1.1.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-amgi` | 0.46.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-ansible` | 26.9.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-antilru` | 2.0.1 | 开发工具与测试 | 否 | 2026-09-11 | 3.12 |
+| `pytest-anyio` | 0.0.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-api-cov` | 1.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-approval` | 0.17.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-archon` | 0.0.7 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-argus-reporter` | 0.16.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-arrakis` | 0.6.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-arraydiff` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-arraydiff` | 0.7.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-astropy` | 0.12.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-asyncio` | 1.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-asyncio-cooperative` | 0.40.0 | 开发工具与测试 | 否 | 2026-07-15 | 3.12 |
+| `pytest-autoprofile` | 0.19.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-azurepipelines` | 1.0.5 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-balance` | 0.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-base-url` | 2.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-bdd` | 8.1.0 | 开发工具与测试 | 否 | 2026-09-11 | 3.12 |
+| `pytest-beacon` | 0.6.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-beartype-tests` | 2026.4.26 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-benchmark` | 5.3.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-black` | 0.3.12 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-cache` | 1.0 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `pytest-cdist` | 0.5.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-celery` | 1.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-chdir` | 0.2.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-clarity` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-19 | 3.12 |
+| `pytest-clerk-mock` | 0.5.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-click` | - | 开发工具与测试 | 否 | 2026-07-01 | 3.12 |
+| `pytest-cloudreport` | 0.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-cmake` | 1.3.0 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pytest-codeblock` | 0.5.9 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `pytest-codeblocks` | 0.18.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-codecov` | 0.7.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-codspeed` | 5.0.3 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pytest-console-scripts` | 1.4.1 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-container` | 0.4.4 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-cookies` | 0.7.0 | 开发工具与测试 | 否 | 2026-06-30 | 3.12 |
+| `pytest-cov` | 7.1.0 | 开发工具与测试 | 否 | 2026-08-05 | 3.12 |
+| `pytest-cpp` | 2.6.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-custom-exit-code` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-custom-report` | 1.0.1 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `pytest-databases` | 0.19.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-datadir` | 1.8.0 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-datafiles` | 3.0.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-deadfixtures` | 3.1.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-deepassert` | 0.3.0 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `pytest-dependency` | 0.6.1 | 开发工具与测试 | 否 | 2026-08-14 | 3.12 |
+| `pytest-depends` | 1.0.1 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-describe` | 3.2.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-devtools` | 1.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-django` | 4.12.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-djangoapp` | 1.8.0 | 开发工具与测试 | 否 | 2026-09-16 | 3.12 |
+| `pytest-docker` | 3.2.5 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-docker-fixtures` | 1.4.4 | 开发工具与测试 | 否 | 2026-09-13 | 3.12 |
+| `pytest-doctestplus` | 1.7.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-dotenv` | 0.5.2 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pytest-dryci` | 0.1.1 | 开发工具与测试 | 是 | - | 3.12 |
+| `pytest-durations` | 1.6.3 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-durations` | 1.9.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-embedded` | 2.9.3 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pytest-embedded-jtag` | 2.8.1 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `pytest-emoji` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-enabler` | 3.4.0 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-env` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-12 | 3.12 |
+| `pytest-examples` | 0.0.18 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-exasol-backend` | 1.5.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-exasol-extension` | 1.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-exasol-slc` | 1.1.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-excel` | 1.8.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-expect-test` | 0.1.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-expecter` | 3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-extra-durations` | 0.1.3 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-factoryboy` | 2.8.1 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pytest-fail-slow` | 0.6.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-faker` | 2.0.0 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-fast` | 0.16.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-fastcollect` | 0.5.2 | 开发工具与测试 | 是 | 2026-07-28 | 3.12 |
+| `pytest-faulthandler` | 2.0.1 | 开发工具与测试 | 否 | 2026-07-23 | 3.12 |
+| `pytest-filter-subpackage` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-find-dependencies` | 0.6.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-fixkit` | 2.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-fixture-config` | 1.8.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-flakefinder` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-flakes` | 4.0.5 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-flakiness` | 1.2.0 | 开发工具与测试 | 否 | 2026-09-13 | 3.12 |
+| `pytest-flask` | 1.3.0 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-flask-ligand` | 0.3.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-forked` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-02 | 3.12 |
+| `pytest-freezer` | 0.4.9 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-fusesoc` | 0.1.9 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-girder` | 5.0.17.dev2 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `pytest-github-actions-annotate-failures` | 0.4.2 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pytest-glaze` | 0.3.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-gremlins` | 1.9.0 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `pytest-grpc` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-harvest` | 1.10.5 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-helpers-namespace` | 2021.12.29 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-html-merger` | 0.1.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-html-reporter` | 0.4.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-httpbin` | 2.1.0 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `pytest-httpdbg` | 0.10.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-httpx` | 0.36.2 | 开发工具与测试 | 否 | 2026-08-11 | 3.12 |
+| `pytest-httpx2` | 1.0.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest-hypothesis` | 10.0.3 | 开发工具与测试 | 否 | 2026-08-11 | 3.12 |
+| `pytest-iam` | 0.2.6 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-icdiff` | 0.9 | 开发工具与测试 | 否 | 2026-07-02 | 3.12 |
+| `pytest-ignore-flaky` | 2.2.1 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-ignore-test-results` | 0.3.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-image-snapshot` | 0.5.3 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest-impacted` | 0.28.0 | 开发工具与测试 | 否 | 2026-08-26 | 3.12 |
+| `pytest-incremental` | 0.6.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-infrahouse` | 0.25.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-inmanta-extensions` | 15.5.6 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-instafail` | 0.5.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-integration` | 0.2.3 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-integration-mark` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-16 | 3.12 |
+| `pytest-isolate` | 0.0.14 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-isort` | 4.0.0 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-issues` | 1.0.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-item-dict` | 1.3.7 | 开发工具与测试 | 否 | 2026-08-06 | 3.12 |
+| `pytest-iters` | 0.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-jinja-check` | 1.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-jira` | 0.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-jira-xfail` | 1.4.2 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `pytest-jira-xray` | 0.9.4 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-json-ctrf` | 0.5.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-jupyter-deploy` | 0.2.10 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-language-server` | 0.24.0 | 开发工具与测试 | 是 | 2026-09-09 | 3.12 |
+| `pytest-lazy-fixture` | 0.6.3 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-lazy-fixtures` | 1.4.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-leela` | 0.8.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-libiio` | 0.2.0 | 开发工具与测试 | 否 | 2026-09-17 | 3.12 |
+| `pytest-local-badge` | 1.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-localserver` | 0.10.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-logger` | 1.1.1 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-logging` | 2015.11.4 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-logikal` | 6.5.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-loguru` | 0.4.1 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-loop` | 1.0.13 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-lsp` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-26 | 3.12 |
+| `pytest-markdown-docs` | 0.9.2 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-mask-secrets` | 1.7.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest-matchers` | 0.3.6 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-max-warnings` | 0.1.0.post1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-mcp-tools` | 0.2.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-md` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-md-report` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-mergify` | 2026.8.5.3 | 开发工具与测试 | 是 | 2026-09-09 | 3.12 |
+| `pytest-mock` | 3.15.1 | 开发工具与测试 | 否 | 2026-07-10 | 3.12 |
+| `pytest-mock-resources` | 2.12.4 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-mockllm` | 0.2.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-modern` | 0.7.5 | 开发工具与测试 | 是 | - | 3.12 |
+| `pytest-mongo` | 5.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-monitor` | 1.6.6 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-mypy` | 1.0.1 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-mypy-plugins` | 4.0.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-mysql` | 4.0.0 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pytest-openapi` | 0.3.2.dev202604211722 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-opentelemetry` | 1.1.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-operator` | 0.43.2 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-order` | 1.5.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-ordering` | 0.6 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `pytest-otel` | 2.4.0 | 开发工具与测试 | 否 | 2026-08-06 | 3.12 |
+| `pytest-parallel` | 0.1.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-parallex` | 0.2.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-parametrization` | 2022.2.1 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-parametrized` | 1.8 | 开发工具与测试 | 否 | 2026-09-17 | 3.12 |
+| `pytest-partition-check` | 2026.8.10.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-patches` | 0.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-perf` | 1.0.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-pg` | 0.0.29 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-picked` | 0.5.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-playwright-axe` | 4.13.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-plone` | 1.1.0 | 开发工具与测试 | 否 | 2026-09-14 | 3.12 |
+| `pytest-plugin-utils` | 0.4.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest-plus` | 0.8.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-pretty` | 1.3.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-print` | 1.2.2 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-probatio` | 0.11.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-profiling` | 1.8.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-pspec` | - | 开发工具与测试 | 否 | 2026-06-30 | 3.12 |
+| `pytest-pylint` | 0.21.0 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-pyodide` | 0.59.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-pythonpath` | 0.7.4 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-qaseio` | 2.8.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-race` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-raises` | - | 开发工具与测试 | 否 | 2026-06-30 | 3.12 |
+| `pytest-random-order` | 1.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-randomly` | 4.1.0 | 开发工具与测试 | 否 | 2026-07-02 | 3.12 |
+| `pytest-recording` | 0.13.4 | 开发工具与测试 | 否 | 2026-07-03 | 3.12 |
+| `pytest-regex` | 0.2.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-regressions` | 2.11.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-regtest` | 2.7.0 | 开发工具与测试 | 否 | 2026-09-13 | 3.12 |
+| `pytest-remotedata` | - | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-remotedata` | 0.4.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-repeat` | 0.9.4 | 开发工具与测试 | 否 | 2026-07-02 | 3.12 |
+| `pytest-repo-health` | 4.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-reporter` | 0.5.3 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-reporter-html1` | 0.9.5 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-reportlog` | 1.0.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-reportportal` | 5.6.9 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-req` | 0.7.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-requirements` | 0.3.1rc1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-reraise` | 2.1.2 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-rerunfailures` | 16.4 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-resource-path` | - | 开发工具与测试 | 否 | 2026-07-01 | 3.12 |
+| `pytest-responses` | 0.6.0 | 开发工具与测试 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pytest-result-log` | 1.2.2 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-retry` | 1.7.0 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-reverse` | 1.9.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-rich` | 0.2.0 | 开发工具与测试 | 否 | 2026-08-28 | 3.12 |
+| `pytest-ruff` | 0.5 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-run-parallel` | 0.10.0 | 开发工具与测试 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pytest-runtime-xfail` | 1.1.1 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-schema` | 0.1.2 | 开发工具与测试 | 否 | 2026-07-09 | 3.12 |
+| `pytest-selenium` | 4.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-sentry` | 0.5.1 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-servers` | 0.5.14 | 开发工具与测试 | 否 | 2026-09-10 | 3.12 |
+| `pytest-shard` | 0.1.2 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-shutil` | 1.8.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-skip-markers` | 1.5.2 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-skip-slow` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-snapshot` | 0.9.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-socket` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-02 | 3.12 |
+| `pytest-spark` | 0.8.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-spec` | 6.1.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-split` | 0.11.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-splunk-addon` | 7.0.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-splunk-addon-ui-smartx` | 7.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-subprocess` | 1.6.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-subtests` | 0.15.0 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-sugar` | 1.1.1 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-suite-timeout` | 0.1.0 | 开发工具与测试 | 否 | 2026-08-18 | 3.12 |
+| `pytest-tagging` | 1.6.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-tap` | 3.5 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-test-groups` | 1.2.1 | 开发工具与测试 | 否 | 2026-08-08 | 3.12 |
+| `pytest-testcontainers-django` | 0.3.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-testdox` | - | 开发工具与测试 | 否 | 2026-07-01 | 3.12 |
+| `pytest-testinel` | 0.8.5 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-testmon` | 2.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-testrail` | 3.1.1 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-textual-snapshot` | 1.1.0 | 开发工具与测试 | 否 | 2026-07-08 | 3.12 |
+| `pytest-threadleak` | 0.5.0 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-timeout` | 2.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-timeouts` | 1.2.1 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-timer` | 1.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-timestamper` | 0.0.10 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-tinybird` | 0.5.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-tldr` | 0.2.6 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-tornasync` | 0.6.0.post2 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-tqdm` | 0.4.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-twisted` | 1.14.3 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-ty` | 0.2.1 | 开发工具与测试 | 否 | 2026-08-26 | 3.12 |
+| `pytest-unmagic` | 1.1.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-unordered` | 0.8.0 | 开发工具与测试 | 否 | 2026-09-09 | 3.12 |
+| `pytest-unused-fixtures` | 0.3.1 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-variables` | 3.1.0 | 开发工具与测试 | 否 | 2026-07-05 | 3.12 |
+| `pytest-vivarium` | 0.1.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-wake` | 0.4.3 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-warnings` | 0.3.1 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest-watch` | 4.2.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-watcher` | 0.6.3 | 开发工具与测试 | 否 | 2026-07-04 | 3.12 |
+| `pytest-web` | 1.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest-xdist` | 3.8.0 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest-xdist-worker-stats` | 0.4.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `pytest-xdocker` | 0.2.9 | 开发工具与测试 | 否 | 2026-08-31 | 3.12 |
+| `pytest-xvfb` | 3.1.1 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `pytest-yaml-sanmu` | 1.1.3 | 开发工具与测试 | 是 | - | 3.12 |
+| `pytest_bazel` | 0.1.6 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest_docker_tools` | 3.1.9 | 开发工具与测试 | 否 | 2026-08-27 | 3.12 |
+| `pytest_httpserver` | 1.1.5 | 开发工具与测试 | 否 | 2026-08-29 | 3.12 |
+| `pytest_localftpserver` | 1.6.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest_notebook` | 0.11.0 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `pytest_pg` | 0.0.27 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytest_robotframework` | 4.6.3 | 开发工具与测试 | 否 | 2026-09-17 | 3.12 |
+| `pytestarch` | 4.0.1 | 开发工具与测试 | 否 | 2026-07-16 | 3.12 |
+| `pytestify` | 1.5.0 | 开发工具与测试 | 否 | 2026-07-06 | 3.12 |
+| `PyTestLog2DB` | 0.4.2 | 开发工具与测试 | 否 | - | 3.12 |
+| `pytewke` | 0.7.1 | 其他 | 否 | - | 3.12 |
+| `pytextrank` | 3.3.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `pytezos` | 3.19.0 | 其他 | 否 | - | 3.12 |
+| `pytgcrypto` | 1.2.12 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pythemo` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `pythena` | 1.6.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pytheory` | 0.57.13 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `pythermalcomfort` | 4.4.2 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pythermite` | 0.5.5 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pythermo` | 0.3.3 | 其他 | 否 | - | 3.12 |
+| `pythermocalcdb` | 0.12.1 | 其他 | 否 | - | 3.12 |
+| `pythermodb-settings` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `pyThermoModels` | 1.8.0 | 其他 | 否 | - | 3.12 |
+| `pythia-oracle-mcp` | 0.10.0 | 数据库与存储 | 否 | - | 3.12 |
+| `pythinker-core` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `Python-3xui` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `python-a2s` | 1.4.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `python-aidot-cameras` | 1.0.0b18 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `python-alfresco-api` | 1.2.2 | Web 与网络 | 否 | - | 3.12 |
+| `python-amazon-ad-api` | - | Web 与网络 | 否 | 2026-06-30 | 3.12 |
+| `python-amazon-paapi` | 6.3.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `python-amazon-sp-api` | 2.1.20 | Web 与网络 | 否 | 2026-08-10~08-11 | 3.12 |
+| `python-amazon-sp-api` | 2.1.23 | Web 与网络 | 否 | - | 3.12 |
+| `python-amazon-sp-api` | 2.1.30 | Web 与网络 | 否 | - | 3.12 |
+| `python-anvil` | 5.1.2 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `python-arango` | 8.3.3 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-arango-async` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `python-argtools` | 0.0.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-arptable` | 0.0.2 | 其他 | 否 | 2026-08-01 | 3.12 |
+| `python-asynctools` | 0.2.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-avro-generator` | 1.3.6 | 其他 | 否 | - | 3.12 |
+| `python-backoff` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `python-backpack` | 2.0.4 | 其他 | 否 | - | 3.12 |
+| `python-ballchasing` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `python-barbicanclient` | 7.6.0 | 其他 | 否 | - | 3.12 |
+| `python-barcode` | 0.16.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `python-bareos` | 25.1.0 | 其他 | 否 | - | 3.12 |
+| `python-baseconv` | 1.2.2 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `python-bcb` | 0.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-benedict` | 0.38.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `python-bestbuy` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `python-bidi` | 0.6.11 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14, 3.15 |
+| `python-binance` | 1.0.37 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `python-binary-memcached` | 0.32.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-bitcoinrpc` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `python-box` | 7.4.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-bsblan` | 6.1.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-bsonjs` | 0.7.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `python-bunch` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `python-calamine` | 0.6.2 | 其他 | 是 | 2026-06-06 | 3.12, 3.13, 3.14, 3.15 |
+| `python-can` | 4.6.1 | 其他 | 否 | - | 3.12 |
+| `python-cas` | 1.7.2 | 其他 | 否 | - | 3.12 |
+| `python-casacore` | 3.8.1 | 其他 | 是 | - | 3.12 |
+| `python-check-updates` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `python-chi` | 1.2.10 | 其他 | 否 | - | 3.12 |
+| `python-cinderclient` | 9.10.0 | 其他 | 否 | - | 3.12 |
+| `python-claude` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `python-clu` | 0.12.24 | 其他 | 是 | - | 3.12 |
+| `python-cmr` | 0.13.0 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `python-cnb` | 1.25.8 | 其他 | 否 | - | 3.12 |
+| `python-code-quality` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `python-codicefiscale` | 0.12.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-codon-tables` | 0.1.18 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-concurrenttools` | 0.1.8 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-constraint` | 1.4.0 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `python-constraint2` | 2.7.3 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `python-cookietools` | 0.1.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-coveralls` | 2.9.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-cptv` | 0.0.11 | 其他 | 是 | - | 3.12 |
+| `python-cqrs` | 4.12.0 | 其他 | 否 | - | 3.12 |
+| `python-crfsuite` | 0.9.12 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `python-crimes` | 0.0.11 | 其他 | 否 | - | 3.12 |
+| `python-crontab` | 3.4.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `python-csv` | 0.0.14 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `python-cyborgclient` | 2.8.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-daemon` | 3.1.2 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `python-datamodel` | 0.10.21 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `python-datauri` | 3.0.2 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `python-dateutil` | 2.9.0.post0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-dateutil-rs` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `python-debian` | 1.1.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-decouple` | 3.8 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-devlog` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `python-didl-lite` | 1.5.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-digitalocean` | 1.17.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `python-discovery` | 1.4.4 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `python-docs-mcp-server` | 0.3.1 | 开发工具与测试 | 否 | - | 3.12 |
+| `python-docs-theme` | 2026.4 | 开发工具与测试 | 否 | 2026-07-07 | 3.12 |
+| `python-doctor` | 2026.5.11 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `python-documentcloud` | 4.8.1 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `python-docx` | 1.2.0 | 通用办公 | 否 | 2026-08-18 | 3.12 |
+| `python-docx-ml6` | 1.0.2 | 通用办公 | 否 | - | 3.12 |
+| `python-docx-ng` | 2.1.0 | 通用办公 | 否 | 2026-08-25 | 3.12 |
+| `python-dotenv` | 1.2.2 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `python-doxx` | 0.1.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `python-dp` | 1.1.5 | 其他 | 是 | - | 3.12 |
+| `python-dwca-reader` | 0.17.1 | 其他 | 否 | - | 3.12 |
+| `python-dxf` | 12.1.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `python-dynamodb-lock` | 0.9.1 | 数据库与存储 | 否 | 2026-07-05 | 3.12 |
+| `python-easyverein` | 2.5.0 | 其他 | 否 | - | 3.12 |
+| `python-ecobee-api` | 0.4.1 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `python-editor` | 1.0.4 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-eia` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `python-eigen-ingenuity-nocli` | 0.5.33 | 其他 | 否 | - | 3.12 |
+| `python-ember-mug` | 1.4.0b3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `python-engineio` | 4.13.5 | 其他 | 否 | - | 3.12 |
+| `python-entsoe` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `python-envcfg` | 0.2.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-esios` | 2.4.2 | 其他 | 否 | - | 3.12 |
+| `python-evtx` | 0.8.1 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `python-fastllm` | 0.0.41 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `python-fcl` | 0.7.0.11 | 其他 | 是 | 2026-09-02 | 3.12 |
+| `python-filewrap` | 0.3.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-fitparse` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `python-flint` | 0.9.0 | 其他 | 是 | 2026-08-26 | 3.12 |
+| `python-flirt` | 0.10.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `python-fma` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `python-fmc` | 1.6.2 | 其他 | 否 | - | 3.12 |
+| `python-for-android` | 2026.5.9 | 其他 | 否 | - | 3.12 |
+| `python-for-fluss` | 0.1.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `python-forge` | 18.6.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `python-freeipa` | 1.0.10 | 其他 | 否 | - | 3.12 |
+| `python-freezerclient` | 6.4.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `python-frontmatter` | 1.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-fsutil` | 0.17.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `python-gdcm` | 3.0.24.1 | 其他 | 是 | - | 3.12 |
+| `python-gdcm` | 3.2.6 | 其他 | 是 | - | 3.12 |
+| `python-general-be-lib` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `python-generics` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `python-geohash` | 0.8.5 | 其他 | 是 | 2026-08-09 | 3.12 |
+| `python-geohash` | 0.9.2 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `python-geotiepoints` | 1.9.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `python-gerrit-api` | 3.1.0 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `python-getpaid-core` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `python-getpaid-paynow` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `python-getpaid-payu` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `python-getpaid-przelewy24` | 3.2.0 | 其他 | 否 | - | 3.12 |
+| `python-gettext` | 5 | 其他 | 否 | - | 3.12 |
+| `python-gettext` | 5.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python-gfm` | 0.1.19 | 其他 | 否 | - | 3.12 |
+| `python-gitea` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `python-graphql-client` | 0.4.3 | Web 与网络 | 否 | 2026-07-05 | 3.12 |
+| `python-gvm` | 27.7.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `python-hcl2` | 8.1.2 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `python-heatclient` | 5.3.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `python-hostlist` | 2.3.0 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `python-hosts` | 1.1.3 | 其他 | 否 | - | 3.12 |
+| `python-hotspring` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `python-http-client` | 3.3.7 | Web 与网络 | 否 | 2026-07-14 | 3.12 |
+| `python-httpfile` | 0.0.6.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-i18n` | 0.3.9 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-incidentio-client` | 0.56.4 | 其他 | 否 | - | 3.12 |
+| `python-inspector` | 0.15.2 | 其他 | 否 | - | 3.12 |
+| `python-intercom` | 5.0.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-interface` | 1.6.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-introspect` | 0.1.8 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `python-ipmi` | 0.5.8 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-ipware` | 3.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `python-ironicclient` | 6.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-iso639` | 2026.7.23 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-iterutils` | 0.3.1.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-jamf` | 0.10.2b1 | 其他 | 否 | - | 3.12 |
+| `python-janus` | 0.3.1 | 其他 | 是 | - | 3.12 |
+| `python-jebao` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `python-jenkins` | 1.8.3 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-jobspy` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `python-join-api` | 0.1.1 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `python-jose` | 3.5.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-json-logger` | 0.1.11 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-json-logger` | 4.1.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `python-jsonpath` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `python-jsonschema-objects` | 0.5.7 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `python-jwt` | 4.1.0 | Web 与网络 | 否 | - | 3.12 |
+| `python-kacl` | 0.7.3 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `python-kadmin-rs` | 0.7.4 | 其他 | 是 | - | 3.12 |
+| `python-keycloak` | 7.1.1 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `python-keystoneclient` | 6.0.0 | 其他 | 否 | - | 3.12 |
+| `python-kraken-sdk` | 3.3.0 | 其他 | 否 | 2026-07-24 | 3.12 |
+| `python-lancelot` | 0.10.0 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `python-lcms2` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `python-ldap` | 3.4.7 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `python-Levenshtein-wheels` | 0.13.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `python-Levenshtein-wheels` | 0.13.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `python-libarchive` | 4.2.1 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-libcombine` | 0.2.20 | 其他 | 是 | 2026-09-10 | 3.12, 3.13, 3.14, 3.15 |
+| `python-libdiscid` | 2.1 | 其他 | 是 | - | 3.12 |
+| `python-libnuml` | 1.1.7 | 其他 | 是 | - | 3.12 |
+| `python-libphash` | 1.4.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `python-libsbml-experimental` | 5.21.1 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `python-ligo-lw` | 1.8.4 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `python-linstor` | 1.29.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `python-linux-keyutils` | 0.2.1 | 基础设施与云服务 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-liquid` | 2.3.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-liquid2` | 0.4.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `python-logging-loki` | 0.3.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-logstash` | 0.4.8 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `python-logstash-async` | 4.1.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `python-lokalise-api` | 4.0.6 | Web 与网络 | 否 | 2026-07-08 | 3.12 |
+| `python-lolhtml` | 0.1.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-louvain` | 0.16 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-lsp-black` | 2.0.0 | 开发工具与测试 | 否 | - | 3.12 |
+| `python-lsp-jsonrpc` | 1.1.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-lsp-ruff` | 2.3.1 | 开发工具与测试 | 否 | 2026-08-06 | 3.12 |
+| `python-lzf` | 0.2.6 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `python-magic-standalone` | 0.4.28 | 其他 | 是 | - | 3.12 |
+| `python-magnumclient` | 5.0.0 | 其他 | 否 | - | 3.12 |
+| `python-manilaclient` | 6.3.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-markdown-math` | 0.9 | 数据科学与计算 | 否 | 2026-07-05 | 3.12 |
+| `python-matchit` | 0.4.0 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `python-matrix-runner` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `python-matter-server` | 8.1.2 | 其他 | 否 | 2026-07-23 | 3.12 |
+| `python-memcached` | 1.62 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-mimeparse` | 2.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-minifier` | 3.2.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-mister-fpga` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `python-mistralclient` | 6.3.0 | 其他 | 否 | - | 3.12 |
+| `python-mlb-statsapi` | 1.0.1 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `python-modelo` | 0.9.0 | 其他 | 是 | - | 3.12 |
+| `python-monkey-business` | 1.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-mpd2` | 3.1.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `python-mpv-jsonipc` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `python-msi` | 0.0.0rc0 | 其他 | 否 | - | 3.12 |
+| `python-msp430-tools` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `python-multipart` | 0.0.32 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `python-multipart` | 0.0.5 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `python-navitia-client` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `python-neo-lzf` | 0.3.5 | 其他 | 是 | 2026-07-06 | 3.12 |
+| `python-netgear-switch-library` | 0.0.post405 | 其他 | 否 | - | 3.12 |
+| `python-novaclient` | 18.13.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-nso-client` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `python-ntfy` | 0.11.2 | 其他 | 否 | - | 3.12 |
+| `python-nvd3` | 0.15.0 | 其他 | 否 | - | 3.12 |
+| `python-nvd3` | 0.16.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `python-octaviaclient` | 3.14.0 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `python-odata` | 0.8.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-okx` | 0.4.4 | 其他 | 否 | - | 3.12 |
+| `python-openctm` | 1.0.12 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `python-openobserve` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `python-osc` | 1.10.2 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `python-otbr-api` | 2.10.0 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `python-oxmsg` | 0.0.2 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `python-package-template-pypi` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `python-papi` | 6.0.0.2 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `python-path` | 0.1.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python-payway` | 0.0.10 | 其他 | 否 | - | 3.12 |
+| `python-pcapng` | 2.1.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-pcre` | 0.7 | 其他 | 是 | - | 3.12 |
+| `python-pkcs11` | 0.9.4 | 其他 | 是 | - | 3.12 |
+| `python-pliparser` | 0.1.4 | 其他 | 否 | - | 3.12 |
+| `python-pooldose` | 0.9.9 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-printr` | 2026.4.15 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-prtree` | 0.7.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-pycg` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `python-pytun` | 2.4.1 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `python-qpid-proton` | 0.40.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `python-qpid-proton-wheel` | 0.40.0.dev20240808 | 其他 | 是 | - | 3.12 |
+| `python-qube-heatpump` | 1.13.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-quickbooks` | 0.9.12 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `python-quickjs-ng` | 0.15.1.1 | 其他 | 是 | - | 3.12 |
+| `python-rapidjson` | 0.9.4 | 其他 | 是 | - | 3.12 |
+| `python-rapidjson` | 1.23 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `python-redis-cache` | 4.0.2 | 数据库与存储 | 否 | - | 3.12 |
+| `python-redis-lock` | 4.0.1 | 数据库与存储 | 否 | - | 3.12 |
+| `python-redis-rate-limit` | 0.0.10 | 数据库与存储 | 否 | 2026-07-06 | 3.12 |
+| `python-redmine` | 2.5.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-redux` | 0.25.4 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `python-registry` | 1.3.1 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-ripgrep` | 0.0.9 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `python-roborock` | 6.2.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `python-ron` | 0.2.7 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `python-rpm-spec` | 0.17.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-rrmngmnt` | 0.2.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-rsync` | 0.1.2 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `python-rtmidi` | 1.5.8 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `python-rubika-bot` | 0.2.4 | 其他 | 否 | - | 3.12 |
+| `python-rucaptcha` | 6.8.0 | 其他 | 否 | - | 3.12 |
+| `python-rundeck` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `python-sage-imap` | 2.1.0b1 | Web 与网络 | 否 | - | 3.12 |
+| `python-samsung-mdc` | 1.18.0 | 其他 | 否 | - | 3.12 |
+| `python-sat` | 1.9.dev7 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `python-schema-registry-client` | 2.6.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `python-sdk-remote` | 0.0.182 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `python-seedwork` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `python-selve-new` | 2.5.17 | 其他 | 否 | - | 3.12 |
+| `python-sendparcel-inpost` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `python-serialmonitor` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `python-shinkansen` | 0.8.6 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `python-shout` | 0.2.8 | 其他 | 是 | - | 3.12 |
+| `python-simple-logger` | 2.0.19 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python-simpleconf` | 0.9.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-slack-agents` | 0.9.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `python-slugify` | 4.0.1 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `python-slugify` | 8.0.4 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python-smaz` | 0.1.2 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-snap7` | 3.0.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `python-snappy` | 0.7.3 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `python-socketio` | 5.16.4 | Web 与网络 | 否 | 2026-08-25 | 3.12 |
+| `python-socketio-stubs` | 5.16.3.0.20260618 | 开发工具与测试 | 否 | 2026-08-25 | 3.12 |
+| `python-socks` | 3.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-som` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `python-sonarqube-api` | 2.0.5 | Web 与网络 | 否 | 2026-08-29 | 3.12 |
+| `python-splunk-logging` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `python-sql` | 1.8.1 | 数据库与存储 | 否 | 2026-09-09 | 3.12 |
+| `python-squarelet` | 0.3.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `python-ssdb` | 1.0.5 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `python-status` | 1.0.1 | 其他 | 否 | 2026-08-03 | 3.12 |
+| `python-stdnum` | 2.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `python-stopwatch2` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `python-stretch` | 0.3.1 | 其他 | 是 | 2026-07-10 | 3.12 |
+| `python-string-utils` | 1.0.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python-substack` | 0.3.0 | 其他 | 是 | 2026-09-17 | 3.12 |
+| `python-subunit` | 1.4.6 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-swiftclient` | 4.11.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-ta` | 2.13.1 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `python-technove` | 2.1.3 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-telegram-bot` | 22.8 | 其他 | 否 | - | 3.12 |
+| `python-tempestconf` | 3.5.4 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `python-terraform` | 0.10.1 | 基础设施与云服务 | 否 | 2026-07-06 | 3.12 |
+| `python-thingsdb` | 1.4.1 | 其他 | 否 | - | 3.12 |
+| `python-tiktok` | 0.1.12 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `python-timeout` | 2026.6.30 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `python-toon` | 0.1.3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `python-translator` | 1.0.3 | 其他 | 否 | 2026-08-20 | 3.12 |
+| `python-troveclient` | 8.10.0 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `python-tss-sdk` | 2.0.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `python-ulid` | 3.1.0 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `python-ulid-django` | 1.6.0 | Web 与网络 | 否 | - | 3.12 |
+| `python-units` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `python-upwork-oauth2` | 3.2.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `python-utils` | 4.0.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python-uuidv47` | 1.0.9 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `python-vagrant` | 1.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `python-vaultwarden` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `python-veracrypt` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `python-whois` | 0.9.6 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `python-xiaomi-miwifi` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `python-xlib` | 0.33 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python-xmp-toolkit` | 2.1.0+ohos | 其他 | 是 | 2026-07-18 | 3.12 |
+| `python-yama` | 0.10.7 | 其他 | 否 | - | 3.12 |
+| `python-youtube` | 0.9.9 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python-zaqarclient` | 4.7.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `python-zatobox` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `python-zunclient` | 5.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `python3-core-api-client` | 9.1 | Web 与网络 | 否 | - | 3.12 |
+| `python3-cyberfusion-ferm-support` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `python3-cyberfusion-rpc-client` | 1.2 | Web 与网络 | 否 | - | 3.12 |
+| `python3-cyberfusion-systemd-support` | 2.5.0 | 基础设施与云服务 | 否 | - | 3.12 |
+| `python3-discogs-client` | 2.9 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python3-indy` | 1.16.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python3-logstash` | 0.4.80 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `python3-nmap` | 1.9.1 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `python3-olm` | 3.2.20 | 其他 | 是 | - | 3.12 |
+| `python3-saml` | 1.16.0 | 其他 | 否 | - | 3.12 |
+| `python3-xlib` | 0.15 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `python4yahdlc` | 1.3.5 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `python_json_log_formatter` | 3.7.1 | 其他 | 否 | - | 3.12 |
+| `python_open_router` | 0.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `python_openblas_build` | 0.3.28rc1 | 开发工具与测试 | 是 | 2026-09-09 | 3.12 |
+| `python_openei` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `python_redis` | 0.4.1 | 数据库与存储 | 否 | 2026-08-25 | 3.12 |
+| `python_sqlite3_orm` | 2.2.1 | 数据库与存储 | 否 | - | 3.12 |
+| `python_undef` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `python_workflow_definition` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `pythonaibrain` | 1.1.9 | 其他 | 否 | - | 3.12 |
+| `PythonBasicTools` | 0.0.4 | 其他 | 否 | - | 3.12 |
+| `pythonbundle` | 1.3.4 | 其他 | 否 | - | 3.12 |
+| `pythonCFS` | 0.1.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `PythonExtensionsCollection` | 0.17.1 | 其他 | 否 | - | 3.12 |
+| `pythonfinder` | 3.0.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pythonflex` | 0.4 | 其他 | 是 | - | 3.12 |
+| `PythonicDISORT` | 1.8 | 开发工具与测试 | 否 | - | 3.12 |
+| `pythonkuma` | 0.5.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pythonlings` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `pythonlogs` | 7.0.2 | 其他 | 否 | - | 3.12 |
+| `pythonodejs` | 1.4.6 | 其他 | 是 | - | 3.12 |
+| `pythonwrench` | 0.6.6 | 其他 | 否 | - | 3.12 |
+| `pyThorlabsPM100x` | 0.30 | 其他 | 否 | - | 3.12 |
+| `pythran-openblas` | 0.3.6 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pythtb` | 2.0.2 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyti` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `pyTibber` | 0.38.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pytidyhtml5` | 2024.10.24 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pytigon-lib` | 0.260906 | 其他 | 否 | - | 3.12 |
+| `pytigon-standard-prj` | 0.260813 | 其他 | 否 | - | 3.12 |
+| `pytiled_parser` | 2.2.9 | 其他 | 否 | - | 3.12 |
+| `pytilpack` | 1.49.0 | 其他 | 否 | - | 3.12 |
+| `PyTimbre` | 1.0.3.2 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pytimeparse` | 1.1.8 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `pytimeparse2` | 1.7.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pytimetk` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `pytims` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `pytkdocs` | 0.16.5 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pytlsd` | 0.0.2 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pytm` | 1.4.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pytmat` | 0.2.0 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pytmatrixc` | 0.3.4.dev0 | 其他 | 是 | - | 3.12 |
+| `pyTMHMM-binaries` | 1.3.6 | 其他 | 是 | 2026-09-16 | 3.12 |
+| `pytmpinv` | 4.0.0 | 其他 | 否 | - | 3.12 |
+| `pytokei` | 1.0.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pytokens` | 0.4.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pytoml` | 0.1.21 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pytoml11` | 0.0.5 | 其他 | 是 | 2026-07-31 | 3.12, 3.13, 3.14, 3.15 |
+| `pytomlpp` | 1.1.0 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `pytonconnect` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pytoniq` | 0.1.43 | 其他 | 否 | - | 3.12 |
+| `pytoniq-core` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pytoniq-core-fork` | 0.1.48 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pytoolbox` | 14.11.5 | 其他 | 否 | - | 3.12 |
+| `pytoolconfig` | 1.3.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pyTooling` | 9.0.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `pytools` | 2026.1.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pytorch-kito` | 0.2.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorch-lightning` | 2.6.6 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorch-rad` | 0.2.1b1 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorch-sphinx-theme2` | 0.4.11 | 开发工具与测试 | 否 | 2026-07-13 | 3.12 |
+| `pytorch-symbolic` | 1.2.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorch-tabnet` | 4.1.0 | AI 与机器学习 | 否 | 2026-07-24 | 3.12 |
+| `pytorch-tokenizers` | 1.4.1 | AI 与机器学习 | 是 | - | 3.12 |
+| `pytorch2sklearn` | 0.3.17 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorch_cka` | 1.1.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorchcv` | 0.0.74 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytorchfire` | 1.1.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `pytoshop` | 1.2.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pytoyoda` | 5.2.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pytqshacl` | 143 | 其他 | 否 | - | 3.12 |
+| `pytr` | 0.4.10 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `PyTradingBot` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `pytrajlib` | 1.0.0a6 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pytrakt` | 4.4.5 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pytransform3d` | 3.17.0 | 其他 | 否 | - | 3.12 |
+| `pytransportnswv2` | 3.3.0b6 | 其他 | 否 | - | 3.12 |
+| `pytrash` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pytrec-eval` | 0.5 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `pytrec_eval-terrier` | 0.5.10 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pytree2` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `pytreebank` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `pytreesearch` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `pytrf` | 1.5.0 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pytricia` | 1.3.0 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `pytrie` | 0.4.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pytrilogy` | 0.3.310 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `pytrinamic` | 0.2.25 | 其他 | 否 | - | 3.12 |
+| `pytrip98` | 3.11.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `pytroll-collectors` | 0.21.0 | 其他 | 否 | - | 3.12 |
+| `pytrovich` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pytryagain` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `pytsa-ais` | 2.3.15 | 其他 | 是 | - | 3.12 |
+| `pytsk3` | 20260715 | 其他 | 是 | 2026-08-29 | 3.12 |
+| `pytspclient` | 0.2.9 | 其他 | 否 | - | 3.12 |
+| `pytsql` | 1.5.2 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `pyttsx3` | 2.99 | 其他 | 否 | - | 3.12 |
+| `pytube` | 15.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pytun-pmd3` | 3.0.3 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pytups` | 1.0.5 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyturbojpeg` | 2.4.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `pytweening` | 1.2.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pytype` | 2024.10.11 | 其他 | 是 | - | 3.12 |
+| `pytz` | 2026.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pytz-deprecation-shim` | 0.1.0.post0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pytzdata` | 2020.1 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyu2f` | 0.1.5 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `pyubx2` | 1.3.5 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyuca` | 1.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyucalgarysrs` | 1.26.4 | 其他 | 否 | - | 3.12 |
+| `pyudev` | 0.24.5 | 其他 | 否 | - | 3.12 |
+| `pyudorandom` | 1.0.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `pyufunc` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pyuix` | 1.0.105 | 其他 | 否 | - | 3.12 |
+| `pyulog` | 1.2.4 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyunfoldedcircleremote` | 0.16.2 | 其他 | 否 | - | 3.12 |
+| `pyunigen` | 2.5.8 | 其他 | 是 | - | 3.12 |
+| `pyunormalize` | 15.0.0 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `pyunormalize` | 17.0.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `pyunpack` | 0.3 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `pyunwrap` | 0.0.4 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyupgrade` | 3.21.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `pyuri` | 0.3.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyusb` | 1.3.1 | 其他 | 是 | - | 3.12 |
+| `pyuspto` | 0.5.5 | 其他 | 否 | 2026-08-10~08-11 | 3.12 |
+| `pyUSPTO` | 0.5.7 | 其他 | 否 | - | 3.12 |
+| `pyutil` | 3.4.1 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pyutilkit` | 0.13.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pyutils_hep` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `pyUTSAlgorithms` | 0.2.1 | 其他 | 否 | - | 3.12 |
+| `pyutube` | 1.6.21 | 其他 | 否 | - | 3.12 |
+| `pyuutils` | 0.0.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyuwsgi` | 2.0.30.post1 | 其他 | 是 | - | 3.12 |
+| `pyvalon` | 0.1.1 | 其他 | 否 | - | 3.12 |
+| `PyVantagePro_MarcoGos` | 0.3.28 | 其他 | 否 | - | 3.12 |
+| `pyvariot` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `pyvcd` | 0.4.1 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `pyvcell` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyvcg` | 1.0.12 | 其他 | 否 | - | 3.12 |
+| `pyvearch` | 3.5.6 | 其他 | 否 | - | 3.12 |
+| `pyvelociraptor` | 0.1.14 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyvelocity` | 0.9.1 | 其他 | 否 | - | 3.12 |
+| `pyvenezuela` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `pyventus` | 0.8.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyvenvmerge` | 1.0.0 | 其他 | 是 | - | 3.12 |
+| `pyvergeos` | 1.2.3 | 其他 | 否 | - | 3.12 |
+| `pyvers` | 0.2.3 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pyvespa` | 1.2.7 | 其他 | 否 | - | 3.12 |
+| `pyvex` | 10.0.4 | 其他 | 是 | - | 3.12 |
+| `pyvex` | 9.2.46 | 其他 | 是 | 2026-06-17 | 3.12 |
+| `pyvex` | 9.3.3 | 其他 | 是 | - | 3.12 |
+| `pyvex` | 9.3.4 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `pyvgx` | 3.8.0 | 其他 | 是 | - | 3.12 |
+| `pyvhacd` | 0.0.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pyVHDLModel` | 0.39.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyvi` | 0.1.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `PyViCare` | 2.61.0 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `pyvider` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyvider-components` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyvider-cty` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `pyvider-rpcplugin` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pyview-web` | 0.9.0 | Web 与网络 | 否 | - | 3.12 |
+| `pyviewfactor` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyvinecopulib` | 0.7.6 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `pyvips-binary` | 8.18.5 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyvisa` | 1.16.2 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `PyVISA-py` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `pyvisa-sim` | 0.7.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `pyvisca` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `pyvista-cad` | 0.0.5 | 其他 | 否 | - | 3.12 |
+| `pyvista-js` | 0.15.1 | 其他 | 否 | - | 3.12 |
+| `pyvista-trimesh` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `pyvista-tui` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `pyvista-validation` | 0.2.2 | 其他 | 是 | 2026-09-08 | 3.13, 3.14, 3.15 |
+| `pyvista-wasm` | 0.11.0 | 其他 | 否 | - | 3.12 |
+| `pyvista-zstd` | 0.3.1 | 其他 | 是 | - | 3.12 |
+| `pyVisualCrossing` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `PyVisualFields` | 2.0.9 | 其他 | 否 | - | 3.12 |
+| `pyvium` | 0.3.0rc3 | 其他 | 是 | - | 3.12 |
+| `pyviz-comms` | 3.0.6 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pyviz3d` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `PyVLCB` | 0.2.8 | 其他 | 否 | - | 3.12 |
+| `pyvlx` | 0.2.36 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyvmaf` | 1.0.0a1 | 其他 | 是 | 2026-07-31 | 3.13, 3.14, 3.15 |
+| `PyVMCON` | 2.4.2 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pyvmomi` | 2014.1.1 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pyvmomi` | 9.1.1.0 | 其他 | 否 | - | 3.12 |
+| `pyvo` | 1.9.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyvolca` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `pyvolcans` | 1.3.3 | 其他 | 否 | - | 3.12 |
+| `pyvoro-bazan` | 1.0.5 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pyvoronoi` | 1.2.8 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pyvpmr` | 260322 | 其他 | 是 | 2026-09-08 | 3.12, 3.13, 3.14, 3.15 |
+| `pyvrl` | 0.0.2 | 其他 | 是 | 2026-08-04 | 3.12 |
+| `PyVRML97-accelerate` | 2.3.4b3 | 其他 | 是 | - | 3.12 |
+| `pyvroom` | 1.15.2 | 其他 | 是 | 2026-09-04 | 3.12 |
+| `pyvulnerabilitylookup` | 4.4.0 | 其他 | 否 | - | 3.12 |
+| `pyvulscan` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `pyvyos` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `pywa` | 4.2.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `pywaclient` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `pywalfox` | 2.9.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pywander` | 0.12.2 | 其他 | 否 | - | 3.12 |
+| `pywander-text` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `pywasm` | 2.2.3 | 其他 | 否 | - | 3.12 |
+| `pywatchman-unofficial` | 1.5.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pywaterflood` | 0.3.4 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `pywaterinfo` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `PyWavelets` | 1.9.0 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `PyWaves-Curve25519` | 1.0.4 | 其他 | 是 | 2026-08-16 | 3.12, 3.13, 3.14, 3.15 |
+| `pywayne` | 1.0.1.6.7 | 其他 | 否 | - | 3.12 |
+| `pywbemtools` | 1.4.0 | 其他 | 否 | - | 3.12 |
+| `pywcmp` | 0.14.4 | 其他 | 否 | - | 3.12 |
+| `pyweatherflow-forecast` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `pywebapp-native` | 2.4.0 | 其他 | 否 | - | 3.12 |
+| `pywebasto` | 3.0.0 | 其他 | 否 | - | 3.12 |
+| `pyweber` | 1.6.4 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `pywebio` | 1.8.4 | 其他 | 否 | - | 3.12 |
+| `pywebpack` | 2.3.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pywebpush` | 2.3.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pywebview` | 6.2.1 | 其他 | 是 | - | 3.12 |
+| `PyWebWinUI3` | 1.2.5 | 其他 | 否 | 2026-08-31 | 3.12 |
+| `pywfa` | 0.5.1 | 其他 | 是 | - | 3.12 |
+| `pywhispercpp` | 1.5.1 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pywidevine` | 1.9.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `pywiim` | 2.3.6 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `PyWinBox` | 0.7 | 其他 | 是 | - | 3.12 |
+| `pywincalc` | 3.3.1 | 其他 | 是 | - | 3.12 |
+| `pywincode` | 0.1.0 | 其他 | 是 | 2026-07-28 | 3.12, 3.13 |
+| `pywinmake` | 0.5.11 | 其他 | 否 | - | 3.12 |
+| `pywinrm` | 0.5.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pywire` | 0.14.4 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `pywire-language-server` | 0.7.2 | 其他 | 是 | - | 3.12 |
+| `pywis-pubsub` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `pywisetransfer` | 0.3.4.3 | 其他 | 否 | - | 3.12 |
+| `pywizlight` | 0.6.6 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pywmspro` | 0.4.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `pyworld` | 0.3.5 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `pyworld` | 0.3.6 | 其他 | 是 | 2026-08-31 | 3.12 |
+| `pyworxcloud` | 6.4.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `pywr` | 1.31.1 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `PyWSGIRef` | 1.1.19 | 其他 | 否 | - | 3.12 |
+| `pywttr` | 4.0.2 | 其他 | 否 | - | 3.12 |
+| `pywttr-models` | 2.0.7 | 其他 | 否 | - | 3.12 |
+| `pyx` | 0.17 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `pyx-poetry` | 1.31.1.post1 | 开发工具与测试 | 否 | - | 3.12 |
+| `pyx-webservice` | 1.31.1 | 其他 | 否 | - | 3.12 |
+| `pyx12` | 4.0.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `pyx3270` | 0.1.23 | 其他 | 否 | - | 3.12 |
+| `pyxai` | 2.0.1 | 其他 | 是 | - | 3.12 |
+| `pyxarr` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `pyxattr` | 0.8.1 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `PyXB-X` | 1.2.6.4 | 其他 | 否 | - | 3.12 |
+| `pyxcc` | 0.1.1 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `pyxcp` | 0.29.17 | 其他 | 是 | - | 3.12 |
+| `pyxdameraulevenshtein` | 1.10.0 | 其他 | 是 | 2026-08-02 | 3.12, 3.13, 3.14, 3.15 |
+| `pyxdelta` | 0.2.3 | 其他 | 是 | 2026-07-28 | 3.12, 3.13, 3.14, 3.15 |
+| `pyxdf` | 1.17.5 | 其他 | 否 | - | 3.12 |
+| `pyxdg` | 0.28 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `pyxdia` | 0.1.1 | 其他 | 是 | - | 3.12 |
+| `pyxel` | 2.9.9 | 其他 | 是 | - | 3.12 |
+| `pyxel_sim` | 3.0.2 | 其他 | 否 | - | 3.12 |
+| `pyxero` | 0.9.5 | 其他 | 否 | 2026-07-17 | 3.12 |
+| `pyxform` | 4.5.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `pyxirr` | 0.10.8 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14 |
+| `pyxle-framework` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `pyxle-langkit` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `pyxll` | 5.12.4 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyxllib` | 4.53 | 其他 | 是 | - | 3.12 |
+| `pyxlsb` | 1.0.10 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyxmipp3` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `pyxorfilter` | 1.1.2 | 其他 | 是 | 2026-08-01 | 3.12 |
+| `pyxpg` | 0.4.0 | 其他 | 是 | - | 3.12 |
+| `pyxsim` | 4.5.0 | 其他 | 是 | - | 3.12 |
+| `pyxsql` | 1.21.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `pyxtabond2` | 0.0.1 | 其他 | 否 | - | 3.12 |
+| `pyxxl` | 0.4.8 | 其他 | 否 | - | 3.12 |
+| `PyYAML` | 5.3 | 其他 | 是 | - | 3.12 |
+| `PyYAML` | 5.3.1 | 其他 | 是 | - | 3.12 |
+| `PyYAML` | 5.4.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `PyYAML` | 6.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyYAML` | 6.0.1 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `PyYAML` | 6.0.2 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `PyYAML` | 6.0.3 | 其他 | 是 | 2026-07-21 | 3.12, 3.13, 3.14, 3.15 |
+| `pyyaml` | 6.0.4 | 其他 | 是 | - | 3.13, 3.14, 3.15 |
+| `pyyaml-env-tag` | 1.1 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `PyYAML-ft` | 8.0.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyyardian` | 1.4.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyytlounge` | 3.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyzabbix` | 1.3.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `pyzag` | 2.0.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyzbc2014` | 0.0.2 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyzenkit` | 0.67 | 其他 | 否 | - | 3.12 |
+| `pyzeo` | 0.2.0 | 其他 | 是 | 2026-08-16 | 3.12 |
+| `pyzet` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `pyzint` | 0.1.10 | 其他 | 是 | - | 3.12 |
+| `pyzipper` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `pyzk` | 0.9 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `pyzlc` | 2.2.4 | 其他 | 否 | - | 3.12 |
+| `pyzm` | 2.5.1 | 其他 | 否 | - | 3.12 |
+| `pyzmq` | 26.2.0 | 其他 | 是 | - | 3.12 |
+| `pyzmq` | 26.4.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pyzmq` | 27.1.0 | 其他 | 是 | 2026-06-06 | 3.12 |
+| `pyzmq` | 27.2.0 | 其他 | 是 | 2026-09-09 | 3.12, 3.13, 3.14, 3.15 |
+| `pyzotero` | 1.15.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `pyzstd` | 0.16.2 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `pyzstd` | 0.19.1 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `pyzx` | 0.10.5 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `pyzxing` | 1.2.2 | 其他 | 否 | - | 3.12 |
+| `pyzzle` | 2024.1.4 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `pz-rail-cmnn` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `pz-rail-pipelines` | 2.0.2 | 其他 | 否 | - | 3.12 |
+| `pz-rail-sklearn` | 2.0.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `pz-rail-tpz` | 2.1.2 | 其他 | 否 | - | 3.12 |
+| `pzflow` | 4.0.0 | 其他 | 否 | - | 3.12 |

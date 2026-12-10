@@ -24,7 +24,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from sync_cnb import NOTE, key, read_snapshot
+from sync_cnb import DEFAULT_RUNTIME, runtime_label, NOTE, key, read_snapshot
 
 ROOT = Path(__file__).resolve().parent
 CNB_URL = "https://cnb.cool/OpenHarmonyPCDeveloper/pypi"
@@ -218,6 +218,7 @@ def read_excel(paths, sheets=None, name_column=None, version_column=None, date_c
     overrides = {"name": name_column, "version": version_column, "date": date_column}
     aliases = {field: {header_key(overrides[field])} if overrides[field] else {header_key(v) for v in values}
                for field, values in ALIASES.items()}
+    aliases["python"] = {header_key(v) for v in ("Python版本", "Python version", "python_version")}
     accepted, errors, sheet_report = [], [], []
     for path in paths:
         tables = input_tables(path, sheets)
@@ -248,6 +249,11 @@ def read_excel(paths, sheets=None, name_column=None, version_column=None, date_c
                         continue
                     location = {"file": str(path), "sheet": title, "row": number}
                     try:
+                        runtime = str(cell("python") or "").strip()
+                        if runtime and not re.fullmatch(r"[0-9]+\.[0-9]+", runtime):
+                            raise ValueError("Python版本必须为主版本.次版本")
+                        if runtime:
+                            location["python_version"] = runtime
                         if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", name.strip()):
                             raise ValueError("库名为空、为公式或包含不支持的字符")
                         if allow_missing_version and (version is None or isinstance(version, str) and version.strip() in {"", "-"}):
@@ -274,6 +280,7 @@ def read_excel(paths, sheets=None, name_column=None, version_column=None, date_c
 
 def merge_source(original, imported, cnb):
     retained, prefix, duplicates, changes = {}, [], [], []
+    runtimes = {}
     before = 0
     for line in original.decode("utf-8-sig").splitlines():
         if not re.match(r"^\|\s*\d+\s*\|", line):
@@ -281,10 +288,12 @@ def merge_source(original, imported, cnb):
                 prefix.append(line)
             continue
         row = [x.strip() for x in line.strip().strip("|").split("|")]
-        if len(row) != 5 or row[3] not in {"是", "否"}:
+        if len(row) not in (5, 6) or row[3] not in {"是", "否"}:
             raise ValueError(f"支持列表数据行格式错误：{line}")
         before += 1
         pair = key(row[1], row[2])
+        if (pair not in cnb or row[3] == "是") and len(row) == 6 and row[5] not in {"未核验", DEFAULT_RUNTIME}:
+            runtimes.setdefault(pair, set()).update(row[5].split(", "))
         status = pair in cnb
         if status != (row[3] == "是"):
             changes.append({"name": row[1], "version": row[2], "before": row[3], "after": "是" if status else "否"})
@@ -307,6 +316,8 @@ def merge_source(original, imported, cnb):
             name_only.append({**item, "action": "按库名匹配已有清单或 CNB 版本" if covered else "新增未知版本记录"})
             if covered:
                 continue
+        if pair not in cnb and item.get("python_version") and item["version"] != "-":
+            runtimes.setdefault(pair, set()).add(item["python_version"])
         if pair not in retained:
             retained[pair] = {field: item[field] for field in ("name", "version", "completed_at")}
             retained[pair]["adapted"] = pair in cnb
@@ -322,7 +333,14 @@ def merge_source(original, imported, cnb):
     while len(prefix) > 1 and not prefix[1].strip():
         prefix.pop(1)
     prefix[1:1] = ["", NOTE, ""]
-    rendered = [f"| {i} | {r['name']} | {r['version']} | {'是' if r['adapted'] else '否'} | {r['completed_at']} |"
+    for i, line in enumerate(prefix):
+        if line.startswith("|") and len(line.strip().strip("|").split("|")) == 5:
+            prefix[i] = line.rstrip() + (" --- |" if "---" in line else " 已适配 Python 版本 |")
+    def runtime_text(record):
+        versions = runtimes.get(key(record["name"], record["version"]), ())
+        explicit = ", ".join(sorted(versions, key=lambda v: tuple(map(int, v.split(".")))))
+        return runtime_label(explicit or "未核验", record["adapted"])
+    rendered = [f"| {i} | {r['name']} | {r['version']} | {'是' if r['adapted'] else '否'} | {r['completed_at']} | {runtime_text(r)} |"
                 for i, r in enumerate(retained.values(), 1)]
     summary = {"existing_rows": before, "excel_rows": len(imported), "excel_unique_versions": len(imported_keys),
                "excel_duplicate_rows": len(imported) - len(imported_keys), "excel_added_versions": len(excel_added),

@@ -1,618 +1,637 @@
-# J 开头的 Python 包（612 个）
+# J 开头的 Python 包（631 个）
 
 > [返回项目首页](../README.md)
 
-| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 |
-| --- | --- | --- | --- | --- |
-| `j-perm` | 1.17.0 | 其他 | 否 | - |
-| `j-perm-sql` | 0.5.1 | 数据库与存储 | 否 | - |
-| `j2gpp` | 4.3.1 | 其他 | 否 | - |
-| `j2lint` | 1.2.0 | 其他 | 否 | 2026-07-13 |
-| `JAAT` | 1.1.3 | 其他 | 否 | 2026-09-17 |
-| `JablotronPy` | 0.7.4 | 其他 | 否 | - |
-| `jac-loadtest` | 0.5.0 | 其他 | 否 | - |
-| `jac-scale` | 0.2.31 | 其他 | 否 | - |
-| `jac-super` | 0.1.22 | 其他 | 否 | - |
-| `jackpotavenue` | 0.5.5 | 其他 | 否 | - |
-| `jaclang` | 0.16.7 | 其他 | 否 | - |
-| `jacobs-json-doc` | 0.18.0 | 其他 | 否 | - |
-| `jacobus` | 2.3.1 | 其他 | 否 | - |
-| `jaconv` | 0.5.0 | 其他 | 否 | 2026-07-03 |
-| `jact` | 0.1.11 | 其他 | 否 | - |
-| `jagger` | 0.1.20 | 其他 | 是 | 2026-08-19 |
-| `jah` | 1.3 | 其他 | 否 | - |
-| `jake` | 4.0.0 | 其他 | 否 | 2026-09-13 |
-| `jalali-core` | 1.0.0 | 其他 | 否 | 2026-07-07 |
-| `jam-build` | 0.7.4 | 开发工具与测试 | 否 | - |
-| `jam-rocksdict` | 0.3.27 | 其他 | 是 | 2026-09-15 |
-| `jam.py-v7` | 7.0.112 | 其他 | 否 | - |
-| `jambazid-uv-demo` | 0.4.2 | 其他 | 否 | - |
-| `jambo` | 0.1.7 | 其他 | 否 | 2026-07-09 |
-| `jamlib` | 4.0.0b0 | 其他 | 否 | 2026-09-17 |
-| `jamo` | 0.4.1 | 其他 | 否 | 2026-07-05 |
-| `jampp_reporting_api_client` | 0.3.2 | Web 与网络 | 否 | - |
-| `jampy` | 9.0.2 | 其他 | 否 | - |
-| `jams` | 0.3.5 | 其他 | 否 | - |
-| `janaf` | 1.4.0 | 其他 | 否 | 2026-09-09 |
-| `jang` | 2.5.46 | 其他 | 否 | 2026-08-29 |
-| `jangada` | 0.1.9 | 其他 | 否 | - |
-| `jangada-ai` | 1.6.3 | AI 与机器学习 | 否 | 2026-08-29 |
-| `janitor-rs` | 0.6.1 | 其他 | 是 | 2026-07-09 |
-| `janitor-rs` | 0.6.2 | 其他 | 是 | - |
-| `janitor-rs` | 0.6.4 | 其他 | 是 | - |
-| `janitor-rs` | 0.6.6 | 其他 | 是 | - |
-| `jansou` | 0.14.0 | 其他 | 否 | - |
-| `janus` | 2.0.0 | 其他 | 否 | - |
-| `janus-agent` | 1.45.0 | AI 与机器学习 | 否 | - |
-| `janus-python-sdk` | 0.7.0 | 其他 | 否 | - |
-| `janux` | 1.1.0 | 其他 | 否 | - |
-| `jao-py` | 0.7.6 | 其他 | 否 | 2026-08-30 |
-| `japan-geoid` | 0.6.0 | 其他 | 是 | 2026-07-29 |
-| `japanese-personal-name-dataset` | 0.2.0 | 数据科学与计算 | 否 | - |
-| `japanize-matplotlib` | 1.1.3 | 数据科学与计算 | 否 | 2026-08-14 |
-| `japyd` | 1.1.16 | 其他 | 否 | - |
-| `jaq-bin` | 3.1.1 | 其他 | 是 | - |
-| `jaraco-collections` | 5.2.1 | 其他 | 否 | 2026-07-04 |
-| `jaraco-functools` | 4.5.0 | 其他 | 否 | 2026-08-11 |
-| `jaraco-itertools` | 6.4.3 | 其他 | 否 | 2026-06-30 |
-| `jaraco-logging` | 3.4.0 | 其他 | 否 | 2026-08-08 |
-| `jaraco-stream` | - | 其他 | 否 | 2026-06-30 |
-| `jaraco-text` | 4.3.0 | 其他 | 否 | 2026-08-05 |
-| `jaraco.classes` | 3.4.0 | 其他 | 否 | 2026-08-18 |
-| `jaraco.context` | 6.1.2 | 其他 | 否 | 2026-09-09 |
-| `jaraco.test` | 5.7.0 | 开发工具与测试 | 否 | 2026-09-15 |
-| `jaraco.xonsh` | 1.0.4 | 其他 | 否 | - |
-| `jarbin-toolkit-action` | 0.1.2.3 | 其他 | 否 | - |
-| `jarbin-toolkit-config` | 0.1.2.3 | 其他 | 否 | - |
-| `jarowinkler` | 2.0.1 | 其他 | 否 | 2026-09-09 |
-| `jarviscore-framework` | 1.3.0 | 其他 | 否 | - |
-| `jarvislabs` | 0.2.17 | 其他 | 否 | - |
-| `jasem` | 1.1.2 | 其他 | 否 | - |
-| `jasmine-astro` | 0.4.3 | 其他 | 否 | - |
-| `java-api-stubs` | 17.26.5 | 开发工具与测试 | 是 | - |
-| `java-magic` | 0.1.7 | 其他 | 否 | - |
-| `java-manifest` | 1.1.0 | 其他 | 否 | 2026-07-07 |
-| `javacore_analyser` | 4.1.dev18 | 其他 | 否 | - |
-| `javakh-interface` | 0.2.2 | 其他 | 否 | - |
-| `javalang` | 0.13.0 | 其他 | 否 | 2026-07-06 |
-| `javaman` | 1.0.85 | 其他 | 否 | - |
-| `javaobj-py3` | 0.5.0 | 其他 | 否 | 2026-07-14 |
-| `javaproperties` | 0.8.2 | 其他 | 否 | 2026-07-03 |
-| `jax-bidirectional-tree-rake-compress` | 0.3.6 | 其他 | 否 | - |
-| `jax-chacha-prng` | 1.4.3 | 其他 | 是 | - |
-| `jax-datetime` | 0.1.2 | 其他 | 否 | - |
-| `jax-pyjit` | 0.3.15 | 其他 | 否 | - |
-| `jax-rrtmgp` | 0.3.0 | 其他 | 否 | - |
-| `jax-tap` | 0.3.1 | 其他 | 否 | - |
-| `jax_dataclasses` | 1.6.3 | 其他 | 否 | - |
-| `jaxa-earth` | 0.1.6 | 其他 | 否 | - |
-| `jaxace` | 0.7.0 | 其他 | 否 | - |
-| `jaxellip` | 0.1.0 | 其他 | 否 | - |
-| `jaxlib` | 0.10.2 | 其他 | 是 | - |
-| `jaxlib` | 0.11.0 | 其他 | 是 | - |
-| `jaxlib` | 0.11.1 | 其他 | 是 | 2026-09-14 |
-| `jaxlib` | 0.11.2 | 其他 | 是 | - |
-| `jaxlib` | 0.4.23 | 其他 | 是 | - |
-| `jaxlib` | 0.4.31 | 其他 | 是 | - |
-| `jaxlib` | 0.4.35 | 其他 | 是 | - |
-| `jaxlib` | 0.4.36 | 其他 | 是 | - |
-| `jaxlib` | 0.4.38 | 其他 | 是 | - |
-| `jaxlib` | 0.6.2 | 其他 | 是 | - |
-| `jaxlib` | 0.7.1 | 其他 | 是 | - |
-| `jaxlib` | 0.8.0 | 其他 | 是 | - |
-| `jaxlib` | 0.8.1 | 其他 | 是 | - |
-| `jaxlib` | 0.8.3 | 其他 | 是 | - |
-| `jaxlib` | 0.9.1 | 其他 | 是 | - |
-| `jaxlib` | 0.9.2 | 其他 | 是 | - |
-| `jaxmore` | 0.4.0 | 其他 | 否 | - |
-| `jaxnn` | 0.2.0 | 其他 | 否 | - |
-| `jaxopt` | 0.8.5 | 其他 | 否 | - |
-| `jaxtyping` | 0.3.11 | 其他 | 否 | - |
-| `JayDev` | 7.5.2 | 其他 | 否 | - |
-| `jaylog` | 0.2.6 | 其他 | 否 | - |
-| `jazzy_fish` | 0.4.1 | 其他 | 否 | - |
-| `jbag` | 4.6.0 | 其他 | 否 | - |
-| `jbom` | 7.9.1 | 其他 | 否 | 2026-09-15 |
-| `jbutils` | 0.2.42 | 其他 | 否 | - |
-| `jc` | 1.25.7 | 其他 | 否 | 2026-09-09 |
-| `jcamp` | 1.3.2 | 其他 | 否 | - |
-| `jcclang` | 0.1.15 | 其他 | 否 | - |
-| `jcloud` | 0.3 | 其他 | 否 | 2026-07-21 |
-| `jcmoptimizer` | 3.1.0 | 其他 | 否 | - |
-| `jcode` | 0.5.5 | 其他 | 否 | - |
-| `jcodemunch-mcp` | 1.108.288 | AI 与机器学习 | 否 | - |
-| `jcs` | 0.2.1 | 其他 | 否 | 2026-07-04 |
-| `jd-lowest-price-mcp` | 0.4.0 | AI 与机器学习 | 否 | - |
-| `jdata` | 0.9.5 | 其他 | 否 | - |
-| `jdatamunch-mcp` | 1.31.8 | AI 与机器学习 | 否 | 2026-08-28 |
-| `jdatetime` | 5.3.0 | 其他 | 否 | 2026-08-28 |
-| `jdcal` | 1.4.1 | 其他 | 否 | 2026-07-03 |
-| `jdcodec` | 0.5.2 | 其他 | 否 | - |
-| `jdepp` | 0.1.8 | 其他 | 是 | 2026-07-29 |
-| `jdeskew` | 0.4.1 | 其他 | 否 | 2026-08-28 |
-| `jdk4py` | 25.0.2.1 | 其他 | 是 | - |
-| `jdm-electron-flask` | 1.0.8 | Web 与网络 | 否 | - |
-| `jdocmunch-mcp` | 1.135.1 | AI 与机器学习 | 否 | 2026-09-15 |
-| `je_api_testka` | 0.0.141 | Web 与网络 | 否 | - |
-| `je_load_density` | 0.0.72 | 其他 | 否 | - |
-| `je_mail_thunder` | 0.0.26 | 其他 | 否 | - |
-| `je_web_runner` | 0.0.88 | Web 与网络 | 否 | - |
-| `jean-agent` | 0.25.2 | AI 与机器学习 | 否 | - |
-| `jeap_pipeline` | 1.3.0 | 其他 | 否 | 2026-09-13 |
-| `jedha-cli` | 3.8.0 | 其他 | 否 | - |
-| `jedi` | 0.20.0 | 其他 | 否 | 2026-07-10 |
-| `jedi-language-server` | 0.47.0 | 其他 | 否 | 2026-09-10 |
-| `jeedomdaemon` | 1.2.9 | 其他 | 否 | 2026-08-29 |
-| `jeefs` | 0.7.0 | 其他 | 否 | - |
-| `jeepney` | 0.9.0 | 其他 | 否 | - |
-| `jellyburn` | 0.4.1 | 其他 | 否 | - |
-| `jellyfin-apiclient-python` | 1.18.0 | 其他 | 否 | 2026-08-25 |
-| `jellyfin-mpv-shim` | 3.0.0rc13 | 其他 | 否 | - |
-| `jellyfish` | 1.1.3 | 其他 | 是 | - |
-| `jellyfish` | 1.2.1 | 其他 | 是 | 2026-07-25 |
-| `jellyfish` | 1.3.0 | 其他 | 是 | - |
-| `jellyfishlights-py` | 0.8.2 | 其他 | 否 | - |
-| `jellyjoin` | 0.3.0 | 其他 | 否 | - |
-| `jemail` | 0.1b1 | 其他 | 否 | - |
-| `jenkins-job-builder` | 6.5.0 | 其他 | 否 | 2026-09-09 |
-| `jenkins_jobs` | 0.2.0 | 其他 | 否 | - |
-| `jenkins_mcp_enterprise` | 1.0.3 | AI 与机器学习 | 否 | - |
-| `jenkinsapi` | 0.3.23 | 其他 | 否 | 2026-08-05 |
-| `JenkinsfileGenerator` | 1.12.0 | 其他 | 否 | - |
-| `jenkspy` | 0.4.1 | 其他 | 是 | 2026-07-04 |
-| `jenn` | 2.0.1 | 其他 | 否 | 2026-08-25 |
-| `jennings` | 0.1.3 | 其他 | 否 | - |
-| `jentic-openapi-common` | 1.0.0a57 | 其他 | 否 | 2026-08-28 |
-| `jentic-openapi-datamodels` | 1.0.0a57 | 其他 | 否 | 2026-08-28 |
-| `jentic-openapi-parser` | 1.0.0a57 | 其他 | 否 | 2026-09-17 |
-| `jentic-openapi-transformer` | 1.0.0a57 | AI 与机器学习 | 否 | 2026-08-28 |
-| `jentic-openapi-transformer-redocly` | 1.0.0a57 | AI 与机器学习 | 否 | 2026-08-29 |
-| `jentic-openapi-traverse` | 1.0.0a57 | 其他 | 否 | 2026-09-17 |
-| `jerasure` | 2 | 其他 | 否 | - |
-| `jerasure` | 2.0 | 其他 | 否 | 2026-07-28 |
-| `jesse-rust` | 1.2.0 | 其他 | 是 | 2026-09-12 |
-| `jetbrains-plugin-server` | 0.2.2 | 其他 | 否 | - |
-| `jetfit` | 0.2.7 | 其他 | 否 | - |
-| `jetfuelburn` | 3.4.0 | 其他 | 否 | - |
-| `jetliner` | 0.2.0 | 其他 | 是 | - |
-| `jetson-examples` | 0.2.11 | 其他 | 否 | - |
-| `jetson-stats` | 7.2.1 | 数据科学与计算 | 否 | - |
-| `jettask` | 1.0.88 | 其他 | 否 | 2026-09-14 |
-| `jewei-mcp-mssql` | 0.1.16 | AI 与机器学习 | 否 | - |
-| `jews` | 0.1.5 | 其他 | 否 | - |
-| `jf-ingest` | 0.0.306 | 其他 | 否 | 2026-08-26 |
-| `jfjoch-client` | 1.0.0rc161 | 其他 | 否 | 2026-08-28 |
-| `jfox-cli` | 1.7.1 | 其他 | 否 | - |
-| `jgo` | 3.1.0 | 其他 | 否 | 2026-09-15 |
-| `jgtpy` | 0.6.29 | 其他 | 否 | 2026-09-16 |
-| `jh2` | 5.0.13 | 其他 | 否 | 2026-07-05 |
-| `jhadoo` | 1.3.6 | 其他 | 否 | - |
-| `jhlogger` | 1.2.1 | 其他 | 否 | - |
-| `jieba` | 0.42.1 | 其他 | 否 | 2026-08-19 |
-| `jieba-next` | 1.0.0rc1 | 其他 | 是 | 2026-07-31 |
-| `jieba-py` | 0.46.12 | 其他 | 否 | - |
-| `jieba3k` | 0.35.1 | 其他 | 否 | 2026-08-09 |
-| `jieba_pyfast` | 4.0.0 | 其他 | 是 | 2026-08-20 |
-| `jiff` | 0.2.0 | 其他 | 是 | 2026-07-30 |
-| `jiggle_version` | 2.2.1 | 其他 | 否 | - |
-| `jigsawstack` | 0.4.6 | 基础设施与云服务 | 否 | 2026-09-10 |
-| `jimit` | 6.9.3 | 其他 | 否 | - |
-| `jina-haystack` | 1.3.1 | 其他 | 否 | - |
-| `jinja-cli` | 1.2.2 | 其他 | 否 | 2026-07-08 |
-| `jinja-tree` | 0.9.0 | 其他 | 否 | 2026-08-29 |
-| `jinja-try-catch` | 0.1.1 | 其他 | 否 | 2026-07-16 |
-| `jinja-typed-template` | 0.6.1 | 其他 | 否 | - |
-| `Jinja2` | 3.1.4 | 其他 | 否 | 2026-07-08 |
-| `jinja2-ansible-filters` | 1.3.2 | 基础设施与云服务 | 否 | 2026-07-04 |
-| `jinja2-cli` | 1.0.1 | 其他 | 否 | 2026-07-04 |
-| `jinja2-htmlmin` | 1.1.0 | 其他 | 否 | - |
-| `jinja2-humanize-extension` | 0.4.0 | 其他 | 否 | 2026-07-03 |
-| `jinja2-pluralize` | 0.3.0 | 其他 | 否 | 2026-07-05 |
-| `jinja2-simple-tags` | 0.6.1 | 其他 | 否 | 2026-07-03 |
-| `jinja2-strcase` | 0.0.2 | 其他 | 否 | 2026-07-04 |
-| `jinja2-time` | 0.2.0 | 其他 | 否 | 2026-07-04 |
-| `jinja_autodoc` | 0.2.0 | 其他 | 否 | - |
-| `jinja_partials` | 0.3.2 | 其他 | 否 | 2026-08-29 |
-| `jinjanator` | 2.0.3 | 其他 | 否 | 2026-08-12 |
-| `jinjanator` | 25.3.1 | 其他 | 否 | - |
-| `jinjanator-plugins` | 25.1.0 | 其他 | 否 | 2026-07-04 |
-| `jinjasql2` | 0.1.13 | 其他 | 否 | 2026-07-13 |
-| `jinjaturtle` | 0.7.0 | 其他 | 否 | - |
-| `jinjax` | 0.65 | 其他 | 否 | 2026-08-25 |
-| `jinko-sdk` | 1.7.0 | 其他 | 否 | - |
-| `jinns` | 1.9.4 | 其他 | 否 | - |
-| `jinny` | 2.3.5 | 其他 | 否 | - |
-| `jionlp` | 1.5.29 | 其他 | 否 | 2026-08-29 |
-| `jira` | 3.10.5 | 其他 | 否 | 2026-07-12 |
-| `jira-assistant` | 1.2.0 | 其他 | 否 | - |
-| `jira-confluence-full-instance-backup` | 1.3.2 | 其他 | 否 | - |
-| `jira-cycle-extract` | 0.1 | 其他 | 否 | 2026-09-09 |
-| `jira-test-reporting` | 1.6.7 | 开发工具与测试 | 是 | - |
-| `jira2markdown` | 0.5 | 其他 | 否 | 2026-06-30 |
-| `jirate` | 0.9.2 | 其他 | 否 | - |
-| `jiratui` | 1.12.0 | 其他 | 否 | - |
-| `jiren` | 1.1.0 | 其他 | 否 | - |
-| `jis-core` | 0.4.0 | 其他 | 是 | 2026-09-09 |
-| `jiter` | 0.10.0 | 其他 | 是 | 2026-08-15 |
-| `jiter` | 0.11.0 | 其他 | 是 | - |
-| `jiter` | 0.11.1 | 其他 | 是 | - |
-| `jiter` | 0.12.0 | 其他 | 是 | 2026-08-27 |
-| `jiter` | 0.13.0 | 其他 | 是 | 2026-08-10 |
-| `jiter` | 0.14.0 | 其他 | 是 | 2026-08-14 |
-| `jiter` | 0.16.0 | 其他 | 是 | 2026-08-02 |
-| `jiter` | 0.17.0 | 其他 | 是 | - |
-| `jiter` | 0.4.2 | 其他 | 是 | 2026-08-18 |
-| `jiter` | 0.7.0 | 其他 | 是 | - |
-| `jiter` | 0.8.2 | 其他 | 是 | 2026-08-10 |
-| `jiter` | 0.9.0 | 其他 | 是 | 2026-08-10 |
-| `jiwer` | 4.0.0 | 其他 | 否 | 2026-08-28 |
-| `jjuke` | 2.0.1 | 其他 | 否 | - |
-| `jjx` | 0.4.1 | 其他 | 否 | - |
-| `jk-jsonmodel` | 0.2026.5.17 | 其他 | 是 | - |
-| `jk_prettyprintobj` | 0.2026.6.14 | 其他 | 否 | - |
-| `jkey` | 0.3.2 | 其他 | 否 | - |
-| `jkh-c4` | 0.1.5 | 其他 | 否 | - |
-| `jkUnicode` | 2.6.0 | 其他 | 否 | - |
-| `jl-ecms-client` | 0.92.1 | 其他 | 否 | 2026-08-27 |
-| `jlcpcb-search-mcp` | 1.2.1 | AI 与机器学习 | 否 | - |
-| `jleechanorg-orchestration` | 0.1.96 | 其他 | 否 | 2026-08-29 |
-| `jleechanorg-pr-automation` | 0.2.179 | 其他 | 否 | - |
-| `jlsteenwyk-biokit` | 1.1.23 | 其他 | 否 | - |
-| `jmapc` | 0.3.0 | 其他 | 否 | 2026-08-27 |
-| `jmarkov` | 0.3.13 | 其他 | 否 | - |
-| `jmcomic-ai` | 0.1.4 | AI 与机器学习 | 否 | - |
-| `jmespath` | 1.1.0 | 其他 | 否 | 2026-08-29 |
-| `jndataset-down` | 0.32.0 | 其他 | 否 | - |
-| `jneqsim` | 3.18.0 | 其他 | 否 | 2026-09-15 |
-| `jnjrender` | 1.2.1 | 其他 | 否 | 2026-08-06 |
-| `jntajis-python` | 0.1.0 | 其他 | 是 | 2026-07-27 |
-| `job-defense-shield` | 1.3.2 | 其他 | 否 | - |
-| `job-description-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - |
-| `job-sentinel` | 1.4.2 | 其他 | 否 | - |
-| `job-service-sdk` | 2.3.0 | 其他 | 否 | - |
-| `jobase` | 0.1.15 | 其他 | 否 | 2026-07-26 |
-| `jobase` | 2.1.0 | 其他 | 否 | 2026-07-26 |
-| `jobase` | 2.4.1 | 其他 | 否 | 2026-07-26 |
-| `jobase` | 3.2 | 其他 | 是 | 2026-07-26 |
-| `jobbernaut-sensei` | 0.5.3 | 其他 | 是 | - |
-| `jobflow` | 0.3.1 | 其他 | 否 | - |
-| `jobflow-remote` | 1.0.1 | 其他 | 否 | - |
-| `joblib-stubs` | 1.5.3.1.20260117 | 开发工具与测试 | 否 | 2026-07-23 |
-| `jobqueues` | 1.1.1 | 其他 | 否 | - |
-| `johnnydep` | 2.1.0 | 其他 | 是 | 2026-09-09 |
-| `johnsnowlabs` | 6.4.1 | 其他 | 否 | 2026-08-26 |
-| `jolt_docker` | 0.10.37 | 基础设施与云服务 | 否 | 2026-08-29 |
-| `joppy` | 1.0.4 | 其他 | 否 | - |
-| `joseki` | 2.7.0 | 其他 | 否 | - |
-| `josepy` | 2.2.0 | 其他 | 否 | - |
-| `jott-cli` | 0.8.3 | 其他 | 否 | - |
-| `joy-markdown-studio` | 3.9.29 | 其他 | 否 | - |
-| `joythief` | 0.10.0 | 其他 | 否 | - |
-| `jp_ndb_medicine` | 1.3.0 | 其他 | 否 | - |
-| `jp_tools` | 1.0.4 | 其他 | 否 | - |
-| `jpegtran-cffi-wheels` | 0.5.3.dev0 | 其他 | 是 | - |
-| `jpholiday` | 1.0.3 | 其他 | 否 | 2026-07-05 |
-| `jpipe-runner` | 3.5.3 | 其他 | 否 | - |
-| `jplephem` | 2.24 | 其他 | 否 | - |
-| `jproperties` | 2.1.2 | 其他 | 否 | 2026-07-03 |
-| `jpyfig` | 0.4.1 | 其他 | 否 | - |
-| `jpylib-jyrgenn` | 2026.728.930 | 其他 | 是 | - |
-| `jpype1` | 1.5.0 | 其他 | 是 | - |
-| `jpype1` | 1.5.2 | 其他 | 是 | 2026-06-09 |
-| `jpype1` | 1.7.1 | 其他 | 是 | - |
-| `jq` | 1.10.0 | 其他 | 是 | - |
-| `jq` | 1.11.0 | 其他 | 是 | - |
-| `jq` | 1.12.0 | 其他 | 是 | 2026-08-18 |
-| `jq` | 1.7.0 | 其他 | 是 | 2026-08-25 |
-| `jquants-api-client` | 2.4.0 | Web 与网络 | 否 | 2026-09-13 |
-| `jrnl` | 4.6 | 其他 | 否 | - |
-| `jrpyintroduction` | 0.3.10 | 其他 | 否 | - |
-| `jrpyprogramming` | 0.2.6 | 其他 | 否 | - |
-| `jrpytests` | 0.1.8 | 开发工具与测试 | 否 | - |
-| `js2py-3-13` | 0.74.1 | 其他 | 否 | 2026-08-08 |
-| `Js2Py-3.14` | 0.74.2 | 其他 | 否 | - |
-| `jsat` | 0.4.12 | 其他 | 否 | - |
-| `jsbeautifier` | 1.13.0 | 其他 | 否 | - |
-| `jsbeautifier` | 2.0.3 | 其他 | 否 | 2026-09-09 |
-| `jscc` | 0.5.0 | 其他 | 否 | - |
-| `jschema-to-python` | 1.2.3 | 其他 | 否 | 2026-07-14 |
-| `jschon` | 0.11.1 | 其他 | 否 | 2026-08-27 |
-| `jsf` | 0.11.2 | 其他 | 否 | - |
-| `jsharpe` | 0.6.3 | 其他 | 否 | - |
-| `jskim` | 0.2.5 | 其他 | 否 | - |
-| `jsm-user-services` | 2.7.0 | 其他 | 否 | - |
-| `jsmin` | 3.0.1 | 其他 | 否 | 2026-08-14 |
-| `jsnake` | 0.2.0 | 其他 | 否 | - |
-| `json-2-postgres` | 0.3.5 | 数据库与存储 | 否 | - |
-| `json-advanced` | 0.13.0 | 其他 | 否 | - |
-| `json-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - |
-| `json-any` | 2026.2 | 其他 | 否 | - |
-| `json-autocomplete` | 0.2.5 | 其他 | 是 | 2026-07-27 |
-| `json-cpp2` | 0.0.101 | 其他 | 是 | 2026-07-27 |
-| `json-delta` | 2.0.2 | 其他 | 否 | 2026-08-28 |
-| `json-diff` | 1.5.0 | 其他 | 否 | 2026-07-07 |
-| `json-duplicate-keys` | 2026.5.18 | 其他 | 否 | - |
-| `json-e` | 4.8.2 | 其他 | 否 | 2026-07-04 |
-| `json-encoder` | 0.4.4 | 其他 | 否 | 2026-07-16 |
-| `json-extract-pandas` | 0.1.13 | 数据科学与计算 | 否 | - |
-| `json-five` | 1.1.2 | 其他 | 否 | 2026-07-09 |
-| `json-fix` | 1.0.2 | 其他 | 否 | 2026-07-07 |
-| `json-flatten` | 0.3.1 | 其他 | 否 | 2026-07-04 |
-| `json-flattener` | 0.1.9 | 其他 | 否 | 2026-07-07 |
-| `JSON-log-formatter` | 1.2.1 | 其他 | 否 | 2026-08-27 |
-| `json-logging` | 1.5.1 | 其他 | 否 | - |
-| `json-logic-qubit` | 0.9.1 | 其他 | 否 | 2026-07-05 |
-| `json-logify` | 0.2.3 | 其他 | 否 | - |
-| `json-memory` | 1.9.1 | 其他 | 否 | - |
-| `json-merge-patch` | 0.2 | 其他 | 否 | 2026-08-25 |
-| `json-merge-patch` | 0.3.0 | 其他 | 否 | 2026-07-03 |
-| `json-multi-merge` | 0.3.1 | 其他 | 是 | 2026-07-27 |
-| `json-normalize` | 1.1.0 | 其他 | 否 | 2026-07-16 |
-| `json-numpy` | 2.1.1 | 数据科学与计算 | 否 | 2026-07-07 |
-| `json-ref-dict` | 0.7.2 | 其他 | 否 | 2026-07-05 |
-| `json-repair` | 0.61.4 | 其他 | 否 | 2026-07-15 |
-| `json-rpc` | 1.15.0 | Web 与网络 | 否 | 2026-08-18 |
-| `json-schema-for-humans` | 1.5.1 | 其他 | 否 | 2026-08-28 |
-| `json-schema-to-pydantic` | 0.4.11 | 其他 | 否 | 2026-08-27 |
-| `json-source-map` | 1.0.5 | 其他 | 否 | 2026-08-29 |
-| `json-spec` | 0.12.0 | 其他 | 否 | - |
-| `json-store` | 4.5 | 其他 | 否 | - |
-| `json-stream` | 2.5.1 | 其他 | 否 | 2026-07-05 |
-| `json-stream-rs-tokenizer` | 0.4.17 | 其他 | 否 | 2026-07-05 |
-| `json-stream-rs-tokenizer` | 0.5.3 | 其他 | 是 | 2026-09-10 |
-| `json-strong-typing` | 0.4.3 | 其他 | 否 | 2026-07-08 |
-| `json-structure` | 0.8.0 | 其他 | 否 | 2026-08-25 |
-| `json-to-parquet` | 0.1.1 | 数据科学与计算 | 是 | 2026-07-27 |
-| `json-tools-rs` | 0.9.8 | 其他 | 是 | 2026-07-27 |
-| `json-tricks` | 3.17.3 | 其他 | 否 | 2026-07-07 |
-| `json-with-comments` | 1.2.10 | 其他 | 否 | 2026-07-13 |
-| `json2rdf` | 86 | 其他 | 否 | - |
-| `json2table` | 1.1.5 | 其他 | 否 | 2026-07-14 |
-| `json2xml` | 7.1.0 | 其他 | 否 | 2026-09-10 |
-| `json5` | 0.15.0 | 其他 | 否 | 2026-07-11 |
-| `json_database` | 1.0.4a1 | 数据库与存储 | 否 | 2026-09-14 |
-| `json_repair` | 0.63.3 | 其他 | 否 | - |
-| `json_schema_himarc` | 2.9.30 | 其他 | 否 | - |
-| `json_timeseries` | 0.1.7 | 数据科学与计算 | 否 | 2026-08-18 |
-| `json_to_many` | 0.6.0 | 其他 | 否 | - |
-| `jsonalias` | 0.1.2 | 其他 | 否 | 2026-07-04 |
-| `jsonapi-requests` | 0.8.0 | Web 与网络 | 否 | 2026-07-14 |
-| `jsonargparse` | - | 其他 | 否 | 2026-07-03 |
-| `jsonargparse` | 4.52.0 | 其他 | 否 | - |
-| `jsonasobj` | 1.3.1 | 其他 | 否 | 2026-07-07 |
-| `jsonasobj2` | 1.0.4 | 其他 | 否 | 2026-07-07 |
-| `jsonata` | 0.2.5 | 其他 | 是 | 2026-07-27 |
-| `jsonata-python` | 0.7.0 | 其他 | 否 | 2026-09-09 |
-| `jsonc-parser` | 1.1.5 | 其他 | 否 | 2026-07-06 |
-| `jsoncomment` | 0.4.2 | 其他 | 否 | 2026-07-09 |
-| `jsoncomparison` | 1.1.0 | 其他 | 否 | 2026-07-04 |
-| `jsoncompat` | 0.4.1 | 其他 | 是 | 2026-07-09 |
-| `jsoncompat-py` | 0.1.5 | 其他 | 是 | 2026-07-30 |
-| `jsonconversion` | 1.2.1 | 其他 | 否 | 2026-07-05 |
-| `jsondiff` | 2.2.1 | 其他 | 否 | 2026-07-02 |
-| `jsonfield` | 3.2.0 | 其他 | 否 | 2026-07-04 |
-| `jsonformatter` | 0.3.4 | 其他 | 否 | 2026-08-18 |
-| `jsonframe` | 0.3.2 | 其他 | 否 | - |
-| `JsonhPy` | 2.8 | 其他 | 否 | - |
-| `jsonify` | 0.5 | 其他 | 否 | 2026-07-06 |
-| `jsonld-ex` | 0.7.4 | 其他 | 否 | - |
-| `jsonline` | 0.3.2 | 其他 | 否 | - |
-| `jsonlines` | 4.0.0 | 其他 | 否 | 2026-07-01 |
-| `jsonlitedb` | 0.5.4 | 其他 | 否 | - |
-| `jsonloader` | 0.9.2 | 其他 | 否 | 2026-08-29 |
-| `jsonlogic-rs` | 0.5.0 | 其他 | 是 | 2026-08-06 |
-| `jsonmerge` | 1.9.2 | 其他 | 否 | 2026-08-19 |
-| `jsonnet` | 0.21.0 | 其他 | 是 | 2026-09-13 |
-| `jsonnet` | 0.22.0 | 其他 | 是 | 2026-07-16 |
-| `jsonobject` | 2.3.1 | 其他 | 是 | 2026-07-22 |
-| `jsonpatch` | 1.33 | 其他 | 否 | 2026-09-09 |
-| `jsonpatch` | 1.35 | 其他 | 否 | - |
-| `jsonpath` | 0.82 | 其他 | 否 | 2026-08-25 |
-| `jsonpath` | 0.82.2 | 其他 | 否 | 2026-08-14 |
-| `jsonpath-ng` | 1.8.0 | 其他 | 否 | 2026-07-10 |
-| `jsonpath-python` | 1.1.6 | 其他 | 否 | 2026-07-12 |
-| `jsonpath-rfc9535` | 1.0.0 | 其他 | 否 | 2026-08-08 |
-| `jsonpath-rs` | 0.1.9 | 其他 | 是 | 2026-07-27 |
-| `jsonpath-rust-bindings` | 1.1.1 | 其他 | 是 | 2026-07-09 |
-| `jsonpath-rw` | 1.4.0 | 其他 | 否 | 2026-08-25 |
-| `jsonpickle` | 4.1.2 | 其他 | 否 | 2026-07-15 |
-| `jsonpickle` | 5.0.0rc2 | 其他 | 否 | - |
-| `jsonpointer` | 3.1.1 | 其他 | 否 | 2026-07-10 |
-| `JsonPreprocessor` | 0.12.0 | 其他 | 否 | - |
-| `jsonquerylang` | 2.1.0 | 其他 | 否 | 2026-07-07 |
-| `jsonquotefixer` | 0.3.0 | 其他 | 否 | - |
-| `jsonref` | 1.1.0 | 其他 | 否 | 2026-07-11 |
-| `jsonreflow` | 0.8.0 | 其他 | 否 | - |
-| `jsonresolver` | 0.5.2 | 其他 | 否 | 2026-09-13 |
-| `jsonrpcclient` | 4.0.3 | 其他 | 否 | 2026-07-09 |
-| `jsonrpclib` | 0.2.1 | 其他 | 否 | 2026-07-08 |
-| `jsonrpclib-pelix` | 1.2.0 | 其他 | 否 | - |
-| `jsonrpcpeer` | 0.2.0 | 其他 | 否 | - |
-| `jsonrpcserver` | 5.0.9 | 其他 | 否 | 2026-08-18 |
-| `jsons` | 1.6.3 | 其他 | 否 | 2026-07-04 |
-| `jsonschema` | 4.26.0 | 其他 | 否 | 2026-06-30 |
-| `jsonschema-fast` | 1.0.1 | 其他 | 是 | - |
-| `jsonschema-gentypes` | 2.13.0 | 其他 | 否 | 2026-06-30 |
-| `jsonschema-markdown` | 2026.5.0 | 其他 | 否 | 2026-08-25 |
-| `jsonschema-markdown` | 2026.8.0 | 其他 | 否 | 2026-09-13 |
-| `jsonschema-path` | 0.5.0 | 其他 | 否 | 2026-08-11 |
-| `jsonschema-pydantic` | 0.6 | 其他 | 否 | 2026-07-06 |
-| `jsonschema-pydantic-converter` | 0.4.0 | 其他 | 否 | 2026-07-08 |
-| `jsonschema-rs` | 0.19.1 | 其他 | 是 | 2026-09-11 |
-| `jsonschema-rs` | 0.37.4 | 其他 | 是 | 2026-08-25 |
-| `jsonschema-rs` | 0.57.1 | 其他 | 是 | - |
-| `jsonschema-specifications` | 2025.9.1 | 其他 | 否 | 2026-07-10 |
-| `jsonschema_rs` | 0.33.0 | 其他 | 是 | - |
-| `jsonschema_rs` | 0.49.9 | 其他 | 是 | 2026-08-25 |
-| `jsonschema_rs` | 0.51.0 | 其他 | 是 | 2026-08-30 |
-| `jsonseq` | 1.0.0 | 其他 | 否 | 2026-07-05 |
-| `jsonshift` | 3.5.0 | 其他 | 否 | - |
-| `jsonslicer` | 0.1.8 | 其他 | 否 | 2026-07-25 |
-| `jsonstreams` | 0.6.0 | 其他 | 否 | 2026-07-08 |
-| `jsonsubschema` | 0.0.8 | 其他 | 否 | 2026-09-14 |
-| `jsontemplates` | 0.1.0 | 其他 | 否 | 2026-07-13 |
-| `JsonWalker` | 1.2.2 | 其他 | 是 | - |
-| `jsql` | 1 | 其他 | 否 | - |
-| `jsql` | 1.0 | 其他 | 否 | 2026-08-07 |
-| `jsrc` | 0.3.1 | 其他 | 否 | - |
-| `jstyleson` | 0.0.2 | 其他 | 否 | 2026-07-05 |
-| `jt_pyrvo23d` | 0.1.6 | 其他 | 是 | 2026-09-09 |
-| `jtable` | 0.12.17 | 其他 | 否 | - |
-| `jtoken` | 0.3.4 | 其他 | 否 | - |
-| `jtop-installer` | 0.1.5 | 其他 | 否 | - |
-| `jua` | 0.41.0 | 其他 | 否 | 2026-08-27 |
-| `jubeatools` | 3.0.1 | 其他 | 否 | - |
-| `jubilant` | 1.11.0 | 其他 | 否 | 2026-07-13 |
-| `judgeval` | 1.2.0 | 其他 | 否 | 2026-07-25 |
-| `judo-framework` | 1.6.10 | 其他 | 否 | - |
-| `judoscale` | 1.13.4 | 其他 | 否 | 2026-09-13 |
-| `judy` | 2.0.7 | 其他 | 是 | 2026-08-25 |
-| `jugaad-data` | 0.35.2 | 数据科学与计算 | 否 | 2026-09-15 |
-| `jugaadlang` | 1.1.5 | 其他 | 否 | - |
-| `juham-automation` | 0.2.25 | 其他 | 否 | - |
-| `juham-shelly` | 0.1.20 | 其他 | 否 | - |
-| `juicefs-bin` | 1.4.1 | 其他 | 是 | - |
-| `juju` | 3.6.1.3 | 其他 | 否 | - |
-| `juliapkg` | 0.1.24 | 其他 | 否 | 2026-07-08 |
-| `julius` | 0.2.8 | 其他 | 否 | 2026-08-04 |
-| `jumanji` | 1.1.2 | 其他 | 否 | 2026-09-17 |
-| `jumeaux` | 6.1.7 | 其他 | 否 | - |
-| `jump-consistent-hash` | 3.5.2 | 其他 | 是 | 2026-07-27 |
-| `jumpssh` | 1.6.5 | Web 与网络 | 否 | 2026-07-21 |
-| `jumpstarter` | 0.8.1 | 其他 | 否 | - |
-| `junction-api-sdk` | 0.0.1 | Web 与网络 | 否 | 2026-08-29 |
-| `junction-python` | 0.3.3 | 其他 | 是 | 2026-08-15 |
-| `june-bench` | 0.1.2 | 其他 | 否 | - |
-| `junit-xml` | 1.9 | 其他 | 否 | 2026-08-18 |
-| `junit-xml-2` | 1.9 | 其他 | 否 | 2026-07-04 |
-| `junit2html` | 31.1.4 | 其他 | 否 | 2026-08-05 |
-| `junitparser` | 5.0.1 | 其他 | 否 | 2026-07-11 |
-| `junos-eznc` | 2.8.2 | 其他 | 否 | - |
-| `jupiterone` | 2.3.0 | 其他 | 否 | 2026-09-16 |
-| `jupysql` | 0.11.1 | 其他 | 否 | 2026-09-09 |
-| `jupysql-plugin` | 0.4.5 | 其他 | 否 | - |
-| `jupyter-analysis-tools` | 1.7.6 | 数据科学与计算 | 否 | - |
-| `jupyter-archive` | 3.4.0 | 数据科学与计算 | 否 | 2026-07-07 |
-| `jupyter-bokeh` | 4.1.0 | 数据科学与计算 | 否 | 2026-08-11 |
-| `jupyter-builder` | 1.1.0 | 数据科学与计算 | 否 | 2026-07-15 |
-| `jupyter-collaboration-ui` | 2.4.1 | 数据科学与计算 | 否 | 2026-07-15 |
-| `jupyter-core` | 5.9.1 | 数据科学与计算 | 否 | 2026-07-10 |
-| `jupyter-deploy` | 0.6.7 | 数据科学与计算 | 否 | - |
-| `jupyter-docprovider` | 3.0.2 | 数据科学与计算 | 否 | 2026-09-09 |
-| `jupyter-events` | 0.12.1 | 数据科学与计算 | 否 | 2026-09-09 |
-| `jupyter-highlight-selected-word` | 0.2.0 | 数据科学与计算 | 否 | 2026-07-05 |
-| `jupyter-jcli` | 0.7.2 | 数据科学与计算 | 否 | - |
-| `jupyter-leaflet` | 0.20.0 | 数据科学与计算 | 否 | 2026-07-06 |
-| `jupyter-loopback` | 0.3.3 | 数据科学与计算 | 否 | 2026-09-14 |
-| `jupyter-matlab-proxy` | 0.19.1 | 数据科学与计算 | 否 | 2026-09-15 |
-| `jupyter-repo2docker` | 2026.4.0 | 数据科学与计算 | 否 | 2026-09-09 |
-| `jupyter-resource-usage` | 1.2.1 | 数据科学与计算 | 否 | 2026-07-23 |
-| `jupyter-scatter` | 1.0.1 | 数据科学与计算 | 否 | 2026-08-31 |
-| `jupyter-server-mathjax` | 0.2.6 | 数据科学与计算 | 否 | 2026-08-25 |
-| `jupyter-server-terminals` | 0.5.4 | 数据科学与计算 | 否 | 2026-07-11 |
-| `jupyter-server-ydoc` | 3.0.4 | 数据科学与计算 | 否 | - |
-| `jupyter-telemetry` | 0.1.0 | 数据科学与计算 | 否 | 2026-06-30 |
-| `jupyter-ui-poll` | 1.1.0 | 数据科学与计算 | 否 | 2026-07-07 |
-| `jupyter-ydoc` | 4.1.1 | 数据科学与计算 | 否 | 2026-07-25 |
-| `jupyter_ai` | 3.2.0 | 数据科学与计算 | 否 | 2026-09-09 |
-| `jupyter_ai_jupyternaut` | 0.1.0b1 | 数据科学与计算 | 否 | - |
-| `jupyter_ai_magic_commands` | 0.0.4 | 数据科学与计算 | 否 | - |
-| `jupyter_ai_persona_manager` | 0.2.0a2 | 数据科学与计算 | 否 | 2026-09-13 |
-| `jupyter_ai_tools` | 0.6.1 | 数据科学与计算 | 否 | 2026-09-13 |
-| `jupyter_ascend_theme` | 0.19.0 | 数据科学与计算 | 否 | - |
-| `jupyter_bbox_widget` | 0.7.0 | 数据科学与计算 | 否 | 2026-08-25 |
-| `jupyter_chat_components` | 0.6.0 | 数据科学与计算 | 否 | - |
-| `jupyter_client` | 8.10.0 | 数据科学与计算 | 否 | - |
-| `jupyter_mcp_tools` | 0.1.7 | 数据科学与计算 | 否 | 2026-09-13 |
-| `jupyter_nbmodel_client` | 1.5.1 | 数据科学与计算 | 否 | 2026-08-25 |
-| `jupyter_positron_server` | 0.0.5 | 数据科学与计算 | 否 | - |
-| `jupyter_secrets_manager` | 0.5.1 | 数据科学与计算 | 否 | - |
-| `jupyter_server` | 2.21.0 | 数据科学与计算 | 否 | - |
-| `jupyter_server_documents` | 0.3.3 | 数据科学与计算 | 否 | 2026-09-14 |
-| `jupyter_server_fileid` | 0.9.3 | 数据科学与计算 | 否 | - |
-| `jupyter_server_mcp` | 0.3.0a0 | 数据科学与计算 | 否 | 2026-09-13 |
-| `jupyter_webrtc_provider` | 0.3.9 | 数据科学与计算 | 否 | - |
-| `jupyterbook_patches` | 1.15.0 | 数据科学与计算 | 否 | - |
-| `JupyterChatbook` | 0.1.6 | 数据科学与计算 | 否 | - |
-| `jupyterhealth-client` | 0.4.0 | 数据科学与计算 | 否 | - |
-| `jupyterlab` | 4.5.8 | 数据科学与计算 | 是 | 2026-06-17 |
-| `jupyterlab-js` | 4.6.2 | 数据科学与计算 | 否 | 2026-08-29 |
-| `jupyterlab-pygments` | 0.3.0 | 数据科学与计算 | 否 | 2026-07-11 |
-| `jupyterlab-widgets` | 3.0.16 | 数据科学与计算 | 否 | 2026-07-11 |
-| `jupyterlab_advanced_image_viewer_extension` | 1.0.11 | 数据科学与计算 | 否 | - |
-| `jupyterlab_claude_code_extension` | 1.2.73 | 数据科学与计算 | 否 | 2026-08-28 |
-| `jupyterlab_code_formatter` | 3.1.0 | 数据科学与计算 | 否 | 2026-09-09 |
-| `jupyterlab_colourful_tab_extension` | 1.1.16 | 数据科学与计算 | 否 | - |
-| `jupyterlab_commands_toolkit` | 0.1.6 | 数据科学与计算 | 否 | 2026-09-13 |
-| `jupyterlab_diff` | 0.7.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_edit_markdown_at_content_extension` | 1.0.17 | 数据科学与计算 | 否 | - |
-| `jupyterlab_epub` | 0.1.5 | 数据科学与计算 | 否 | - |
-| `jupyterlab_export_markdown_extension` | 1.6.23 | 数据科学与计算 | 否 | - |
-| `jupyterlab_export_svg_as_png_extension` | 1.1.6 | 数据科学与计算 | 否 | - |
-| `jupyterlab_github_markdown_alerts_extension` | 1.0.21 | 数据科学与计算 | 否 | - |
-| `jupyterlab_h5web` | 12.8.0 | 数据科学与计算 | 否 | 2026-09-17 |
-| `jupyterlab_hide_code` | 4.1.3 | 数据科学与计算 | 否 | - |
-| `jupyterlab_hub_credit_extension` | 0.3.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_judge` | 1.31.0 | 数据科学与计算 | 否 | - |
-| `jupyterlab_llm_assistant` | 0.1.6 | 数据科学与计算 | 否 | - |
-| `jupyterlab_mermaid_latest_extension` | 1.0.7 | 数据科学与计算 | 否 | - |
-| `jupyterlab_myst` | 2.7.0 | 数据科学与计算 | 否 | - |
-| `jupyterlab_myst_revealjs` | 1.5.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_niivue` | 0.2.8.dev111 | 数据科学与计算 | 否 | - |
-| `jupyterlab_nvidia_nsight` | 1.0.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_refresh_view_extension` | 1.2.28 | 数据科学与计算 | 否 | - |
-| `jupyterlab_resource_tracker` | 0.2.25 | 数据科学与计算 | 否 | - |
-| `jupyterlab_search_replace` | 1.1.3 | 数据科学与计算 | 否 | - |
-| `jupyterlab_server` | 2.28.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_share_files_extension` | 1.2.40 | 数据科学与计算 | 否 | - |
-| `jupyterlab_sql_editor` | 1.10.0 | 数据库与存储 | 否 | - |
-| `jupyterlab_terminal_clipboard_extension` | 1.0.8 | 数据科学与计算 | 否 | - |
-| `jupyterlab_terminal_cpr_escape_fix` | 1.0.14 | 数据科学与计算 | 否 | - |
-| `jupyterlab_terminal_show_in_file_browser_extension` | 1.0.26 | 数据科学与计算 | 否 | - |
-| `jupyterlab_trash_mgmt_extension` | 1.1.9 | 数据科学与计算 | 否 | - |
-| `jupyterlab_urdf` | 0.7.1 | 数据科学与计算 | 否 | - |
-| `jupyterlab_vscode_icons_extension` | 1.1.108 | 数据科学与计算 | 否 | - |
-| `jupyterlmod` | 5.3.2 | 数据科学与计算 | 否 | - |
-| `jupytext-notebook-helper` | 0.4.1 | 数据科学与计算 | 否 | - |
-| `jupytutor` | 0.4.1 | 其他 | 否 | - |
-| `jupyverse` | 0.14.15 | 其他 | 否 | 2026-09-16 |
-| `jupyverse-api` | 0.15.3 | Web 与网络 | 否 | 2026-08-28 |
-| `jupyverse-auth` | 0.2.2 | 其他 | 否 | - |
-| `jupyverse-file-id` | 0.1.2 | 其他 | 否 | - |
-| `jupyverse-file-watcher` | 0.1.2 | 其他 | 否 | - |
-| `jupyverse-frontend` | 0.1.2 | 其他 | 否 | - |
-| `jupyverse-jupyterlab` | 0.1.2 | 数据科学与计算 | 否 | - |
-| `jupyverse-kernel` | 0.1.2 | 其他 | 否 | - |
-| `jupyverse-kernels` | 0.1.2 | 其他 | 否 | - |
-| `jupyverse-lab` | 0.3.1 | 其他 | 否 | - |
-| `jupyverse-login` | 0.1.2 | 其他 | 否 | - |
-| `jurigged` | 0.6.1 | 其他 | 否 | 2026-08-08 |
-| `juscraper` | 0.3.0 | 其他 | 否 | - |
-| `just` | 0.8.165 | 其他 | 否 | 2026-07-31 |
-| `just-bin` | 1.58.0 | 其他 | 是 | - |
-| `just-buildit` | 0.3.10 | 其他 | 否 | - |
-| `just-cdb` | 0.5.0 | 其他 | 是 | - |
-| `just-playback` | 0.1.8 | 其他 | 是 | 2026-07-28 |
-| `just-py-bash` | 3.1.0 | 其他 | 否 | - |
-| `justext` | 3.0.2 | 其他 | 否 | 2026-07-05 |
-| `justhtml` | 3.11.1 | 其他 | 否 | 2026-09-14 |
-| `justllms` | 2.1.10 | 其他 | 否 | - |
-| `justoneapi` | 3.0.57 | 其他 | 否 | 2026-09-17 |
-| `jutility` | 0.0.30 | 其他 | 否 | - |
-| `juwunit` | 0.1.4 | 其他 | 是 | - |
-| `jvdeploy` | 0.1.7 | 其他 | 否 | - |
-| `jvim` | 0.7.4 | 其他 | 否 | - |
-| `jwcrypto` | 1.5.8 | 其他 | 否 | 2026-07-02 |
-| `jwm.robotstxt` | 1.0.8 | 其他 | 是 | 2026-08-25 |
-| `jwskate` | 0.12.2 | 其他 | 否 | - |
-| `jwt` | 1.4.0 | Web 与网络 | 否 | - |
-| `jwt-ai-mcp` | 1.0.10 | AI 与机器学习 | 否 | - |
-| `jwtoxide` | 0.2.0 | 开发工具与测试 | 是 | 2026-07-27 |
-| `jx` | 0.13.0 | 其他 | 否 | - |
-| `jxlpy` | 0.9.5 | 其他 | 是 | - |
-| `jxmlease` | 1.0.3 | 其他 | 否 | 2026-07-07 |
-| `jxORM` | 0.3.7 | 其他 | 否 | - |
-| `jyhelper` | 26.8.20.0 | 其他 | 否 | 2026-08-28 |
-| `jyotichart` | 6.0.1 | 其他 | 否 | - |
-| `jyotishganit` | 0.1.3 | 其他 | 否 | - |
-| `jzhou_utils` | 0.2.0 | 其他 | 否 | - |
+| 包名 | 版本 | 类别 | 是否需要在鸿蒙镜像源获取 | 最终成功日期 | 已适配 Python 版本 |
+| --- | --- | --- | --- | --- | --- |
+| `j-perm` | 1.17.0 | 其他 | 否 | - | 3.12 |
+| `j-perm-sql` | 0.5.1 | 数据库与存储 | 否 | - | 3.12 |
+| `j2gpp` | 4.3.1 | 其他 | 否 | - | 3.12 |
+| `j2lint` | 1.2.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `JAAT` | 1.1.3 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `JablotronPy` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `jac-loadtest` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `jac-scale` | 0.2.31 | 其他 | 否 | - | 3.12 |
+| `jac-super` | 0.1.22 | 其他 | 否 | - | 3.12 |
+| `jackpotavenue` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `jaclang` | 0.16.7 | 其他 | 否 | - | 3.12 |
+| `jacobs-json-doc` | 0.18.0 | 其他 | 否 | - | 3.12 |
+| `jacobus` | 2.3.1 | 其他 | 否 | - | 3.12 |
+| `jaconv` | 0.5.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jact` | 0.1.11 | 其他 | 否 | - | 3.12 |
+| `jagger` | 0.1.20 | 其他 | 是 | 2026-08-19 | 3.12 |
+| `jah` | 1.3 | 其他 | 否 | - | 3.12 |
+| `jake` | 4.0.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `jalali-core` | 1.0.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `jam-build` | 0.7.4 | 开发工具与测试 | 否 | - | 3.12 |
+| `jam-rocksdict` | 0.3.27 | 其他 | 是 | 2026-09-15 | 3.12 |
+| `jam.py-v7` | 7.0.112 | 其他 | 否 | - | 3.12 |
+| `jambazid-uv-demo` | 0.4.2 | 其他 | 否 | - | 3.12 |
+| `jambo` | 0.1.7 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `jamlib` | 4.0.0b0 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `jamo` | 0.4.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jampp_reporting_api_client` | 0.3.2 | Web 与网络 | 否 | - | 3.12 |
+| `jampy` | 9.0.2 | 其他 | 否 | - | 3.12 |
+| `jams` | 0.3.5 | 其他 | 否 | - | 3.12 |
+| `janaf` | 1.4.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jang` | 2.5.46 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jangada` | 0.1.9 | 其他 | 否 | - | 3.12 |
+| `jangada-ai` | 1.6.3 | AI 与机器学习 | 否 | 2026-08-29 | 3.12 |
+| `janitor-rs` | 0.6.1 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `janitor-rs` | 0.6.2 | 其他 | 是 | - | 3.12 |
+| `janitor-rs` | 0.6.4 | 其他 | 是 | - | 3.12 |
+| `janitor-rs` | 0.6.6 | 其他 | 是 | - | 3.12 |
+| `jansou` | 0.14.0 | 其他 | 否 | - | 3.12 |
+| `janus` | 2.0.0 | 其他 | 否 | - | 3.12 |
+| `janus-agent` | 1.45.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `janus-python-sdk` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `janux` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `jao-py` | 0.7.6 | 其他 | 否 | 2026-08-30 | 3.12 |
+| `japan-geoid` | 0.6.0 | 其他 | 是 | 2026-07-29 | 3.12, 3.13, 3.14 |
+| `japanese-personal-name-dataset` | 0.2.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `japanize-matplotlib` | 1.1.3 | 数据科学与计算 | 否 | 2026-08-14 | 3.12 |
+| `japyd` | 1.1.16 | 其他 | 否 | - | 3.12 |
+| `jaq-bin` | 3.1.1 | 其他 | 是 | - | 3.12 |
+| `jaraco-collections` | 5.2.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jaraco-functools` | 4.5.0 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `jaraco-itertools` | 6.4.3 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `jaraco-logging` | 3.4.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `jaraco-stream` | - | 其他 | 否 | 2026-06-30 | 3.12 |
+| `jaraco-text` | 4.3.0 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `jaraco.classes` | 3.4.0 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `jaraco.context` | 6.1.2 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jaraco.test` | 5.7.0 | 开发工具与测试 | 否 | 2026-09-15 | 3.12 |
+| `jaraco.xonsh` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `jarbin-toolkit-action` | 0.1.2.3 | 其他 | 否 | - | 3.12 |
+| `jarbin-toolkit-config` | 0.1.2.3 | 其他 | 否 | - | 3.12 |
+| `jarowinkler` | 2.0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jarviscore-framework` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `jarvislabs` | 0.2.17 | 其他 | 否 | - | 3.12 |
+| `jasem` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `jasmine-astro` | 0.4.3 | 其他 | 否 | - | 3.12 |
+| `java-api-stubs` | 17.26.5 | 开发工具与测试 | 是 | - | 3.12 |
+| `java-magic` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `java-manifest` | 1.1.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `javacore_analyser` | 4.1.dev18 | 其他 | 否 | - | 3.12 |
+| `javakh-interface` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `javalang` | 0.13.0 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `javaman` | 1.0.85 | 其他 | 否 | - | 3.12 |
+| `javaobj-py3` | 0.5.0 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `javaproperties` | 0.8.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `javdb` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `jax-bidirectional-tree-rake-compress` | 0.3.6 | 其他 | 否 | - | 3.12 |
+| `jax-chacha-prng` | 1.4.3 | 其他 | 是 | - | 3.12 |
+| `jax-datetime` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jax-pyjit` | 0.3.15 | 其他 | 否 | - | 3.12 |
+| `jax-rrtmgp` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `jax-tap` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `jax_dataclasses` | 1.6.3 | 其他 | 否 | - | 3.12 |
+| `jaxa-earth` | 0.1.6 | 其他 | 否 | - | 3.12 |
+| `jaxace` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `jaxellip` | 0.1.0 | 其他 | 否 | - | 3.12 |
+| `jaxlib` | 0.10.2 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.11.1 | 其他 | 是 | 2026-09-14 | 3.12 |
+| `jaxlib` | 0.11.2 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.4.23 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.4.31 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.4.35 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.4.36 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.4.38 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.6.2 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.7.1 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.8.0 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.8.1 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.8.3 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.9.1 | 其他 | 是 | - | 3.12 |
+| `jaxlib` | 0.9.2 | 其他 | 是 | - | 3.12 |
+| `jaxmore` | 0.4.0 | 其他 | 否 | - | 3.12 |
+| `jaxnn` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `jaxopt` | 0.8.5 | 其他 | 否 | - | 3.12 |
+| `jaxtyping` | 0.3.11 | 其他 | 否 | - | 3.12 |
+| `JayDev` | 7.5.2 | 其他 | 否 | - | 3.12 |
+| `jaylog` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `jazzy_fish` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `jbag` | 4.6.0 | 其他 | 否 | - | 3.12 |
+| `jbom` | 7.9.1 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `jbutils` | 0.2.42 | 其他 | 否 | - | 3.12 |
+| `jc` | 1.25.7 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jcamp` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `jcclang` | 0.1.15 | 其他 | 否 | - | 3.12 |
+| `jcloud` | 0.3 | 其他 | 否 | 2026-07-21 | 3.12 |
+| `jcmoptimizer` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `jcode` | 0.5.5 | 其他 | 否 | - | 3.12 |
+| `jcodemunch-mcp` | 1.108.288 | AI 与机器学习 | 否 | - | 3.12 |
+| `jcs` | 0.2.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jd-lowest-price-mcp` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `jdata` | 0.9.5 | 其他 | 否 | - | 3.12 |
+| `jdatamunch-mcp` | 1.31.8 | AI 与机器学习 | 否 | 2026-08-28 | 3.12 |
+| `jdatetime` | 5.3.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jdcal` | 1.4.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jdcodec` | 0.5.2 | 其他 | 否 | - | 3.12 |
+| `jdepp` | 0.1.8 | 其他 | 是 | 2026-07-29 | 3.12 |
+| `jdeskew` | 0.4.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jdk4py` | 25.0.2.1 | 其他 | 是 | - | 3.12 |
+| `jdm-electron-flask` | 1.0.8 | Web 与网络 | 否 | - | 3.12 |
+| `jdocmunch-mcp` | 1.135.1 | AI 与机器学习 | 否 | 2026-09-15 | 3.12 |
+| `je_api_testka` | 0.0.141 | Web 与网络 | 否 | - | 3.12 |
+| `je_load_density` | 0.0.72 | 其他 | 否 | - | 3.12 |
+| `je_mail_thunder` | 0.0.26 | 其他 | 否 | - | 3.12 |
+| `je_web_runner` | 0.0.88 | Web 与网络 | 否 | - | 3.12 |
+| `jean-agent` | 0.25.2 | AI 与机器学习 | 否 | - | 3.12 |
+| `jeap_pipeline` | 1.3.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `jedha-cli` | 3.8.0 | 其他 | 否 | - | 3.12 |
+| `jedi` | 0.20.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `jedi-language-server` | 0.47.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `jeedomdaemon` | 1.2.9 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jeefs` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `jeepney` | 0.9.0 | 其他 | 否 | - | 3.12 |
+| `jellyburn` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `jellyfin-apiclient-python` | 1.18.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jellyfin-mpv-shim` | 3.0.0rc13 | 其他 | 否 | - | 3.12 |
+| `jellyfish` | 1.1.0 | 其他 | 是 | - | 3.12 |
+| `jellyfish` | 1.1.3 | 其他 | 是 | - | 3.12 |
+| `jellyfish` | 1.2.1 | 其他 | 是 | 2026-07-25 | 3.12, 3.13, 3.14 |
+| `jellyfish` | 1.3.0 | 其他 | 是 | - | 3.12 |
+| `jellyfishlights-py` | 0.8.2 | 其他 | 否 | - | 3.12 |
+| `jellyjoin` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `jemail` | 0.1b1 | 其他 | 否 | - | 3.12 |
+| `jenkins-job-builder` | 6.5.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jenkins_jobs` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `jenkins_mcp_enterprise` | 1.0.3 | AI 与机器学习 | 否 | - | 3.12 |
+| `jenkinsapi` | 0.3.23 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `JenkinsfileGenerator` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `jenkspy` | 0.4.1 | 其他 | 是 | 2026-07-04 | 3.12 |
+| `jenn` | 2.0.1 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jennings` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `jentic-openapi-common` | 1.0.0a57 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jentic-openapi-datamodels` | 1.0.0a57 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jentic-openapi-parser` | 1.0.0a57 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `jentic-openapi-transformer` | 1.0.0a57 | AI 与机器学习 | 否 | 2026-08-28 | 3.12 |
+| `jentic-openapi-transformer-redocly` | 1.0.0a57 | AI 与机器学习 | 否 | 2026-08-29 | 3.12 |
+| `jentic-openapi-traverse` | 1.0.0a57 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `jerasure` | 2 | 其他 | 否 | - | 3.12 |
+| `jerasure` | 2.0 | 其他 | 否 | 2026-07-28 | 3.12 |
+| `jesse-rust` | 1.2.0 | 其他 | 是 | 2026-09-12 | 3.12 |
+| `jetbrains-plugin-server` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `jetfit` | 0.2.7 | 其他 | 否 | - | 3.12 |
+| `jetfuelburn` | 3.4.0 | 其他 | 否 | - | 3.12 |
+| `jetliner` | 0.2.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `jetson-examples` | 0.2.11 | 其他 | 否 | - | 3.12 |
+| `jetson-stats` | 7.2.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jettask` | 1.0.88 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `jewei-mcp-mssql` | 0.1.16 | AI 与机器学习 | 否 | - | 3.12 |
+| `jews` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `jf-ingest` | 0.0.306 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `jfjoch-client` | 1.0.0rc161 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jfox-cli` | 1.7.1 | 其他 | 否 | - | 3.12 |
+| `jgo` | 3.1.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `jgtpy` | 0.6.29 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `jh2` | 5.0.13 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jhadoo` | 1.3.6 | 其他 | 否 | - | 3.12 |
+| `jhlogger` | 1.2.1 | 其他 | 否 | - | 3.12 |
+| `jieba` | 0.42.1 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `jieba-next` | 1.0.0rc1 | 其他 | 是 | 2026-07-31 | 3.12 |
+| `jieba-py` | 0.46.12 | 其他 | 否 | - | 3.12 |
+| `jieba3k` | 0.35.1 | 其他 | 否 | 2026-08-09 | 3.12 |
+| `jieba_pyfast` | 4.0.0 | 其他 | 是 | 2026-08-20 | 3.12, 3.13, 3.14, 3.15 |
+| `jiff` | 0.2.0 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `jiggle_version` | 2.2.1 | 其他 | 否 | - | 3.12 |
+| `jigsawstack` | 0.4.6 | 基础设施与云服务 | 否 | 2026-09-10 | 3.12 |
+| `jimit` | 6.9.3 | 其他 | 否 | - | 3.12 |
+| `jina-haystack` | 1.3.1 | 其他 | 否 | - | 3.12 |
+| `jinja-cli` | 1.2.2 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `jinja-tree` | 0.9.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jinja-try-catch` | 0.1.1 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `jinja-typed-template` | 0.6.1 | 其他 | 否 | - | 3.12 |
+| `Jinja2` | 3.1.4 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `jinja2-ansible-filters` | 1.3.2 | 基础设施与云服务 | 否 | 2026-07-04 | 3.12 |
+| `jinja2-cli` | 1.0.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jinja2-htmlmin` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `jinja2-humanize-extension` | 0.4.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jinja2-pluralize` | 0.3.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jinja2-simple-tags` | 0.6.1 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jinja2-strcase` | 0.0.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jinja2-time` | 0.2.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jinja_autodoc` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `jinja_partials` | 0.3.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jinjanator` | 2.0.3 | 其他 | 否 | 2026-08-12 | 3.12 |
+| `jinjanator` | 25.3.1 | 其他 | 否 | - | 3.12 |
+| `jinjanator-plugins` | 25.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jinjasql2` | 0.1.13 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `jinjaturtle` | 0.7.0 | 其他 | 否 | - | 3.12 |
+| `jinjax` | 0.65 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jinko-sdk` | 1.7.0 | 其他 | 否 | - | 3.12 |
+| `jinns` | 1.9.4 | 其他 | 否 | - | 3.12 |
+| `jinny` | 2.3.5 | 其他 | 否 | - | 3.12 |
+| `jionlp` | 1.5.29 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jira` | 3.10.5 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `jira-assistant` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `jira-confluence-full-instance-backup` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `jira-cycle-extract` | 0.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jira-test-reporting` | 1.6.7 | 开发工具与测试 | 是 | - | 3.12 |
+| `jira2markdown` | 0.5 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `jirate` | 0.9.2 | 其他 | 否 | - | 3.12 |
+| `jiratui` | 1.12.0 | 其他 | 否 | - | 3.12 |
+| `jiren` | 1.1.0 | 其他 | 否 | - | 3.12 |
+| `jis-core` | 0.4.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `Jit-Open` | 1.0.3 | 其他 | 否 | - | 3.12 |
+| `jiter` | 0.10.0 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `jiter` | 0.11.0 | 其他 | 是 | - | 3.12 |
+| `jiter` | 0.11.1 | 其他 | 是 | - | 3.12 |
+| `jiter` | 0.12.0 | 其他 | 是 | 2026-08-27 | 3.12 |
+| `jiter` | 0.13.0 | 其他 | 是 | 2026-08-10 | 3.12 |
+| `jiter` | 0.14.0 | 其他 | 是 | 2026-08-14 | 3.12 |
+| `jiter` | 0.16.0 | 其他 | 是 | 2026-08-02 | 3.12 |
+| `jiter` | 0.17.0 | 其他 | 是 | - | 3.12 |
+| `jiter` | 0.4.2 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `jiter` | 0.7.0 | 其他 | 是 | - | 3.12 |
+| `jiter` | 0.8.2 | 其他 | 是 | 2026-08-10 | 3.12 |
+| `jiter` | 0.9.0 | 其他 | 是 | 2026-08-10 | 3.12 |
+| `jitools` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `jiwer` | 4.0.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jjuke` | 2.0.1 | 其他 | 否 | - | 3.12 |
+| `jjx` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `jk-jsonmodel` | 0.2026.5.17 | 其他 | 是 | - | 3.12 |
+| `jk_prettyprintobj` | 0.2026.6.14 | 其他 | 否 | - | 3.12 |
+| `jkey` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `jkh-c4` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `jkUnicode` | 2.6.0 | 其他 | 否 | - | 3.12 |
+| `jl-ecms-client` | 0.92.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `jlcpcb-search-mcp` | 1.2.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `jleechanorg-orchestration` | 0.1.96 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jleechanorg-pr-automation` | 0.2.179 | 其他 | 否 | - | 3.12 |
+| `jlsteenwyk-biokit` | 1.1.23 | 其他 | 否 | - | 3.12 |
+| `jmapc` | 0.3.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `jmarkov` | 0.3.13 | 其他 | 否 | - | 3.12 |
+| `jmcomic-ai` | 0.1.4 | AI 与机器学习 | 否 | - | 3.12 |
+| `jmespath` | 1.1.0 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jndataset-down` | 0.32.0 | 其他 | 否 | - | 3.12 |
+| `jneqsim` | 3.18.0 | 其他 | 否 | 2026-09-15 | 3.12 |
+| `jnjrender` | 1.2.1 | 其他 | 否 | 2026-08-06 | 3.12 |
+| `jntajis-python` | 0.1.0 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `job-defense-shield` | 1.3.2 | 其他 | 否 | - | 3.12 |
+| `job-description-ai-mcp` | 1.0.11 | AI 与机器学习 | 否 | - | 3.12 |
+| `job-sentinel` | 1.4.2 | 其他 | 否 | - | 3.12 |
+| `job-service-sdk` | 2.3.0 | 其他 | 否 | - | 3.12 |
+| `jobase` | 0.1.15 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `jobase` | 2.1.0 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `jobase` | 2.4.1 | 其他 | 否 | 2026-07-26 | 3.12 |
+| `jobase` | 3.2 | 其他 | 是 | 2026-07-26 | 3.12 |
+| `jobbernaut-sensei` | 0.5.3 | 其他 | 是 | - | 3.12 |
+| `jobescape-concierge` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `jobflow` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `jobflow-remote` | 1.0.1 | 其他 | 否 | - | 3.12 |
+| `joblib-stubs` | 1.5.3.1.20260117 | 开发工具与测试 | 否 | 2026-07-23 | 3.12 |
+| `jobqueues` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `johnnydep` | 2.1.0 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `johnsnowlabs` | 6.4.1 | 其他 | 否 | 2026-08-26 | 3.12 |
+| `jolt_docker` | 0.10.37 | 基础设施与云服务 | 否 | 2026-08-29 | 3.12 |
+| `joppy` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `joseki` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `josepy` | 2.2.0 | 其他 | 否 | - | 3.12 |
+| `jott-cli` | 0.8.3 | 其他 | 否 | - | 3.12 |
+| `joy-markdown-studio` | 3.9.29 | 其他 | 否 | - | 3.12 |
+| `joythief` | 0.10.0 | 其他 | 否 | - | 3.12 |
+| `jp_ndb_medicine` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `jp_tools` | 1.0.4 | 其他 | 否 | - | 3.12 |
+| `jpegtran-cffi-wheels` | 0.5.3.dev0 | 其他 | 是 | - | 3.12 |
+| `jpholiday` | 1.0.3 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jpipe-runner` | 3.5.3 | 其他 | 否 | - | 3.12 |
+| `jplephem` | 2.24 | 其他 | 否 | - | 3.12 |
+| `jpmml-mlflow` | 0.4.0 | AI 与机器学习 | 否 | - | 3.12 |
+| `jproperties` | 2.1.2 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jpyfig` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `jpylib-jyrgenn` | 2026.728.930 | 其他 | 是 | - | 3.12 |
+| `jpype1` | 1.5.0 | 其他 | 是 | - | 3.12 |
+| `jpype1` | 1.5.2 | 其他 | 是 | 2026-06-09 | 3.12 |
+| `jpype1` | 1.7.1 | 其他 | 是 | - | 3.12 |
+| `jq` | 1.10.0 | 其他 | 是 | - | 3.12 |
+| `jq` | 1.11.0 | 其他 | 是 | - | 3.12 |
+| `jq` | 1.12.0 | 其他 | 是 | 2026-08-18 | 3.12 |
+| `jq` | 1.7.0 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `jquants-api-client` | 2.4.0 | Web 与网络 | 否 | 2026-09-13 | 3.12 |
+| `jrnl` | 4.6 | 其他 | 否 | - | 3.12 |
+| `jrpyintroduction` | 0.3.10 | 其他 | 否 | - | 3.12 |
+| `jrpyprogramming` | 0.2.6 | 其他 | 否 | - | 3.12 |
+| `jrpytests` | 0.1.8 | 开发工具与测试 | 否 | - | 3.12 |
+| `jrpyvis` | 1.1.1 | 其他 | 否 | - | 3.12 |
+| `js2py-3-13` | 0.74.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `Js2Py-3.14` | 0.74.2 | 其他 | 否 | - | 3.12 |
+| `jsat` | 0.4.12 | 其他 | 否 | - | 3.12 |
+| `jsbeautifier` | 1.13.0 | 其他 | 否 | - | 3.12 |
+| `jsbeautifier` | 2.0.3 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jscc` | 0.5.0 | 其他 | 否 | - | 3.12 |
+| `jschema-to-python` | 1.2.3 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `jschon` | 0.11.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `jsf` | 0.11.2 | 其他 | 否 | - | 3.12 |
+| `jsharpe` | 0.6.3 | 其他 | 否 | - | 3.12 |
+| `jskim` | 0.2.5 | 其他 | 否 | - | 3.12 |
+| `jsm-user-services` | 2.7.0 | 其他 | 否 | - | 3.12 |
+| `jsmin` | 3.0.1 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `jsnake` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `json-2-postgres` | 0.3.5 | 数据库与存储 | 否 | - | 3.12 |
+| `json-advanced` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `json-ai-mcp` | 1.0.12 | AI 与机器学习 | 否 | - | 3.12 |
+| `json-any` | 2026.2 | 其他 | 否 | - | 3.12 |
+| `json-autocomplete` | 0.2.5 | 其他 | 是 | 2026-07-27 | 3.12, 3.13, 3.14, 3.15 |
+| `json-backed-dict` | 1.0.2 | 其他 | 否 | - | 3.12 |
+| `json-cpp2` | 0.0.101 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `json-delta` | 2.0.2 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `json-diff` | 1.5.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `json-duplicate-keys` | 2026.5.18 | 其他 | 否 | - | 3.12 |
+| `json-e` | 4.8.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `json-encoder` | 0.4.4 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `json-extract-pandas` | 0.1.13 | 数据科学与计算 | 否 | - | 3.12 |
+| `json-five` | 1.1.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `json-fix` | 1.0.2 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `json-flatten` | 0.3.1 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `json-flattener` | 0.1.9 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `JSON-log-formatter` | 1.2.1 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `json-logging` | 1.5.1 | 其他 | 否 | - | 3.12 |
+| `json-logic-qubit` | 0.9.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `json-logify` | 0.2.3 | 其他 | 否 | - | 3.12 |
+| `json-mapping-transformer` | 0.1.1 | AI 与机器学习 | 否 | - | 3.12 |
+| `json-memory` | 1.9.1 | 其他 | 否 | - | 3.12 |
+| `json-merge-patch` | 0.2 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `json-merge-patch` | 0.3.0 | 其他 | 否 | 2026-07-03 | 3.12 |
+| `json-multi-merge` | 0.3.1 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `json-normalize` | 1.1.0 | 其他 | 否 | 2026-07-16 | 3.12 |
+| `json-numpy` | 2.1.1 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `json-ref-dict` | 0.7.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `json-repair` | 0.61.4 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `json-rpc` | 1.15.0 | Web 与网络 | 否 | 2026-08-18 | 3.12 |
+| `json-schema-for-humans` | 1.5.1 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `json-schema-to-pydantic` | 0.4.11 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `json-source-map` | 1.0.5 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `json-spec` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `json-store` | 4.5 | 其他 | 否 | - | 3.12 |
+| `json-stream` | 2.5.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `json-stream-rs-tokenizer` | 0.4.17 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `json-stream-rs-tokenizer` | 0.5.3 | 其他 | 是 | 2026-09-10 | 3.12 |
+| `json-strong-typing` | 0.4.3 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `json-structure` | 0.8.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `json-to-parquet` | 0.1.1 | 数据科学与计算 | 是 | 2026-07-27 | 3.12, 3.13 |
+| `json-tools-rs` | 0.9.8 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `json-tricks` | 3.17.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `json-with-comments` | 1.2.10 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `json2rdf` | 86 | 其他 | 否 | - | 3.12 |
+| `json2table` | 1.1.5 | 其他 | 否 | 2026-07-14 | 3.12 |
+| `json2xml` | 7.1.0 | 其他 | 否 | 2026-09-10 | 3.12 |
+| `json5` | 0.15.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `json_database` | 1.0.4a1 | 数据库与存储 | 否 | 2026-09-14 | 3.12 |
+| `json_repair` | 0.63.3 | 其他 | 否 | - | 3.12 |
+| `json_schema_himarc` | 2.9.30 | 其他 | 否 | - | 3.12 |
+| `json_timeseries` | 0.1.7 | 数据科学与计算 | 否 | 2026-08-18 | 3.12 |
+| `json_to_many` | 0.6.0 | 其他 | 否 | - | 3.12 |
+| `jsonalias` | 0.1.2 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jsonapi-requests` | 0.8.0 | Web 与网络 | 否 | 2026-07-14 | 3.12 |
+| `jsonargparse` | - | 其他 | 否 | 2026-07-03 | 3.12 |
+| `jsonargparse` | 4.52.0 | 其他 | 否 | - | 3.12 |
+| `jsonasobj` | 1.3.1 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `jsonasobj2` | 1.0.4 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `jsonata` | 0.2.5 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `jsonata-python` | 0.7.0 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jsonavigator` | 1.3.0 | 其他 | 否 | - | 3.12 |
+| `jsonc-parser` | 1.1.5 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `jsoncomment` | 0.4.2 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `jsoncomparison` | 1.1.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jsoncompat` | 0.4.1 | 其他 | 是 | 2026-07-09 | 3.12 |
+| `jsoncompat-py` | 0.1.5 | 其他 | 是 | 2026-07-30 | 3.12 |
+| `jsonconversion` | 1.2.1 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jsondiff` | 2.2.1 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `jsonfield` | 3.2.0 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jsonformatter` | 0.3.4 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `jsonframe` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `JsonhPy` | 2.8 | 其他 | 否 | - | 3.12 |
+| `jsonify` | 0.5 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `jsonld-ex` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `jsonline` | 0.3.2 | 其他 | 否 | - | 3.12 |
+| `jsonlines` | 4.0.0 | 其他 | 否 | 2026-07-01 | 3.12 |
+| `jsonlitedb` | 0.5.4 | 其他 | 否 | - | 3.12 |
+| `jsonloader` | 0.9.2 | 其他 | 否 | 2026-08-29 | 3.12 |
+| `jsonlogic-rs` | 0.5.0 | 其他 | 是 | 2026-08-06 | 3.12 |
+| `jsonmerge` | 1.9.2 | 其他 | 否 | 2026-08-19 | 3.12 |
+| `jsonnet` | 0.21.0 | 其他 | 是 | 2026-09-13 | 3.12 |
+| `jsonnet` | 0.22.0 | 其他 | 是 | 2026-07-16 | 3.13, 3.14, 3.15 |
+| `jsonobject` | 2.3.1 | 其他 | 是 | 2026-07-22 | 3.12 |
+| `jsonpatch` | 1.33 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jsonpatch` | 1.35 | 其他 | 否 | - | 3.12 |
+| `jsonpath` | 0.82 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jsonpath` | 0.82.2 | 其他 | 否 | 2026-08-14 | 3.12 |
+| `jsonpath-ng` | 1.8.0 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `jsonpath-python` | 1.1.6 | 其他 | 否 | 2026-07-12 | 3.12 |
+| `jsonpath-rfc9535` | 1.0.0 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `jsonpath-rs` | 0.1.9 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `jsonpath-rust-bindings` | 1.1.1 | 其他 | 是 | 2026-07-09 | 3.12, 3.13, 3.14, 3.15 |
+| `jsonpath-rw` | 1.4.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jsonpickle` | 4.1.2 | 其他 | 否 | 2026-07-15 | 3.12 |
+| `jsonpickle` | 5.0.0rc2 | 其他 | 否 | - | 3.12 |
+| `jsonpointer` | 3.1.1 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `JsonPreprocessor` | 0.12.0 | 其他 | 否 | - | 3.12 |
+| `jsonquerylang` | 2.1.0 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `jsonquotefixer` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `jsonref` | 1.1.0 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `jsonreflow` | 0.8.0 | 其他 | 否 | - | 3.12 |
+| `jsonresolver` | 0.5.2 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `jsonrpcclient` | 4.0.3 | 其他 | 否 | 2026-07-09 | 3.12 |
+| `jsonrpclib` | 0.2.1 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `jsonrpclib-pelix` | 1.2.0 | 其他 | 否 | - | 3.12 |
+| `jsonrpcpeer` | 0.2.0 | 其他 | 否 | - | 3.12 |
+| `jsonrpcserver` | 5.0.9 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `jsons` | 1.6.3 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `jsonschema` | 4.26.0 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `jsonschema-fast` | 1.0.1 | 其他 | 是 | - | 3.12 |
+| `jsonschema-gentypes` | 2.13.0 | 其他 | 否 | 2026-06-30 | 3.12 |
+| `jsonschema-markdown` | 2026.5.0 | 其他 | 否 | 2026-08-25 | 3.12 |
+| `jsonschema-markdown` | 2026.8.0 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `jsonschema-path` | 0.5.0 | 其他 | 否 | 2026-08-11 | 3.12 |
+| `jsonschema-pydantic` | 0.6 | 其他 | 否 | 2026-07-06 | 3.12 |
+| `jsonschema-pydantic-converter` | 0.4.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `jsonschema-rs` | 0.19.1 | 其他 | 是 | 2026-09-11 | 3.12 |
+| `jsonschema-rs` | 0.37.4 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `jsonschema-rs` | 0.57.1 | 其他 | 是 | - | 3.12 |
+| `jsonschema-specifications` | 2025.9.1 | 其他 | 否 | 2026-07-10 | 3.12 |
+| `jsonschema_rs` | 0.33.0 | 其他 | 是 | - | 3.12 |
+| `jsonschema_rs` | 0.49.9 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `jsonschema_rs` | 0.51.0 | 其他 | 是 | 2026-08-30 | 3.12 |
+| `jsonseq` | 1.0.0 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jsonshift` | 3.5.0 | 其他 | 否 | - | 3.12 |
+| `jsonslicer` | 0.1.8 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `jsonstreams` | 0.6.0 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `jsonsubschema` | 0.0.8 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `jsontemplates` | 0.1.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `JsonWalker` | 1.2.2 | 其他 | 是 | - | 3.12 |
+| `jsql` | 1 | 其他 | 否 | - | 3.12 |
+| `jsql` | 1.0 | 其他 | 否 | 2026-08-07 | 3.12 |
+| `jsrc` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `jstyleson` | 0.0.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `jt_pyrvo23d` | 0.1.6 | 其他 | 是 | 2026-09-09 | 3.12 |
+| `jtable` | 0.12.17 | 其他 | 否 | - | 3.12 |
+| `jtoken` | 0.3.4 | 其他 | 否 | - | 3.12 |
+| `jtop-installer` | 0.1.5 | 其他 | 否 | - | 3.12 |
+| `jua` | 0.41.0 | 其他 | 否 | 2026-08-27 | 3.12 |
+| `jubeatools` | 3.0.1 | 其他 | 否 | - | 3.12 |
+| `jubilant` | 1.11.0 | 其他 | 否 | 2026-07-13 | 3.12 |
+| `judgeval` | 1.2.0 | 其他 | 否 | 2026-07-25 | 3.12 |
+| `judo-framework` | 1.6.10 | 其他 | 否 | - | 3.12 |
+| `judoscale` | 1.13.4 | 其他 | 否 | 2026-09-13 | 3.12 |
+| `judy` | 2.0.7 | 其他 | 是 | 2026-08-25 | 3.12, 3.13, 3.14, 3.15 |
+| `juffi` | 0.6.0 | 其他 | 是 | - | 3.12 |
+| `jugaad-data` | 0.35.2 | 数据科学与计算 | 否 | 2026-09-15 | 3.12 |
+| `jugaadlang` | 1.1.5 | 其他 | 否 | - | 3.12 |
+| `juham-automation` | 0.2.25 | 其他 | 否 | - | 3.12 |
+| `juham-shelly` | 0.1.20 | 其他 | 否 | - | 3.12 |
+| `juice-scheduler` | 0.0.2a5 | 基础设施与云服务 | 否 | - | 3.12 |
+| `juicefs-bin` | 1.4.1 | 其他 | 是 | - | 3.12 |
+| `juju` | 3.6.1.3 | 其他 | 否 | - | 3.12 |
+| `juliapkg` | 0.1.24 | 其他 | 否 | 2026-07-08 | 3.12 |
+| `julius` | 0.2.8 | 其他 | 否 | 2026-08-04 | 3.12 |
+| `jumanji` | 1.1.2 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `jumeaux` | 6.1.7 | 其他 | 否 | - | 3.12 |
+| `jump-consistent-hash` | 3.5.2 | 其他 | 是 | 2026-07-27 | 3.12 |
+| `jumpssh` | 1.6.5 | Web 与网络 | 否 | 2026-07-21 | 3.12 |
+| `jumpstarter` | 0.8.1 | 其他 | 否 | - | 3.12 |
+| `junction-api-sdk` | 0.0.1 | Web 与网络 | 否 | 2026-08-29 | 3.12 |
+| `junction-python` | 0.3.3 | 其他 | 是 | 2026-08-15 | 3.12 |
+| `june-bench` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `junit-xml` | 1.9 | 其他 | 否 | 2026-08-18 | 3.12 |
+| `junit-xml-2` | 1.9 | 其他 | 否 | 2026-07-04 | 3.12 |
+| `junit2html` | 31.1.4 | 其他 | 否 | 2026-08-05 | 3.12 |
+| `junitparser` | 5.0.1 | 其他 | 否 | 2026-07-11 | 3.12 |
+| `junos-eznc` | 2.8.2 | 其他 | 否 | - | 3.12 |
+| `jupiterone` | 2.3.0 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `jupysql` | 0.11.1 | 其他 | 否 | 2026-09-09 | 3.12 |
+| `jupysql-plugin` | 0.4.5 | 其他 | 否 | - | 3.12 |
+| `jupyter-analysis-tools` | 1.7.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-archive` | 3.4.0 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `jupyter-bokeh` | 4.1.0 | 数据科学与计算 | 否 | 2026-08-11 | 3.12 |
+| `jupyter-builder` | 1.1.0 | 数据科学与计算 | 否 | 2026-07-15 | 3.12 |
+| `jupyter-codeserver2-proxy` | 0.1.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-collaboration-ui` | 2.4.1 | 数据科学与计算 | 否 | 2026-07-15 | 3.12 |
+| `jupyter-core` | 5.9.1 | 数据科学与计算 | 否 | 2026-07-10 | 3.12 |
+| `jupyter-deploy` | 0.6.7 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-docprovider` | 3.0.2 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `jupyter-events` | 0.12.1 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `jupyter-highlight-selected-word` | 0.2.0 | 数据科学与计算 | 否 | 2026-07-05 | 3.12 |
+| `jupyter-jcli` | 0.7.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-leaflet` | 0.20.0 | 数据科学与计算 | 否 | 2026-07-06 | 3.12 |
+| `jupyter-loopback` | 0.3.3 | 数据科学与计算 | 否 | 2026-09-14 | 3.12 |
+| `jupyter-matlab-proxy` | 0.19.1 | 数据科学与计算 | 否 | 2026-09-15 | 3.12 |
+| `jupyter-repo2docker` | 2026.4.0 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `jupyter-resource-usage` | 1.2.1 | 数据科学与计算 | 否 | 2026-07-23 | 3.12 |
+| `jupyter-scatter` | 1.0.1 | 数据科学与计算 | 否 | 2026-08-31 | 3.12 |
+| `jupyter-server-mathjax` | 0.2.6 | 数据科学与计算 | 否 | 2026-08-25 | 3.12 |
+| `jupyter-server-signaling` | 0.3.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-server-terminals` | 0.5.4 | 数据科学与计算 | 否 | 2026-07-11 | 3.12 |
+| `jupyter-server-ydoc` | 3.0.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter-telemetry` | 0.1.0 | 数据科学与计算 | 否 | 2026-06-30 | 3.12 |
+| `jupyter-ui-poll` | 1.1.0 | 数据科学与计算 | 否 | 2026-07-07 | 3.12 |
+| `jupyter-ydoc` | 4.1.1 | 数据科学与计算 | 否 | 2026-07-25 | 3.12 |
+| `jupyter_ai` | 3.2.0 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `jupyter_ai_jupyternaut` | 0.1.0b1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_ai_magic_commands` | 0.0.4 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_ai_persona_manager` | 0.2.0a2 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `jupyter_ai_tools` | 0.6.1 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `jupyter_ascend_theme` | 0.19.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_bbox_widget` | 0.7.0 | 数据科学与计算 | 否 | 2026-08-25 | 3.12 |
+| `jupyter_chat_components` | 0.6.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_client` | 8.10.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_mcp_tools` | 0.1.7 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `jupyter_nbmodel_client` | 1.5.1 | 数据科学与计算 | 否 | 2026-08-25 | 3.12 |
+| `jupyter_positron_server` | 0.0.5 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_secrets_manager` | 0.5.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_server` | 2.21.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_server_documents` | 0.3.3 | 数据科学与计算 | 否 | 2026-09-14 | 3.12 |
+| `jupyter_server_fileid` | 0.9.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyter_server_mcp` | 0.3.0a0 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `jupyter_webrtc_provider` | 0.3.9 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterbook_patches` | 1.15.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `JupyterChatbook` | 0.1.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterhealth-client` | 0.4.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab` | 4.5.8 | 数据科学与计算 | 是 | 2026-06-17 | 3.12 |
+| `jupyterlab-js` | 4.6.2 | 数据科学与计算 | 否 | 2026-08-29 | 3.12 |
+| `jupyterlab-pygments` | 0.3.0 | 数据科学与计算 | 否 | 2026-07-11 | 3.12 |
+| `jupyterlab-widgets` | 3.0.16 | 数据科学与计算 | 否 | 2026-07-11 | 3.12 |
+| `jupyterlab_advanced_image_viewer_extension` | 1.0.11 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_basic_terminal_extension` | 1.0.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_claude_code_extension` | 1.2.73 | 数据科学与计算 | 否 | 2026-08-28 | 3.12 |
+| `jupyterlab_code_formatter` | 3.1.0 | 数据科学与计算 | 否 | 2026-09-09 | 3.12 |
+| `jupyterlab_colourful_tab_extension` | 1.1.16 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_commands_toolkit` | 0.1.6 | 数据科学与计算 | 否 | 2026-09-13 | 3.12 |
+| `jupyterlab_diff` | 0.7.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_edit_markdown_at_content_extension` | 1.0.17 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_epub` | 0.1.5 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_export_markdown_extension` | 1.6.23 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_export_svg_as_png_extension` | 1.1.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_github_markdown_alerts_extension` | 1.0.21 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_h5web` | 12.8.0 | 数据科学与计算 | 否 | 2026-09-17 | 3.12 |
+| `jupyterlab_hide_code` | 4.1.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_hub_credit_extension` | 0.3.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_judge` | 1.31.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_llm_assistant` | 0.1.6 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_mermaid_latest_extension` | 1.0.7 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_myst` | 2.7.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_myst_revealjs` | 1.5.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_niivue` | 0.2.8.dev111 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_nvidia_nsight` | 1.0.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_refresh_view_extension` | 1.2.28 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_resource_tracker` | 0.2.25 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_search_replace` | 1.1.3 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_server` | 2.28.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_share_files_extension` | 1.2.40 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_sql_editor` | 1.10.0 | 数据库与存储 | 否 | - | 3.12 |
+| `jupyterlab_terminal_clipboard_extension` | 1.0.8 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_terminal_cpr_escape_fix` | 1.0.14 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_terminal_show_in_file_browser_extension` | 1.0.26 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_trash_mgmt_extension` | 1.1.9 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_urdf` | 0.7.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlab_vscode_icons_extension` | 1.1.108 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlite-pdf-exporter` | 0.4.0 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyterlmod` | 5.3.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupytext-notebook-helper` | 0.4.1 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupytutor` | 0.4.1 | 其他 | 否 | - | 3.12 |
+| `jupyverse` | 0.14.15 | 其他 | 否 | 2026-09-16 | 3.12 |
+| `jupyverse-api` | 0.15.3 | Web 与网络 | 否 | 2026-08-28 | 3.12 |
+| `jupyverse-auth` | 0.2.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-file-id` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-file-watcher` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-frontend` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-jupyterlab` | 0.1.2 | 数据科学与计算 | 否 | - | 3.12 |
+| `jupyverse-kernel` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-kernels` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jupyverse-lab` | 0.3.1 | 其他 | 否 | - | 3.12 |
+| `jupyverse-login` | 0.1.2 | 其他 | 否 | - | 3.12 |
+| `jurigged` | 0.6.1 | 其他 | 否 | 2026-08-08 | 3.12 |
+| `juscraper` | 0.3.0 | 其他 | 否 | - | 3.12 |
+| `just` | 0.8.165 | 其他 | 否 | 2026-07-31 | 3.12 |
+| `just-bin` | 1.58.0 | 其他 | 是 | - | 3.12 |
+| `just-buildit` | 0.3.10 | 其他 | 否 | - | 3.12 |
+| `just-cdb` | 0.5.0 | 其他 | 是 | - | 3.12 |
+| `just-playback` | 0.1.8 | 其他 | 是 | 2026-07-28 | 3.12 |
+| `just-py-bash` | 3.1.0 | 其他 | 否 | - | 3.12 |
+| `justext` | 3.0.2 | 其他 | 否 | 2026-07-05 | 3.12 |
+| `justhtml` | 3.11.1 | 其他 | 否 | 2026-09-14 | 3.12 |
+| `justllms` | 2.1.10 | 其他 | 否 | - | 3.12 |
+| `justoneapi` | 3.0.57 | 其他 | 否 | 2026-09-17 | 3.12 |
+| `jutility` | 0.0.30 | 其他 | 否 | - | 3.12 |
+| `juwunit` | 0.1.4 | 其他 | 是 | - | 3.12 |
+| `juxtapy` | 0.5.1 | 其他 | 否 | - | 3.12 |
+| `jvdeploy` | 0.1.7 | 其他 | 否 | - | 3.12 |
+| `jvim` | 0.7.4 | 其他 | 否 | - | 3.12 |
+| `jwatchsync` | 1.0.0 | 其他 | 否 | - | 3.12 |
+| `jwcrypto` | 1.5.8 | 其他 | 否 | 2026-07-02 | 3.12 |
+| `jwlib` | 1.1.2 | 其他 | 否 | - | 3.12 |
+| `jwm.robotstxt` | 1.0.8 | 其他 | 是 | 2026-08-25 | 3.12 |
+| `jwskate` | 0.12.2 | 其他 | 否 | - | 3.12 |
+| `jwt` | 1.4.0 | Web 与网络 | 否 | - | 3.12 |
+| `jwt-ai-mcp` | 1.0.10 | AI 与机器学习 | 否 | - | 3.12 |
+| `jwtoxide` | 0.2.0 | 开发工具与测试 | 是 | 2026-07-27 | 3.12 |
+| `jx` | 0.13.0 | 其他 | 否 | - | 3.12 |
+| `jxlpy` | 0.9.5 | 其他 | 是 | - | 3.12 |
+| `jxmlease` | 1.0.3 | 其他 | 否 | 2026-07-07 | 3.12 |
+| `jxORM` | 0.3.7 | 其他 | 否 | - | 3.12 |
+| `jyhelper` | 26.8.20.0 | 其他 | 否 | 2026-08-28 | 3.12 |
+| `jyotichart` | 6.0.1 | 其他 | 否 | - | 3.12 |
+| `jyotishganit` | 0.1.3 | 其他 | 否 | - | 3.12 |
+| `jzhou_utils` | 0.2.0 | 其他 | 否 | - | 3.12 |

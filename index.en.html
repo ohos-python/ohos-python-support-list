@@ -166,11 +166,11 @@
     th { padding: 11px 16px; background: #f0f3f5; color: #465264; text-align: left; font-size: 12px; font-weight: 650; }
     td { height: 49px; padding: 9px 16px; border-top: 1px solid var(--line-soft); font-size: 13px; vertical-align: middle; }
     tbody tr:hover { background: #f9fbfc; }
-    .col-name { width: 29%; }
-    .col-version { width: 17%; }
-    .col-category { width: 20%; }
-    .col-status { width: 16%; }
-    .col-date { width: 18%; }
+    .col-name { width: 25%; }
+    .col-version { width: 13%; }
+    .col-category { width: 16%; }
+    .col-status { width: 14%; }
+    .col-date { width: 14%; }
     .package-name { overflow-wrap: anywhere; color: #17202a; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; }
     .version { overflow-wrap: anywhere; color: #4d5968; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .date { color: #596577; font-variant-numeric: tabular-nums; }
@@ -221,9 +221,9 @@
       .select-filter select { flex: 1; min-width: 0; }
       .letter-nav { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 5px; scrollbar-width: thin; }
       .letter-nav button { flex: 0 0 auto; }
-      .col-name { width: 42%; }
-      .col-category { width: 31%; }
-      .col-status { width: 27%; }
+      .col-name { width: 30%; }
+      .col-category { width: 23%; }
+      .col-status { width: 20%; }
       .col-version, td.version, .col-date, td.date { display: none; }
       th, td { padding-left: 10px; padding-right: 10px; }
       .category-badge { padding-left: 5px; padding-right: 5px; font-size: 10px; line-height: 1.25; white-space: normal; }
@@ -281,7 +281,7 @@
 
       <div class="table-frame">
         <table id="resultTable">
-          <thead><tr><th class="col-name">Package</th><th class="col-version">Version</th><th class="col-category">Category</th><th class="col-status">HarmonyOS artifact repository</th><th class="col-date">Last successful build</th></tr></thead>
+          <thead><tr><th class="col-name">Package</th><th class="col-version">Version</th><th class="col-category">Category</th><th class="col-status">HarmonyOS artifact repository</th><th class="col-date">Last successful build</th><th>Supported Python versions</th></tr></thead>
           <tbody id="resultBody"></tbody>
         </table>
         <div class="empty" id="emptyState"><strong>No matching packages</strong><span>Try another search term, category or repository filter.</span></div>
@@ -394,7 +394,7 @@
           ? '<span class="badge badge-adapted">Yes</span>'
           : '<span class="badge badge-direct">No</span>';
         const category = `<span class="category-badge category-${escapeHtml(pkg.category)}">${escapeHtml(categoryLabel(pkg.category))}</span>`;
-        return `<tr><td class="package-name">${escapeHtml(pkg.name)}</td><td class="version">${escapeHtml(pkg.version)}</td><td>${category}</td><td>${badge}</td><td class="date">${escapeHtml(pkg.completed_at)}</td></tr>`;
+        return `<tr><td class="package-name">${escapeHtml(pkg.name)}</td><td class="version">${escapeHtml(pkg.version)}</td><td>${category}</td><td>${badge}</td><td class="date">${escapeHtml(pkg.completed_at)}</td><td>${escapeHtml((pkg.python_versions || []).join(", ") || "Unverified")}</td></tr>`;
       }).join("");
 
       const modeLabel = state.searchMode === "exact" ? "Exact" : "Partial";
@@ -563,6 +563,11 @@
     }
     elements.prev.addEventListener("click", () => changePage(-1));
     elements.next.addEventListener("click", () => changePage(1));
+    const initialQuery = new URLSearchParams(location.search).get("q");
+    if (initialQuery) {
+      state.query = initialQuery.trim();
+      elements.input.value = state.query;
+    }
     init();
   </script>
 </body>
