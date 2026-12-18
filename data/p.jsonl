@@ -330,7 +330,7 @@
 {"id":18834,"name":"passagemath-cliquer","version":"10.8.7","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12"]}
 {"id":10238,"name":"passagemath-cmr","version":"10.8.7","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12"]}
 {"id":18835,"name":"passagemath-combinat","version":"10.8.7","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12","3.13","3.14"]}
-{"id":18257,"name":"passagemath-conf","version":"10.8.7","adapted":true,"completed_at":"2026-08-18","category":"other","python_versions":["3.12","3.13","3.14"]}
+{"id":18257,"name":"passagemath-conf","version":"10.8.7","adapted":true,"completed_at":"2026-08-18","category":"other","python_versions":["3.12"]}
 {"id":52413,"name":"passagemath-conf","version":"10.8.9","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":18836,"name":"passagemath-coxeter3","version":"10.8.9","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12"]}
 {"id":42365,"name":"passagemath-database-cunningham","version":"10.8.10rc1","adapted":false,"completed_at":"-","category":"database","python_versions":["3.12"]}
@@ -1321,7 +1321,7 @@
 {"id":49700,"name":"pl_build","version":"1.5.1","adapted":false,"completed_at":"-","category":"dev-test","python_versions":["3.12"]}
 {"id":53545,"name":"place-integration-api","version":"0.2.4","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":2729,"name":"placebo","version":"0.10.0","adapted":false,"completed_at":"2026-07-07","category":"other","python_versions":["3.12"]}
-{"id":6718,"name":"placeholder","version":"1.6","adapted":true,"completed_at":"2026-08-18","category":"other","python_versions":["3.13","3.14","3.15"]}
+{"id":6718,"name":"placeholder","version":"1.6","adapted":true,"completed_at":"2026-08-18","category":"other","python_versions":["3.13"]}
 {"id":32614,"name":"plaidcloud-config","version":"0.1.67","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":30767,"name":"plaidcloud-rpc","version":"1.15.0","adapted":false,"completed_at":"2026-09-17","category":"web-network","python_versions":["3.12"]}
 {"id":30768,"name":"plaidcloud-utilities","version":"1.31.1","adapted":false,"completed_at":"2026-09-16","category":"other","python_versions":["3.12"]}
@@ -1675,7 +1675,7 @@
 {"id":30819,"name":"polars-simed","version":"0.4.0","adapted":true,"completed_at":"2026-09-13","category":"data-science","python_versions":["3.12"]}
 {"id":6411,"name":"polars-splines","version":"0.1.2","adapted":true,"completed_at":"2026-07-27","category":"data-science","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":40031,"name":"polars-statistics","version":"0.6.0","adapted":true,"completed_at":"-","category":"data-science","python_versions":["3.12"]}
-{"id":32037,"name":"polars-strsim","version":"0.2.5","adapted":true,"completed_at":"2026-08-16","category":"data-science","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":32037,"name":"polars-strsim","version":"0.2.5","adapted":true,"completed_at":"2026-08-16","category":"data-science","python_versions":["3.12"]}
 {"id":26811,"name":"polars_ds","version":"0.12.1","adapted":true,"completed_at":"2026-09-09","category":"data-science","python_versions":["3.12"]}
 {"id":47182,"name":"polars_expr_transformer","version":"0.5.7","adapted":false,"completed_at":"-","category":"data-science","python_versions":["3.12"]}
 {"id":55626,"name":"polarticks","version":"0.7.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -1997,7 +1997,7 @@
 {"id":1361,"name":"prettierfier","version":"1.0.3","adapted":false,"completed_at":"2026-07-04","category":"other","python_versions":["3.12"]}
 {"id":57503,"name":"pretty-confusion-matrix","version":"0.8.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":1362,"name":"pretty-html-table","version":"0.9.16","adapted":false,"completed_at":"2026-07-04","category":"other","python_versions":["3.12"]}
-{"id":54635,"name":"pretty-mod","version":"0.2.3","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":54635,"name":"pretty-mod","version":"0.2.3","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13"]}
 {"id":23585,"name":"pretty_midi","version":"0.2.11","adapted":false,"completed_at":"2026-08-28","category":"other","python_versions":["3.12"]}
 {"id":20537,"name":"prettyconf","version":"3.0.1","adapted":false,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}
 {"id":6423,"name":"prettypretty","version":"0.12.0","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.13","3.14","3.15"]}
@@ -2358,7 +2358,7 @@
 {"id":58554,"name":"pStar-cli","version":"1.0.5","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":15229,"name":"psutil","version":"5.9.5","adapted":true,"completed_at":"2026-08-16","category":"system-cloud","python_versions":["3.12"]}
 {"id":15230,"name":"psutil","version":"6.0.0","adapted":true,"completed_at":"2026-08-16","category":"system-cloud","python_versions":["3.12"]}
-{"id":29,"name":"psutil","version":"7.2.2","adapted":true,"completed_at":"2026-06-06","category":"system-cloud","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":29,"name":"psutil","version":"7.2.2","adapted":true,"completed_at":"2026-06-06","category":"system-cloud","python_versions":["3.12","3.14","3.15"]}
 {"id":3888,"name":"psutil-home-assistant","version":"0.0.1","adapted":false,"completed_at":"2026-07-12","category":"system-cloud","python_versions":["3.12"]}
 {"id":30858,"name":"psutils","version":"3.3.16","adapted":false,"completed_at":"2026-09-15","category":"system-cloud","python_versions":["3.12"]}
 {"id":40081,"name":"psuuas-lingo","version":"1.7.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -2656,7 +2656,7 @@
 {"id":49706,"name":"py-algorand-sdk","version":"2.12.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":34647,"name":"py-allspice","version":"4.2.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":25830,"name":"py-altdns","version":"1.0.2","adapted":false,"completed_at":"2026-09-09","category":"web-network","python_versions":["3.12"]}
-{"id":20555,"name":"py-anycase","version":"0.1.0","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":20555,"name":"py-anycase","version":"0.1.0","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12","3.13"]}
 {"id":30869,"name":"py-aosmith","version":"1.0.18","adapted":false,"completed_at":"2026-09-13","category":"other","python_versions":["3.12"]}
 {"id":40100,"name":"py-appsheet","version":"0.3.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":32050,"name":"py-arkworks-bls12381","version":"0.5.0","adapted":true,"completed_at":"2026-08-16","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
@@ -2876,7 +2876,7 @@
 {"id":35421,"name":"pyado","version":"0.9.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":20567,"name":"pyaedt","version":"1.4.0","adapted":false,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}
 {"id":48493,"name":"pyaerial","version":"1.1.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":2359,"name":"pyaes","version":"1.6.1","adapted":true,"completed_at":"2026-08-14","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":2359,"name":"pyaes","version":"1.6.1","adapted":true,"completed_at":"2026-08-14","category":"other","python_versions":["3.12"]}
 {"id":50752,"name":"pyaesa","version":"1.2.6","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":51828,"name":"pyAesCrypt","version":"6.1.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":40118,"name":"pyaether","version":"0.4.26","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -3268,7 +3268,7 @@
 {"id":33741,"name":"pyconverters-pyexcel","version":"1.8.53","adapted":false,"completed_at":"-","category":"office","python_versions":["3.12"]}
 {"id":33189,"name":"pyconverters-pyword","version":"1.6.48","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":25837,"name":"pyconverters-whisperx","version":"1.8.47","adapted":false,"completed_at":"2026-09-09","category":"other","python_versions":["3.12"]}
-{"id":18875,"name":"pycooldown","version":"0.1.0b11","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":18875,"name":"pycooldown","version":"0.1.0b11","adapted":true,"completed_at":"2026-08-19","category":"other","python_versions":["3.12"]}
 {"id":55930,"name":"pycooltext-api","version":"0.1.2","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":56404,"name":"pycord-rest-bot","version":"0.3.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":60800,"name":"pyCoReGraph","version":"0.0.1a5","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -3291,7 +3291,7 @@
 {"id":58574,"name":"pycraft-tools","version":"1.1.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":1814,"name":"pycrashreport","version":"2.0.0","adapted":false,"completed_at":"2026-07-05","category":"other","python_versions":["3.12"]}
 {"id":30896,"name":"pycrate","version":"0.8.1","adapted":false,"completed_at":"2026-09-13","category":"other","python_versions":["3.12"]}
-{"id":6456,"name":"pycrc32","version":"0.3.0","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":6456,"name":"pycrc32","version":"0.3.0","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.12","3.13"]}
 {"id":36735,"name":"pycrdfcli","version":"1.7","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":30897,"name":"pycrdt","version":"0.13.1","adapted":true,"completed_at":"2026-09-12","category":"other","python_versions":["3.12"]}
 {"id":3413,"name":"pycrdt","version":"0.14.1","adapted":true,"completed_at":"2026-07-09","category":"other","python_versions":["3.12"]}
@@ -6132,7 +6132,7 @@
 {"id":31076,"name":"pywiim","version":"2.3.6","adapted":false,"completed_at":"2026-09-14","category":"other","python_versions":["3.12"]}
 {"id":52510,"name":"PyWinBox","version":"0.7","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":52511,"name":"pywincalc","version":"3.3.1","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":6838,"name":"pywincode","version":"0.1.0","adapted":true,"completed_at":"2026-07-28","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":6838,"name":"pywincode","version":"0.1.0","adapted":true,"completed_at":"2026-07-28","category":"other","python_versions":["3.12","3.13"]}
 {"id":54745,"name":"pywinmake","version":"0.5.11","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":22972,"name":"pywinrm","version":"0.5.0","adapted":false,"completed_at":"2026-08-27","category":"other","python_versions":["3.12"]}
 {"id":8053,"name":"pywire","version":"0.14.4","adapted":false,"completed_at":"2026-07-31","category":"other","python_versions":["3.12"]}
@@ -6168,7 +6168,7 @@
 {"id":33775,"name":"pyxel_sim","version":"3.0.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":5086,"name":"pyxero","version":"0.9.5","adapted":false,"completed_at":"2026-07-17","category":"other","python_versions":["3.12"]}
 {"id":31078,"name":"pyxform","version":"4.5.0","adapted":false,"completed_at":"2026-09-15","category":"other","python_versions":["3.12"]}
-{"id":3449,"name":"pyxirr","version":"0.10.8","adapted":true,"completed_at":"2026-07-09","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":3449,"name":"pyxirr","version":"0.10.8","adapted":true,"completed_at":"2026-07-09","category":"other","python_versions":["3.12","3.13","3.14"]}
 {"id":34707,"name":"pyxle-framework","version":"0.8.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":40772,"name":"pyxle-langkit","version":"0.3.5","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":20726,"name":"pyxll","version":"5.12.4","adapted":false,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}

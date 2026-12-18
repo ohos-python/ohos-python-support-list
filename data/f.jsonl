@@ -1183,7 +1183,7 @@
 {"id":55248,"name":"flavortui","version":"1.0.4","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":4804,"name":"flawfinder","version":"2.0.20","adapted":false,"completed_at":"2026-07-16","category":"other","python_versions":["3.12"]}
 {"id":34268,"name":"flaxkv2","version":"0.3.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":6049,"name":"flaxlib","version":"0.0.1a1","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":6049,"name":"flaxlib","version":"0.0.1a1","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.12","3.13"]}
 {"id":43640,"name":"flaxon","version":"0.2.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":20226,"name":"flay","version":"0.1.0a2","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}
 {"id":59820,"name":"fldigi-mcp","version":"0.1.4","adapted":false,"completed_at":"-","category":"ai-ml","python_versions":["3.12"]}
@@ -1474,7 +1474,7 @@
 {"id":29931,"name":"fontPens","version":"0.4.0","adapted":false,"completed_at":"2026-09-13","category":"other","python_versions":["3.12"]}
 {"id":20234,"name":"fonts","version":"0.1.0","adapted":false,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}
 {"id":47819,"name":"fontstack","version":"0.3.8","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":45600,"name":"fonttools","version":"4.65.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":45600,"name":"fonttools","version":"4.65.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":24851,"name":"foodeo-core","version":"1.0.7","adapted":false,"completed_at":"2026-08-30","category":"other","python_versions":["3.12"]}
 {"id":39191,"name":"foodforthought-cli","version":"0.6.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":55948,"name":"foothold-sitac","version":"0.5.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}

@@ -1373,7 +1373,7 @@
 {"id":51743,"name":"mini-apigw","version":"0.0.28","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":40649,"name":"mini-code-cli","version":"0.0.8.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":56285,"name":"mini-pi","version":"0.4.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":24311,"name":"mini-racer","version":"0.14.1","adapted":true,"completed_at":"2026-08-29","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":24311,"name":"mini-racer","version":"0.14.1","adapted":true,"completed_at":"2026-08-29","category":"other","python_versions":["3.12"]}
 {"id":44801,"name":"mini-swe-agent","version":"2.4.6","adapted":false,"completed_at":"-","category":"ai-ml","python_versions":["3.12"]}
 {"id":15199,"name":"miniaudio","version":"1.71","adapted":true,"completed_at":"2026-08-15","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":15200,"name":"MiniballCpp","version":"0.2.3","adapted":true,"completed_at":"2026-08-15","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
@@ -2126,9 +2126,9 @@
 {"id":53744,"name":"mpss-tools-36","version":"2026.6","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":30535,"name":"mpxj","version":"16.7.0","adapted":false,"completed_at":"2026-09-14","category":"other","python_versions":["3.12"]}
 {"id":46577,"name":"mpxpy","version":"0.0.21","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":7964,"name":"mpy-cross-v5","version":"1.1.2","adapted":true,"completed_at":"2026-07-31","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":7964,"name":"mpy-cross-v5","version":"1.1.2","adapted":true,"completed_at":"2026-07-31","category":"other","python_versions":["3.12"]}
 {"id":6271,"name":"mpy-cross-v6","version":"1.1.2","adapted":true,"completed_at":"2026-07-27","category":"other","python_versions":["3.12"]}
-{"id":22857,"name":"mpy-cross-v6.1","version":"1.1.2","adapted":true,"completed_at":"2026-08-27","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":22857,"name":"mpy-cross-v6.1","version":"1.1.2","adapted":true,"completed_at":"2026-08-27","category":"other","python_versions":["3.12"]}
 {"id":15204,"name":"mpy-cross-v6.2","version":"1.1.1","adapted":true,"completed_at":"2026-08-15","category":"other","python_versions":["3.12"]}
 {"id":30536,"name":"mpy-cross-v6.3","version":"1.1.1","adapted":true,"completed_at":"2026-09-15","category":"other","python_versions":["3.13","3.14","3.15"]}
 {"id":27074,"name":"mpy_cross","version":"1.30.0rc0.post2","adapted":true,"completed_at":"2026-09-09","category":"other","python_versions":["3.12"]}

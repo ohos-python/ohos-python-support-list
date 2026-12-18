@@ -906,7 +906,7 @@
 {"id":47486,"name":"blocksat-cli","version":"2.5.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":44449,"name":"blogmore","version":"2.44.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":59289,"name":"blogsimi","version":"0.0.7","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":5696,"name":"blokus-engine","version":"0.3.6","adapted":true,"completed_at":"2026-07-25","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":5696,"name":"blokus-engine","version":"0.3.6","adapted":true,"completed_at":"2026-07-25","category":"other","python_versions":["3.12","3.13"]}
 {"id":56839,"name":"blondie-types","version":"0.3.2","adapted":false,"completed_at":"-","category":"dev-test","python_versions":["3.12"]}
 {"id":52223,"name":"bloock","version":"2.9.8","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":22180,"name":"bloom","version":"0.14.3","adapted":false,"completed_at":"2026-08-26","category":"other","python_versions":["3.12"]}

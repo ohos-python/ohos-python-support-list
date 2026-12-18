@@ -1076,7 +1076,7 @@
 {"id":57691,"name":"shift-chat-server-client","version":"0.3.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":57692,"name":"shiftstat","version":"0.6.6","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":54241,"name":"shilp-sdk","version":"0.15.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":8515,"name":"shin","version":"0.2.2","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":8515,"name":"shin","version":"0.2.2","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13"]}
 {"id":61105,"name":"shindan-cli","version":"2.2.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":26919,"name":"shinychat","version":"0.6.1","adapted":false,"completed_at":"2026-09-09","category":"other","python_versions":["3.12"]}
 {"id":23011,"name":"shinylive","version":"0.8.11","adapted":false,"completed_at":"2026-08-27","category":"other","python_versions":["3.12"]}
@@ -1531,7 +1531,7 @@
 {"id":61142,"name":"skyllh","version":"26.0.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":45854,"name":"skylos","version":"4.43.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":9177,"name":"skym","version":"0.1.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.13","3.14","3.15"]}
-{"id":8528,"name":"skymask-py","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":8528,"name":"skymask-py","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13"]}
 {"id":57702,"name":"skyplatform-iam","version":"3.1.5","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":8529,"name":"skytemple-rust","version":"1.8.5","adapted":false,"completed_at":"2026-08-01","category":"other","python_versions":["3.12"]}
 {"id":9178,"name":"skytools","version":"3.10.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.13","3.14","3.15"]}
@@ -1673,7 +1673,7 @@
 {"id":22147,"name":"smbus","version":"1.1.post2","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12"]}
 {"id":1452,"name":"smbus2","version":"0.6.1","adapted":false,"completed_at":"2026-07-04","category":"other","python_versions":["3.12"]}
 {"id":48762,"name":"smcpy","version":"0.1.17","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":8534,"name":"smcryptopy","version":"0.2.1","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":8534,"name":"smcryptopy","version":"0.2.1","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12"]}
 {"id":53179,"name":"smcx","version":"2.1.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":45155,"name":"smda","version":"4.9.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":36857,"name":"smdb_logger","version":"1.5.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -2652,7 +2652,7 @@
 {"id":61217,"name":"sshc","version":"3.1.0","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":61218,"name":"sshclick","version":"0.8.1","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":1932,"name":"sshconf","version":"0.2.7","adapted":false,"completed_at":"2026-07-05","category":"web-network","python_versions":["3.12"]}
-{"id":10290,"name":"sshez","version":"0.1.0a0","adapted":true,"completed_at":"2026-08-04","category":"web-network","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":10290,"name":"sshez","version":"0.1.0a0","adapted":true,"completed_at":"2026-08-04","category":"web-network","python_versions":["3.12"]}
 {"id":46705,"name":"sshfs","version":"2026.8.0","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":316,"name":"sshkeyboard","version":"-","adapted":false,"completed_at":"2026-06-30","category":"web-network","python_versions":["3.12"]}
 {"id":56369,"name":"sshkeyring","version":"0.0.11","adapted":false,"completed_at":"-","category":"system-cloud","python_versions":["3.12"]}
@@ -2760,7 +2760,7 @@
 {"id":42590,"name":"stackprep-pro","version":"0.2.29","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":26711,"name":"stackprinter","version":"0.2.13","adapted":false,"completed_at":"2026-09-09","category":"other","python_versions":["3.12"]}
 {"id":55484,"name":"stackql-mcp-server","version":"0.10.605","adapted":false,"completed_at":"-","category":"ai-ml","python_versions":["3.12"]}
-{"id":32863,"name":"stacrs","version":"0.5.9","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":32863,"name":"stacrs","version":"0.5.9","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13"]}
 {"id":26282,"name":"stacrs-cli","version":"0.5.0","adapted":true,"completed_at":"2026-09-09","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":32699,"name":"stactools-met-office-deterministic","version":"0.4.2","adapted":false,"completed_at":"-","category":"office","python_versions":["3.12"]}
 {"id":48803,"name":"stadiamaps","version":"8.1.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}

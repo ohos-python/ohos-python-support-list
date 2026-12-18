@@ -543,7 +543,7 @@
 | `dbis-relational-calculus` | 1.0.17 | 其他 | 否 | - | 3.12 |
 | `dbl-sat-sdk` | 0.1.38 | 其他 | 否 | 2026-09-16 | 3.12 |
 | `dbmate-bin` | 2.35.1 | 其他 | 是 | - | 3.12 |
-| `dbmate-bin` | 2.36.0 | 其他 | 是 | - | 3.12, 3.13, 3.14, 3.15 |
+| `dbmate-bin` | 2.36.0 | 其他 | 是 | - | 3.12 |
 | `dbmerge` | 1.0.22 | 其他 | 否 | - | 3.12 |
 | `dbnd` | 1.0.34.1 | 其他 | 否 | 2026-09-10 | 3.12 |
 | `dbnl` | 0.32.0 | 其他 | 否 | - | 3.12 |
@@ -1679,7 +1679,7 @@
 | `django-keycloak-sso` | 0.4.5 | Web 与网络 | 否 | - | 3.12 |
 | `django-kmuhelper` | 1.8.9 | Web 与网络 | 否 | - | 3.12 |
 | `django-lang` | 0.6.9 | Web 与网络 | 否 | - | 3.12 |
-| `django-language-server` | 6.0.3 | Web 与网络 | 是 | 2026-08-25 | 3.12, 3.13, 3.14 |
+| `django-language-server` | 6.0.3 | Web 与网络 | 是 | 2026-08-25 | 3.12 |
 | `django-lasuite` | 0.0.27 | Web 与网络 | 否 | - | 3.12 |
 | `django-lazycrud` | 1.9.0 | Web 与网络 | 否 | - | 3.12 |
 | `django-libsql-backend` | 0.1.3 | Web 与网络 | 否 | - | 3.12 |

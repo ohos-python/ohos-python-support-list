@@ -537,7 +537,7 @@
 {"id":40467,"name":"dbis-relational-calculus","version":"1.0.17","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":15044,"name":"dbl-sat-sdk","version":"0.1.38","adapted":false,"completed_at":"2026-09-16","category":"other","python_versions":["3.12"]}
 {"id":46019,"name":"dbmate-bin","version":"2.35.1","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":49917,"name":"dbmate-bin","version":"2.36.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":49917,"name":"dbmate-bin","version":"2.36.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":56963,"name":"dbmerge","version":"1.0.22","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":29699,"name":"dbnd","version":"1.0.34.1","adapted":false,"completed_at":"2026-09-10","category":"other","python_versions":["3.12"]}
 {"id":40468,"name":"dbnl","version":"0.32.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -1673,7 +1673,7 @@
 {"id":38953,"name":"django-keycloak-sso","version":"0.4.5","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":38954,"name":"django-kmuhelper","version":"1.8.9","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":38955,"name":"django-lang","version":"0.6.9","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
-{"id":20151,"name":"django-language-server","version":"6.0.3","adapted":true,"completed_at":"2026-08-25","category":"web-network","python_versions":["3.12","3.13","3.14"]}
+{"id":20151,"name":"django-language-server","version":"6.0.3","adapted":true,"completed_at":"2026-08-25","category":"web-network","python_versions":["3.12"]}
 {"id":52782,"name":"django-lasuite","version":"0.0.27","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":38956,"name":"django-lazycrud","version":"1.9.0","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}
 {"id":56069,"name":"django-libsql-backend","version":"0.1.3","adapted":false,"completed_at":"-","category":"web-network","python_versions":["3.12"]}

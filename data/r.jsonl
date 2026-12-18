@@ -420,7 +420,7 @@
 {"id":45821,"name":"redis-mcp-server","version":"0.5.1","adapted":false,"completed_at":"-","category":"database","python_versions":["3.12"]}
 {"id":50222,"name":"redis-message-queue","version":"10.0.1","adapted":false,"completed_at":"-","category":"database","python_versions":["3.12"]}
 {"id":1002,"name":"redis-py-cluster","version":"2.1.3","adapted":false,"completed_at":"2026-07-03","category":"database","python_versions":["3.12"]}
-{"id":36803,"name":"redis-rs","version":"0.15.0","adapted":true,"completed_at":"-","category":"database","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":36803,"name":"redis-rs","version":"0.15.0","adapted":true,"completed_at":"-","category":"database","python_versions":["3.12","3.13"]}
 {"id":1876,"name":"redis-sentinel-url","version":"1.0.1","adapted":false,"completed_at":"2026-07-05","category":"database","python_versions":["3.12"]}
 {"id":2780,"name":"redis-simple-mq","version":"2.0.1","adapted":false,"completed_at":"2026-07-07","category":"database","python_versions":["3.12"]}
 {"id":37570,"name":"redis-simplify","version":"4.1.0","adapted":false,"completed_at":"-","category":"database","python_versions":["3.12"]}
@@ -1328,7 +1328,7 @@
 {"id":46119,"name":"rrdtool-bindings","version":"0.5.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":45832,"name":"rregex","version":"0.1.1","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":61030,"name":"rrxiv","version":"0.2.4","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":6851,"name":"rs-bpe","version":"0.1.0","adapted":true,"completed_at":"2026-07-28","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":6851,"name":"rs-bpe","version":"0.1.0","adapted":true,"completed_at":"2026-07-28","category":"other","python_versions":["3.12","3.13"]}
 {"id":61031,"name":"rs-common-interfaces-py","version":"0.1.8","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":9164,"name":"rs1090","version":"0.6.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":3644,"name":"rsa","version":"4.9.1","adapted":false,"completed_at":"2026-07-10","category":"other","python_versions":["3.12"]}
@@ -1371,7 +1371,7 @@
 {"id":8461,"name":"rstypes","version":"0.1.1","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":8462,"name":"rsv","version":"1.5.3","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":31162,"name":"rt","version":"3.8.0","adapted":false,"completed_at":"2026-09-15","category":"other","python_versions":["3.12"]}
-{"id":61033,"name":"rt82display","version":"0.6.1","adapted":true,"completed_at":"-","category":"other","python_versions":["3.13","3.14","3.15"]}
+{"id":61033,"name":"rt82display","version":"0.6.1","adapted":true,"completed_at":"-","category":"other","python_versions":["3.14","3.15"]}
 {"id":31163,"name":"rtb-data","version":"2.0.0","adapted":false,"completed_at":"2026-09-15","category":"data-science","python_versions":["3.12"]}
 {"id":31164,"name":"rtbhouse-sdk","version":"16.1.0","adapted":false,"completed_at":"2026-09-14","category":"other","python_versions":["3.12"]}
 {"id":35480,"name":"rtdi_kafkaavro","version":"0.11.7","adapted":false,"completed_at":"-","category":"system-cloud","python_versions":["3.12"]}
@@ -1524,13 +1524,13 @@
 {"id":31174,"name":"rust-inspector","version":"0.2.2","adapted":false,"completed_at":"2026-09-16","category":"other","python_versions":["3.12"]}
 {"id":10267,"name":"rust-itertools","version":"0.0.1","adapted":true,"completed_at":"2026-08-04","category":"other","python_versions":["3.13","3.14","3.15"]}
 {"id":22999,"name":"rust-just","version":"1.58.0","adapted":true,"completed_at":"2026-08-27","category":"other","python_versions":["3.12"]}
-{"id":8470,"name":"rust-mahjong","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":8470,"name":"rust-mahjong","version":"0.1.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13"]}
 {"id":8471,"name":"rust-native-keyring","version":"0.2.0","adapted":true,"completed_at":"2026-08-01","category":"system-cloud","python_versions":["3.12","3.13","3.14"]}
 {"id":32168,"name":"rust-neotools","version":"0.0.6","adapted":true,"completed_at":"2026-08-16","category":"other","python_versions":["3.12","3.13","3.14"]}
 {"id":8472,"name":"rust-nurbs","version":"0.28.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":32169,"name":"rust-pgn-reader-python-binding","version":"4.0.0","adapted":true,"completed_at":"2026-08-16","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":42531,"name":"rust-py-cache","version":"0.2.3","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":32170,"name":"rust-reversi","version":"1.4.4","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":32170,"name":"rust-reversi","version":"1.4.4","adapted":true,"completed_at":"2026-08-25","category":"other","python_versions":["3.12","3.13"]}
 {"id":6470,"name":"rust-sasa-python","version":"0.7.2","adapted":false,"completed_at":"2026-07-27","category":"other","python_versions":["3.12"]}
 {"id":49765,"name":"rust-sasa-python","version":"0.7.3","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":36035,"name":"rust-simulation-tools","version":"0.2.5","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
@@ -1550,7 +1550,7 @@
 {"id":25292,"name":"rustflow","version":"0.1.0","adapted":true,"completed_at":"2026-08-31","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":32172,"name":"rustfluent","version":"0.1.0a8","adapted":true,"completed_at":"2026-08-24","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":32173,"name":"rustfuzz","version":"0.1.38","adapted":true,"completed_at":"2026-08-24","category":"other","python_versions":["3.13","3.14","3.15"]}
-{"id":10268,"name":"rustgi","version":"0.1.22","adapted":true,"completed_at":"2026-08-04","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":10268,"name":"rustgi","version":"0.1.22","adapted":true,"completed_at":"2026-08-04","category":"other","python_versions":["3.12","3.13"]}
 {"id":20768,"name":"rustici_software_cloud_v2","version":"5.0.0","adapted":false,"completed_at":"2026-08-25","category":"system-cloud","python_versions":["3.12"]}
 {"id":40211,"name":"rustima","version":"0.3.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":8473,"name":"rustlens","version":"0.6.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
@@ -1572,7 +1572,7 @@
 {"id":32175,"name":"rusty-agent-sdk","version":"0.1.0","adapted":true,"completed_at":"2026-08-16","category":"ai-ml","python_versions":["3.13","3.14","3.15"]}
 {"id":9166,"name":"rusty-logger","version":"0.3.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.12"]}
 {"id":19824,"name":"rusty-polygon-geohasher","version":"0.6.4","adapted":true,"completed_at":"2026-08-20","category":"other","python_versions":["3.13","3.14","3.15"]}
-{"id":36036,"name":"rusty-todo-md","version":"1.10.2","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":36036,"name":"rusty-todo-md","version":"1.10.2","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":58708,"name":"rusty-validator","version":"0.1.1rc3","adapted":true,"completed_at":"-","category":"other","python_versions":["3.13","3.14","3.15"]}
 {"id":23670,"name":"rusty-zip","version":"0.1.0a2","adapted":true,"completed_at":"2026-08-28","category":"other","python_versions":["3.12","3.13"]}
 {"id":15285,"name":"rusty_tags","version":"0.7.0","adapted":true,"completed_at":"2026-08-16","category":"other","python_versions":["3.12","3.13","3.14"]}

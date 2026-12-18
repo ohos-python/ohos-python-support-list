@@ -129,7 +129,7 @@ def audit(snapshot, run):
                 assigned_312 = not versions
                 if assigned_312:
                     versions = {'3.12'}
-                versions = versions | reported.get(pair, set())
+                # CSV declarations are retained as evidence only for CNB releases.
                 releases.append({'reported_python_versions': sorted(reported.get(pair, set())),'name':row[1], 'version':row[2],
                                  'no_wheel_assigned_312':no_wheel,
                                  'assigned_312_by_convention':assigned_312,

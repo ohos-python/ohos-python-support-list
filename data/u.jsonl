@@ -112,7 +112,7 @@
 {"id":9309,"name":"ulibrs","version":"0.1.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.12","3.13"]}
 {"id":3221,"name":"ulid","version":"1.1","adapted":false,"completed_at":"2026-08-18","category":"other","python_versions":["3.12"]}
 {"id":1063,"name":"ulid-py","version":"1.1.0","adapted":false,"completed_at":"2026-07-03","category":"other","python_versions":["3.12"]}
-{"id":10313,"name":"ulid-python","version":"1.0.1","adapted":true,"completed_at":"2026-08-04","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":10313,"name":"ulid-python","version":"1.0.1","adapted":true,"completed_at":"2026-08-04","category":"other","python_versions":["3.12","3.13"]}
 {"id":23082,"name":"ulid-rs-py","version":"0.4.1","adapted":true,"completed_at":"2026-08-27","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
 {"id":19845,"name":"ulid-transform","version":"0.9.0","adapted":true,"completed_at":"2026-08-20","category":"other","python_versions":["3.12"]}
 {"id":26531,"name":"ulid-transform","version":"1.0.2","adapted":true,"completed_at":"2026-09-09","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
@@ -456,7 +456,7 @@
 {"id":57831,"name":"userspacefs","version":"3.2.1","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":53715,"name":"usethatapp","version":"2.1.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":47322,"name":"usethis","version":"0.22.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":9318,"name":"usfm-grammar","version":"3.2.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":9318,"name":"usfm-grammar","version":"3.2.0","adapted":true,"completed_at":"2026-08-02","category":"other","python_versions":["3.12"]}
 {"id":25913,"name":"usfm-references","version":"3.1.1","adapted":false,"completed_at":"2026-09-09","category":"other","python_versions":["3.12"]}
 {"id":49045,"name":"usfmtc","version":"0.4.8","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":31633,"name":"usgs","version":"0.3.7","adapted":false,"completed_at":"2026-09-14","category":"other","python_versions":["3.12"]}

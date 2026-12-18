@@ -126,7 +126,7 @@
 {"id":32296,"name":"watchdog","version":"3.0.0","adapted":true,"completed_at":"2026-08-25","category":"system-cloud","python_versions":["3.12"]}
 {"id":32297,"name":"watchdog","version":"4.0.2","adapted":true,"completed_at":"2026-08-25","category":"system-cloud","python_versions":["3.12"]}
 {"id":6866,"name":"watchdog","version":"6.0.0","adapted":true,"completed_at":"2026-07-28","category":"system-cloud","python_versions":["3.12"]}
-{"id":61520,"name":"watchdog","version":"7.1.1","adapted":true,"completed_at":"-","category":"system-cloud","python_versions":["3.12","3.14"]}
+{"id":61520,"name":"watchdog","version":"7.1.1","adapted":true,"completed_at":"-","category":"system-cloud","python_versions":["3.12"]}
 {"id":18315,"name":"watchdog_gevent","version":"0.2.1","adapted":false,"completed_at":"2026-08-18","category":"system-cloud","python_versions":["3.12"]}
 {"id":41270,"name":"watchfiles","version":"0.19.0","adapted":true,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":15360,"name":"watchfiles","version":"0.20.0","adapted":true,"completed_at":"2026-08-16","category":"other","python_versions":["3.12"]}
@@ -518,7 +518,7 @@
 {"id":58904,"name":"wishful","version":"0.4.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":54488,"name":"wisrovi-python","version":"2.0.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":57863,"name":"wiswa","version":"0.4.0","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
-{"id":8592,"name":"witan","version":"0.14.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12","3.13","3.14","3.15"]}
+{"id":8592,"name":"witan","version":"0.14.0","adapted":true,"completed_at":"2026-08-01","category":"other","python_versions":["3.12"]}
 {"id":45947,"name":"withcache","version":"0.13.3","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":45948,"name":"withings-sync","version":"6.0.2","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
 {"id":53729,"name":"withopen","version":"7.0.3","adapted":false,"completed_at":"-","category":"other","python_versions":["3.12"]}
