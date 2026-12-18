@@ -1,6 +1,7 @@
 # coding: utf-8
 """Audit wheel tags for supported CNB releases against a verified inventory."""
 import argparse
+import csv
 import json
 import re
 import time
@@ -109,6 +110,12 @@ def audit(snapshot, run):
     write_json(run/'failures.json',failures)
     if failures: raise ValueError(f'{len(failures)} indexes need review')
     write_json(run/'unrecognized_files.json',skipped)
+    reported = {}
+    for path in sorted((ROOT / "runtime_reports").glob("*.csv")):
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            for item in csv.DictReader(stream):
+                pair = key(item["包名"].strip(), item["版本"].strip())
+                reported.setdefault(pair, set()).add(item["Python版本"].strip())
     releases=[]
     lines=[]; counts={k:0 for k in targets}; matched=0
     for line in merged.decode('utf-8-sig').splitlines():
@@ -122,7 +129,8 @@ def audit(snapshot, run):
                 assigned_312 = not versions
                 if assigned_312:
                     versions = {'3.12'}
-                releases.append({'name':row[1], 'version':row[2],
+                versions = versions | reported.get(pair, set())
+                releases.append({'reported_python_versions': sorted(reported.get(pair, set())),'name':row[1], 'version':row[2],
                                  'no_wheel_assigned_312':no_wheel,
                                  'assigned_312_by_convention':assigned_312,
                                  'wheels_by_python':evidence.get((pair[0],Version(pair[1])),{})})
